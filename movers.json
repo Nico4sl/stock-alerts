@@ -1,22 +1,22 @@
 {
  "date": "2026-11-30",
  "threshold": 3.0,
- "updated": "2026-11-30T20:43:58+00:00",
+ "updated": "2026-11-30T20:49:06+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 734.63,
-   "change_pct": 2.5
+   "price": 733.77,
+   "change_pct": 2.38
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 660.25,
-   "change_pct": 4.15
+   "price": 659.26,
+   "change_pct": 4.0
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.51,
-   "change_pct": -0.89
+   "price": 81.48,
+   "change_pct": -0.92
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 235.54,
+   "price": 235.27,
    "prev_close": 209.3,
-   "change_pct": 12.5,
+   "change_pct": 12.4,
    "trigger_change": 7.5,
    "peak_change": 12.5,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.35,
-    "change_pct": 4.56
+    "price": 99.28,
+    "change_pct": 4.49
    },
    "chart": {
-    "ema8": 5.4,
-    "ema21": 2.6,
-    "sma50": -3.9,
-    "sma200": 32.0,
+    "ema8": 5.3,
+    "ema21": 2.4,
+    "sma50": -4.0,
+    "sma200": 31.8,
     "momentum": false
    },
    "headlines": [
@@ -99,23 +99,23 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 95.16,
+   "price": 94.79,
    "prev_close": 84.99,
-   "change_pct": 12.0,
+   "change_pct": 11.5,
    "trigger_change": 15.1,
    "peak_change": 15.6,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.35,
-    "change_pct": 4.56
+    "price": 99.28,
+    "change_pct": 4.49
    },
    "chart": {
-    "ema8": -2.0,
-    "ema21": -20.5,
-    "sma50": -44.6,
-    "sma200": -47.1,
+    "ema8": -2.3,
+    "ema21": -20.8,
+    "sma50": -44.8,
+    "sma200": -47.3,
     "momentum": false
    },
    "headlines": [
@@ -174,7 +174,7 @@
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 182.07,
+   "price": 181.98,
    "prev_close": 163.99,
    "change_pct": 11.0,
    "trigger_change": 11.4,
@@ -183,14 +183,14 @@
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 450.98,
-    "change_pct": 6.75
+    "price": 452.01,
+    "change_pct": 7.0
    },
    "chart": {
-    "ema8": 2.5,
+    "ema8": 2.4,
     "ema21": 0.3,
-    "sma50": -4.3,
-    "sma200": 7.6,
+    "sma50": -4.4,
+    "sma200": 7.5,
     "momentum": false
    },
    "headlines": [
@@ -249,23 +249,23 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 328.86,
+   "price": 328.4,
    "prev_close": 300.86,
-   "change_pct": 9.3,
+   "change_pct": 9.2,
    "trigger_change": 8.5,
    "peak_change": 9.4,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 450.98,
-    "change_pct": 6.75
+    "price": 452.01,
+    "change_pct": 7.0
    },
    "chart": {
-    "ema8": 2.6,
-    "ema21": 0.3,
-    "sma50": -3.3,
-    "sma200": -10.5,
+    "ema8": 2.5,
+    "ema21": 0.2,
+    "sma50": -3.5,
+    "sma200": -10.6,
     "momentum": false
    },
    "headlines": [
@@ -321,101 +321,26 @@
    "brief": "2026-11-30-AVGO"
   },
   {
-   "symbol": "AXON",
-   "name": "Axon",
-   "list": "watchlist",
-   "price": 366.83,
-   "prev_close": 343.05,
-   "change_pct": 6.9,
-   "trigger_change": 5.8,
-   "peak_change": 7.3,
-   "first_seen": "2026-11-30T14:56:36+00:00",
-   "sector": {
-    "etf": "XLI",
-    "name": "Industrials",
-    "price": 166.87,
-    "change_pct": 2.4
-   },
-   "chart": {
-    "ema8": 11.5,
-    "ema21": 7.2,
-    "sma50": -5.5,
-    "sma200": -20.4,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "CENTEGIX Joins Axon ARC, Bringing the CENTEGIX Safety Platform\u00ae to More Public Safety Agencies",
-     "publisher": "Quantisnow",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYzhaREtpbGQyTTd5NmRyUDgxNTUxTzFvakVYdnl4T01SaldrXzRsVzh5dGlSelBSUGhnQzUtZ0NCeXprSnRrbU5nY2pRLWNuWnJFMmZnT1FKZGdpMWpNZW5FamNiZ0pDRDZVcHJneTlnMF9pUTloUmpHSWV2SjBNY09obWNEdGNoYUhGQkNMVGF2dzJNM1VwZ24xVU9rNVZfcFdzVFNn?oc=5",
-     "time": "2026-11-30T16:01:17+00:00"
-    },
-    {
-     "title": "Axon vs. Kratos: Which Aerospace & Defense Stock Has More Upside?",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV05WN0hTY2o0em9zUWhCVDl6VUVEX2RCbFpIZHZSUG8xNDd1LUk2NVhYaC04OXBVRFhlSG9lYlZiQUxwUHR4aV9iZFd3TUZDZC1ZM3lmaWtrcnphNHY1UFVBeEw5bW1RMHJ1VlJBd2UyUTMtZTlCdTJ4amExUHQ2M3RZbTFBYzUwdkNjNVR2QnZRRjJ6U2ZiYWtCOWVQZ0Z2MDZRaU95emh1UjRRWmVDVE1SX1kzYWM?oc=5",
-     "time": "2026-11-30T15:40:00+00:00"
-    },
-    {
-     "title": "Robots could take on dangerous work for first responders through XTEND\u2019s agreement with Axon.",
-     "publisher": "Stock Titan",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYlByT0VtbHFxa3l2REJyZ3VJQ05EYTlnTEtBRVBiMm5ZSl9qajFGV3RnRWZKQm1wV3YzRk9Fd3dWLUZoU1FESlRlV05wdFBhLTktVUp5NGk3alYwSFR4YzBqVVZVWElIbUdFVlFtdnZCUjZzU1NpU3E0VXhDRXhGS0IzZ1BLT2dkYU12ZEVYTGYyNjQ1ZS1uNzZfd01VTXpkUF93NDd0TE1hMGdKR0hNVkd6S3JoT0NBa240?oc=5",
-     "time": "2026-11-30T13:00:00+00:00"
-    },
-    {
-     "title": "Is Axon Enterprise (AXON) Still Undervalued After New City Contracts?",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR3RIR1NrTVVuWC1BVV9xVFNTRnBuSUlGZl9zZ3FhNGw4U0tyWVdCWElHZVZORE5nazVZdkJjNXdWSWtod0hLekVWdTBkT2kzSVlzQnJnblJRaGxTRm5HMDZqNUtWcWw4R0JmWmVERDQ3MFp5ajk1ZGlrWjdfRjZ5N0JJbFpYS1lEaTFNVGFaaXNQVnBpTUhodlpBeEU4RVFYb2ZQOEZR?oc=5",
-     "time": "2026-11-30T09:10:05+00:00"
-    },
-    {
-     "title": "AXON Mar 2027 730.000 put (AXON270319P00730000) Interactive Stock Chart - Yahoo Finance",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52QlRLRjVXRk5LMTUyci12X2JBdEVhMFUwdExNR3pSMG1hRnAtLXlRS3ZPMEE1YzkwZW96NWNwRDM2Z3U3VXZ0RnZZNnFPMEI3bXI5NmNEVThPblpyai1xNi1rVUJjWlY3dFJCb05n?oc=5",
-     "time": "2026-11-30T00:39:54+00:00"
-    },
-    {
-     "title": "Discipline and Rules-Based Execution in AXON Response",
-     "publisher": "Stock Traders Daily",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGQ2LWszTVVxMXNHRWtQRFRxZHZqY0hhSm1scTJGTEc1TGF6RXZCOFV2anpOUS1seDk5c1ZMMm92QThlNHlVQVRiTFBKTF9odjVoYTlDQUVZNXo2cTAxVmFsY1FrLUJ6c2Y4SXk2Y1R1UkR5bnZNM3hJc3dVcjdjUDdxN0NXbHZaNlB2ckhtaUtyQzRIUVJmZUU0akJhTFZlbWg3QUczWjhqOW0tdXZlVHY1clFSVG1XbDVCZ0JvblNUVHNBWnhIMmJqREFBQQ?oc=5",
-     "time": "2026-11-29T20:28:01+00:00"
-    },
-    {
-     "title": "AXON Dec 2026 235.000 put (AXON261211P00235000) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aTjF1eDItdnNMY25tcU5lUzNLTHkxeHFXV3ZtUlgtWHpCM3g0ZzY0YWlvSkJCTVZuQzN4cUg1a21ySDlfZ1pidHZVRHBnbzBhSlg5R0paRW9zS2plbnJQRUtMQ28xZw?oc=5",
-     "time": "2026-11-29T16:01:09+00:00"
-    },
-    {
-     "title": "BUD,NVDA,FIS,CHKP,AXON,HPQ,INCY,PKG,DVN,PM | Stock Prices | Quote Comparison - Yahoo Finance",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ25HOWpXd0RVR2x2NEs0MXh4NzgtVGVJVzFrcTdGemhyMndVa1RXbWdYOXVPZ3J5ZHFiSzhQeTlKTHpFaFpqUFRRUjZNT2d1aWtiaVhocGU3ZEJnSkpJeG0yQXpCejBDR0lyMGtwcmpmUVFGd3VOdUVXdGpzWFNwSnFHSmhBQQ?oc=5",
-     "time": "2026-11-29T13:25:47+00:00"
-    }
-   ],
-   "brief": "2026-11-30-AXON"
-  },
-  {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 404.91,
+   "price": 405.92,
    "prev_close": 378.95,
-   "change_pct": 6.9,
+   "change_pct": 7.1,
    "trigger_change": 7.0,
    "peak_change": 10.7,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.35,
-    "change_pct": 4.56
+    "price": 99.28,
+    "change_pct": 4.49
    },
    "chart": {
-    "ema8": 5.5,
-    "ema21": 12.2,
-    "sma50": 29.1,
-    "sma200": 0.4,
+    "ema8": 5.7,
+    "ema21": 12.4,
+    "sma50": 29.4,
+    "sma200": 0.7,
     "momentum": true
    },
    "headlines": [
@@ -471,101 +396,101 @@
    "brief": "2026-11-30-APP"
   },
   {
-   "symbol": "AMAT",
-   "name": "Applied Materials",
-   "list": "portfolio",
-   "price": 331.99,
-   "prev_close": 311.18,
-   "change_pct": 6.7,
-   "trigger_change": 7.2,
-   "peak_change": 9.0,
+   "symbol": "AXON",
+   "name": "Axon",
+   "list": "watchlist",
+   "price": 366.38,
+   "prev_close": 343.05,
+   "change_pct": 6.8,
+   "trigger_change": 5.8,
+   "peak_change": 7.3,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 450.98,
-    "change_pct": 6.75
+    "etf": "XLI",
+    "name": "Industrials",
+    "price": 166.95,
+    "change_pct": 2.45
    },
    "chart": {
-    "ema8": -0.4,
-    "ema21": -7.1,
-    "sma50": -20.6,
-    "sma200": -25.7,
+    "ema8": 11.4,
+    "ema21": 7.1,
+    "sma50": -5.6,
+    "sma200": -20.5,
     "momentum": false
    },
    "headlines": [
     {
-     "title": "Applied Materials Stocks Climb 3.49% as Chip-Equipment Makers Rally From Tokyo to Wall Street",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQmQyOXlua1MwTkR2RW51Q2V2Y0pJakJiN3hTVGpReUVCREs1eHZHdnA3eGdlaENWYzZqaldLXzlnd3Y5YjZmQWFQNEhrZmx0OERxUkxSbXoyakJINTVSZFNaOUNTcXY3a3FQMEE0cVczZUxRS1EyUEF0eFpIaXp6amdUaFZWcnp5cVpleTVGLU9XX1Fnejd5X1ZsQTRMcWFCblYyak5HQUVQamtldE9CN3J4QzlHbHBhdm45aG04LTB3U09nMXlQUA?oc=5",
-     "time": "2026-11-30T18:45:00+00:00"
+     "title": "CENTEGIX Joins Axon ARC, Bringing the CENTEGIX Safety Platform\u00ae to More Public Safety Agencies",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYzhaREtpbGQyTTd5NmRyUDgxNTUxTzFvakVYdnl4T01SaldrXzRsVzh5dGlSelBSUGhnQzUtZ0NCeXprSnRrbU5nY2pRLWNuWnJFMmZnT1FKZGdpMWpNZW5FamNiZ0pDRDZVcHJneTlnMF9pUTloUmpHSWV2SjBNY09obWNEdGNoYUhGQkNMVGF2dzJNM1VwZ24xVU9rNVZfcFdzVFNn?oc=5",
+     "time": "2026-11-30T16:01:17+00:00"
     },
     {
-     "title": "Applied Materials shares rise 32% YTD, aiming t...",
-     "publisher": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbWVlSU85NHZTWEtDQ25rTXo3LWo5ZXc5UkZaNFNYM0gzYWZBM1pYZlNTc3FEMnNBNmtuU1hIanRxcWVCUEk5U1ZxTUFlWmJ3OEd2RFlNbURKU1F4SEZMQ2RYaWhZT2RERnd4WENBclhuWkpMNUN5SVVUa2lpRE9hdGxsb1U5R0ZHNDZ3Xzl5dktIMWRMNlctdW14R3Y?oc=5",
-     "time": "2026-11-30T17:16:13+00:00"
+     "title": "Axon vs. Kratos: Which Aerospace & Defense Stock Has More Upside?",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV05WN0hTY2o0em9zUWhCVDl6VUVEX2RCbFpIZHZSUG8xNDd1LUk2NVhYaC04OXBVRFhlSG9lYlZiQUxwUHR4aV9iZFd3TUZDZC1ZM3lmaWtrcnphNHY1UFVBeEw5bW1RMHJ1VlJBd2UyUTMtZTlCdTJ4amExUHQ2M3RZbTFBYzUwdkNjNVR2QnZRRjJ6U2ZiYWtCOWVQZ0Z2MDZRaU95emh1UjRRWmVDVE1SX1kzYWM?oc=5",
+     "time": "2026-11-30T15:40:00+00:00"
     },
     {
-     "title": "Applied Materials Is Up 32% This Year. Can AMAT Stock Get Back to $400?",
+     "title": "Robots could take on dangerous work for first responders through XTEND\u2019s agreement with Axon.",
+     "publisher": "Stock Titan",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYlByT0VtbHFxa3l2REJyZ3VJQ05EYTlnTEtBRVBiMm5ZSl9qajFGV3RnRWZKQm1wV3YzRk9Fd3dWLUZoU1FESlRlV05wdFBhLTktVUp5NGk3alYwSFR4YzBqVVZVWElIbUdFVlFtdnZCUjZzU1NpU3E0VXhDRXhGS0IzZ1BLT2dkYU12ZEVYTGYyNjQ1ZS1uNzZfd01VTXpkUF93NDd0TE1hMGdKR0hNVkd6S3JoT0NBa240?oc=5",
+     "time": "2026-11-30T13:00:00+00:00"
+    },
+    {
+     "title": "Is Axon Enterprise (AXON) Still Undervalued After New City Contracts?",
      "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM2VmamZrbmI3UEJ4RVNMZHZQQktvRzRDTm5SY1YyMGtxck9RN0VfemhSNjRfTk9MTmdLeDBIcjdpckFNNDhpMTNuWEN6bjhaME9pZ1ZxSUFCZFlPN1c3RWE0YTYzRGFDdUlnanV6bkNCcVhEdmlCQ1ZKdEwzMWV6SmRaZG1WbVZaZkRoVnBISnl4TDNYMGwyQkMxWEM?oc=5",
-     "time": "2026-11-30T16:54:49+00:00"
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR3RIR1NrTVVuWC1BVV9xVFNTRnBuSUlGZl9zZ3FhNGw4U0tyWVdCWElHZVZORE5nazVZdkJjNXdWSWtod0hLekVWdTBkT2kzSVlzQnJnblJRaGxTRm5HMDZqNUtWcWw4R0JmWmVERDQ3MFp5ajk1ZGlrWjdfRjZ5N0JJbFpYS1lEaTFNVGFaaXNQVnBpTUhodlpBeEU4RVFYb2ZQOEZR?oc=5",
+     "time": "2026-11-30T09:10:05+00:00"
     },
     {
-     "title": "Applied Materials: AI Selloff Has Created Great Buying Opportunity (NASDAQ:AMAT)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdHp1eE5nRUgzemtEWnBRYmp5dEY1bnhDR1Rnc2Zzdlhjcjl6dGJjeUo0SS1ZVmxRSFFLWFVjaGVRdTZoWFlFUUVCZ1dQT0Z6WTNCSWFVaFlrdXBrUTJONVo3Z1lCVEI0Qlkwd3lVcWtMcDZaSDQwR19UREFpYkZ3dDZEQUFVemFSUE9uOEZUXzhCSVN5Z2xqdkxuajkxOS1yVDROOXAxTXRUQXNYbGowTjR3?oc=5",
-     "time": "2026-11-30T16:35:01+00:00"
-    },
-    {
-     "title": "Applied Materials Gains as Chip Stocks Rebound and Record Results Stay in Focus",
-     "publisher": "Quiver Quantitative",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZVg3NkxQOEJwNmgzTHlJQ1ZvOVNGbUUwY0VET0FhY3VydWFsRGxOWi1iWC1ZNm5RSF9KSUVnamg3MnNiNjkzRS1uU2Z1Nmo3VnZNR3h2TEtMb3VfSUFSand6TW0wT1FZTzJBRWpQb0VGdjZNR2tXOGxmbHB5cmxSX3Byc2ZBU0huMWFsal9rdXhnMTR6RnJhb0FxYmFYak5xMHd1ZnQ1TUhlVmdtdGF0cm1n?oc=5",
-     "time": "2026-11-30T16:21:00+00:00"
-    },
-    {
-     "title": "Applied Materials Stock: Is AMAT Outperforming the Technology Sector?",
-     "publisher": "Barchart.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOem1FUEJyRXNpcHBzVDgtMDRLNXhBcnI5Nm9GZVFaUGcxYzJwTEI2a25SdEZNS2o3NGpmZFJXMUxESGsteDVneFVUSXU4S2hYa0lBc2NBSjk2M2h4U1FzODgwZEdUX1lLWHRRMlRnS2o5dGstRjRReGw3dVB4c2R5NTRtQ0F1Q1oyazRZOVJsV2dYYkVqVWdZY1A4eGZpb1lhRzVUWVZnRXctalI5RjJBUw?oc=5",
-     "time": "2026-11-30T15:49:32+00:00"
-    },
-    {
-     "title": "Applied Materials Inc Stock (AMAT) Moved Up by 3.40% on Nov 30: What Signal Does It Send?",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYkpkVThXa2NwcDZJT0h2MndNX0E3TjE5WXRwYTBENDFqQWxWcUxXOUdRVXZLX3h5VkhrOXViTnJJb1M0N3ltVTZkbjZDblNzUTJubVlaVDc5Z0otVGFpMkZUelpLbWVuVktqaVhOMDA5X2JyblI1QXpXMDJDM3U2MEpGTjJWVFVZR3JZ?oc=5",
-     "time": "2026-11-30T15:15:38+00:00"
-    },
-    {
-     "title": "Applied Materials, Inc. (AMAT) Interactive Stock Chart - Yahoo Finance",
+     "title": "AXON Mar 2027 730.000 put (AXON270319P00730000) Interactive Stock Chart - Yahoo Finance",
      "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uVVQ2N1RpY01BdGQxMjgxZEs2VUllZDY2SElwRF9wY2Q0MTlBT051SDF1NGxxSDllUVZYSkRudzZNTUdvZ1FVQS1ERjBtSUV2d0VwLWtLejEydw?oc=5",
-     "time": "2026-11-30T14:14:13+00:00"
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52QlRLRjVXRk5LMTUyci12X2JBdEVhMFUwdExNR3pSMG1hRnAtLXlRS3ZPMEE1YzkwZW96NWNwRDM2Z3U3VXZ0RnZZNnFPMEI3bXI5NmNEVThPblpyai1xNi1rVUJjWlY3dFJCb05n?oc=5",
+     "time": "2026-11-30T00:39:54+00:00"
+    },
+    {
+     "title": "Discipline and Rules-Based Execution in AXON Response",
+     "publisher": "Stock Traders Daily",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGQ2LWszTVVxMXNHRWtQRFRxZHZqY0hhSm1scTJGTEc1TGF6RXZCOFV2anpOUS1seDk5c1ZMMm92QThlNHlVQVRiTFBKTF9odjVoYTlDQUVZNXo2cTAxVmFsY1FrLUJ6c2Y4SXk2Y1R1UkR5bnZNM3hJc3dVcjdjUDdxN0NXbHZaNlB2ckhtaUtyQzRIUVJmZUU0akJhTFZlbWg3QUczWjhqOW0tdXZlVHY1clFSVG1XbDVCZ0JvblNUVHNBWnhIMmJqREFBQQ?oc=5",
+     "time": "2026-11-29T20:28:01+00:00"
+    },
+    {
+     "title": "AXON Dec 2026 235.000 put (AXON261211P00235000) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aTjF1eDItdnNMY25tcU5lUzNLTHkxeHFXV3ZtUlgtWHpCM3g0ZzY0YWlvSkJCTVZuQzN4cUg1a21ySDlfZ1pidHZVRHBnbzBhSlg5R0paRW9zS2plbnJQRUtMQ28xZw?oc=5",
+     "time": "2026-11-29T16:01:09+00:00"
+    },
+    {
+     "title": "BUD,NVDA,FIS,CHKP,AXON,HPQ,INCY,PKG,DVN,PM | Stock Prices | Quote Comparison - Yahoo Finance",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ25HOWpXd0RVR2x2NEs0MXh4NzgtVGVJVzFrcTdGemhyMndVa1RXbWdYOXVPZ3J5ZHFiSzhQeTlKTHpFaFpqUFRRUjZNT2d1aWtiaVhocGU3ZEJnSkpJeG0yQXpCejBDR0lyMGtwcmpmUVFGd3VOdUVXdGpzWFNwSnFHSmhBQQ?oc=5",
+     "time": "2026-11-29T13:25:47+00:00"
     }
    ],
-   "brief": "2026-11-30-AMAT"
+   "brief": "2026-11-30-AXON"
   },
   {
    "symbol": "GOOG",
    "name": "Alphabet",
    "list": "portfolio",
-   "price": 289.24,
+   "price": 288.89,
    "prev_close": 270.98,
-   "change_pct": 6.7,
+   "change_pct": 6.6,
    "trigger_change": 3.5,
    "peak_change": 6.8,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 109.05,
-    "change_pct": 3.48
+    "price": 109.42,
+    "change_pct": 3.83
    },
    "chart": {
-    "ema8": 3.6,
-    "ema21": 0.7,
-    "sma50": -7.9,
-    "sma200": -13.4,
+    "ema8": 3.5,
+    "ema21": 0.6,
+    "sma50": -8.1,
+    "sma200": -13.5,
     "momentum": false
    },
    "headlines": [
@@ -621,26 +546,101 @@
    "brief": "2026-11-30-GOOG"
   },
   {
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "list": "portfolio",
+   "price": 331.49,
+   "prev_close": 311.18,
+   "change_pct": 6.5,
+   "trigger_change": 7.2,
+   "peak_change": 9.0,
+   "first_seen": "2026-11-30T14:56:36+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 452.01,
+    "change_pct": 7.0
+   },
+   "chart": {
+    "ema8": -0.6,
+    "ema21": -7.2,
+    "sma50": -20.8,
+    "sma200": -25.9,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Applied Materials Stocks Climb 3.49% as Chip-Equipment Makers Rally From Tokyo to Wall Street",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQmQyOXlua1MwTkR2RW51Q2V2Y0pJakJiN3hTVGpReUVCREs1eHZHdnA3eGdlaENWYzZqaldLXzlnd3Y5YjZmQWFQNEhrZmx0OERxUkxSbXoyakJINTVSZFNaOUNTcXY3a3FQMEE0cVczZUxRS1EyUEF0eFpIaXp6amdUaFZWcnp5cVpleTVGLU9XX1Fnejd5X1ZsQTRMcWFCblYyak5HQUVQamtldE9CN3J4QzlHbHBhdm45aG04LTB3U09nMXlQUA?oc=5",
+     "time": "2026-11-30T18:45:00+00:00"
+    },
+    {
+     "title": "Applied Materials shares rise 32% YTD, aiming t...",
+     "publisher": "Pluang",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbWVlSU85NHZTWEtDQ25rTXo3LWo5ZXc5UkZaNFNYM0gzYWZBM1pYZlNTc3FEMnNBNmtuU1hIanRxcWVCUEk5U1ZxTUFlWmJ3OEd2RFlNbURKU1F4SEZMQ2RYaWhZT2RERnd4WENBclhuWkpMNUN5SVVUa2lpRE9hdGxsb1U5R0ZHNDZ3Xzl5dktIMWRMNlctdW14R3Y?oc=5",
+     "time": "2026-11-30T17:16:13+00:00"
+    },
+    {
+     "title": "Applied Materials Is Up 32% This Year. Can AMAT Stock Get Back to $400?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM2VmamZrbmI3UEJ4RVNMZHZQQktvRzRDTm5SY1YyMGtxck9RN0VfemhSNjRfTk9MTmdLeDBIcjdpckFNNDhpMTNuWEN6bjhaME9pZ1ZxSUFCZFlPN1c3RWE0YTYzRGFDdUlnanV6bkNCcVhEdmlCQ1ZKdEwzMWV6SmRaZG1WbVZaZkRoVnBISnl4TDNYMGwyQkMxWEM?oc=5",
+     "time": "2026-11-30T16:54:49+00:00"
+    },
+    {
+     "title": "Applied Materials: AI Selloff Has Created Great Buying Opportunity (NASDAQ:AMAT)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdHp1eE5nRUgzemtEWnBRYmp5dEY1bnhDR1Rnc2Zzdlhjcjl6dGJjeUo0SS1ZVmxRSFFLWFVjaGVRdTZoWFlFUUVCZ1dQT0Z6WTNCSWFVaFlrdXBrUTJONVo3Z1lCVEI0Qlkwd3lVcWtMcDZaSDQwR19UREFpYkZ3dDZEQUFVemFSUE9uOEZUXzhCSVN5Z2xqdkxuajkxOS1yVDROOXAxTXRUQXNYbGowTjR3?oc=5",
+     "time": "2026-11-30T16:35:01+00:00"
+    },
+    {
+     "title": "Applied Materials Gains as Chip Stocks Rebound and Record Results Stay in Focus",
+     "publisher": "Quiver Quantitative",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZVg3NkxQOEJwNmgzTHlJQ1ZvOVNGbUUwY0VET0FhY3VydWFsRGxOWi1iWC1ZNm5RSF9KSUVnamg3MnNiNjkzRS1uU2Z1Nmo3VnZNR3h2TEtMb3VfSUFSand6TW0wT1FZTzJBRWpQb0VGdjZNR2tXOGxmbHB5cmxSX3Byc2ZBU0huMWFsal9rdXhnMTR6RnJhb0FxYmFYak5xMHd1ZnQ1TUhlVmdtdGF0cm1n?oc=5",
+     "time": "2026-11-30T16:21:00+00:00"
+    },
+    {
+     "title": "Applied Materials Stock: Is AMAT Outperforming the Technology Sector?",
+     "publisher": "Barchart.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOem1FUEJyRXNpcHBzVDgtMDRLNXhBcnI5Nm9GZVFaUGcxYzJwTEI2a25SdEZNS2o3NGpmZFJXMUxESGsteDVneFVUSXU4S2hYa0lBc2NBSjk2M2h4U1FzODgwZEdUX1lLWHRRMlRnS2o5dGstRjRReGw3dVB4c2R5NTRtQ0F1Q1oyazRZOVJsV2dYYkVqVWdZY1A4eGZpb1lhRzVUWVZnRXctalI5RjJBUw?oc=5",
+     "time": "2026-11-30T15:49:32+00:00"
+    },
+    {
+     "title": "Applied Materials Inc Stock (AMAT) Moved Up by 3.40% on Nov 30: What Signal Does It Send?",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYkpkVThXa2NwcDZJT0h2MndNX0E3TjE5WXRwYTBENDFqQWxWcUxXOUdRVXZLX3h5VkhrOXViTnJJb1M0N3ltVTZkbjZDblNzUTJubVlaVDc5Z0otVGFpMkZUelpLbWVuVktqaVhOMDA5X2JyblI1QXpXMDJDM3U2MEpGTjJWVFVZR3JZ?oc=5",
+     "time": "2026-11-30T15:15:38+00:00"
+    },
+    {
+     "title": "Applied Materials, Inc. (AMAT) Interactive Stock Chart - Yahoo Finance",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uVVQ2N1RpY01BdGQxMjgxZEs2VUllZDY2SElwRF9wY2Q0MTlBT051SDF1NGxxSDllUVZYSkRudzZNTUdvZ1FVQS1ERjBtSUV2d0VwLWtLejEydw?oc=5",
+     "time": "2026-11-30T14:14:13+00:00"
+    }
+   ],
+   "brief": "2026-11-30-AMAT"
+  },
+  {
    "symbol": "AMZN",
    "name": "Amazon",
    "list": "portfolio",
-   "price": 259.19,
+   "price": 259.46,
    "prev_close": 244.43,
-   "change_pct": 6.0,
+   "change_pct": 6.1,
    "trigger_change": 5.2,
-   "peak_change": 6.0,
+   "peak_change": 6.1,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLY",
     "name": "Consumer discr.",
-    "price": 120.68,
-    "change_pct": 2.72
+    "price": 120.78,
+    "change_pct": 2.8
    },
    "chart": {
-    "ema8": 1.6,
-    "ema21": 1.0,
-    "sma50": 1.5,
-    "sma200": 5.3,
+    "ema8": 1.7,
+    "ema21": 1.1,
+    "sma50": 1.6,
+    "sma200": 5.4,
     "momentum": false
    },
    "headlines": [
@@ -699,23 +699,23 @@
    "symbol": "MELI",
    "name": "MercadoLibre",
    "list": "watchlist",
-   "price": 1537.56,
+   "price": 1536.15,
    "prev_close": 1467.3,
-   "change_pct": 4.8,
+   "change_pct": 4.7,
    "trigger_change": 4.5,
    "peak_change": 5.3,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLY",
     "name": "Consumer discr.",
-    "price": 120.68,
-    "change_pct": 2.72
+    "price": 120.78,
+    "change_pct": 2.8
    },
    "chart": {
-    "ema8": 5.1,
-    "ema21": 1.1,
+    "ema8": 5.0,
+    "ema21": 1.0,
     "sma50": -8.5,
-    "sma200": -12.4,
+    "sma200": -12.5,
     "momentum": false
    },
    "headlines": [
@@ -768,23 +768,23 @@
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 633.46,
+   "price": 634.14,
    "prev_close": 609.89,
-   "change_pct": 3.9,
+   "change_pct": 4.0,
    "trigger_change": 3.4,
    "peak_change": 4.0,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 109.05,
-    "change_pct": 3.48
+    "price": 109.42,
+    "change_pct": 3.83
    },
    "chart": {
-    "ema8": 3.9,
-    "ema21": 1.9,
-    "sma50": -5.7,
-    "sma200": 1.0,
+    "ema8": 4.0,
+    "ema21": 2.0,
+    "sma50": -5.6,
+    "sma200": 1.1,
     "momentum": false
    },
    "headlines": [
@@ -843,22 +843,22 @@
    "symbol": "NFLX",
    "name": "Netflix",
    "list": "portfolio",
-   "price": 61.72,
+   "price": 61.66,
    "prev_close": 59.41,
-   "change_pct": 3.9,
+   "change_pct": 3.8,
    "trigger_change": 3.5,
    "peak_change": 3.9,
    "first_seen": "2026-11-30T17:17:33+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 109.05,
-    "change_pct": 3.48
+    "price": 109.42,
+    "change_pct": 3.83
    },
    "chart": {
-    "ema8": 3.0,
-    "ema21": 0.0,
-    "sma50": -6.4,
+    "ema8": 2.9,
+    "ema21": -0.1,
+    "sma50": -6.5,
     "sma200": -22.4,
     "momentum": false
    },
@@ -915,96 +915,26 @@
    "brief": "2026-11-30-NFLX"
   },
   {
-   "symbol": "BTC-USD",
-   "name": "Bitcoin",
-   "list": "watchlist",
-   "price": 58220.2,
-   "prev_close": 59953.9,
-   "change_pct": -2.9,
-   "trigger_change": -3.0,
-   "peak_change": -3.5,
-   "first_seen": "2026-11-30T19:23:33+00:00",
-   "sector": null,
-   "chart": {
-    "ema8": -2.9,
-    "ema21": -8.5,
-    "sma50": -20.0,
-    "sma200": -18.6,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Crypto Stocks Track Bitcoin\u2019s Bear Market, Not the S&P 500",
-     "publisher": "ETF Database",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQm1ZdEUtNlFackdOdS1yeUwzRG1yR1VuZWJCSUxiRTFoaU43NUlEUFlVeGU1Tmk4N29yVDdORHlTU2ZFa29NQ3hlRU9YbU14WVEzMjFrTHlMNllEWGQyRDEtQ0xTNE9WeGxnbUhicmUzMHpJT0dqTzVCQTVOY2tCS2R3eXg5QlFKUWhhSk94LWR4ZGVCTFZfdm8ta2k5dWxfVXJIdnVFTFFUZU96UmI3UlV4SzE?oc=5",
-     "time": "2026-11-30T19:54:49+00:00"
-    },
-    {
-     "title": "XRP, Litecoin or Bitcoin Cash: Which Could Recover First in 2027?",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWVd3a3FlWmo5OTkzd1FDRXBIeE5RM3MwOFRVN1NGelZfWGpEb29OMTg3eTRyZmFLaGk4Y1ZYZFpObVZDbHBzZHVGeVUxaXFWMU8zVEZ1VkpyNjdJSXU1MlQ5dlBmMm5BY2JEN1JpRXFlTjB0eDVrWFJVeHA5N0RiVXFNMS1NUEJCOGJzNUh0LUo4V0tNQnVuMEJZYXVOcUFTLXVYdzdQSlpVME94cnA5UDQwV3dxbnZlMUZtWUpB?oc=5",
-     "time": "2026-11-30T19:47:00+00:00"
-    },
-    {
-     "title": "Trader who nailed 2018 Bitcoin crash admits his model is broken",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTzkySkh4R1U2V0d3aTc4Z2JLOHg4cFJmMjBvTmp1Tm9QNy0yMjRkZjhSOWlONnJHTkVJWExKQ1BoYkpQMzdWNU50ZGhFRm9zQlBPMFltM1Q5Mkc0Z2lZTHJnSDBVVThJUDZzb180SHZNeTFlWkw5Tjg5NjZNMzcxWXJ5YTlRZkNSV1JIb3N1eC1HZjl3WktPa2dyMHRTdw?oc=5",
-     "time": "2026-11-30T19:46:42+00:00"
-    },
-    {
-     "title": "Whale's Insight: Bitcoin\u2019s Liquidity Problem: Who Will Buy The Dip?",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdTJ5SnlnRnhXb2U4NXBZVjNjcXIzNjVuczlnY2UtRlVacGIxRjhTUEtVZDB0cWwyVndDVWszWjgwcjVjdzVlcXAzZmlTZGFpLXFLOXE3NkQxRDBNcEh1amFxaXZDV3h4MzF1Zkt1QkRnUjV5emRKZjhKUDhUc3VfYkR1V25Db3pRZmRrRG9icmFGYWpKRFdCc2VPZGJybXFVZzFQM2R4bVUwTFBZVVd2d19zNFRwYV9ZM3R6UEVnNA?oc=5",
-     "time": "2026-11-30T19:45:00+00:00"
-    },
-    {
-     "title": "Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test",
-     "publisher": "CryptoSlate",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlBBZXhnWkFldW9VRENsbW9DQ3JhUENXSnFXa3ppLUtoNkJjVXJpWkVnNk9qNkhHb1ZKNVpKV3FpLVV6VnZ0OGRxZmtTc1lJeU9PY3NwMDh1Zzhkb19OVlBxWmItbmJiLTRYV0pNSjl1bFFLdlVaRjM4RGc5WXhMVlk0Z045VjNyd0NUMzZscTQ2bUR6cGdTMmZScHdqLXNrOG1qYnh5bXJpUG85ZkZLNg?oc=5",
-     "time": "2026-11-30T19:30:04+00:00"
-    },
-    {
-     "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
-     "publisher": "The Block",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbThKUzlocDJyR3hZR25MS3ZmdWlYOFZzY2lBQ242MjVjM3k3c3VkdDFyUkFwUy0wd1BrYnE5bWFJWnFoX0JZcGNVTHBHMVJiUm5NcTJuZjNVREs5X2MtNXU1bC1ULXE0V21VdnBKWm9ncDdnQ3c2M3R3b01HbThVc1VRSHpNZ3M1Q0tHZTJQeWZ3bW5rTnVNbUcxcS1CTno1Y2pwWDc0Yw?oc=5",
-     "time": "2026-11-30T19:30:00+00:00"
-    },
-    {
-     "title": "Elon Musk Could Jump Into Bitcoin\u2019s Top 5 With a $1.8 Billion Tesla-SpaceX Merger",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSFRROHU5ZDRrbHA2TEVUR3hqVWFLNVNqRUF1QmdkQXZtUGlUN0JlQUhqNzlVWG9kN3hrQ19LcUlQNmtTLWVObEFub1lOcWxUVzhWQmFBOGFyOWtKYWJQXzU1TERhNWVFRk0tZ3I2VkZFekttMHFzNlY4OHFKSjVhODFWbDVUMHVHNk1Db2FFb3hTTUUxMnRUT0tNNkpnSzhW?oc=5",
-     "time": "2026-11-30T19:28:55+00:00"
-    },
-    {
-     "title": "Brian Armstrong Says Money Could Rotate Back Into Bitcoin After the IPO Wave",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORUtFSjdJRE02R0lVcmZhTEkxeHQ4Z2k0NUpiUnRFdmdYbTRBRjU5a2h4bGgxS0pIMExsMk56TGZWTnJrYkxzTHR5RzE2Y0RjWVhHZUMyS1AtMHEweVp0ekdDSmVmRWRYNHVnWkctSHJMSkh3c0U4V0dUdkJONmdSbUZ1eEF1R0pCd1VOa0QtM3NzQzhZQnB2d21qN242Zw?oc=5",
-     "time": "2026-11-30T19:23:48+00:00"
-    }
-   ],
-   "brief": "2026-11-30-BTC-USD"
-  },
-  {
    "symbol": "SOFI",
    "name": "SoFi",
    "list": "portfolio",
-   "price": 13.42,
+   "price": 13.45,
    "prev_close": 13.07,
-   "change_pct": 2.7,
+   "change_pct": 2.9,
    "trigger_change": 3.2,
    "peak_change": 3.6,
    "first_seen": "2026-11-30T17:12:32+00:00",
    "sector": {
     "etf": "XLF",
     "name": "Financials",
-    "price": 57.06,
-    "change_pct": 0.98
+    "price": 57.05,
+    "change_pct": 0.96
    },
    "chart": {
-    "ema8": -1.1,
-    "ema21": -7.7,
-    "sma50": -13.3,
-    "sma200": -20.9,
+    "ema8": -0.9,
+    "ema21": -7.5,
+    "sma50": -13.1,
+    "sma200": -20.8,
     "momentum": false
    },
    "headlines": [
@@ -1058,6 +988,76 @@
     }
    ],
    "brief": "2026-11-30-SOFI"
+  },
+  {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "list": "watchlist",
+   "price": 58251.6,
+   "prev_close": 59953.9,
+   "change_pct": -2.8,
+   "trigger_change": -3.0,
+   "peak_change": -3.5,
+   "first_seen": "2026-11-30T19:23:33+00:00",
+   "sector": null,
+   "chart": {
+    "ema8": -2.9,
+    "ema21": -8.5,
+    "sma50": -20.0,
+    "sma200": -18.5,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Crypto Stocks Track Bitcoin\u2019s Bear Market, Not the S&P 500",
+     "publisher": "ETF Database",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQm1ZdEUtNlFackdOdS1yeUwzRG1yR1VuZWJCSUxiRTFoaU43NUlEUFlVeGU1Tmk4N29yVDdORHlTU2ZFa29NQ3hlRU9YbU14WVEzMjFrTHlMNllEWGQyRDEtQ0xTNE9WeGxnbUhicmUzMHpJT0dqTzVCQTVOY2tCS2R3eXg5QlFKUWhhSk94LWR4ZGVCTFZfdm8ta2k5dWxfVXJIdnVFTFFUZU96UmI3UlV4SzE?oc=5",
+     "time": "2026-11-30T19:54:49+00:00"
+    },
+    {
+     "title": "XRP, Litecoin or Bitcoin Cash: Which Could Recover First in 2027?",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWVd3a3FlWmo5OTkzd1FDRXBIeE5RM3MwOFRVN1NGelZfWGpEb29OMTg3eTRyZmFLaGk4Y1ZYZFpObVZDbHBzZHVGeVUxaXFWMU8zVEZ1VkpyNjdJSXU1MlQ5dlBmMm5BY2JEN1JpRXFlTjB0eDVrWFJVeHA5N0RiVXFNMS1NUEJCOGJzNUh0LUo4V0tNQnVuMEJZYXVOcUFTLXVYdzdQSlpVME94cnA5UDQwV3dxbnZlMUZtWUpB?oc=5",
+     "time": "2026-11-30T19:47:00+00:00"
+    },
+    {
+     "title": "Trader who nailed 2018 Bitcoin crash admits his model is broken",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTzkySkh4R1U2V0d3aTc4Z2JLOHg4cFJmMjBvTmp1Tm9QNy0yMjRkZjhSOWlONnJHTkVJWExKQ1BoYkpQMzdWNU50ZGhFRm9zQlBPMFltM1Q5Mkc0Z2lZTHJnSDBVVThJUDZzb180SHZNeTFlWkw5Tjg5NjZNMzcxWXJ5YTlRZkNSV1JIb3N1eC1HZjl3WktPa2dyMHRTdw?oc=5",
+     "time": "2026-11-30T19:46:42+00:00"
+    },
+    {
+     "title": "Whale's Insight: Bitcoin\u2019s Liquidity Problem: Who Will Buy The Dip?",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdTJ5SnlnRnhXb2U4NXBZVjNjcXIzNjVuczlnY2UtRlVacGIxRjhTUEtVZDB0cWwyVndDVWszWjgwcjVjdzVlcXAzZmlTZGFpLXFLOXE3NkQxRDBNcEh1amFxaXZDV3h4MzF1Zkt1QkRnUjV5emRKZjhKUDhUc3VfYkR1V25Db3pRZmRrRG9icmFGYWpKRFdCc2VPZGJybXFVZzFQM2R4bVUwTFBZVVd2d19zNFRwYV9ZM3R6UEVnNA?oc=5",
+     "time": "2026-11-30T19:45:00+00:00"
+    },
+    {
+     "title": "Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test",
+     "publisher": "CryptoSlate",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlBBZXhnWkFldW9VRENsbW9DQ3JhUENXSnFXa3ppLUtoNkJjVXJpWkVnNk9qNkhHb1ZKNVpKV3FpLVV6VnZ0OGRxZmtTc1lJeU9PY3NwMDh1Zzhkb19OVlBxWmItbmJiLTRYV0pNSjl1bFFLdlVaRjM4RGc5WXhMVlk0Z045VjNyd0NUMzZscTQ2bUR6cGdTMmZScHdqLXNrOG1qYnh5bXJpUG85ZkZLNg?oc=5",
+     "time": "2026-11-30T19:30:04+00:00"
+    },
+    {
+     "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
+     "publisher": "The Block",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbThKUzlocDJyR3hZR25MS3ZmdWlYOFZzY2lBQ242MjVjM3k3c3VkdDFyUkFwUy0wd1BrYnE5bWFJWnFoX0JZcGNVTHBHMVJiUm5NcTJuZjNVREs5X2MtNXU1bC1ULXE0V21VdnBKWm9ncDdnQ3c2M3R3b01HbThVc1VRSHpNZ3M1Q0tHZTJQeWZ3bW5rTnVNbUcxcS1CTno1Y2pwWDc0Yw?oc=5",
+     "time": "2026-11-30T19:30:00+00:00"
+    },
+    {
+     "title": "Elon Musk Could Jump Into Bitcoin\u2019s Top 5 With a $1.8 Billion Tesla-SpaceX Merger",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSFRROHU5ZDRrbHA2TEVUR3hqVWFLNVNqRUF1QmdkQXZtUGlUN0JlQUhqNzlVWG9kN3hrQ19LcUlQNmtTLWVObEFub1lOcWxUVzhWQmFBOGFyOWtKYWJQXzU1TERhNWVFRk0tZ3I2VkZFekttMHFzNlY4OHFKSjVhODFWbDVUMHVHNk1Db2FFb3hTTUUxMnRUT0tNNkpnSzhW?oc=5",
+     "time": "2026-11-30T19:28:55+00:00"
+    },
+    {
+     "title": "Brian Armstrong Says Money Could Rotate Back Into Bitcoin After the IPO Wave",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORUtFSjdJRE02R0lVcmZhTEkxeHQ4Z2k0NUpiUnRFdmdYbTRBRjU5a2h4bGgxS0pIMExsMk56TGZWTnJrYkxzTHR5RzE2Y0RjWVhHZUMyS1AtMHEweVp0ekdDSmVmRWRYNHVnWkctSHJMSkh3c0U4V0dUdkJONmdSbUZ1eEF1R0pCd1VOa0QtM3NzQzhZQnB2d21qN242Zw?oc=5",
+     "time": "2026-11-30T19:23:48+00:00"
+    }
+   ],
+   "brief": "2026-11-30-BTC-USD"
   }
  ]
 }
