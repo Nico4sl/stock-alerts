@@ -1,22 +1,22 @@
 {
  "date": "2026-11-30",
  "threshold": 3.0,
- "updated": "2026-11-30T15:51:59+00:00",
+ "updated": "2026-11-30T15:57:02+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 731.97,
-   "change_pct": 2.13
+   "price": 731.8,
+   "change_pct": 2.11
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 656.77,
-   "change_pct": 3.6
+   "price": 657.37,
+   "change_pct": 3.7
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.03,
-   "change_pct": -1.48
+   "price": 81.01,
+   "change_pct": -1.5
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 95.75,
+   "price": 96.64,
    "prev_close": 84.99,
-   "change_pct": 12.7,
+   "change_pct": 13.7,
    "trigger_change": 15.1,
    "peak_change": 15.1,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.57,
-    "change_pct": 4.79
+    "price": 99.48,
+    "change_pct": 4.7
    },
    "chart": {
-    "ema8": -1.6,
-    "ema21": -20.0,
-    "sma50": -44.2,
-    "sma200": -46.7,
+    "ema8": -0.8,
+    "ema21": -19.4,
+    "sma50": -43.7,
+    "sma200": -46.2,
     "momentum": false
    },
    "headlines": [
@@ -93,104 +93,29 @@
      "time": "2026-11-30T08:11:00+00:00"
     }
    ],
-   "brief": null
-  },
-  {
-   "symbol": "CRWD",
-   "name": "CrowdStrike",
-   "list": "portfolio",
-   "price": 232.47,
-   "prev_close": 209.3,
-   "change_pct": 11.1,
-   "trigger_change": 7.5,
-   "peak_change": 11.1,
-   "first_seen": "2026-11-30T14:56:36+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 99.57,
-    "change_pct": 4.79
-   },
-   "chart": {
-    "ema8": 4.4,
-    "ema21": 1.3,
-    "sma50": -5.1,
-    "sma200": 30.3,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "CrowdStrike upgrades Falcon Cloud Security platform as ARR surpasses $1B",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNVNjbGp3X2V0N0xwdWJUbHdSdng0M1pLRlpuWW5uRHVCWmRlb01aRTA5WHdCNmZnQ3VTZ2dOSHEwQ0liaVI1aVV2dG8xMHdUWXY0SE9XYURDLUZCX0VqLUlGQmVWdUxTZ05KS1lPSUdWbGNiMDJMbUFqdzJZZVY5cEJTd0ZUS0c5Q3FQWVhLZmtpQWhqa0pncTcyd29zRlIyUmZjUTFzVEF2akJIT2c?oc=5",
-     "time": "2026-11-30T14:48:25+00:00"
-    },
-    {
-     "title": "CrowdStrike Cloud Security Surpasses $1 Billion Ending ARR...",
-     "publisher": "Quantisnow",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOEZsc05Ic2xGcGZ0VFlEOTU0QmV1N0RZcUtiRlFUOHozTS1KdHM2M01VNnM0RHFBUWc3Q2pyUDlwWDJQUDNaTkFKOTBSam9aRURtYzNqa3NhYUNpSEN1bmJEOVFHNUtENHVzTjVHNG5menRvdWlibC1vaExnanJZUFN0N0V6Rl9wVFlBMWtMOGxEOEVCYTM0bVNHRm1PSFlNYWFFZ1FUdmdBNW1XZ25lODFEZ3JiZw?oc=5",
-     "time": "2026-11-30T13:06:04+00:00"
-    },
-    {
-     "title": "CrowdStrike to buy Zscaler for $44B, expanding AI cybersecurity reach despite stock dilution risks.",
-     "publisher": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkhtSVljNVIzZ0RxUUpFSnZmS1pWX1lJOE9NWk5pYjBjYXFycktaYTNmd01VTGFTRUU5TEtna3BxVDU0ZXZNRnFGMlRmSEZJR0hybHQteHNhcTU2YjdIWFBPbU9IOUUzX0FlNDdCYnYxVlpmM3d6Smo1d2otYTBfUFpIeko0YkhUQVlF?oc=5",
-     "time": "2026-11-30T11:26:50+00:00"
-    },
-    {
-     "title": "CrowdStrike Just Agreed to Buy Zscaler for $44 Billion. Is the Stock a Buy?",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdl94bG9CTk5UT1UwRjNTMXRjdVJIWi1kTE92TW5HTWZfQlJKOUF2elh2eUhpaHhRODhRSWFSV1pJcXV4algxSXlTeHVNenhpZVg4XzZsbGJQTERTZXBIZTJhZlc4WTlZUzRTeUttRi1TNTg1ZDQ5YU8tUFVySUp6UXlHSGxkU2VLVWNrUDFQNUFmYmcwUG9yM0N5WjhMY015ajVtVQ?oc=5",
-     "time": "2026-11-30T11:12:02+00:00"
-    },
-    {
-     "title": "CrowdStrike (CRWD) Stock Price Prediction: Analyst upgrades and Q3 record results keep the setup constructive, but price is still fighting overhead supply",
-     "publisher": "Blockchain News",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSlNkSVVib21fYmw0MThxbFNWckhCeS1CZFZOZ2l0dDJvTUJVWVBSM0dRRmR4UFplV3duRk1tMnJnSkFsdTlkWWFUWkdfUk9saFZzYURTMjdOLWZ5ZE1jNWRKeHRDZkF6Q3dLMXZ1eXpIcmR2TWZpS1hUbUF5UkJaajdCSkFyLVlTSnJLTzJqZDBscXc3VkxhNG13U3NNZ2k2MWx0N2s3QQ?oc=5",
-     "time": "2026-11-30T08:19:00+00:00"
-    },
-    {
-     "title": "CrowdStrike (CRWD) Stock: $217.20, Up 3.77% Nov 27",
-     "publisher": "JournalArta",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUlp1ZHpMZ0V5eVJKRmIxdHpnX1Z6U1FJVXhsd0pnQTNjSWIzSmFMdGxVbU1MS0ZEODU1UXl0ZXRWenVSYWI4RWgzUGZpZUEyeWhNNnNRdTJCTkZISnl6dTZFcXROdWZRX1JxMGxhQml3WEFmTXFKLXNGdmxSbG5oSlp6alRDQ2JFWm12R1F5OUM0MUJ4eHpjV0hYSi13cHB2a3laamIxNA?oc=5",
-     "time": "2026-11-30T07:46:40+00:00"
-    },
-    {
-     "title": "CROWDSTRIKE HOLDINGS Q3 2027 Earnings Preview: Recent $CRWD Insider Trading, Hedge Fund Activity, and More",
-     "publisher": "Quiver Quantitative",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOEhiRzQzbjhDVDlSeVJDbkVPeEM1bk82Uy1kbk5RR01GM0pLVWNDd0o4SVVuWXBjTURyQ2d2eVR6LXhQVEpWOFcxa3ZXLXZoVDBHZ1lVUWJyUUJTd1pwWnJuRDlBN2NoTXBLRkZvem54WHBPQ3ZpQTY3T3FwQjBKYkwtZlZuM3RiWlBmQWVDYU9Yd3dLem1JV1NDRExQU3FvYUJ6YWc1V1VzVC1SOE04bUwtN1VlZ201M090NGVhYm1NNTloZUh5Wl9ZcGMyOGtVellTZHp1Wm5YaGxHY3NPMw?oc=5",
-     "time": "2026-11-29T21:06:00+00:00"
-    },
-    {
-     "title": "CrowdStrike (CRWD) Stock Eyes $229 After $1.17B Q2 Revenue, Falcon Flex Growth",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU1A3cjdwV0IySHlVSGg3QUpISWhVZG5WdVkxNDdfNXcyMy1BQjhrZ3FtOUJJcWh1UXdQMU5ockxNb09WbVZBcmE2cmxLLUR2RzExdmc0T0d6T1lOcEIzSzgyMGZhZndwbXBCdlkzcWhDcEl5Rm0tZEdtZGR5QlFqNHloVk43N1gyMFBGTUdTeS1CYkFSRXMzYnhtbkhyZVlJY3BmRTdJRDJsUkc1NGJsZ3NuUk9iVVVpZncycEFB?oc=5",
-     "time": "2026-11-29T18:10:04+00:00"
-    }
-   ],
-   "brief": null
+   "brief": "2026-11-30-NBIS"
   },
   {
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 182.01,
+   "price": 182.79,
    "prev_close": 163.99,
-   "change_pct": 11.0,
+   "change_pct": 11.5,
    "trigger_change": 11.4,
-   "peak_change": 11.4,
+   "peak_change": 11.5,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 448.31,
-    "change_pct": 6.12
+    "price": 448.88,
+    "change_pct": 6.25
    },
    "chart": {
-    "ema8": 2.4,
-    "ema21": 0.3,
-    "sma50": -4.4,
-    "sma200": 7.6,
+    "ema8": 2.8,
+    "ema21": 0.7,
+    "sma50": -4.0,
+    "sma200": 8.0,
     "momentum": false
    },
    "headlines": [
@@ -243,29 +168,104 @@
      "time": "2026-11-29T07:14:46+00:00"
     }
    ],
-   "brief": null
+   "brief": "2026-11-30-ANET"
+  },
+  {
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "list": "portfolio",
+   "price": 233.27,
+   "prev_close": 209.3,
+   "change_pct": 11.5,
+   "trigger_change": 7.5,
+   "peak_change": 11.5,
+   "first_seen": "2026-11-30T14:56:36+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 99.48,
+    "change_pct": 4.7
+   },
+   "chart": {
+    "ema8": 4.6,
+    "ema21": 1.7,
+    "sma50": -4.8,
+    "sma200": 30.7,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "CrowdStrike upgrades Falcon Cloud Security platform as ARR surpasses $1B",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNVNjbGp3X2V0N0xwdWJUbHdSdng0M1pLRlpuWW5uRHVCWmRlb01aRTA5WHdCNmZnQ3VTZ2dOSHEwQ0liaVI1aVV2dG8xMHdUWXY0SE9XYURDLUZCX0VqLUlGQmVWdUxTZ05KS1lPSUdWbGNiMDJMbUFqdzJZZVY5cEJTd0ZUS0c5Q3FQWVhLZmtpQWhqa0pncTcyd29zRlIyUmZjUTFzVEF2akJIT2c?oc=5",
+     "time": "2026-11-30T14:48:25+00:00"
+    },
+    {
+     "title": "CrowdStrike Cloud Security Surpasses $1 Billion Ending ARR...",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOEZsc05Ic2xGcGZ0VFlEOTU0QmV1N0RZcUtiRlFUOHozTS1KdHM2M01VNnM0RHFBUWc3Q2pyUDlwWDJQUDNaTkFKOTBSam9aRURtYzNqa3NhYUNpSEN1bmJEOVFHNUtENHVzTjVHNG5menRvdWlibC1vaExnanJZUFN0N0V6Rl9wVFlBMWtMOGxEOEVCYTM0bVNHRm1PSFlNYWFFZ1FUdmdBNW1XZ25lODFEZ3JiZw?oc=5",
+     "time": "2026-11-30T13:06:04+00:00"
+    },
+    {
+     "title": "CrowdStrike to buy Zscaler for $44B, expanding AI cybersecurity reach despite stock dilution risks.",
+     "publisher": "Pluang",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRkhtSVljNVIzZ0RxUUpFSnZmS1pWX1lJOE9NWk5pYjBjYXFycktaYTNmd01VTGFTRUU5TEtna3BxVDU0ZXZNRnFGMlRmSEZJR0hybHQteHNhcTU2YjdIWFBPbU9IOUUzX0FlNDdCYnYxVlpmM3d6Smo1d2otYTBfUFpIeko0YkhUQVlF?oc=5",
+     "time": "2026-11-30T11:26:50+00:00"
+    },
+    {
+     "title": "CrowdStrike Just Agreed to Buy Zscaler for $44 Billion. Is the Stock a Buy?",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdl94bG9CTk5UT1UwRjNTMXRjdVJIWi1kTE92TW5HTWZfQlJKOUF2elh2eUhpaHhRODhRSWFSV1pJcXV4algxSXlTeHVNenhpZVg4XzZsbGJQTERTZXBIZTJhZlc4WTlZUzRTeUttRi1TNTg1ZDQ5YU8tUFVySUp6UXlHSGxkU2VLVWNrUDFQNUFmYmcwUG9yM0N5WjhMY015ajVtVQ?oc=5",
+     "time": "2026-11-30T11:12:02+00:00"
+    },
+    {
+     "title": "CrowdStrike (CRWD) Stock Price Prediction: Analyst upgrades and Q3 record results keep the setup constructive, but price is still fighting overhead supply",
+     "publisher": "Blockchain News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSlNkSVVib21fYmw0MThxbFNWckhCeS1CZFZOZ2l0dDJvTUJVWVBSM0dRRmR4UFplV3duRk1tMnJnSkFsdTlkWWFUWkdfUk9saFZzYURTMjdOLWZ5ZE1jNWRKeHRDZkF6Q3dLMXZ1eXpIcmR2TWZpS1hUbUF5UkJaajdCSkFyLVlTSnJLTzJqZDBscXc3VkxhNG13U3NNZ2k2MWx0N2s3QQ?oc=5",
+     "time": "2026-11-30T08:19:00+00:00"
+    },
+    {
+     "title": "CrowdStrike (CRWD) Stock: $217.20, Up 3.77% Nov 27",
+     "publisher": "JournalArta",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUlp1ZHpMZ0V5eVJKRmIxdHpnX1Z6U1FJVXhsd0pnQTNjSWIzSmFMdGxVbU1MS0ZEODU1UXl0ZXRWenVSYWI4RWgzUGZpZUEyeWhNNnNRdTJCTkZISnl6dTZFcXROdWZRX1JxMGxhQml3WEFmTXFKLXNGdmxSbG5oSlp6alRDQ2JFWm12R1F5OUM0MUJ4eHpjV0hYSi13cHB2a3laamIxNA?oc=5",
+     "time": "2026-11-30T07:46:40+00:00"
+    },
+    {
+     "title": "CROWDSTRIKE HOLDINGS Q3 2027 Earnings Preview: Recent $CRWD Insider Trading, Hedge Fund Activity, and More",
+     "publisher": "Quiver Quantitative",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOEhiRzQzbjhDVDlSeVJDbkVPeEM1bk82Uy1kbk5RR01GM0pLVWNDd0o4SVVuWXBjTURyQ2d2eVR6LXhQVEpWOFcxa3ZXLXZoVDBHZ1lVUWJyUUJTd1pwWnJuRDlBN2NoTXBLRkZvem54WHBPQ3ZpQTY3T3FwQjBKYkwtZlZuM3RiWlBmQWVDYU9Yd3dLem1JV1NDRExQU3FvYUJ6YWc1V1VzVC1SOE04bUwtN1VlZ201M090NGVhYm1NNTloZUh5Wl9ZcGMyOGtVellTZHp1Wm5YaGxHY3NPMw?oc=5",
+     "time": "2026-11-29T21:06:00+00:00"
+    },
+    {
+     "title": "CrowdStrike (CRWD) Stock Eyes $229 After $1.17B Q2 Revenue, Falcon Flex Growth",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU1A3cjdwV0IySHlVSGg3QUpISWhVZG5WdVkxNDdfNXcyMy1BQjhrZ3FtOUJJcWh1UXdQMU5ockxNb09WbVZBcmE2cmxLLUR2RzExdmc0T0d6T1lOcEIzSzgyMGZhZndwbXBCdlkzcWhDcEl5Rm0tZEdtZGR5QlFqNHloVk43N1gyMFBGTUdTeS1CYkFSRXMzYnhtbkhyZVlJY3BmRTdJRDJsUkc1NGJsZ3NuUk9iVVVpZncycEFB?oc=5",
+     "time": "2026-11-29T18:10:04+00:00"
+    }
+   ],
+   "brief": "2026-11-30-CRWD"
   },
   {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 415.41,
+   "price": 414.85,
    "prev_close": 378.95,
-   "change_pct": 9.6,
+   "change_pct": 9.5,
    "trigger_change": 7.0,
    "peak_change": 9.6,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.57,
-    "change_pct": 4.79
+    "price": 99.48,
+    "change_pct": 4.7
    },
    "chart": {
-    "ema8": 7.6,
-    "ema21": 14.8,
-    "sma50": 32.3,
-    "sma200": 3.0,
+    "ema8": 7.4,
+    "ema21": 14.6,
+    "sma50": 32.1,
+    "sma200": 2.9,
     "momentum": true
    },
    "headlines": [
@@ -318,29 +318,29 @@
      "time": "2026-11-29T05:11:48+00:00"
     }
    ],
-   "brief": null
+   "brief": "2026-11-30-APP"
   },
   {
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 335.53,
+   "price": 336.31,
    "prev_close": 311.18,
-   "change_pct": 7.8,
+   "change_pct": 8.1,
    "trigger_change": 7.2,
-   "peak_change": 7.8,
+   "peak_change": 8.1,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 448.31,
-    "change_pct": 6.12
+    "price": 448.88,
+    "change_pct": 6.25
    },
    "chart": {
-    "ema8": 0.4,
-    "ema21": -6.2,
-    "sma50": -19.8,
-    "sma200": -25.0,
+    "ema8": 0.6,
+    "ema21": -6.0,
+    "sma50": -19.6,
+    "sma200": -24.8,
     "momentum": false
    },
    "headlines": [
@@ -387,29 +387,29 @@
      "time": "2026-11-28T15:34:04+00:00"
     }
    ],
-   "brief": null
+   "brief": "2026-11-30-AMAT"
   },
   {
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 323.74,
+   "price": 324.12,
    "prev_close": 300.86,
-   "change_pct": 7.6,
+   "change_pct": 7.7,
    "trigger_change": 8.5,
    "peak_change": 8.5,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 448.31,
-    "change_pct": 6.12
+    "price": 448.88,
+    "change_pct": 6.25
    },
    "chart": {
     "ema8": 1.4,
-    "ema21": -1.1,
-    "sma50": -4.8,
-    "sma200": -11.8,
+    "ema21": -1.0,
+    "sma50": -4.7,
+    "sma200": -11.7,
     "momentum": false
    },
    "headlines": [
@@ -462,28 +462,28 @@
      "time": "2026-11-30T14:07:26+00:00"
     }
    ],
-   "brief": null
+   "brief": "2026-11-30-AVGO"
   },
   {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 367.46,
+   "price": 367.11,
    "prev_close": 343.05,
-   "change_pct": 7.1,
+   "change_pct": 7.0,
    "trigger_change": 5.8,
    "peak_change": 7.3,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 166.23,
+    "price": 166.22,
     "change_pct": 2.01
    },
    "chart": {
-    "ema8": 11.6,
-    "ema21": 7.4,
-    "sma50": -5.3,
+    "ema8": 11.5,
+    "ema21": 7.3,
+    "sma50": -5.4,
     "sma200": -20.3,
     "momentum": false
    },
@@ -543,7 +543,7 @@
    "symbol": "AMZN",
    "name": "Amazon",
    "list": "portfolio",
-   "price": 257.52,
+   "price": 257.73,
    "prev_close": 244.43,
    "change_pct": 5.4,
    "trigger_change": 5.2,
@@ -552,13 +552,13 @@
    "sector": {
     "etf": "XLY",
     "name": "Consumer discr.",
-    "price": 120.04,
-    "change_pct": 2.17
+    "price": 119.92,
+    "change_pct": 2.07
    },
    "chart": {
-    "ema8": 1.1,
-    "ema21": 0.4,
-    "sma50": 0.9,
+    "ema8": 1.2,
+    "ema21": 0.5,
+    "sma50": 1.0,
     "sma200": 4.7,
     "momentum": false
    },
@@ -618,23 +618,23 @@
    "symbol": "GOOG",
    "name": "Alphabet",
    "list": "portfolio",
-   "price": 284.84,
+   "price": 285.62,
    "prev_close": 270.98,
-   "change_pct": 5.1,
+   "change_pct": 5.4,
    "trigger_change": 3.5,
-   "peak_change": 5.1,
+   "peak_change": 5.4,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 108.19,
-    "change_pct": 2.67
+    "price": 108.28,
+    "change_pct": 2.75
    },
    "chart": {
-    "ema8": 2.4,
-    "ema21": -0.7,
-    "sma50": -9.3,
-    "sma200": -14.7,
+    "ema8": 2.6,
+    "ema21": -0.4,
+    "sma50": -9.1,
+    "sma200": -14.5,
     "momentum": false
    },
    "headlines": [
@@ -693,23 +693,23 @@
    "symbol": "MELI",
    "name": "MercadoLibre",
    "list": "watchlist",
-   "price": 1539.32,
+   "price": 1538.07,
    "prev_close": 1467.3,
-   "change_pct": 4.9,
+   "change_pct": 4.8,
    "trigger_change": 4.5,
    "peak_change": 4.9,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLY",
     "name": "Consumer discr.",
-    "price": 120.04,
-    "change_pct": 2.17
+    "price": 119.92,
+    "change_pct": 2.07
    },
    "chart": {
-    "ema8": 5.2,
-    "ema21": 1.2,
-    "sma50": -8.3,
-    "sma200": -12.3,
+    "ema8": 5.1,
+    "ema21": 1.1,
+    "sma50": -8.4,
+    "sma200": -12.4,
     "momentum": false
    },
    "headlines": [
@@ -762,7 +762,7 @@
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 630.72,
+   "price": 630.75,
    "prev_close": 609.89,
    "change_pct": 3.4,
    "trigger_change": 3.4,
@@ -771,8 +771,8 @@
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 108.19,
-    "change_pct": 2.67
+    "price": 108.28,
+    "change_pct": 2.75
    },
    "chart": {
     "ema8": 3.6,
