@@ -1,22 +1,22 @@
 {
  "date": "2026-11-30",
  "threshold": 3.0,
- "updated": "2026-11-30T15:41:58+00:00",
+ "updated": "2026-11-30T15:51:59+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 731.21,
-   "change_pct": 2.02
+   "price": 731.97,
+   "change_pct": 2.13
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 656.32,
-   "change_pct": 3.53
+   "price": 656.77,
+   "change_pct": 3.6
   },
   "TLT": {
    "name": "Long Treasuries",
    "price": 81.03,
-   "change_pct": -1.47
+   "change_pct": -1.48
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 95.29,
+   "price": 95.75,
    "prev_close": 84.99,
-   "change_pct": 12.1,
+   "change_pct": 12.7,
    "trigger_change": 15.1,
    "peak_change": 15.1,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.21,
-    "change_pct": 4.41
+    "price": 99.57,
+    "change_pct": 4.79
    },
    "chart": {
-    "ema8": -1.9,
-    "ema21": -20.4,
-    "sma50": -44.5,
-    "sma200": -47.0,
+    "ema8": -1.6,
+    "ema21": -20.0,
+    "sma50": -44.2,
+    "sma200": -46.7,
     "momentum": false
    },
    "headlines": [
@@ -96,101 +96,26 @@
    "brief": null
   },
   {
-   "symbol": "ANET",
-   "name": "Arista Networks",
-   "list": "portfolio",
-   "price": 181.88,
-   "prev_close": 163.99,
-   "change_pct": 10.9,
-   "trigger_change": 11.4,
-   "peak_change": 11.4,
-   "first_seen": "2026-11-30T14:56:36+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 447.79,
-    "change_pct": 6.0
-   },
-   "chart": {
-    "ema8": 2.4,
-    "ema21": 0.2,
-    "sma50": -4.4,
-    "sma200": 7.5,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Arista Networks stock gains while buyers seize control despite weak momentum",
-     "publisher": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0hQSU9seFY4cHhWNW5pSzFXSnpSTHJCQ2kwbzNSVEUxdmhkVDV2aFBpeUc5dGduaWFyMjRVV2tDcC1uRFVYZ3lLcjdSa051NUIzNTZNSHhJWFFmWm5RNTRqM0ZUTGRGaXd2QnF4aTcyZnJORjZuN0JEUnh5Z0NCUEFvYW1YQ05uYmFUZXhJRXc?oc=5",
-     "time": "2026-11-30T14:43:37+00:00"
-    },
-    {
-     "title": "Arista Networks (ANET) Stock Price Prediction: Pullback tests support as analysts and earnings keep the long-term case intact",
-     "publisher": "Blockchain News",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0Rpajd5RWtuUGlnMG5pWEpYVkNfNGgzR2xkU2ZWLWhDcmJpa2lGV05lWkZHZGlVZXlFNHFueXNjeHFVQTVLOWhDZDNfOFlTRTdyTkJnbl9uREIwMWVLakFjbEZqT2tRR0lJanZJV2pOVXNDekxHd3B0SENzRmRVTEE0dHlMYno0UVUwTUNxelJYa1d0WC1UNE9pNVFJUm8?oc=5",
-     "time": "2026-11-30T09:26:00+00:00"
-    },
-    {
-     "title": "Arista Networks (NYSE:ANET): How Is AI Routing Expanding?",
-     "publisher": "Kalkine Media",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeldnUFFTYmJxNENPOC1VcVpZZ09NYWdMYmtKbHd5UlBkSDlGM3pPRlcwcWZ6V2ZqV2dyQmQ5N2o2V0RRY2t0Nkp6Vk1Wb1BrX1pReXhvM2x0SDJnWEFGTjN4WEEzc1lzUFBJb1N4Y2VlczhMMGlSd18zZ1ZBLTNBM0s1T3dSbWVUbm1EelktQzdyUWtsQzdPd0s2b0hmc0E?oc=5",
-     "time": "2026-11-30T06:55:00+00:00"
-    },
-    {
-     "title": "Is Arista Networks (ANET) Fairly Valued After Its New AI Routing Platform Launch?",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHJFRXZLd01reXI4VjNGeHhJelhhb0x6aUcxbHhJQmhzQ3JxaGZsT01pVHBubXFRVHViUXJtZi1YcmpWTjVMUnlpeTY2UG1LdkNlb2hvZDdPMi1mRFpJUThLUTB3TGEzQlJmaUlrcGI4elBITW9LZEdoN3Y2YmU5Y1N3azJrQ2t2VHpiU05oN25XR2dzZ1dha2V0czZtYnpDcVNnMWc4bmpTTlVCUThNMlZXSGFhNXo1LXhraFliNXJOZjlzSjc00gHMAUFVX3lxTFBCRXU0RUlkc1RKa0hFTHI2SXZBbjBEb3l4UmlOUmRDQmV4allJY1A2UmtBRUsyOTlzT3JZWlQyYTB1V3h3NlFvTnZDMkM2NUpacTl6S2VlR0M1Snd2bzg0RFJuUVZOazdHTVRQMWI4WG1ucEVsM093QS1xV25lMmxwcUJyRmtad29WWGhrWlRHVWhrM0dWUWhKZjFQLWpKbHp1Y1JJU1AyQzIwR1pvdHpmb1l0X25uaHlpTkg3TElubnVodE9LNURWWDFBUg?oc=5",
-     "time": "2026-11-30T06:09:38+00:00"
-    },
-    {
-     "title": "How New Tariffs Could Hit Arista, HPE, And Super Micro Stock",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmRadkp2d05WVkZyQU5ncmwzRnJ0WDRMTGV2YXd5bmxjeTg0bW5qR2hjQjI2T2luek9xTWFOOGhyLW5YZjZLSm5tcnhaR1ZPX09YT3RvWDR4bVFTTENMV214ZVlFNTJmTnQtanNZX2VhM3UybU5YM0cyaHFybVVOcmdjT3VIdnpmZ0RuMDU0VmMxYlJNMk9jLQ?oc=5",
-     "time": "2026-11-29T18:07:22+00:00"
-    },
-    {
-     "title": "Arista Networks, Inc. $ANET Stock Acquired by Anomaly Capital Management LP",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUUU1bkgxX01MMGFIT1doRHpVelMzb3M2YkNvUU1pS3VZYVMzY2p6dFFNb3NVLUM0ejNDWUR6YUhubU93S1YtMm50UVluTWktVmR4eVFvZllMZTF0OTd1UGw5WHB1WWRjZmE4NEszczV3SFRTQ3UwYjZEcGkwRXFoSDRIaUIzS0lrVzhtRk4wLVl1ek9YZXhLdkJyU3p6aXJic1BFTTJaeVRZeE5QRnptX3l4TmtCT19yNWJpNVhsVEZ5YmZ2MU9YTTllUkZHUQ?oc=5",
-     "time": "2026-11-29T08:29:04+00:00"
-    },
-    {
-     "title": "145,435 Shares in Arista Networks, Inc. $ANET Purchased by Aquatic Capital Management LLC",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV1dTNmN1VTNqcXQxNjU4QUdRckpiQXlzcGtWd0lJZV9rMzNHaFhNcWh5cW9wYWRiN0xNcms3VkpGTzAxVFMtS3Q1WGpXZUVvaGQ1aW5EcUVoOVNHenNmSXVOWHloSGdVYmctOGhwOVhqUTdqOEE3WWVWR1VmcVZfT2NDc29tWE5hZVowUnhuWDQxVUFXd3V6VUpzamdDOFk5ZTdPMTh2OWQwN2ZCSnRFWURrVVNnclE2WjNVa0w5V3JxNURYZW44c01xT3lhYjNQbzZ1RzZoUjVBVjRzc2t3?oc=5",
-     "time": "2026-11-29T08:16:56+00:00"
-    },
-    {
-     "title": "Arista Networks (ANET) Q1 2026 Earnings Call Transcript",
-     "publisher": "Fortune",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnd0lra00wYUNPUjJiSnNuMThXcnpUTnFybDZqRHh2a2FySHU2S0tKdm81MXlRbEJaWEZPVFF0eXJ5N3Qzak5ZNF9mQ0tHd05ObEstRE85Nm4xQW13LUp1OS1zNmdCek85R0l6YXB3?oc=5",
-     "time": "2026-11-29T07:14:46+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 230.44,
+   "price": 232.47,
    "prev_close": 209.3,
-   "change_pct": 10.1,
+   "change_pct": 11.1,
    "trigger_change": 7.5,
-   "peak_change": 10.2,
+   "peak_change": 11.1,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.21,
-    "change_pct": 4.41
+    "price": 99.57,
+    "change_pct": 4.79
    },
    "chart": {
-    "ema8": 3.6,
-    "ema21": 0.5,
-    "sma50": -5.9,
-    "sma200": 29.1,
+    "ema8": 4.4,
+    "ema21": 1.3,
+    "sma50": -5.1,
+    "sma200": 30.3,
     "momentum": false
    },
    "headlines": [
@@ -246,26 +171,101 @@
    "brief": null
   },
   {
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "list": "portfolio",
+   "price": 182.01,
+   "prev_close": 163.99,
+   "change_pct": 11.0,
+   "trigger_change": 11.4,
+   "peak_change": 11.4,
+   "first_seen": "2026-11-30T14:56:36+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 448.31,
+    "change_pct": 6.12
+   },
+   "chart": {
+    "ema8": 2.4,
+    "ema21": 0.3,
+    "sma50": -4.4,
+    "sma200": 7.6,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Arista Networks stock gains while buyers seize control despite weak momentum",
+     "publisher": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0hQSU9seFY4cHhWNW5pSzFXSnpSTHJCQ2kwbzNSVEUxdmhkVDV2aFBpeUc5dGduaWFyMjRVV2tDcC1uRFVYZ3lLcjdSa051NUIzNTZNSHhJWFFmWm5RNTRqM0ZUTGRGaXd2QnF4aTcyZnJORjZuN0JEUnh5Z0NCUEFvYW1YQ05uYmFUZXhJRXc?oc=5",
+     "time": "2026-11-30T14:43:37+00:00"
+    },
+    {
+     "title": "Arista Networks (ANET) Stock Price Prediction: Pullback tests support as analysts and earnings keep the long-term case intact",
+     "publisher": "Blockchain News",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0Rpajd5RWtuUGlnMG5pWEpYVkNfNGgzR2xkU2ZWLWhDcmJpa2lGV05lWkZHZGlVZXlFNHFueXNjeHFVQTVLOWhDZDNfOFlTRTdyTkJnbl9uREIwMWVLakFjbEZqT2tRR0lJanZJV2pOVXNDekxHd3B0SENzRmRVTEE0dHlMYno0UVUwTUNxelJYa1d0WC1UNE9pNVFJUm8?oc=5",
+     "time": "2026-11-30T09:26:00+00:00"
+    },
+    {
+     "title": "Arista Networks (NYSE:ANET): How Is AI Routing Expanding?",
+     "publisher": "Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeldnUFFTYmJxNENPOC1VcVpZZ09NYWdMYmtKbHd5UlBkSDlGM3pPRlcwcWZ6V2ZqV2dyQmQ5N2o2V0RRY2t0Nkp6Vk1Wb1BrX1pReXhvM2x0SDJnWEFGTjN4WEEzc1lzUFBJb1N4Y2VlczhMMGlSd18zZ1ZBLTNBM0s1T3dSbWVUbm1EelktQzdyUWtsQzdPd0s2b0hmc0E?oc=5",
+     "time": "2026-11-30T06:55:00+00:00"
+    },
+    {
+     "title": "Is Arista Networks (ANET) Fairly Valued After Its New AI Routing Platform Launch?",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHJFRXZLd01reXI4VjNGeHhJelhhb0x6aUcxbHhJQmhzQ3JxaGZsT01pVHBubXFRVHViUXJtZi1YcmpWTjVMUnlpeTY2UG1LdkNlb2hvZDdPMi1mRFpJUThLUTB3TGEzQlJmaUlrcGI4elBITW9LZEdoN3Y2YmU5Y1N3azJrQ2t2VHpiU05oN25XR2dzZ1dha2V0czZtYnpDcVNnMWc4bmpTTlVCUThNMlZXSGFhNXo1LXhraFliNXJOZjlzSjc00gHMAUFVX3lxTFBCRXU0RUlkc1RKa0hFTHI2SXZBbjBEb3l4UmlOUmRDQmV4allJY1A2UmtBRUsyOTlzT3JZWlQyYTB1V3h3NlFvTnZDMkM2NUpacTl6S2VlR0M1Snd2bzg0RFJuUVZOazdHTVRQMWI4WG1ucEVsM093QS1xV25lMmxwcUJyRmtad29WWGhrWlRHVWhrM0dWUWhKZjFQLWpKbHp1Y1JJU1AyQzIwR1pvdHpmb1l0X25uaHlpTkg3TElubnVodE9LNURWWDFBUg?oc=5",
+     "time": "2026-11-30T06:09:38+00:00"
+    },
+    {
+     "title": "How New Tariffs Could Hit Arista, HPE, And Super Micro Stock",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcmRadkp2d05WVkZyQU5ncmwzRnJ0WDRMTGV2YXd5bmxjeTg0bW5qR2hjQjI2T2luek9xTWFOOGhyLW5YZjZLSm5tcnhaR1ZPX09YT3RvWDR4bVFTTENMV214ZVlFNTJmTnQtanNZX2VhM3UybU5YM0cyaHFybVVOcmdjT3VIdnpmZ0RuMDU0VmMxYlJNMk9jLQ?oc=5",
+     "time": "2026-11-29T18:07:22+00:00"
+    },
+    {
+     "title": "Arista Networks, Inc. $ANET Stock Acquired by Anomaly Capital Management LP",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUUU1bkgxX01MMGFIT1doRHpVelMzb3M2YkNvUU1pS3VZYVMzY2p6dFFNb3NVLUM0ejNDWUR6YUhubU93S1YtMm50UVluTWktVmR4eVFvZllMZTF0OTd1UGw5WHB1WWRjZmE4NEszczV3SFRTQ3UwYjZEcGkwRXFoSDRIaUIzS0lrVzhtRk4wLVl1ek9YZXhLdkJyU3p6aXJic1BFTTJaeVRZeE5QRnptX3l4TmtCT19yNWJpNVhsVEZ5YmZ2MU9YTTllUkZHUQ?oc=5",
+     "time": "2026-11-29T08:29:04+00:00"
+    },
+    {
+     "title": "145,435 Shares in Arista Networks, Inc. $ANET Purchased by Aquatic Capital Management LLC",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV1dTNmN1VTNqcXQxNjU4QUdRckpiQXlzcGtWd0lJZV9rMzNHaFhNcWh5cW9wYWRiN0xNcms3VkpGTzAxVFMtS3Q1WGpXZUVvaGQ1aW5EcUVoOVNHenNmSXVOWHloSGdVYmctOGhwOVhqUTdqOEE3WWVWR1VmcVZfT2NDc29tWE5hZVowUnhuWDQxVUFXd3V6VUpzamdDOFk5ZTdPMTh2OWQwN2ZCSnRFWURrVVNnclE2WjNVa0w5V3JxNURYZW44c01xT3lhYjNQbzZ1RzZoUjVBVjRzc2t3?oc=5",
+     "time": "2026-11-29T08:16:56+00:00"
+    },
+    {
+     "title": "Arista Networks (ANET) Q1 2026 Earnings Call Transcript",
+     "publisher": "Fortune",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnd0lra00wYUNPUjJiSnNuMThXcnpUTnFybDZqRHh2a2FySHU2S0tKdm81MXlRbEJaWEZPVFF0eXJ5N3Qzak5ZNF9mQ0tHd05ObEstRE85Nm4xQW13LUp1OS1zNmdCek85R0l6YXB3?oc=5",
+     "time": "2026-11-29T07:14:46+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 409.01,
+   "price": 415.41,
    "prev_close": 378.95,
-   "change_pct": 7.9,
+   "change_pct": 9.6,
    "trigger_change": 7.0,
-   "peak_change": 7.9,
+   "peak_change": 9.6,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.21,
-    "change_pct": 4.41
+    "price": 99.57,
+    "change_pct": 4.79
    },
    "chart": {
-    "ema8": 6.3,
-    "ema21": 13.2,
-    "sma50": 30.3,
-    "sma200": 1.4,
+    "ema8": 7.6,
+    "ema21": 14.8,
+    "sma50": 32.3,
+    "sma200": 3.0,
     "momentum": true
    },
    "headlines": [
@@ -321,26 +321,95 @@
    "brief": null
   },
   {
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "list": "portfolio",
+   "price": 335.53,
+   "prev_close": 311.18,
+   "change_pct": 7.8,
+   "trigger_change": 7.2,
+   "peak_change": 7.8,
+   "first_seen": "2026-11-30T14:56:36+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 448.31,
+    "change_pct": 6.12
+   },
+   "chart": {
+    "ema8": 0.4,
+    "ema21": -6.2,
+    "sma50": -19.8,
+    "sma200": -25.0,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Lam Research (LRCX) Stock Price Prediction: Oversold bounce faces overhead resistance after a sharp reset",
+     "publisher": "Blockchain News",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWNDdl9oM2NtdEJnLVFhVFdpYVFxclJiRmVTT29vbXFkUlIxVTZXdjIyLUNYMW5TcjYzd0FSWG5fNjgycjNVbHRDLWhqN2pGOVFDMUNsMGhZQi1DYm03a3dqaWl5S0d6VkM5VEpiRVk3c3dQM3V0alJVUGZNaFByUHp5RVNDSnBKdl9SOE9oMlNTQlpxNWMxMDB0ajMyZEY5dTJYNnpQN19sY2c?oc=5",
+     "time": "2026-11-30T08:17:00+00:00"
+    },
+    {
+     "title": "Applied Materials (AMAT) Stock Price Prediction: Strong earnings meet a soft technical reset",
+     "publisher": "Blockchain News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObmJ5bjMycloySnR6TkY3UG5VYWFHSHkxaU1JdkdERUlFNmh3REplN2I1cGdiVE9lbnJNdzMzMVhET1Y3Q2tnQ2hHVXlYS0c0RFQweWtoRG1pX2FPT3IwUl8wMnI2MURxaFVTaEs0cXk3S3NORTBacGpyby1DYjhIVG51c2RNNmg3ei0xSWxPQU82b25PcjNUaGRCaHBMZw?oc=5",
+     "time": "2026-11-30T08:15:00+00:00"
+    },
+    {
+     "title": "Applied Materials Stock Is Poised to Be a Big Beneficiary of the Continuing AI Boom",
+     "publisher": "Barchart.com",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY1lnSXIwZEZwWmRndklTcHBvcE5FTzVJU09lb3VKdm1kSV9VZmtacDJrckxOOVFrT1NLeWdxT1hTYnc1UDJGZGo3c2szQmVoQVJzREdBTDZzWHJaaHNfbEpFOVBLb1g0cWFYeXFtZzVJekY5X1dSU1ZmYnhNdXNBTks0TjJMMjhPTGswQnYzMVdHOHo4M245VUhxTUFmaVRZODVHRXhaVWQxbWFHc1ZDQV9aM2JwVll6d3BiUEtxSW1ZVFk3aEE?oc=5",
+     "time": "2026-11-29T21:49:56+00:00"
+    },
+    {
+     "title": "Applied Materials Recovered to $548 and Is Testing $554.94 Breakout \u2014 Earnings Tonight Will Confirm",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZGNDQkRmMHAxZTJBS3M0MHFkTzFhZzdtZlg4ZFFveEZSdkVYWkJod1pEZTZVb2NyeTF1QnFwNE1mbXZYc2d2ZS1uaDJlS2ljLWhDbFE0Z09NbzhIMlViSEExS0Y0ZGFyR0pDb0FValB5a1NnMGFkYVg5Q2dHRXZ1QkhaaDd3QXF5WURZQkVYQ21EaDkwblNLRTVLNHVVVTJ4T0ZoRTJ5YUszdFNOTlRCOWJqdE45Y0ZmWmxBaG1VU20tSGRhWTRHVEpqWlZMb21nbXZNQTdUanBPSXFJZkhuNl94elhnRWE2UVdfQUZBdk04c0F1d0QwSXdObw?oc=5",
+     "time": "2026-11-29T17:16:23+00:00"
+    },
+    {
+     "title": "Soros Capital Loads Up On MU, AMAT, AMD And TSM In Massive Semiconductor Pivot",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZGFaVmR0LUVCQVVMZjZnNXdOSGZWcHhTZVR3WlE4XzA3YTFUNEFPaW1YQWQxRnRWZjBwNEd3RTMwZVBsM2xBU2tOcjExWm84V0dTR1dLS1FWdUlRRXQ0RHlOTlBQcjJ0c1BvWWhJcVNNTjVPZXZTZmxCWUtxcmlmZWdHNDBobnhBdnJYQmNEeVViOVhCdFRtMDlZZnc1NE9iQmFVTHJUelFidEtoakFINFRkUTJiMm5Lc1Bodnc1b3Nmc3UwZl9kMEQ0SkFyTGRNWnZZaVNqaw?oc=5",
+     "time": "2026-11-29T11:55:37+00:00"
+    },
+    {
+     "title": "Applied Materials (AMAT) Moved Today, What Is Behind The Attention?",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQelBmZE9DRlFmSG1WVDBkS3FmZWRxcjlORmhqeDhIQVRDRW1WQ3RtaHY0NFZndTBHeElUbHF0RkRTZmVReElVZFFCMVZ2Nk8wcUJMU3lReUNkQ0FUV0dENjg3RjBHOXRzbDgyOXFmV244UmFnM2JWczJnVkhWcVR4aUViNU5tQmUyc0NUdzdPRldVTlc1dUwwMnRxdk5aR04zdG9KNWpBN0tERGhmTmlYWTRtbi1CdllXdVcyV3Y1aXc2Q2ZmUVpYWnNwb1FqbnVxMnU0a0lrSzNoQdIB3wFBVV95cUxQM09HVXQ1MTVIVDlTVDF4bGVMQWc3Q3JXS1FKc0tuTkVMUV9xRkhhYV9kcmJpc19EVllBbGxTNGg4UE9jejFBd0U2eDJJZkQzZVYyaUxYVDZwQ2hpQXBEek9yWHd1SVBSQzRxOWVqc2FOZnRVZm1rTFg3TUIzaUFsaWhGd2RJWGxBVkd4ZUlMT242SXBsLWIzRkNhT00ySEVSTGV4aHRZMVltMlZjVzkxS1VKTmFOekpDZ1JvNVIxcVpxZ3NLOEoyamtzV2hiSXdNekpGMzNrVjk1MFJZaWNV?oc=5",
+     "time": "2026-11-29T06:10:47+00:00"
+    },
+    {
+     "title": "AMAT Stock Gets Slew Of Price Target Cuts Even After Beat-And-Raise Quarter: Morningstar Calls AI Worries \u2018Overblown\u2019",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNU2pnUlJZQm5mb2RHRS1fSjVWLVF2MjNzSUpwS3pHT2htdzZXRzZhS0VNVjVBZTBBbVVUb3hqSmdzRTlqczJ1cHJOOVZyVTdXUHhhbnNWVEkxNjBXREEzMFU3b1Q2a3doN3lQcUJnUGhfVjJhaDV3bDNJSGdnUjZHNTZpZElFX2RKM09pbXRQYmUtZmxEd0RnT0FuVjk2SXNlMDJnVEhmWFZMeHFxNUp2Y2lkZmpOSWpzTXp2YnhURDhxY1ItSmNJWHRyZmkxbkNsVklBc0pwZjhDT29LVzRwSEdOS1VYRkNuSFVWZWdaOUdWWHJmT2dZQ181b2lQRllqQ3c?oc=5",
+     "time": "2026-11-28T15:34:04+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 323.49,
+   "price": 323.74,
    "prev_close": 300.86,
-   "change_pct": 7.5,
+   "change_pct": 7.6,
    "trigger_change": 8.5,
    "peak_change": 8.5,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 447.79,
-    "change_pct": 6.0
+    "price": 448.31,
+    "change_pct": 6.12
    },
    "chart": {
-    "ema8": 1.3,
-    "ema21": -1.2,
-    "sma50": -4.9,
-    "sma200": -11.9,
+    "ema8": 1.4,
+    "ema21": -1.1,
+    "sma50": -4.8,
+    "sma200": -11.8,
     "momentum": false
    },
    "headlines": [
@@ -396,81 +465,12 @@
    "brief": null
   },
   {
-   "symbol": "AMAT",
-   "name": "Applied Materials",
-   "list": "portfolio",
-   "price": 334.39,
-   "prev_close": 311.18,
-   "change_pct": 7.5,
-   "trigger_change": 7.2,
-   "peak_change": 7.5,
-   "first_seen": "2026-11-30T14:56:36+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 447.79,
-    "change_pct": 6.0
-   },
-   "chart": {
-    "ema8": 0.1,
-    "ema21": -6.5,
-    "sma50": -20.1,
-    "sma200": -25.2,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Lam Research (LRCX) Stock Price Prediction: Oversold bounce faces overhead resistance after a sharp reset",
-     "publisher": "Blockchain News",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWNDdl9oM2NtdEJnLVFhVFdpYVFxclJiRmVTT29vbXFkUlIxVTZXdjIyLUNYMW5TcjYzd0FSWG5fNjgycjNVbHRDLWhqN2pGOVFDMUNsMGhZQi1DYm03a3dqaWl5S0d6VkM5VEpiRVk3c3dQM3V0alJVUGZNaFByUHp5RVNDSnBKdl9SOE9oMlNTQlpxNWMxMDB0ajMyZEY5dTJYNnpQN19sY2c?oc=5",
-     "time": "2026-11-30T08:17:00+00:00"
-    },
-    {
-     "title": "Applied Materials (AMAT) Stock Price Prediction: Strong earnings meet a soft technical reset",
-     "publisher": "Blockchain News",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObmJ5bjMycloySnR6TkY3UG5VYWFHSHkxaU1JdkdERUlFNmh3REplN2I1cGdiVE9lbnJNdzMzMVhET1Y3Q2tnQ2hHVXlYS0c0RFQweWtoRG1pX2FPT3IwUl8wMnI2MURxaFVTaEs0cXk3S3NORTBacGpyby1DYjhIVG51c2RNNmg3ei0xSWxPQU82b25PcjNUaGRCaHBMZw?oc=5",
-     "time": "2026-11-30T08:15:00+00:00"
-    },
-    {
-     "title": "Applied Materials Stock Is Poised to Be a Big Beneficiary of the Continuing AI Boom",
-     "publisher": "Barchart.com",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY1lnSXIwZEZwWmRndklTcHBvcE5FTzVJU09lb3VKdm1kSV9VZmtacDJrckxOOVFrT1NLeWdxT1hTYnc1UDJGZGo3c2szQmVoQVJzREdBTDZzWHJaaHNfbEpFOVBLb1g0cWFYeXFtZzVJekY5X1dSU1ZmYnhNdXNBTks0TjJMMjhPTGswQnYzMVdHOHo4M245VUhxTUFmaVRZODVHRXhaVWQxbWFHc1ZDQV9aM2JwVll6d3BiUEtxSW1ZVFk3aEE?oc=5",
-     "time": "2026-11-29T21:49:56+00:00"
-    },
-    {
-     "title": "Applied Materials Recovered to $548 and Is Testing $554.94 Breakout \u2014 Earnings Tonight Will Confirm",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZGNDQkRmMHAxZTJBS3M0MHFkTzFhZzdtZlg4ZFFveEZSdkVYWkJod1pEZTZVb2NyeTF1QnFwNE1mbXZYc2d2ZS1uaDJlS2ljLWhDbFE0Z09NbzhIMlViSEExS0Y0ZGFyR0pDb0FValB5a1NnMGFkYVg5Q2dHRXZ1QkhaaDd3QXF5WURZQkVYQ21EaDkwblNLRTVLNHVVVTJ4T0ZoRTJ5YUszdFNOTlRCOWJqdE45Y0ZmWmxBaG1VU20tSGRhWTRHVEpqWlZMb21nbXZNQTdUanBPSXFJZkhuNl94elhnRWE2UVdfQUZBdk04c0F1d0QwSXdObw?oc=5",
-     "time": "2026-11-29T17:16:23+00:00"
-    },
-    {
-     "title": "Soros Capital Loads Up On MU, AMAT, AMD And TSM In Massive Semiconductor Pivot",
-     "publisher": "Stocktwits",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZGFaVmR0LUVCQVVMZjZnNXdOSGZWcHhTZVR3WlE4XzA3YTFUNEFPaW1YQWQxRnRWZjBwNEd3RTMwZVBsM2xBU2tOcjExWm84V0dTR1dLS1FWdUlRRXQ0RHlOTlBQcjJ0c1BvWWhJcVNNTjVPZXZTZmxCWUtxcmlmZWdHNDBobnhBdnJYQmNEeVViOVhCdFRtMDlZZnc1NE9iQmFVTHJUelFidEtoakFINFRkUTJiMm5Lc1Bodnc1b3Nmc3UwZl9kMEQ0SkFyTGRNWnZZaVNqaw?oc=5",
-     "time": "2026-11-29T11:55:37+00:00"
-    },
-    {
-     "title": "Applied Materials (AMAT) Moved Today, What Is Behind The Attention?",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQelBmZE9DRlFmSG1WVDBkS3FmZWRxcjlORmhqeDhIQVRDRW1WQ3RtaHY0NFZndTBHeElUbHF0RkRTZmVReElVZFFCMVZ2Nk8wcUJMU3lReUNkQ0FUV0dENjg3RjBHOXRzbDgyOXFmV244UmFnM2JWczJnVkhWcVR4aUViNU5tQmUyc0NUdzdPRldVTlc1dUwwMnRxdk5aR04zdG9KNWpBN0tERGhmTmlYWTRtbi1CdllXdVcyV3Y1aXc2Q2ZmUVpYWnNwb1FqbnVxMnU0a0lrSzNoQdIB3wFBVV95cUxQM09HVXQ1MTVIVDlTVDF4bGVMQWc3Q3JXS1FKc0tuTkVMUV9xRkhhYV9kcmJpc19EVllBbGxTNGg4UE9jejFBd0U2eDJJZkQzZVYyaUxYVDZwQ2hpQXBEek9yWHd1SVBSQzRxOWVqc2FOZnRVZm1rTFg3TUIzaUFsaWhGd2RJWGxBVkd4ZUlMT242SXBsLWIzRkNhT00ySEVSTGV4aHRZMVltMlZjVzkxS1VKTmFOekpDZ1JvNVIxcVpxZ3NLOEoyamtzV2hiSXdNekpGMzNrVjk1MFJZaWNV?oc=5",
-     "time": "2026-11-29T06:10:47+00:00"
-    },
-    {
-     "title": "AMAT Stock Gets Slew Of Price Target Cuts Even After Beat-And-Raise Quarter: Morningstar Calls AI Worries \u2018Overblown\u2019",
-     "publisher": "Stocktwits",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNU2pnUlJZQm5mb2RHRS1fSjVWLVF2MjNzSUpwS3pHT2htdzZXRzZhS0VNVjVBZTBBbVVUb3hqSmdzRTlqczJ1cHJOOVZyVTdXUHhhbnNWVEkxNjBXREEzMFU3b1Q2a3doN3lQcUJnUGhfVjJhaDV3bDNJSGdnUjZHNTZpZElFX2RKM09pbXRQYmUtZmxEd0RnT0FuVjk2SXNlMDJnVEhmWFZMeHFxNUp2Y2lkZmpOSWpzTXp2YnhURDhxY1ItSmNJWHRyZmkxbkNsVklBc0pwZjhDT29LVzRwSEdOS1VYRkNuSFVWZWdaOUdWWHJmT2dZQ181b2lQRllqQ3c?oc=5",
-     "time": "2026-11-28T15:34:04+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 367.76,
+   "price": 367.46,
    "prev_close": 343.05,
-   "change_pct": 7.2,
+   "change_pct": 7.1,
    "trigger_change": 5.8,
    "peak_change": 7.3,
    "first_seen": "2026-11-30T14:56:36+00:00",
@@ -481,10 +481,10 @@
     "change_pct": 2.01
    },
    "chart": {
-    "ema8": 11.7,
-    "ema21": 7.5,
+    "ema8": 11.6,
+    "ema21": 7.4,
     "sma50": -5.3,
-    "sma200": -20.2,
+    "sma200": -20.3,
     "momentum": false
    },
    "headlines": [
@@ -543,23 +543,23 @@
    "symbol": "AMZN",
    "name": "Amazon",
    "list": "portfolio",
-   "price": 258.04,
+   "price": 257.52,
    "prev_close": 244.43,
-   "change_pct": 5.6,
+   "change_pct": 5.4,
    "trigger_change": 5.2,
    "peak_change": 5.7,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLY",
     "name": "Consumer discr.",
-    "price": 120.05,
-    "change_pct": 2.18
+    "price": 120.04,
+    "change_pct": 2.17
    },
    "chart": {
-    "ema8": 1.3,
-    "ema21": 0.6,
-    "sma50": 1.1,
-    "sma200": 4.9,
+    "ema8": 1.1,
+    "ema21": 0.4,
+    "sma50": 0.9,
+    "sma200": 4.7,
     "momentum": false
    },
    "headlines": [
@@ -618,23 +618,23 @@
    "symbol": "GOOG",
    "name": "Alphabet",
    "list": "portfolio",
-   "price": 284.21,
+   "price": 284.84,
    "prev_close": 270.98,
-   "change_pct": 4.9,
+   "change_pct": 5.1,
    "trigger_change": 3.5,
    "peak_change": 5.1,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 107.97,
-    "change_pct": 2.46
+    "price": 108.19,
+    "change_pct": 2.67
    },
    "chart": {
-    "ema8": 2.2,
-    "ema21": -0.9,
-    "sma50": -9.5,
-    "sma200": -14.9,
+    "ema8": 2.4,
+    "ema21": -0.7,
+    "sma50": -9.3,
+    "sma200": -14.7,
     "momentum": false
    },
    "headlines": [
@@ -693,23 +693,23 @@
    "symbol": "MELI",
    "name": "MercadoLibre",
    "list": "watchlist",
-   "price": 1533.55,
+   "price": 1539.32,
    "prev_close": 1467.3,
-   "change_pct": 4.5,
+   "change_pct": 4.9,
    "trigger_change": 4.5,
-   "peak_change": 4.7,
+   "peak_change": 4.9,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLY",
     "name": "Consumer discr.",
-    "price": 120.05,
-    "change_pct": 2.18
+    "price": 120.04,
+    "change_pct": 2.17
    },
    "chart": {
-    "ema8": 4.9,
-    "ema21": 0.8,
-    "sma50": -8.7,
-    "sma200": -12.6,
+    "ema8": 5.2,
+    "ema21": 1.2,
+    "sma50": -8.3,
+    "sma200": -12.3,
     "momentum": false
    },
    "headlines": [
@@ -762,23 +762,23 @@
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 629.37,
+   "price": 630.72,
    "prev_close": 609.89,
-   "change_pct": 3.2,
+   "change_pct": 3.4,
    "trigger_change": 3.4,
    "peak_change": 3.4,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 107.97,
-    "change_pct": 2.46
+    "price": 108.19,
+    "change_pct": 2.67
    },
    "chart": {
-    "ema8": 3.4,
-    "ema21": 1.3,
-    "sma50": -6.3,
-    "sma200": 0.3,
+    "ema8": 3.6,
+    "ema21": 1.5,
+    "sma50": -6.1,
+    "sma200": 0.5,
     "momentum": false
    },
    "headlines": [
