@@ -1,22 +1,22 @@
 {
  "date": "2026-11-30",
  "threshold": 3.0,
- "updated": "2026-11-30T20:33:56+00:00",
+ "updated": "2026-11-30T20:38:58+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 734.42,
-   "change_pct": 2.47
+   "price": 734.09,
+   "change_pct": 2.43
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 659.42,
+   "price": 659.43,
    "change_pct": 4.02
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.6,
-   "change_pct": -0.78
+   "price": 81.47,
+   "change_pct": -0.93
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 235.23,
+   "price": 235.09,
    "prev_close": 209.3,
-   "change_pct": 12.4,
+   "change_pct": 12.3,
    "trigger_change": 7.5,
    "peak_change": 12.4,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.45,
-    "change_pct": 4.66
+    "price": 99.33,
+    "change_pct": 4.53
    },
    "chart": {
     "ema8": 5.3,
     "ema21": 2.4,
-    "sma50": -4.0,
-    "sma200": 31.8,
+    "sma50": -4.1,
+    "sma200": 31.7,
     "momentum": false
    },
    "headlines": [
@@ -99,17 +99,17 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 94.78,
+   "price": 94.83,
    "prev_close": 84.99,
-   "change_pct": 11.5,
+   "change_pct": 11.6,
    "trigger_change": 15.1,
    "peak_change": 15.6,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.45,
-    "change_pct": 4.66
+    "price": 99.33,
+    "change_pct": 4.53
    },
    "chart": {
     "ema8": -2.3,
@@ -174,23 +174,23 @@
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 181.75,
+   "price": 182.01,
    "prev_close": 163.99,
-   "change_pct": 10.8,
+   "change_pct": 11.0,
    "trigger_change": 11.4,
    "peak_change": 12.2,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 449.94,
-    "change_pct": 6.5
+    "price": 450.19,
+    "change_pct": 6.56
    },
    "chart": {
-    "ema8": 2.3,
-    "ema21": 0.1,
-    "sma50": -4.5,
-    "sma200": 7.4,
+    "ema8": 2.4,
+    "ema21": 0.3,
+    "sma50": -4.4,
+    "sma200": 7.6,
     "momentum": false
    },
    "headlines": [
@@ -249,23 +249,23 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 327.16,
+   "price": 327.81,
    "prev_close": 300.86,
-   "change_pct": 8.7,
+   "change_pct": 9.0,
    "trigger_change": 8.5,
    "peak_change": 9.4,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 449.94,
-    "change_pct": 6.5
+    "price": 450.19,
+    "change_pct": 6.56
    },
    "chart": {
-    "ema8": 2.2,
-    "ema21": -0.1,
-    "sma50": -3.8,
-    "sma200": -10.9,
+    "ema8": 2.3,
+    "ema21": 0.0,
+    "sma50": -3.6,
+    "sma200": -10.7,
     "momentum": false
    },
    "headlines": [
@@ -321,101 +321,26 @@
    "brief": "2026-11-30-AVGO"
   },
   {
-   "symbol": "APP",
-   "name": "AppLovin",
-   "list": "portfolio",
-   "price": 404.22,
-   "prev_close": 378.95,
-   "change_pct": 6.7,
-   "trigger_change": 7.0,
-   "peak_change": 10.7,
-   "first_seen": "2026-11-30T14:56:36+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 99.45,
-    "change_pct": 4.66
-   },
-   "chart": {
-    "ema8": 5.3,
-    "ema21": 12.0,
-    "sma50": 28.8,
-    "sma200": 0.2,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "Applovin Corp Stock (APP) Moved Up by 4.62% on Nov 30: What Signal Does It Send?",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaTFWT2VrNmh6TTg3Sy1TeTVWdmhGQ3hGQ2VMeDJBSFJWamUzME85ZVBMOE14Y2FDX09ZRUFIeTlJbjc5cm94NFhNS0JRc0lUdE40VjFhYzB3NlFuUWJ0eklBTFZReDkyN3ZyTmVUMm5sbnVBX0VWREdISE1vdVg4R3BOT18zcGNWZ1E?oc=5",
-     "time": "2026-11-30T19:15:32+00:00"
-    },
-    {
-     "title": "AppLovin Stock Defies a 2008-Style Tech Slump\u2014and Could Gain More",
-     "publisher": "Barron's",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4QkhqcmY3VnFfR0JvTVhEV2hRSzBnY1JYMjVIOXl1Rmk2WWc0LXZYMmZxU0dvc0lIdW1wQndINFg3bGxrbVVUY1l4cWw5VjJIM0wwYWRsdE15eFJCcXowYjlkWTdpb3VOZnJSWnBrSERKc3FEX1lqWg?oc=5",
-     "time": "2026-11-30T17:31:00+00:00"
-    },
-    {
-     "title": "APPLOVIN CORP (APPS.NE) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kVEJVUjJ6d1FrbkpqUVhhZEFOWmU3czVXd1o1UHpXV0cxcTFLbFpZUV9famlvUHFmemo1eEhGdjU2YWZmQ1VxOUtHcEMyU0FXVjhHSW93?oc=5",
-     "time": "2026-11-30T13:09:17+00:00"
-    },
-    {
-     "title": "Three communication services stocks surge more than 50% in November",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTG14b2NyWVkwSzl3ZXRfbTZyTkdqUWhIODZYZWVEX1B0OGZqR1h3cjJUN21IOU9sWm1KOUxwaEtUb0RhX0RZTnRzUWhzWGRyNlBkdUpQaFB1bEJXUlozblJJMXRTUHk1bld5SURoWTVzbmVlSTVtVTFHUk1meTAwc0laMldfaGtuVzJ5bldoVE5mcEhFNDM1MmZNdE01TzJGNXgxVF8wWHVadkVrUjlQbTNWakwyOE1ieUl2bUx6YXVhOFAwZXZ6eg?oc=5",
-     "time": "2026-11-30T12:29:38+00:00"
-    },
-    {
-     "title": "U.S. Chess Champion Gives Thanks to Direxion\u2019s TSXD ETF as It Cushions November Fall",
-     "publisher": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZnlGbVExQmw0d0xNYndUMDRaWXZxOXYxSXhPazFUaVJGRzNJcEpMYjNUSXR2OVZvZlFQZmhROW1ybnJvaW80ek5iZzBUVXhraWtGZ2tmQldtTW44SmlvSVNmS2V4aXVoU0I0LWNQNENYTjJ1RGR3UmdsY0VkekVrb3dVRTdCR1M2cEZLVXlseTltV2Vwa2NGRlJkaEthZGZDRlZBNHkzWVpILUlCNjRGR1NR?oc=5",
-     "time": "2026-11-30T10:46:47+00:00"
-    },
-    {
-     "title": "CoreWeave (CRWV) Stock Price Prediction: Rally Faces Resistance as Buy Ratings Clash With Weak Momentum",
-     "publisher": "Blockchain News",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNUh6Q1d2MU9XdktVOWh3Z2l0ckdQUWFKUFNHd1ZhV1BHaWRfMHE1UHhIUEhUMnFhclR2ZUFfUng1YjB0VVJ2R2pYUGw1RGFsQVlHZ2VzV2dtcm5xekZ4dlFyYWQyT096Y0tFWS1XY0JlQllUbXo0Zjkzeks0Rm9hSy1JT1hTck1BRElPRWkydVBLTkk4VUxhcUdVS0hqZw?oc=5",
-     "time": "2026-11-30T08:09:00+00:00"
-    },
-    {
-     "title": "AppLovin (APP) Stock Price Prediction: Bullish structure holds, but volume and momentum are not fully confirming the move",
-     "publisher": "Blockchain News",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN185dnZaS0hlNUxnZk81Z1NfdUVqaFJHZG9IUG9qcThQUC1mY0pSWTRnaURyYWdIb0xZTFc1LXk5RFdmUkZWOUQzSWNJR0E5b0JxT0Zuek5lRmpHc1pGSTE2bnRRelJ0Mk1DcTVFZEMxOEw2MlZ4MmVxUFZnVTVnMlJxWElrV0hYdi1DSlRfZk1kRlI3MHJLNjlsTXZtUQ?oc=5",
-     "time": "2026-11-30T08:08:00+00:00"
-    },
-    {
-     "title": "Advertising software Q3 earnings: The Trade Desk simply the best",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0Fab2lxcHRVR05SRzhCSWFzblo0YkozSWxjQ0NMQjA3UzlOUHVJVm5TMTBvdzBGbXlLeXF1cFhrMU5tTGxVaHlvcHBBdWgydkVWdHVLUUg4cFNEZXk5eHM5MDhTVmtheWRRcWp2V1RwRXByU2xMSU1xTjhZZW83MVhmWUlQZ0xfc0JweWk4RkhxMWV2em5QZ1M4U3BNYnEwZXoxUFduNmpGN1NCVmdwRWwtNHJSLVFwNC1pZTBldGpDZw?oc=5",
-     "time": "2026-11-30T03:33:00+00:00"
-    }
-   ],
-   "brief": "2026-11-30-APP"
-  },
-  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 365.38,
+   "price": 366.31,
    "prev_close": 343.05,
-   "change_pct": 6.5,
+   "change_pct": 6.8,
    "trigger_change": 5.8,
    "peak_change": 7.3,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 166.86,
-    "change_pct": 2.4
+    "price": 166.82,
+    "change_pct": 2.38
    },
    "chart": {
-    "ema8": 11.2,
-    "ema21": 6.8,
-    "sma50": -5.9,
-    "sma200": -20.7,
+    "ema8": 11.4,
+    "ema21": 7.1,
+    "sma50": -5.6,
+    "sma200": -20.5,
     "momentum": false
    },
    "headlines": [
@@ -471,24 +396,174 @@
    "brief": "2026-11-30-AXON"
   },
   {
+   "symbol": "GOOG",
+   "name": "Alphabet",
+   "list": "portfolio",
+   "price": 289.34,
+   "prev_close": 270.98,
+   "change_pct": 6.8,
+   "trigger_change": 3.5,
+   "peak_change": 6.8,
+   "first_seen": "2026-11-30T14:56:36+00:00",
+   "sector": {
+    "etf": "XLC",
+    "name": "Communication",
+    "price": 109.05,
+    "change_pct": 3.48
+   },
+   "chart": {
+    "ema8": 3.7,
+    "ema21": 0.8,
+    "sma50": -7.9,
+    "sma200": -13.4,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Morgan Stanley Adds Alphabet Buy as Google Twitches Search, GOOG Stock Eyes $300 on Musk SpaceX Compute",
+     "publisher": "FXLeaders",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORV9EcnktVzRuQlEwaURyWjF5SFZ1dURBZzlkbXB2ZlVSRzhEMVRxWlJtcVZjdmNjbmh1aEdsYWpQNFZMR2s5bEVsengzNTZRRWNiRkVBeGlCTGR4UDR1YmhMVkQ0NTdrMmpVQ1JiZUlMVGRDRGtTNzlhTnd3TDduN2dOVWxGdHJRUC1wVUVBRTREQ05Od2ZTcEc2Q1ctcHpTMG9KZTBfOVpSbHZoX0NNTklBZ2tjbUhSaWVHS0UyYi1QNk9iQ3V4ck5WMVV4MTB4NWJQYjhuSVFuWi04?oc=5",
+     "time": "2026-11-30T20:00:17+00:00"
+    },
+    {
+     "title": "Alphabet stock surges to $288.75 as $295.35 resistance comes into view",
+     "publisher": "JournalArta",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2h3bllYSExvdnhxS1hzbTN6TnUzYlp6U1haSUhsUnZoRWFMN1VYUXpGWTlLUmt0WUFYMnFwNWNhZ3ZQbHV4TEc2Wi1KSEFzb2lnWFdITXRCNW9JVFRWejdrX282d2tFTHRObWNVR1pJTmNIeEF3QU5sMDhPWS1oV014Z2pNXzZpU21lREZTVmhfOWhOb3Fnc25xUWU3TW5YWUt4VmlIQmpPZlk?oc=5",
+     "time": "2026-11-30T19:34:39+00:00"
+    },
+    {
+     "title": "Why Alphabet Stock Popped Today (And Why It Could Win Out in an AI-Related Shakeout)",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSGRsdmVSWHNrckExVEkzNV81Wml5V3BoeDJLVFJQazh5aTV3eTRIQ3loUnIzWV81VUR2THdxSG5OWVc1aDFPSVZhQ2NQWUtPemxhOGZHNEJ0T3IxLW9Va25VRU9qQ0N6MHowNTRfYTdmTHJWTG8wZ1BWcncxeG9qTWV5V3UyMms2YXdtRGkyT2VpOVFMMUMzOFVZRmRBcGN6VUdLMENWN2tBRlJ6ZkVnR3d5TWZUU3VwWVNCbTVFQ21DUFU?oc=5",
+     "time": "2026-11-30T19:22:51+00:00"
+    },
+    {
+     "title": "Alphabet: The Market Is Pricing A Search Company, Not A Full AI Stack (NASDAQ:GOOG)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdUswdUg4eDZBTHJOT2xxd1lNdEpOMDR4a0pEWWRoN1I4b3lvLVJ4em9EbWoyTFVhZlNHbVk1N2VjV1dUcDhwMHFIbThVOHF2aHVDZ0pzYloyRjlMTVlkc3JQRzNVU2xTQVVRNHl6bHo2RmRfNWZyMUl5dGtUai1vR2NOelhsMGJ0YnpHM2pjSGwtbEM3b1lsQXpCYWpsZw?oc=5",
+     "time": "2026-11-30T18:26:09+00:00"
+    },
+    {
+     "title": "Alphabet Stock Rallies 6%: What's Driving the Gains?",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYTVYSUFuS0FyNHhVd3RtMUJoMEFLUl84dE5VT09WUXBWLWg2RU94bGdzS21qR2d0bFlRY3pwODVVM0tHVVJSRnhpSk9OdjFXa29ubEFMRE1yMTZJRlFmbzRxc1lNMjRRNEFKYmZ5MHhYOVdXbm5IVEx1c3ZOLXVGWXp0Ui1LQkZYTXgxOWpYZF9PcjZPM3NsRWJjcm1BeTlKLVVya2tPS1huaG56MHc?oc=5",
+     "time": "2026-11-30T18:14:02+00:00"
+    },
+    {
+     "title": "Google CEO promises changes after user\u2019s automated account ban goes viral",
+     "publisher": "Business Insider",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2ZOQ3BlbzZ0Rl9GRzI3WGU1VTJsTGpsNjhMbjExMUJBU1ZtOFhWYkVmQ3BXcDhmYnhfNU5NdzAwaW1mVzZGRzF2WktmcGU0Y2hzVVRHSlNLQ2w2bnZyTmNycGxRX3dRazdmSTV2NFhwV253amNOR0dsNTF2ZC12V1FtNWZNdmpzd1A4cGUyT1RKUTlNWEZhNFU4UDFnRjVT?oc=5",
+     "time": "2026-11-30T17:55:00+00:00"
+    },
+    {
+     "title": "Google stock jumps amid plan to make Search a 'personal knowledge agent'",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdW5xcUZvSTh6OXJjX0V5VEU0RWxRNUI0bG1JcXM0YlVJckpESy1JU0VEd1VzTm44TmtsUEp3ckM3UGJ3VXNuNjFQbE9aX01ZOElreWNOUDByUUVjRHFlN1UwQUlWOUhwZE9ZUzJCUDJONENiczdDLUNhbGU1aTlSVEFTNHNEMlJSSjk2eFdIbHJsNE95OHc3TmxSVlA1czNLOFZVWGRvSlJCd09BSUFnTnJGTG0tQW9Xdjl6ZDZrZzhPa3ljaVNGLXhB?oc=5",
+     "time": "2026-11-30T17:16:46+00:00"
+    },
+    {
+     "title": "Why Is Google Stock Up Today? Alphabet Jumps 5.4% as Musk Says Google Wants More SpaceX Compute",
+     "publisher": "Around Prague",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMS1Cc0ZqRHAzOUhabjZ6QkpXNmloZ3JvT25zTVJpOVFQcVhETnFPX1RMZlREYkxVY3FFa3kyZXdBai1YdnpiaFpwcGxwWlpKSjE5dnlnSGNjV0ZDeFF2bFdoX1F5TEVPdnpYMy1HNFY2X21LczdLNlo3Z3o0VDJVVTF5ckQtcUNQMENaZWlHaVdlbGxLUkxiakRVRU9EeGFnck9RMTR5OWlGNHE4N1ltX2oxSQ?oc=5",
+     "time": "2026-11-30T16:53:29+00:00"
+    }
+   ],
+   "brief": "2026-11-30-GOOG"
+  },
+  {
+   "symbol": "APP",
+   "name": "AppLovin",
+   "list": "portfolio",
+   "price": 403.8,
+   "prev_close": 378.95,
+   "change_pct": 6.6,
+   "trigger_change": 7.0,
+   "peak_change": 10.7,
+   "first_seen": "2026-11-30T14:56:36+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 99.33,
+    "change_pct": 4.53
+   },
+   "chart": {
+    "ema8": 5.2,
+    "ema21": 11.9,
+    "sma50": 28.7,
+    "sma200": 0.1,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Applovin Corp Stock (APP) Moved Up by 4.62% on Nov 30: What Signal Does It Send?",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaTFWT2VrNmh6TTg3Sy1TeTVWdmhGQ3hGQ2VMeDJBSFJWamUzME85ZVBMOE14Y2FDX09ZRUFIeTlJbjc5cm94NFhNS0JRc0lUdE40VjFhYzB3NlFuUWJ0eklBTFZReDkyN3ZyTmVUMm5sbnVBX0VWREdISE1vdVg4R3BOT18zcGNWZ1E?oc=5",
+     "time": "2026-11-30T19:15:32+00:00"
+    },
+    {
+     "title": "AppLovin Stock Defies a 2008-Style Tech Slump\u2014and Could Gain More",
+     "publisher": "Barron's",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4QkhqcmY3VnFfR0JvTVhEV2hRSzBnY1JYMjVIOXl1Rmk2WWc0LXZYMmZxU0dvc0lIdW1wQndINFg3bGxrbVVUY1l4cWw5VjJIM0wwYWRsdE15eFJCcXowYjlkWTdpb3VOZnJSWnBrSERKc3FEX1lqWg?oc=5",
+     "time": "2026-11-30T17:31:00+00:00"
+    },
+    {
+     "title": "APPLOVIN CORP (APPS.NE) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kVEJVUjJ6d1FrbkpqUVhhZEFOWmU3czVXd1o1UHpXV0cxcTFLbFpZUV9famlvUHFmemo1eEhGdjU2YWZmQ1VxOUtHcEMyU0FXVjhHSW93?oc=5",
+     "time": "2026-11-30T13:09:17+00:00"
+    },
+    {
+     "title": "Three communication services stocks surge more than 50% in November",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTG14b2NyWVkwSzl3ZXRfbTZyTkdqUWhIODZYZWVEX1B0OGZqR1h3cjJUN21IOU9sWm1KOUxwaEtUb0RhX0RZTnRzUWhzWGRyNlBkdUpQaFB1bEJXUlozblJJMXRTUHk1bld5SURoWTVzbmVlSTVtVTFHUk1meTAwc0laMldfaGtuVzJ5bldoVE5mcEhFNDM1MmZNdE01TzJGNXgxVF8wWHVadkVrUjlQbTNWakwyOE1ieUl2bUx6YXVhOFAwZXZ6eg?oc=5",
+     "time": "2026-11-30T12:29:38+00:00"
+    },
+    {
+     "title": "U.S. Chess Champion Gives Thanks to Direxion\u2019s TSXD ETF as It Cushions November Fall",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZnlGbVExQmw0d0xNYndUMDRaWXZxOXYxSXhPazFUaVJGRzNJcEpMYjNUSXR2OVZvZlFQZmhROW1ybnJvaW80ek5iZzBUVXhraWtGZ2tmQldtTW44SmlvSVNmS2V4aXVoU0I0LWNQNENYTjJ1RGR3UmdsY0VkekVrb3dVRTdCR1M2cEZLVXlseTltV2Vwa2NGRlJkaEthZGZDRlZBNHkzWVpILUlCNjRGR1NR?oc=5",
+     "time": "2026-11-30T10:46:47+00:00"
+    },
+    {
+     "title": "CoreWeave (CRWV) Stock Price Prediction: Rally Faces Resistance as Buy Ratings Clash With Weak Momentum",
+     "publisher": "Blockchain News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNUh6Q1d2MU9XdktVOWh3Z2l0ckdQUWFKUFNHd1ZhV1BHaWRfMHE1UHhIUEhUMnFhclR2ZUFfUng1YjB0VVJ2R2pYUGw1RGFsQVlHZ2VzV2dtcm5xekZ4dlFyYWQyT096Y0tFWS1XY0JlQllUbXo0Zjkzeks0Rm9hSy1JT1hTck1BRElPRWkydVBLTkk4VUxhcUdVS0hqZw?oc=5",
+     "time": "2026-11-30T08:09:00+00:00"
+    },
+    {
+     "title": "AppLovin (APP) Stock Price Prediction: Bullish structure holds, but volume and momentum are not fully confirming the move",
+     "publisher": "Blockchain News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN185dnZaS0hlNUxnZk81Z1NfdUVqaFJHZG9IUG9qcThQUC1mY0pSWTRnaURyYWdIb0xZTFc1LXk5RFdmUkZWOUQzSWNJR0E5b0JxT0Zuek5lRmpHc1pGSTE2bnRRelJ0Mk1DcTVFZEMxOEw2MlZ4MmVxUFZnVTVnMlJxWElrV0hYdi1DSlRfZk1kRlI3MHJLNjlsTXZtUQ?oc=5",
+     "time": "2026-11-30T08:08:00+00:00"
+    },
+    {
+     "title": "Advertising software Q3 earnings: The Trade Desk simply the best",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0Fab2lxcHRVR05SRzhCSWFzblo0YkozSWxjQ0NMQjA3UzlOUHVJVm5TMTBvdzBGbXlLeXF1cFhrMU5tTGxVaHlvcHBBdWgydkVWdHVLUUg4cFNEZXk5eHM5MDhTVmtheWRRcWp2V1RwRXByU2xMSU1xTjhZZW83MVhmWUlQZ0xfc0JweWk4RkhxMWV2em5QZ1M4U3BNYnEwZXoxUFduNmpGN1NCVmdwRWwtNHJSLVFwNC1pZTBldGpDZw?oc=5",
+     "time": "2026-11-30T03:33:00+00:00"
+    }
+   ],
+   "brief": "2026-11-30-APP"
+  },
+  {
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 331.48,
+   "price": 331.21,
    "prev_close": 311.18,
-   "change_pct": 6.5,
+   "change_pct": 6.4,
    "trigger_change": 7.2,
    "peak_change": 9.0,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 449.94,
-    "change_pct": 6.5
+    "price": 450.19,
+    "change_pct": 6.56
    },
    "chart": {
     "ema8": -0.6,
-    "ema21": -7.2,
+    "ema21": -7.3,
     "sma50": -20.8,
     "sma200": -25.9,
     "momentum": false
@@ -546,89 +621,14 @@
    "brief": "2026-11-30-AMAT"
   },
   {
-   "symbol": "GOOG",
-   "name": "Alphabet",
-   "list": "portfolio",
-   "price": 288.7,
-   "prev_close": 270.98,
-   "change_pct": 6.5,
-   "trigger_change": 3.5,
-   "peak_change": 6.8,
-   "first_seen": "2026-11-30T14:56:36+00:00",
-   "sector": {
-    "etf": "XLC",
-    "name": "Communication",
-    "price": 109.0,
-    "change_pct": 3.44
-   },
-   "chart": {
-    "ema8": 3.5,
-    "ema21": 0.6,
-    "sma50": -8.1,
-    "sma200": -13.6,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Morgan Stanley Adds Alphabet Buy as Google Twitches Search, GOOG Stock Eyes $300 on Musk SpaceX Compute",
-     "publisher": "FXLeaders",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORV9EcnktVzRuQlEwaURyWjF5SFZ1dURBZzlkbXB2ZlVSRzhEMVRxWlJtcVZjdmNjbmh1aEdsYWpQNFZMR2s5bEVsengzNTZRRWNiRkVBeGlCTGR4UDR1YmhMVkQ0NTdrMmpVQ1JiZUlMVGRDRGtTNzlhTnd3TDduN2dOVWxGdHJRUC1wVUVBRTREQ05Od2ZTcEc2Q1ctcHpTMG9KZTBfOVpSbHZoX0NNTklBZ2tjbUhSaWVHS0UyYi1QNk9iQ3V4ck5WMVV4MTB4NWJQYjhuSVFuWi04?oc=5",
-     "time": "2026-11-30T20:00:17+00:00"
-    },
-    {
-     "title": "Alphabet stock surges to $288.75 as $295.35 resistance comes into view",
-     "publisher": "JournalArta",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2h3bllYSExvdnhxS1hzbTN6TnUzYlp6U1haSUhsUnZoRWFMN1VYUXpGWTlLUmt0WUFYMnFwNWNhZ3ZQbHV4TEc2Wi1KSEFzb2lnWFdITXRCNW9JVFRWejdrX282d2tFTHRObWNVR1pJTmNIeEF3QU5sMDhPWS1oV014Z2pNXzZpU21lREZTVmhfOWhOb3Fnc25xUWU3TW5YWUt4VmlIQmpPZlk?oc=5",
-     "time": "2026-11-30T19:34:39+00:00"
-    },
-    {
-     "title": "Why Alphabet Stock Popped Today (And Why It Could Win Out in an AI-Related Shakeout)",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSGRsdmVSWHNrckExVEkzNV81Wml5V3BoeDJLVFJQazh5aTV3eTRIQ3loUnIzWV81VUR2THdxSG5OWVc1aDFPSVZhQ2NQWUtPemxhOGZHNEJ0T3IxLW9Va25VRU9qQ0N6MHowNTRfYTdmTHJWTG8wZ1BWcncxeG9qTWV5V3UyMms2YXdtRGkyT2VpOVFMMUMzOFVZRmRBcGN6VUdLMENWN2tBRlJ6ZkVnR3d5TWZUU3VwWVNCbTVFQ21DUFU?oc=5",
-     "time": "2026-11-30T19:22:51+00:00"
-    },
-    {
-     "title": "Alphabet: The Market Is Pricing A Search Company, Not A Full AI Stack (NASDAQ:GOOG)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdUswdUg4eDZBTHJOT2xxd1lNdEpOMDR4a0pEWWRoN1I4b3lvLVJ4em9EbWoyTFVhZlNHbVk1N2VjV1dUcDhwMHFIbThVOHF2aHVDZ0pzYloyRjlMTVlkc3JQRzNVU2xTQVVRNHl6bHo2RmRfNWZyMUl5dGtUai1vR2NOelhsMGJ0YnpHM2pjSGwtbEM3b1lsQXpCYWpsZw?oc=5",
-     "time": "2026-11-30T18:26:09+00:00"
-    },
-    {
-     "title": "Alphabet Stock Rallies 6%: What's Driving the Gains?",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYTVYSUFuS0FyNHhVd3RtMUJoMEFLUl84dE5VT09WUXBWLWg2RU94bGdzS21qR2d0bFlRY3pwODVVM0tHVVJSRnhpSk9OdjFXa29ubEFMRE1yMTZJRlFmbzRxc1lNMjRRNEFKYmZ5MHhYOVdXbm5IVEx1c3ZOLXVGWXp0Ui1LQkZYTXgxOWpYZF9PcjZPM3NsRWJjcm1BeTlKLVVya2tPS1huaG56MHc?oc=5",
-     "time": "2026-11-30T18:14:02+00:00"
-    },
-    {
-     "title": "Google CEO promises changes after user\u2019s automated account ban goes viral",
-     "publisher": "Business Insider",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2ZOQ3BlbzZ0Rl9GRzI3WGU1VTJsTGpsNjhMbjExMUJBU1ZtOFhWYkVmQ3BXcDhmYnhfNU5NdzAwaW1mVzZGRzF2WktmcGU0Y2hzVVRHSlNLQ2w2bnZyTmNycGxRX3dRazdmSTV2NFhwV253amNOR0dsNTF2ZC12V1FtNWZNdmpzd1A4cGUyT1RKUTlNWEZhNFU4UDFnRjVT?oc=5",
-     "time": "2026-11-30T17:55:00+00:00"
-    },
-    {
-     "title": "Google stock jumps amid plan to make Search a 'personal knowledge agent'",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdW5xcUZvSTh6OXJjX0V5VEU0RWxRNUI0bG1JcXM0YlVJckpESy1JU0VEd1VzTm44TmtsUEp3ckM3UGJ3VXNuNjFQbE9aX01ZOElreWNOUDByUUVjRHFlN1UwQUlWOUhwZE9ZUzJCUDJONENiczdDLUNhbGU1aTlSVEFTNHNEMlJSSjk2eFdIbHJsNE95OHc3TmxSVlA1czNLOFZVWGRvSlJCd09BSUFnTnJGTG0tQW9Xdjl6ZDZrZzhPa3ljaVNGLXhB?oc=5",
-     "time": "2026-11-30T17:16:46+00:00"
-    },
-    {
-     "title": "Why Is Google Stock Up Today? Alphabet Jumps 5.4% as Musk Says Google Wants More SpaceX Compute",
-     "publisher": "Around Prague",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMS1Cc0ZqRHAzOUhabjZ6QkpXNmloZ3JvT25zTVJpOVFQcVhETnFPX1RMZlREYkxVY3FFa3kyZXdBai1YdnpiaFpwcGxwWlpKSjE5dnlnSGNjV0ZDeFF2bFdoX1F5TEVPdnpYMy1HNFY2X21LczdLNlo3Z3o0VDJVVTF5ckQtcUNQMENaZWlHaVdlbGxLUkxiakRVRU9EeGFnck9RMTR5OWlGNHE4N1ltX2oxSQ?oc=5",
-     "time": "2026-11-30T16:53:29+00:00"
-    }
-   ],
-   "brief": "2026-11-30-GOOG"
-  },
-  {
    "symbol": "AMZN",
    "name": "Amazon",
    "list": "portfolio",
-   "price": 258.62,
+   "price": 258.75,
    "prev_close": 244.43,
-   "change_pct": 5.8,
+   "change_pct": 5.9,
    "trigger_change": 5.2,
-   "peak_change": 5.8,
+   "peak_change": 5.9,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLY",
@@ -639,8 +639,8 @@
    "chart": {
     "ema8": 1.5,
     "ema21": 0.8,
-    "sma50": 1.3,
-    "sma200": 5.1,
+    "sma50": 1.4,
+    "sma200": 5.2,
     "momentum": false
    },
    "headlines": [
@@ -699,9 +699,9 @@
    "symbol": "MELI",
    "name": "MercadoLibre",
    "list": "watchlist",
-   "price": 1537.52,
+   "price": 1536.6,
    "prev_close": 1467.3,
-   "change_pct": 4.8,
+   "change_pct": 4.7,
    "trigger_change": 4.5,
    "peak_change": 5.3,
    "first_seen": "2026-11-30T14:56:36+00:00",
@@ -712,10 +712,10 @@
     "change_pct": 2.6
    },
    "chart": {
-    "ema8": 5.1,
-    "ema21": 1.1,
+    "ema8": 5.0,
+    "ema21": 1.0,
     "sma50": -8.5,
-    "sma200": -12.4,
+    "sma200": -12.5,
     "momentum": false
    },
    "headlines": [
@@ -768,7 +768,7 @@
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 632.26,
+   "price": 632.57,
    "prev_close": 609.89,
    "change_pct": 3.7,
    "trigger_change": 3.4,
@@ -777,12 +777,12 @@
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 109.0,
-    "change_pct": 3.44
+    "price": 109.05,
+    "change_pct": 3.48
    },
    "chart": {
     "ema8": 3.8,
-    "ema21": 1.7,
+    "ema21": 1.8,
     "sma50": -5.8,
     "sma200": 0.8,
     "momentum": false
@@ -843,7 +843,7 @@
    "symbol": "NFLX",
    "name": "Netflix",
    "list": "portfolio",
-   "price": 61.62,
+   "price": 61.63,
    "prev_close": 59.41,
    "change_pct": 3.7,
    "trigger_change": 3.5,
@@ -852,8 +852,8 @@
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 109.0,
-    "change_pct": 3.44
+    "price": 109.05,
+    "change_pct": 3.48
    },
    "chart": {
     "ema8": 2.9,
@@ -918,18 +918,18 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 58017.8,
+   "price": 58222.6,
    "prev_close": 59953.9,
-   "change_pct": -3.2,
+   "change_pct": -2.9,
    "trigger_change": -3.0,
    "peak_change": -3.5,
    "first_seen": "2026-11-30T19:23:33+00:00",
    "sector": null,
    "chart": {
-    "ema8": -3.2,
-    "ema21": -8.8,
-    "sma50": -20.3,
-    "sma200": -18.8,
+    "ema8": -2.9,
+    "ema21": -8.5,
+    "sma50": -20.0,
+    "sma200": -18.6,
     "momentum": false
    },
    "headlines": [
@@ -988,23 +988,23 @@
    "symbol": "SOFI",
    "name": "SoFi",
    "list": "portfolio",
-   "price": 13.42,
+   "price": 13.44,
    "prev_close": 13.07,
-   "change_pct": 2.6,
+   "change_pct": 2.8,
    "trigger_change": 3.2,
    "peak_change": 3.6,
    "first_seen": "2026-11-30T17:12:32+00:00",
    "sector": {
     "etf": "XLF",
     "name": "Financials",
-    "price": 57.09,
-    "change_pct": 1.02
+    "price": 57.1,
+    "change_pct": 1.04
    },
    "chart": {
-    "ema8": -1.1,
-    "ema21": -7.7,
-    "sma50": -13.3,
-    "sma200": -21.0,
+    "ema8": -1.0,
+    "ema21": -7.6,
+    "sma50": -13.2,
+    "sma200": -20.8,
     "momentum": false
    },
    "headlines": [
