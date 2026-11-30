@@ -1,22 +1,22 @@
 {
  "date": "2026-11-30",
  "threshold": 3.0,
- "updated": "2026-11-30T15:16:43+00:00",
+ "updated": "2026-11-30T15:21:46+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 731.35,
-   "change_pct": 2.04
+   "price": 731.16,
+   "change_pct": 2.02
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 655.54,
-   "change_pct": 3.41
+   "price": 656.07,
+   "change_pct": 3.49
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.04,
-   "change_pct": -1.46
+   "price": 80.97,
+   "change_pct": -1.54
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 96.53,
+   "price": 97.51,
    "prev_close": 84.99,
-   "change_pct": 13.6,
+   "change_pct": 14.7,
    "trigger_change": 15.1,
    "peak_change": 15.1,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.42,
-    "change_pct": 3.57
+    "price": 98.67,
+    "change_pct": 3.84
    },
    "chart": {
-    "ema8": -0.9,
-    "ema21": -19.4,
-    "sma50": -43.8,
-    "sma200": -46.3,
+    "ema8": -0.2,
+    "ema21": -18.7,
+    "sma50": -43.2,
+    "sma200": -45.8,
     "momentum": false
    },
    "headlines": [
@@ -99,23 +99,23 @@
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 181.6,
+   "price": 181.4,
    "prev_close": 163.99,
-   "change_pct": 10.7,
+   "change_pct": 10.6,
    "trigger_change": 11.4,
    "peak_change": 11.4,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 447.63,
-    "change_pct": 5.96
+    "price": 448.01,
+    "change_pct": 6.05
    },
    "chart": {
-    "ema8": 2.3,
-    "ema21": 0.1,
-    "sma50": -4.6,
-    "sma200": 7.3,
+    "ema8": 2.2,
+    "ema21": -0.0,
+    "sma50": -4.7,
+    "sma200": 7.2,
     "momentum": false
    },
    "headlines": [
@@ -171,101 +171,26 @@
    "brief": null
   },
   {
-   "symbol": "AVGO",
-   "name": "Broadcom",
-   "list": "portfolio",
-   "price": 323.25,
-   "prev_close": 300.86,
-   "change_pct": 7.4,
-   "trigger_change": 8.5,
-   "peak_change": 8.5,
-   "first_seen": "2026-11-30T14:56:36+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 447.63,
-    "change_pct": 5.96
-   },
-   "chart": {
-    "ema8": 1.2,
-    "ema21": -1.2,
-    "sma50": -4.9,
-    "sma200": -12.0,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "AVGO stock price",
-     "publisher": "JournalArta",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWV94VHRtc3ZybV9ONmNEZG5KZnRnNHlJTkZHUHgyQ1lPRFpfMHFuTmdVNWIzZ3BJMkJzRTdrd2tSQ0t3WUlSYVlJdnp5RFUwYmNXMW8tSWw5STN6V1VpTDVVZ0l6OWRMSnNrN2xUeGlCZEFzamVZaFpVZkVWMXZvVkVZLXMzRkVHNmkxVEtnNXR1d1pxWjRlLWZ5VWlZMlVaSHZKbHNSQTZSQW8?oc=5",
-     "time": "2026-11-30T14:59:28+00:00"
-    },
-    {
-     "title": "Broadcom stock seen rising 31% as AI chip sales triple despite recent price drop",
-     "publisher": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSUFsbUktd21oRmpHV3hFNHZwR2JGU2x4YVZDWnRmMG1PSEptYzVhbnBmU0M4aDAxOXU0U0dVZEVac1RjbmlnbHo1dDIycS1pSkJFeHVjOVhLM2J0RWVmY0ZMTU9kcXBWUFZvVW9VUGNuLWc2dTZ2TzY5TU9ZOVhxNlB4WlVtOTFKdFFkenpUYnQwZF94?oc=5",
-     "time": "2026-11-30T14:55:42+00:00"
-    },
-    {
-     "title": "Broadcom stock: Morgan Stanley names it new semiconductor top pick",
-     "publisher": "ad-hoc-news.de",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeUZTeEhucExpbWxVTjI4MEhOWFJDNUg3QlFZVGxMNzV6OHZLVHlFRzRHc0lqbmRhaGtnaTFYOHp1NHZ5NHU1WVZqLWJRR0VSbE9nb2djYW12UEZnZTIyMXBNcjVIQkdMY3FYU2JOZmdBZTlqemI0T0NZS2ZrNXIxUnF5bzM5RkY5aUZBVloyclcwSEM1NUlXMXpjVjJ5TkZQbEJrZ09tM2NDQVRPYjlQczRKUFIzdFFablp4WXgxRjczYkU1eG13?oc=5",
-     "time": "2026-11-30T14:51:58+00:00"
-    },
-    {
-     "title": "Broadcom Inc Stock (AVGO) Opened Up by 4.58% on Nov 30: What Signal Does It Send?",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRGFWQWtMQS1SM3BoRUh2aklGdTllV3U2d1AzS3EyZ1Fzb1FTR2xlcGhsVGs4bnBmU054TTZiS2VEV1ZKNkpQWjhlYlloZ3NYYm01TlktTThvUWhTb053SWt1RUFPVXA4OFhsc0dESHV6dGh3MG0wZk5fMkZWSDRmNmduYVhoWDlTaWZB?oc=5",
-     "time": "2026-11-30T14:47:25+00:00"
-    },
-    {
-     "title": "Morgan Stanley Swaps Nvidia for Broadcom (AVGO) Stock as Its Top Chip Pick",
-     "publisher": "Blockonomi",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWdRMkFBblFjbld1SENrclVLcmg5aE4zcEFQSWVycE1rcTByOUUyTm1DQ3A4dkpDbHI0SC05b1h6NEp5ZndzSWFJTGlyNVdJQ3REc3YtZjJzdjVZWmlxei1yaDVBcDhIcDEtOGVIOXhmYS1BUE9pV3h3OXFfLVl5ZVFjYWRYd003Rld5NExsVU1uWG1Ld3FUWFBfTlU?oc=5",
-     "time": "2026-11-30T14:45:38+00:00"
-    },
-    {
-     "title": "Nvidia Gets the Attention. This Stock Could Get the Orders.",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYnZXYkFXUzdHTkpvSFdxNll3c0Fha1c4eXE4WDc0dEdUZ2ZkY0lnR09mU0ozSFFyajJMdGJxaEx5UE0tM3dEVllLRTN4YlAwWE9SV25ZMmdQVmVrTkZEWVhzZjl6ZEV0ZGxUWmRxYjFwaWpWeTlHMGp2emNsZVJ2T2x0NXRYVlp2bXRrWnNTM1VSYmQwQjdNQUZaVmxKdU94bmw0?oc=5",
-     "time": "2026-11-30T14:33:00+00:00"
-    },
-    {
-     "title": "Anthropic Climbs 4% as GF Securities Sees Run Rate Nearing $90 Billion; SK Hynix Rallies 6%, Broadcom Gains 2%",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN01jUGVxUTlrR0NJQjZ3R09LaHItQ2JqWVpSLVVoSkNjbENOSGFfMjVZMjlHZC1Jd1VnQXctQXVTYV9fRDZLTUNFdW92aXhsbWM4RmlEaTB0Nk5GRkxNSVRyVWh6TmpEaFZDUVJhQWFiazlOM2tVOXFVelowNy1CeDVQQ3pISUhIY2FQYjEtTkJwS1lVMGpJMjF1blpyOEhoUFBMb0k5Z0wyenBOWlBDRWdSR2lMMjlocGxvbWpQNVIwcS1ocTlqOG1XQ0xKbWUxN0Y5ejBmYzh3aWNtd1JkeVdB?oc=5",
-     "time": "2026-11-30T14:21:00+00:00"
-    },
-    {
-     "title": "Broadcom and Micron report strong AI-driven ear...",
-     "publisher": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWRDYXE3b1BvbHF2MHRPSkhDVjE0bGxWSXZpMlI1QzlNY0s4REpmVlpjT2NTYnVVelBfbGxjUTdhaWhUdUdRbk9qT2tLOU5hS200RHhoNFlWUHh6dkVQOGt2UTJQUjdpYk9IR1ZPVHM1TkViSTd4bnNJQ2NYeEVKdXZmNHItd3ktUWlQMA?oc=5",
-     "time": "2026-11-30T14:07:26+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 224.56,
+   "price": 226.51,
    "prev_close": 209.3,
-   "change_pct": 7.3,
+   "change_pct": 8.2,
    "trigger_change": 7.5,
-   "peak_change": 7.5,
+   "peak_change": 8.2,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.42,
-    "change_pct": 3.57
+    "price": 98.67,
+    "change_pct": 3.84
    },
    "chart": {
-    "ema8": 1.6,
-    "ema21": -1.8,
-    "sma50": -8.3,
-    "sma200": 25.9,
+    "ema8": 2.3,
+    "ema21": -1.0,
+    "sma50": -7.5,
+    "sma200": 26.9,
     "momentum": false
    },
    "headlines": [
@@ -321,26 +246,101 @@
    "brief": null
   },
   {
-   "symbol": "AMAT",
-   "name": "Applied Materials",
+   "symbol": "AVGO",
+   "name": "Broadcom",
    "list": "portfolio",
-   "price": 333.0,
-   "prev_close": 311.18,
-   "change_pct": 7.0,
-   "trigger_change": 7.2,
-   "peak_change": 7.3,
+   "price": 323.61,
+   "prev_close": 300.86,
+   "change_pct": 7.6,
+   "trigger_change": 8.5,
+   "peak_change": 8.5,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 447.63,
-    "change_pct": 5.96
+    "price": 448.01,
+    "change_pct": 6.05
    },
    "chart": {
-    "ema8": -0.2,
-    "ema21": -6.8,
-    "sma50": -20.4,
-    "sma200": -25.5,
+    "ema8": 1.3,
+    "ema21": -1.1,
+    "sma50": -4.8,
+    "sma200": -11.9,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "AVGO stock price",
+     "publisher": "JournalArta",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWV94VHRtc3ZybV9ONmNEZG5KZnRnNHlJTkZHUHgyQ1lPRFpfMHFuTmdVNWIzZ3BJMkJzRTdrd2tSQ0t3WUlSYVlJdnp5RFUwYmNXMW8tSWw5STN6V1VpTDVVZ0l6OWRMSnNrN2xUeGlCZEFzamVZaFpVZkVWMXZvVkVZLXMzRkVHNmkxVEtnNXR1d1pxWjRlLWZ5VWlZMlVaSHZKbHNSQTZSQW8?oc=5",
+     "time": "2026-11-30T14:59:28+00:00"
+    },
+    {
+     "title": "Broadcom stock seen rising 31% as AI chip sales triple despite recent price drop",
+     "publisher": "Pluang",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSUFsbUktd21oRmpHV3hFNHZwR2JGU2x4YVZDWnRmMG1PSEptYzVhbnBmU0M4aDAxOXU0U0dVZEVac1RjbmlnbHo1dDIycS1pSkJFeHVjOVhLM2J0RWVmY0ZMTU9kcXBWUFZvVW9VUGNuLWc2dTZ2TzY5TU9ZOVhxNlB4WlVtOTFKdFFkenpUYnQwZF94?oc=5",
+     "time": "2026-11-30T14:55:42+00:00"
+    },
+    {
+     "title": "Broadcom stock: Morgan Stanley names it new semiconductor top pick",
+     "publisher": "ad-hoc-news.de",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeUZTeEhucExpbWxVTjI4MEhOWFJDNUg3QlFZVGxMNzV6OHZLVHlFRzRHc0lqbmRhaGtnaTFYOHp1NHZ5NHU1WVZqLWJRR0VSbE9nb2djYW12UEZnZTIyMXBNcjVIQkdMY3FYU2JOZmdBZTlqemI0T0NZS2ZrNXIxUnF5bzM5RkY5aUZBVloyclcwSEM1NUlXMXpjVjJ5TkZQbEJrZ09tM2NDQVRPYjlQczRKUFIzdFFablp4WXgxRjczYkU1eG13?oc=5",
+     "time": "2026-11-30T14:51:58+00:00"
+    },
+    {
+     "title": "Broadcom Inc Stock (AVGO) Opened Up by 4.58% on Nov 30: What Signal Does It Send?",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRGFWQWtMQS1SM3BoRUh2aklGdTllV3U2d1AzS3EyZ1Fzb1FTR2xlcGhsVGs4bnBmU054TTZiS2VEV1ZKNkpQWjhlYlloZ3NYYm01TlktTThvUWhTb053SWt1RUFPVXA4OFhsc0dESHV6dGh3MG0wZk5fMkZWSDRmNmduYVhoWDlTaWZB?oc=5",
+     "time": "2026-11-30T14:47:25+00:00"
+    },
+    {
+     "title": "Morgan Stanley Swaps Nvidia for Broadcom (AVGO) Stock as Its Top Chip Pick",
+     "publisher": "Blockonomi",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWdRMkFBblFjbld1SENrclVLcmg5aE4zcEFQSWVycE1rcTByOUUyTm1DQ3A4dkpDbHI0SC05b1h6NEp5ZndzSWFJTGlyNVdJQ3REc3YtZjJzdjVZWmlxei1yaDVBcDhIcDEtOGVIOXhmYS1BUE9pV3h3OXFfLVl5ZVFjYWRYd003Rld5NExsVU1uWG1Ld3FUWFBfTlU?oc=5",
+     "time": "2026-11-30T14:45:38+00:00"
+    },
+    {
+     "title": "Nvidia Gets the Attention. This Stock Could Get the Orders.",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYnZXYkFXUzdHTkpvSFdxNll3c0Fha1c4eXE4WDc0dEdUZ2ZkY0lnR09mU0ozSFFyajJMdGJxaEx5UE0tM3dEVllLRTN4YlAwWE9SV25ZMmdQVmVrTkZEWVhzZjl6ZEV0ZGxUWmRxYjFwaWpWeTlHMGp2emNsZVJ2T2x0NXRYVlp2bXRrWnNTM1VSYmQwQjdNQUZaVmxKdU94bmw0?oc=5",
+     "time": "2026-11-30T14:33:00+00:00"
+    },
+    {
+     "title": "Anthropic Climbs 4% as GF Securities Sees Run Rate Nearing $90 Billion; SK Hynix Rallies 6%, Broadcom Gains 2%",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN01jUGVxUTlrR0NJQjZ3R09LaHItQ2JqWVpSLVVoSkNjbENOSGFfMjVZMjlHZC1Jd1VnQXctQXVTYV9fRDZLTUNFdW92aXhsbWM4RmlEaTB0Nk5GRkxNSVRyVWh6TmpEaFZDUVJhQWFiazlOM2tVOXFVelowNy1CeDVQQ3pISUhIY2FQYjEtTkJwS1lVMGpJMjF1blpyOEhoUFBMb0k5Z0wyenBOWlBDRWdSR2lMMjlocGxvbWpQNVIwcS1ocTlqOG1XQ0xKbWUxN0Y5ejBmYzh3aWNtd1JkeVdB?oc=5",
+     "time": "2026-11-30T14:21:00+00:00"
+    },
+    {
+     "title": "Broadcom and Micron report strong AI-driven ear...",
+     "publisher": "Pluang",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWRDYXE3b1BvbHF2MHRPSkhDVjE0bGxWSXZpMlI1QzlNY0s4REpmVlpjT2NTYnVVelBfbGxjUTdhaWhUdUdRbk9qT2tLOU5hS200RHhoNFlWUHh6dkVQOGt2UTJQUjdpYk9IR1ZPVHM1TkViSTd4bnNJQ2NYeEVKdXZmNHItd3ktUWlQMA?oc=5",
+     "time": "2026-11-30T14:07:26+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "list": "portfolio",
+   "price": 334.23,
+   "prev_close": 311.18,
+   "change_pct": 7.4,
+   "trigger_change": 7.2,
+   "peak_change": 7.4,
+   "first_seen": "2026-11-30T14:56:36+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 448.01,
+    "change_pct": 6.05
+   },
+   "chart": {
+    "ema8": 0.1,
+    "ema21": -6.5,
+    "sma50": -20.1,
+    "sma200": -25.2,
     "momentum": false
    },
    "headlines": [
@@ -393,23 +393,23 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 404.63,
+   "price": 404.13,
    "prev_close": 378.95,
-   "change_pct": 6.8,
+   "change_pct": 6.6,
    "trigger_change": 7.0,
    "peak_change": 7.0,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.42,
-    "change_pct": 3.57
+    "price": 98.67,
+    "change_pct": 3.84
    },
    "chart": {
-    "ema8": 5.4,
-    "ema21": 12.1,
-    "sma50": 29.0,
-    "sma200": 0.3,
+    "ema8": 5.3,
+    "ema21": 12.0,
+    "sma50": 28.8,
+    "sma200": 0.2,
     "momentum": true
    },
    "headlines": [
@@ -468,11 +468,11 @@
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 362.37,
+   "price": 365.01,
    "prev_close": 343.05,
-   "change_pct": 5.6,
+   "change_pct": 6.4,
    "trigger_change": 5.8,
-   "peak_change": 5.8,
+   "peak_change": 6.4,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLI",
@@ -481,10 +481,10 @@
     "change_pct": 2.06
    },
    "chart": {
-    "ema8": 10.5,
-    "ema21": 6.1,
-    "sma50": -6.6,
-    "sma200": -21.4,
+    "ema8": 11.1,
+    "ema21": 6.8,
+    "sma50": -5.9,
+    "sma200": -20.8,
     "momentum": false
    },
    "headlines": [
@@ -543,23 +543,23 @@
    "symbol": "AMZN",
    "name": "Amazon",
    "list": "portfolio",
-   "price": 256.65,
+   "price": 257.32,
    "prev_close": 244.43,
-   "change_pct": 5.0,
+   "change_pct": 5.3,
    "trigger_change": 5.2,
-   "peak_change": 5.2,
+   "peak_change": 5.3,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLY",
     "name": "Consumer discr.",
-    "price": 119.83,
-    "change_pct": 1.99
+    "price": 119.89,
+    "change_pct": 2.04
    },
    "chart": {
-    "ema8": 0.9,
-    "ema21": 0.1,
-    "sma50": 0.6,
-    "sma200": 4.3,
+    "ema8": 1.1,
+    "ema21": 0.3,
+    "sma50": 0.8,
+    "sma200": 4.6,
     "momentum": false
    },
    "headlines": [
@@ -618,23 +618,23 @@
    "symbol": "GOOG",
    "name": "Alphabet",
    "list": "portfolio",
-   "price": 283.29,
+   "price": 284.83,
    "prev_close": 270.98,
-   "change_pct": 4.5,
+   "change_pct": 5.1,
    "trigger_change": 3.5,
-   "peak_change": 4.5,
+   "peak_change": 5.1,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 107.64,
-    "change_pct": 2.14
+    "price": 107.81,
+    "change_pct": 2.31
    },
    "chart": {
-    "ema8": 2.0,
-    "ema21": -1.2,
-    "sma50": -9.8,
-    "sma200": -15.2,
+    "ema8": 2.4,
+    "ema21": -0.7,
+    "sma50": -9.3,
+    "sma200": -14.7,
     "momentum": false
    },
    "headlines": [
@@ -693,23 +693,23 @@
    "symbol": "MELI",
    "name": "MercadoLibre",
    "list": "watchlist",
-   "price": 1531.0,
+   "price": 1536.1,
    "prev_close": 1467.3,
-   "change_pct": 4.3,
+   "change_pct": 4.7,
    "trigger_change": 4.5,
-   "peak_change": 4.5,
+   "peak_change": 4.7,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLY",
     "name": "Consumer discr.",
-    "price": 119.83,
-    "change_pct": 1.99
+    "price": 119.89,
+    "change_pct": 2.04
    },
    "chart": {
-    "ema8": 4.7,
-    "ema21": 0.7,
-    "sma50": -8.8,
-    "sma200": -12.8,
+    "ema8": 5.0,
+    "ema21": 1.0,
+    "sma50": -8.5,
+    "sma200": -12.5,
     "momentum": false
    },
    "headlines": [
@@ -762,23 +762,23 @@
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 625.38,
+   "price": 628.59,
    "prev_close": 609.89,
-   "change_pct": 2.5,
+   "change_pct": 3.1,
    "trigger_change": 3.4,
    "peak_change": 3.4,
    "first_seen": "2026-11-30T14:56:36+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 107.64,
-    "change_pct": 2.14
+    "price": 107.81,
+    "change_pct": 2.31
    },
    "chart": {
-    "ema8": 2.9,
-    "ema21": 0.7,
-    "sma50": -6.8,
-    "sma200": -0.3,
+    "ema8": 3.3,
+    "ema21": 1.2,
+    "sma50": -6.4,
+    "sma200": 0.2,
     "momentum": false
    },
    "headlines": [
