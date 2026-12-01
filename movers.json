@@ -1,22 +1,22 @@
 {
  "date": "2026-12-01",
  "threshold": 3.0,
- "updated": "2026-12-01T16:12:40+00:00",
+ "updated": "2026-12-01T16:17:42+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 738.79,
-   "change_pct": 0.8
+   "price": 738.27,
+   "change_pct": 0.73
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 667.31,
-   "change_pct": 1.39
+   "price": 666.62,
+   "change_pct": 1.29
   },
   "TLT": {
    "name": "Long Treasuries",
    "price": 79.97,
-   "change_pct": -1.9
+   "change_pct": -1.88
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 106.59,
+   "price": 106.33,
    "prev_close": 95.33,
-   "change_pct": 11.8,
+   "change_pct": 11.5,
    "trigger_change": 9.8,
    "peak_change": 12.2,
    "first_seen": "2026-12-01T14:56:36+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 100.17,
-    "change_pct": 1.44
+    "price": 99.84,
+    "change_pct": 1.11
    },
    "chart": {
-    "ema8": 8.6,
-    "ema21": -8.2,
-    "sma50": -36.0,
-    "sma200": -40.7,
+    "ema8": 8.4,
+    "ema21": -8.4,
+    "sma50": -36.1,
+    "sma200": -40.9,
     "momentum": false
    },
    "headlines": [
@@ -96,101 +96,26 @@
    "brief": "2026-12-01-NBIS"
   },
   {
-   "symbol": "AVGO",
-   "name": "Broadcom",
-   "list": "portfolio",
-   "price": 342.02,
-   "prev_close": 324.3,
-   "change_pct": 5.5,
-   "trigger_change": 4.0,
-   "peak_change": 5.5,
-   "first_seen": "2026-12-01T14:56:36+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 463.45,
-    "change_pct": 3.17
-   },
-   "chart": {
-    "ema8": 5.6,
-    "ema21": 4.4,
-    "sma50": 1.0,
-    "sma200": -6.9,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "U.S. Stock Market Moves | Broadcom (AVGO.US) Rises Over 4%, Replacing NVIDIA as Morgan Stanley's Top Pick",
-     "publisher": "\u5bcc\u9014\u725b\u725b",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYWRPWGlNcGMyUDM0WVU3UWZybmZ2VFJCbjJ6elh2WWNiLXc1TXZVdWxDeEd2QmJiYUVLVEd0cHZQSlg3QldSTDh6SUY1cWlMd203UFUwMENmR1k1VWlLUHZsWlVHQnNQUUc2VTVGX29TZDlMTjUzamRyaHRsbHFoVmxFcVpCb05kRExiaExybnYzS3dWZ3k2aTItYWZSTEJ4V2dtWUJn?oc=5",
-     "time": "2026-12-01T15:59:27+00:00"
-    },
-    {
-     "title": "Broadcom Shares Climb 3.79% Amid Renewed Interest in Semiconductor Sector : \uae30\uc5c5\uc8fc\uc2dd\uc815\ubcf4 : JKN",
-     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VUHUwMlYzYmxnZDFNRk03VXhJTzU1cHhJNFh4Z1hjdl9BWU1NMjU0TDVJUXkyN1dFOXM5OUk1bUJqRkloekNMaUx1VENtbmFoUWhkVmZpeWZUeXhfNldHcWVn?oc=5",
-     "time": "2026-12-01T15:27:00+00:00"
-    },
-    {
-     "title": "Broadcom Inc Stock (AVGO) Moved Up by 3.32% on Dec 1: Drivers Behind the Movement",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVXZtaFlxeEJyTk4wWG5RZXZySWowTzlDSkVZa3lZWm9FNGZueFRMTVRoM0dzQVBzd1BHeG82Y1g1ZWVmUzVFNGlBQUI5bDRfQ0oySHJpa1ZHdERGczhodFduY1NkcnhsdkdEamdZNmk0VUFhTk5mUFltQTJxRDdvV2pmbVZ6Qkg1WmhB?oc=5",
-     "time": "2026-12-01T15:15:23+00:00"
-    },
-    {
-     "title": "Should Top Chip Pick Require Action From Broadcom (AVGO) Investors?",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTVZmZ0FmOHNNY28xdWpnQzdLTlJnd1NpQ0M2WHVhc2dTRFA0VDJhbGVaLXJGd2dWVlRlUjJkeGhBZDZVWXJ4NXZia0o4NGZVSmxHNVpra1ZCZ2xCOEszVy1FSjZkcEF5YXJjQjFiWGhoc1JJRW1jdzh5Vm5pZ2h1YzlPczlQc0lxZFpTbzFFQ0FfcjAtTVVhNlN0TldTZkw0dHdSb04tRU1kcE41emRkTWRPbHhYclMtTE9oRGJaMUFUaGtVR0pTd0lZaFFCUdIB0wFBVV95cUxPTW5XblRQMnJseHFZR2tiS1B2THJCbl9PYl9lVTM4Snp2YXBpdGlzMDVBWm5IQnRvVHZ1enNSaGg4eVhydG9XeG9nMnhYRGRhR01GNnpBVlRZOGpoQUJQNlZpUjV4SVUyZ3RDSk14NktvQTR2WWtPSGhlQUJRVmJIQXB6UldoaEtMTGxYYnZwSWVSWHNlTDI5M2lBcnk3c3FpVC1HTXVhR2JXd3NGUzZFSlVEd2RBbkR4elVfQXE0enkxOV9Mb0pFalZHQ1oxUzVjLTVJ?oc=5",
-     "time": "2026-12-01T15:12:56+00:00"
-    },
-    {
-     "title": "Marvell Results Loom as Broadcom (NASDAQ:AVGO) Builds on Its Rebound With a 3% Pre-Market Lift",
-     "publisher": "Kalkine",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGNMYlh2UVFIbnpPcEY2UHVnbEhMbC1NZXZELU9TQlFJVU15d2N5ZDhodUpwcGJEaURLUUpra1J1TXZFb1MyRjVjY183Vjlac3hGNkNmNHFRekZYbF96Zkdsak5TNlM5clNPemRmNkpRTm05WWx3YkVnakNCcF9ELWpzNU5UcWRVV2NTd21Qd3d5a1c3STg3LWtLZmhMSHFBVE1oc04wWllRd1VzREo2emI3TXNxSG9rNFRZQjVIdHk4OEdxVUdyNQ?oc=5",
-     "time": "2026-12-01T14:41:00+00:00"
-    },
-    {
-     "title": "Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You.",
-     "publisher": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUFUyQkdsTXhTRkxkYy0zdmFOVmxkV1Z3YWk1YlRicHh4UF84cUxPLXQzQk9vRmFJNGNxSTNydHkzRmpiUGNpWTdEQUUxLUk2MTJPd3hTMGl3OEZrMVc4dnctay14WXRBZ0R1YTNheHZIWk1ISnUyWUlxaEJheFc0anZuTF8zMHFndEFFaUR5dVdFWFp5SldvRWo5UEV2X0ZNRnJBOFB5SnBTZFk2WUE4dk43TFg3VUZMX1RJeERheHEwb1VlZW5waUJ0TlFtUGRjV0tWYVJSRVZ0YmRoY0hkTkpZMy1UR1k1QmFYckdpNWM?oc=5",
-     "time": "2026-12-01T14:22:19+00:00"
-    },
-    {
-     "title": "Broadcom\u2019s Dec. 9 earnings report will test for...",
-     "publisher": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzRqQzhiZTBNSzREVmVHeUNxRFNhZDFLd0lnSnVhVUtBZGIwU1hWZGhaNFNYeV9sOWU0aFAwNnhHbThNRU95M3U2LWtIRlN4LVZqZEN2Z2l3VV9JQU4xeFdGZmVQanoxR3ZwRkpGcC1JX1BxbHlYMHMzejN6TDFLYld4NTJLSXlqNmN0Z3otOA?oc=5",
-     "time": "2026-12-01T14:18:46+00:00"
-    },
-    {
-     "title": "NVIDIA Rises 4% Despite Michael Burry's Warning on Falling AI Chip Rental Prices; AMD Gains 3%, Broadcom Advances 2%",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSlpCTG5CVDJXRWFOTFZncU9XUVJXU0Nfb2pmV19ZbDY1QVZvbHV5LUhIYmV2NFp2UUpnd09ELW96bWI1cklOc0FpZnZpOU9aY2Z5M21jai1DUGtWLVVDVVBXZFUyUE5JVzl1d3AwWjZGQ3ZXa2pZRWVfMXdZbmpPbFNvRDJfWmFVYTRHVmpzbkpIM2J6OVVCcFBRR2dIZDVXRkdBc1l5V0FUUmpEdDEwNUlpdVFTVi1NNFo3R3VRUUczUzUtVTU5aXcxOTI4a3BzVHRUOGxRcUthSkR3aUtxSzhsb2FYZV9udlE?oc=5",
-     "time": "2026-12-01T14:09:00+00:00"
-    }
-   ],
-   "brief": "2026-12-01-AVGO"
-  },
-  {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 431.4,
+   "price": 436.2,
    "prev_close": 408.9,
-   "change_pct": 5.5,
+   "change_pct": 6.7,
    "trigger_change": 4.7,
-   "peak_change": 6.0,
+   "peak_change": 6.7,
    "first_seen": "2026-12-01T14:56:36+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 100.17,
-    "change_pct": 1.44
+    "price": 99.84,
+    "change_pct": 1.11
    },
    "chart": {
-    "ema8": 8.4,
-    "ema21": 16.3,
-    "sma50": 35.8,
-    "sma200": 6.9,
+    "ema8": 9.3,
+    "ema21": 17.5,
+    "sma50": 37.3,
+    "sma200": 8.1,
     "momentum": true
    },
    "headlines": [
@@ -246,26 +171,101 @@
    "brief": "2026-12-01-APP"
   },
   {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "list": "portfolio",
+   "price": 342.51,
+   "prev_close": 324.3,
+   "change_pct": 5.6,
+   "trigger_change": 4.0,
+   "peak_change": 5.6,
+   "first_seen": "2026-12-01T14:56:36+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 462.02,
+    "change_pct": 2.85
+   },
+   "chart": {
+    "ema8": 5.8,
+    "ema21": 4.6,
+    "sma50": 1.1,
+    "sma200": -6.7,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "U.S. Stock Market Moves | Broadcom (AVGO.US) Rises Over 4%, Replacing NVIDIA as Morgan Stanley's Top Pick",
+     "publisher": "\u5bcc\u9014\u725b\u725b",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYWRPWGlNcGMyUDM0WVU3UWZybmZ2VFJCbjJ6elh2WWNiLXc1TXZVdWxDeEd2QmJiYUVLVEd0cHZQSlg3QldSTDh6SUY1cWlMd203UFUwMENmR1k1VWlLUHZsWlVHQnNQUUc2VTVGX29TZDlMTjUzamRyaHRsbHFoVmxFcVpCb05kRExiaExybnYzS3dWZ3k2aTItYWZSTEJ4V2dtWUJn?oc=5",
+     "time": "2026-12-01T15:59:27+00:00"
+    },
+    {
+     "title": "Broadcom Shares Climb 3.79% Amid Renewed Interest in Semiconductor Sector : \uae30\uc5c5\uc8fc\uc2dd\uc815\ubcf4 : JKN",
+     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VUHUwMlYzYmxnZDFNRk03VXhJTzU1cHhJNFh4Z1hjdl9BWU1NMjU0TDVJUXkyN1dFOXM5OUk1bUJqRkloekNMaUx1VENtbmFoUWhkVmZpeWZUeXhfNldHcWVn?oc=5",
+     "time": "2026-12-01T15:27:00+00:00"
+    },
+    {
+     "title": "Broadcom Inc Stock (AVGO) Moved Up by 3.32% on Dec 1: Drivers Behind the Movement",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVXZtaFlxeEJyTk4wWG5RZXZySWowTzlDSkVZa3lZWm9FNGZueFRMTVRoM0dzQVBzd1BHeG82Y1g1ZWVmUzVFNGlBQUI5bDRfQ0oySHJpa1ZHdERGczhodFduY1NkcnhsdkdEamdZNmk0VUFhTk5mUFltQTJxRDdvV2pmbVZ6Qkg1WmhB?oc=5",
+     "time": "2026-12-01T15:15:23+00:00"
+    },
+    {
+     "title": "Should Top Chip Pick Require Action From Broadcom (AVGO) Investors?",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTVZmZ0FmOHNNY28xdWpnQzdLTlJnd1NpQ0M2WHVhc2dTRFA0VDJhbGVaLXJGd2dWVlRlUjJkeGhBZDZVWXJ4NXZia0o4NGZVSmxHNVpra1ZCZ2xCOEszVy1FSjZkcEF5YXJjQjFiWGhoc1JJRW1jdzh5Vm5pZ2h1YzlPczlQc0lxZFpTbzFFQ0FfcjAtTVVhNlN0TldTZkw0dHdSb04tRU1kcE41emRkTWRPbHhYclMtTE9oRGJaMUFUaGtVR0pTd0lZaFFCUdIB0wFBVV95cUxPTW5XblRQMnJseHFZR2tiS1B2THJCbl9PYl9lVTM4Snp2YXBpdGlzMDVBWm5IQnRvVHZ1enNSaGg4eVhydG9XeG9nMnhYRGRhR01GNnpBVlRZOGpoQUJQNlZpUjV4SVUyZ3RDSk14NktvQTR2WWtPSGhlQUJRVmJIQXB6UldoaEtMTGxYYnZwSWVSWHNlTDI5M2lBcnk3c3FpVC1HTXVhR2JXd3NGUzZFSlVEd2RBbkR4elVfQXE0enkxOV9Mb0pFalZHQ1oxUzVjLTVJ?oc=5",
+     "time": "2026-12-01T15:12:56+00:00"
+    },
+    {
+     "title": "Marvell Results Loom as Broadcom (NASDAQ:AVGO) Builds on Its Rebound With a 3% Pre-Market Lift",
+     "publisher": "Kalkine",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGNMYlh2UVFIbnpPcEY2UHVnbEhMbC1NZXZELU9TQlFJVU15d2N5ZDhodUpwcGJEaURLUUpra1J1TXZFb1MyRjVjY183Vjlac3hGNkNmNHFRekZYbF96Zkdsak5TNlM5clNPemRmNkpRTm05WWx3YkVnakNCcF9ELWpzNU5UcWRVV2NTd21Qd3d5a1c3STg3LWtLZmhMSHFBVE1oc04wWllRd1VzREo2emI3TXNxSG9rNFRZQjVIdHk4OEdxVUdyNQ?oc=5",
+     "time": "2026-12-01T14:41:00+00:00"
+    },
+    {
+     "title": "Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You.",
+     "publisher": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUFUyQkdsTXhTRkxkYy0zdmFOVmxkV1Z3YWk1YlRicHh4UF84cUxPLXQzQk9vRmFJNGNxSTNydHkzRmpiUGNpWTdEQUUxLUk2MTJPd3hTMGl3OEZrMVc4dnctay14WXRBZ0R1YTNheHZIWk1ISnUyWUlxaEJheFc0anZuTF8zMHFndEFFaUR5dVdFWFp5SldvRWo5UEV2X0ZNRnJBOFB5SnBTZFk2WUE4dk43TFg3VUZMX1RJeERheHEwb1VlZW5waUJ0TlFtUGRjV0tWYVJSRVZ0YmRoY0hkTkpZMy1UR1k1QmFYckdpNWM?oc=5",
+     "time": "2026-12-01T14:22:19+00:00"
+    },
+    {
+     "title": "Broadcom\u2019s Dec. 9 earnings report will test for...",
+     "publisher": "Pluang",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzRqQzhiZTBNSzREVmVHeUNxRFNhZDFLd0lnSnVhVUtBZGIwU1hWZGhaNFNYeV9sOWU0aFAwNnhHbThNRU95M3U2LWtIRlN4LVZqZEN2Z2l3VV9JQU4xeFdGZmVQanoxR3ZwRkpGcC1JX1BxbHlYMHMzejN6TDFLYld4NTJLSXlqNmN0Z3otOA?oc=5",
+     "time": "2026-12-01T14:18:46+00:00"
+    },
+    {
+     "title": "NVIDIA Rises 4% Despite Michael Burry's Warning on Falling AI Chip Rental Prices; AMD Gains 3%, Broadcom Advances 2%",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSlpCTG5CVDJXRWFOTFZncU9XUVJXU0Nfb2pmV19ZbDY1QVZvbHV5LUhIYmV2NFp2UUpnd09ELW96bWI1cklOc0FpZnZpOU9aY2Z5M21jai1DUGtWLVVDVVBXZFUyUE5JVzl1d3AwWjZGQ3ZXa2pZRWVfMXdZbmpPbFNvRDJfWmFVYTRHVmpzbkpIM2J6OVVCcFBRR2dIZDVXRkdBc1l5V0FUUmpEdDEwNUlpdVFTVi1NNFo3R3VRUUczUzUtVTU5aXcxOTI4a3BzVHRUOGxRcUthSkR3aUtxSzhsb2FYZV9udlE?oc=5",
+     "time": "2026-12-01T14:09:00+00:00"
+    }
+   ],
+   "brief": "2026-12-01-AVGO"
+  },
+  {
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 191.38,
+   "price": 191.68,
    "prev_close": 182.13,
-   "change_pct": 5.1,
+   "change_pct": 5.2,
    "trigger_change": 4.0,
-   "peak_change": 5.1,
+   "peak_change": 5.2,
    "first_seen": "2026-12-01T15:32:05+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 463.45,
-    "change_pct": 3.17
+    "price": 462.02,
+    "change_pct": 2.85
    },
    "chart": {
-    "ema8": 6.0,
-    "ema21": 5.2,
-    "sma50": 1.0,
-    "sma200": 12.8,
+    "ema8": 6.1,
+    "ema21": 5.4,
+    "sma50": 1.1,
+    "sma200": 13.0,
     "momentum": false
    },
    "headlines": [
@@ -324,23 +324,23 @@
    "symbol": "NVDA",
    "name": "Nvidia",
    "list": "portfolio",
-   "price": 158.11,
+   "price": 158.26,
    "prev_close": 152.55,
-   "change_pct": 3.6,
+   "change_pct": 3.7,
    "trigger_change": 4.3,
    "peak_change": 4.3,
    "first_seen": "2026-12-01T14:56:36+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 463.45,
-    "change_pct": 3.17
+    "price": 462.02,
+    "change_pct": 2.85
    },
    "chart": {
-    "ema8": 2.5,
-    "ema21": -5.1,
+    "ema8": 2.6,
+    "ema21": -5.0,
     "sma50": -20.7,
-    "sma200": -21.9,
+    "sma200": -21.8,
     "momentum": false
    },
    "headlines": [
@@ -399,7 +399,7 @@
    "symbol": "SOFI",
    "name": "SoFi",
    "list": "portfolio",
-   "price": 13.95,
+   "price": 13.96,
    "prev_close": 13.48,
    "change_pct": 3.5,
    "trigger_change": 3.5,
@@ -408,14 +408,14 @@
    "sector": {
     "etf": "XLF",
     "name": "Financials",
-    "price": 57.06,
-    "change_pct": 0.33
+    "price": 57.04,
+    "change_pct": 0.3
    },
    "chart": {
     "ema8": 2.4,
-    "ema21": -3.1,
+    "ema21": -3.0,
     "sma50": -9.1,
-    "sma200": -17.6,
+    "sma200": -17.5,
     "momentum": false
    },
    "headlines": [
