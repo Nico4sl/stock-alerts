@@ -1,46 +1,196 @@
 {
  "date": "2026-12-02",
  "threshold": 3.0,
- "updated": "2026-12-02T14:57:11+00:00",
+ "updated": "2026-12-02T15:07:20+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 740.83,
-   "change_pct": 0.24
+   "price": 739.95,
+   "change_pct": 0.12
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 669.01,
-   "change_pct": -0.15
+   "price": 666.7,
+   "change_pct": -0.49
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 79.78,
-   "change_pct": -0.13
+   "price": 79.83,
+   "change_pct": -0.07
   }
  },
  "movers": [
   {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "list": "portfolio",
+   "price": 150.7,
+   "prev_close": 156.67,
+   "change_pct": -3.8,
+   "trigger_change": -3.8,
+   "peak_change": -3.8,
+   "first_seen": "2026-12-02T15:07:20+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 457.44,
+    "change_pct": -2.07
+   },
+   "chart": {
+    "ema8": -1.6,
+    "ema21": -8.7,
+    "sma50": -23.9,
+    "sma200": -25.5,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNWx2Zkl4SGlaWkFjVEpmNWlGaDByN013UWE1TFprV1dpMDZ1RXNSSmU4QnhUaTZkZ0xLYmVoUkd1S0NYeWtsYTh6M2ltd1RJOGVrLS1aV2hkNnZ2UXBWSHo5Sm5NVGxWcnZCcHBXX1NxUy1mWncyNDdjYUsyQmZMS0pkRjgwNVFSMmJDTWlqaVJORTIycXJDai1IdmJqTFNiNlRzTWQzUkdRU25KRllfOGVfU21DM1R4b3UyLWp0TWtNSExEOWVUY1VnRjJya1FzYmJEVVR3TFVoUQ?oc=5",
+     "time": "2026-12-02T14:14:02+00:00"
+    },
+    {
+     "title": "Colette Kress Just Delivered Fantastic News for Nvidia Investors",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTnUyRVdsTm05YTd6OWZZYkRPX2xEU2RkaHVwWFVUYS1fUXhiVlNUYkpPdHJtQ09WUmtLRW1YN0poaHpGbUIwckxIeEVOSTdEN2UxclNrdkF2eU9iVEJVU0tOVFhsSmhTZDlfTDkxN2MzZXNpakw2M2hDQko4NXBOcUxySmIxY2h2ajltR0JVQjU5aXFjdm9nLU1ZX1lSeG9QNjBpNkMteUhJV2s?oc=5",
+     "time": "2026-12-02T14:00:02+00:00"
+    },
+    {
+     "title": "Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0pySnhMbTFxcF9va1JxTkFIRjRQa2RKWko4LUNES2VvSG5rX3M0S184cnQ5VS1SclZMN29RaXdyZDIwLTNsY3hBMUhnRVRKZFJvZ0drRW1SWllSV29IalhnRGJ0T1I5dzJfWXBPaGhicUVWUmU1UG5Oa0ZNYUttS2tJUmYzOHN5MTMzZlZWQTgzSklZYXZwamhaajRWLS1fNUctbFVEQWtMZm9oVzJ2dWJZWQ?oc=5",
+     "time": "2026-12-02T13:55:02+00:00"
+    },
+    {
+     "title": "Nvidia\u2019s Washington Problem Isn\u2019t Over as the Stock Falls",
+     "publisher": "Barron's",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzeTNLMXhoX0hFX182OFVickRUNmlJN0ktY1RtY0lMdm1xQUNuUnBvY2Ftb1NacHVMd2g4aUpxdUt6cUpjQ1l0djlPQW5wWHNfWTR0ZWtpNlFFZklxeUtTSnJvdjBzcGdpWEwxY2lXRkpuUXhocHZNbw?oc=5",
+     "time": "2026-12-02T13:49:00+00:00"
+    },
+    {
+     "title": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing.",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSVlWQjEzWjM2LWtwMWJXZVNXc3o1bEFLTUo3TkxNZnVqcEJ0bEV0ZGU4aXY1SVctcVJvUnM4ZEJTczNEUHZQVmlNLUxsc2owTmxwRENyLWZWMFU2ampncnBfUHFHckxaTnN4b2tuWHZhS1VYbFJmYWtpdXZfSDlyb2ZxQVFGUUhaV3R5c0xiWXhocUZ5dEhPXzRJYnh4bVJPd0hIZHN6b21FNElteExkQzJzU1pnOWM1V09Qd0dXRnJ4Z0VRV0gtbzF4c0x3bkxC?oc=5",
+     "time": "2026-12-02T12:59:02+00:00"
+    },
+    {
+     "title": "Nvidia's deals with Israel, Qatar for GPUs signals wider adoption: Wedbush (NVDA:NASDAQ)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGhMbHpIenRXc2tyU2JrSUVNWElVV1NCaWJMN1d0RjJZUVpKaDBVRUdtcnp0VmRRTWZDUkpPdF9NOGZ4Z0ZTbk1vOW84MXNsOTB0N0FEZ2JfVHl1TmdqbERqZFVxVmdadnFaUmNWVzFCWVBoRkRsa01Qbm5RYU9tVk1GVVVzNmdWb1c4MGI2S3hGNkthakVIakZ2UUNqOGU0bloxQ1lBV2lOS1NmTnc?oc=5",
+     "time": "2026-12-02T12:52:40+00:00"
+    },
+    {
+     "title": "Nvidia (NVDA) Stock Slips Before the Open as Lawmakers Press Huang on China Chips",
+     "publisher": "Blockonomi",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeE14YUhYbUxQTjJSaHhBVThkMkxFZUVlbUItUko1VjB5OEd3dTlDWll2Rk5HaGk4clNuMzJiTVVlTTB3RDhiZHhqX21TLWtCaHJLYzJ2SEJmaHNPcDdqTDF3WmFRQy16WTBvdEIzYlJfT2NVN2pTaEZkZjJNbXJTN0t4N3ZyYVlRd0VKWHNKMjE0VVktX0FkUHF6c2xrYWUzclNlVkVR?oc=5",
+     "time": "2026-12-02T12:52:32+00:00"
+    },
+    {
+     "title": "Buy Nvidia Now, Before Jensen Huang Testifies",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS05FdVhyNXM4TjYteHh5X0szWTkxMjZIUHBKRDlzLUhEektXTTl2djJiQzZHQmE3Qk9aRzZObVQyR0lWZndsc2JXcEQ1dF9FRUNLU0ZudzhDWENfd0xpakRGSU1JV081QnFLSHZmODdQd3ZuVzNrMDgtTktIQ2hPSzVPN0s0RVBDdGRYQ1FVaGU?oc=5",
+     "time": "2026-12-02T12:31:01+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "list": "portfolio",
+   "price": 333.35,
+   "prev_close": 345.56,
+   "change_pct": -3.5,
+   "trigger_change": -3.5,
+   "peak_change": -3.5,
+   "first_seen": "2026-12-02T15:07:20+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 457.44,
+    "change_pct": -2.07
+   },
+   "chart": {
+    "ema8": -0.3,
+    "ema21": -5.2,
+    "sma50": -18.8,
+    "sma200": -25.4,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Applied Materials Inc Stock (AMAT) Opened Down by 3.93% on Dec 2: Key Drivers Unveiled",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSmRna04wXzR1d212TFNJM0E5ODNEOVdfaElrRmxWRVR4WkJoenpNODl3enB1cElYdTlRZUJBLVVVbHJ1OXZtQ0FROFpqUE14VW0wd0x1SnFyc201WG5VRkhxUHc0aGdDSTd2VDc3Tk9IUFV5QVF6aVZaU2RXNnkzV3B4NklUQ2hUTUhV?oc=5",
+     "time": "2026-12-02T14:47:26+00:00"
+    },
+    {
+     "title": "Freedom Broker Cut Its Applied Materials Target to $490 After a Beat. It Still Sees 47% Upside",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZjFiS3hSQjRDbTQ0dm1JeW1VQXhfR1l4N2phVlB3bFFjRzVJWlV6cERfTEE4WGR1d0F0R0pydGZYRVlmWklONkNmSDFQZDBxU1E5ZmJrVkhFOUt0N01lR0RaWEpXVG5zbW0wNmJPdWF5aGJ3cEFudzg5b3NIaFFVQ0RuNGVhTWFqUXdGWGxfYy1fUGE4WU5jUXQ4MnBFZWRacmU5UUZyQ1g4dDZIeHpnNkZBcEN5UUwt?oc=5",
+     "time": "2026-12-02T04:41:15+00:00"
+    },
+    {
+     "title": "Applied Materials Inc (AMAT) Stock Up 4.2% but GF Value Says Overvalued -- GF Score: 97/100",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQkxsNXlKREVzbmZ6MS05UGpXNlc5YW56NnJBMDdITDk0Y3A5V2liUHVtbjZja1BBU3lYYktGcUZUZVJiOWxxNF9NdnFoMGJLX3lSdHhyaE1ZU2YyeWlRa2VoV3F3NGUxX1lTdnUwem5qZVp1MDZmRXpsdXNhcjZFeUsxVU1tZEJMTlM3YzYxRDYzb1VrbEg5bFFyUnNXNHRXT290UEVyazk2aGJvUkw5ZHFGZE1mb3Z1TmJ5T2Zn?oc=5",
+     "time": "2026-12-01T22:23:13+00:00"
+    },
+    {
+     "title": "Applied Materials Stock And 2 AI Chip Picks For The Next Data Center Buildout",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT2tYU1BBWGZmdEU2Y2JRem9FQ3RUUm9iT0tQbUNjV2xSUEg5c0R5SjRPVVJxMDI4UkJFbXVneDJmOS1qVUhaM2hxU0hmcnBBbnRZZElCRTBidzlUc3gzNGNIRzVVdWJHMDJjS1lOT1ZQM2tKVi01ZWJfTjRySDdpODB3TDktVWlWM0o3WkFWUDBBYV94VlFBWXJ6WG5UMmNPQ2xDNzFaanNKS05MWENLMXFJcEZVc1FmM2ZoTy1MSlB0YzhsYWc5N05TYzFsVlZWbU83QnF3R3FkUdIB3wFBVV95cUxNbGZUUDlDMy1NWWE5cFNpQ0dUbEtSNjF1M0xOeC1qNGJoMkZmb2NlUVZSU1pKeVlCZlc2bkpFQVBpVW9kb2ZHZU9ncEd2d2pBNy0tQk16dFBGaEljeVFCRVpkUmNuTmpwZ1B4bnNnMEJyUGRLa284ZGtSV2htRWgzTEVGdUNQQS1FQmpSaGpfc1dyVjBtU1pHVjVCb0lLYVQzMlMwd04tRUpjaG4wNE9hYzF5cWhjbmVJck1VSTNxWHktMFBhUFdRR0VrZzdsSzUtaXdtdll5UjJaQTd5cVFN?oc=5",
+     "time": "2026-12-01T21:13:16+00:00"
+    },
+    {
+     "title": "$1000 Invested In Applied Materials 10 Years Ago Would Be Worth This Much Today",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0lpNUVGWm40ckJQMzRJNGhoNy13T2wtbXVuMm1icUVIYlpZd0g1SmkwRUhqVnFXaVlvU0hyU1hTdmtMZG5FeTZIVG1MMXFsenVmbnMxZEMtdnA5UkREd3o4UGZCQVltcFhQSUFtOGRndlRsVzR2WFRIRzYzTzRBMkZYdnN6RklGb0xwelo3RGcySmlFUnZfT1ZTakZhbmVWT05WcjdmNXR4aDhaWWZNN082Vm9TZw?oc=5",
+     "time": "2026-12-01T20:45:48+00:00"
+    },
+    {
+     "title": "Applied Materials Inc Stock (AMAT) Moved Up by 3.05% on Dec 1: Drivers Behind the Movement",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeVlMVTNmQzFnNEJLenQ5Z2RIQVFncW95YVNyWHZWS1ZaeUNZZkp3N1pXbjRyME12STFlMU1tbHlwM05KVzJGNGxzUk95YjR6dTY3YkEtVW9rd0RhUnd3U0ctQkxrM1U3MmlCVmhMY3dya21qZE9OTGRaN1k5NEVnZEdacDBuUVBZX0FN?oc=5",
+     "time": "2026-12-01T19:15:30+00:00"
+    },
+    {
+     "title": "Applied Materials Is Up 31% in a Year. Its CEO Sees 2027 Chip Equipment Demand Up \u201cMore Than 30%\u201d",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONXFSVUE0V2FXYV9zZ292Z3dPTjZ5Y1dqOVQ5TXhIeTlBRmNzWXZnY3hESnpvejZ3bmd0UmUza2JJeHh6S21JVGZ0RG9QOXB2U3NCWXNZQWtVbWVScHJxRTRRNjloX2ViZ2M4UUg0OHdsd3U5VnlQc1dRcERHanhINDNVeXU5dHRrenozWEF3T0dqUlQwQlpSdXBqa1B3Y2hIT1ZsMlMxUDdZUkxRNWpTbGxsOTFrMExxUl9yOUFXeWRtZFBIcEt1SS12Zw?oc=5",
+     "time": "2026-12-01T15:33:45+00:00"
+    },
+    {
+     "title": "Applied Materials, Inc. (AMAT) is Officially the #21 Stock Among Hedge Funds",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM3kzNV84MXFIaTBYbzJxSGVwNXhyWkMwZHI5QXMzeWtqWm0zZkRHcWoxMHZUeVJ1X1JDLWJweXM2Mmg3Rl9qdUNKOUZ6cDFHc0dsZTlLaUlxMmtvcGVaeE5rcDNVVExyaVRDbFh1aEp3bkVhMVQ4b2RHV1d5ZEEwdTYwTEgzaDl4QWZuQkt6X2NDc3k0TnV3XzVvMXNPQnpBdW1Maw?oc=5",
+     "time": "2026-12-01T13:49:05+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 225.9,
+   "price": 228.52,
    "prev_close": 232.97,
-   "change_pct": -3.0,
+   "change_pct": -1.9,
    "trigger_change": -3.0,
    "peak_change": -3.0,
    "first_seen": "2026-12-02T14:57:11+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.26,
-    "change_pct": -0.55
+    "price": 99.44,
+    "change_pct": -0.37
    },
    "chart": {
-    "ema8": 0.3,
-    "ema21": -1.3,
-    "sma50": -7.3,
-    "sma200": 25.3,
+    "ema8": 1.2,
+    "ema21": -0.2,
+    "sma50": -6.3,
+    "sma200": 26.7,
     "momentum": false
    },
    "headlines": [
