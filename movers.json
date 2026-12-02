@@ -1,22 +1,22 @@
 {
  "date": "2026-12-02",
  "threshold": 3.0,
- "updated": "2026-12-02T15:12:30+00:00",
+ "updated": "2026-12-02T15:27:37+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 739.65,
-   "change_pct": 0.08
+   "price": 737.59,
+   "change_pct": -0.2
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 666.05,
-   "change_pct": -0.59
+   "price": 662.91,
+   "change_pct": -1.06
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 79.84,
-   "change_pct": -0.04
+   "price": 79.89,
+   "change_pct": 0.01
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 331.69,
+   "price": 327.42,
    "prev_close": 345.56,
-   "change_pct": -4.0,
+   "change_pct": -5.2,
    "trigger_change": -3.5,
-   "peak_change": -4.0,
+   "peak_change": -5.2,
    "first_seen": "2026-12-02T15:07:20+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 455.54,
-    "change_pct": -2.48
+    "price": 451.58,
+    "change_pct": -3.33
    },
    "chart": {
-    "ema8": -0.7,
-    "ema21": -5.6,
-    "sma50": -19.2,
-    "sma200": -25.8,
+    "ema8": -1.7,
+    "ema21": -6.7,
+    "sma50": -20.3,
+    "sma200": -26.7,
     "momentum": false
    },
    "headlines": [
@@ -99,23 +99,23 @@
    "symbol": "NVDA",
    "name": "Nvidia",
    "list": "portfolio",
-   "price": 151.51,
+   "price": 149.61,
    "prev_close": 156.67,
-   "change_pct": -3.3,
+   "change_pct": -4.5,
    "trigger_change": -3.8,
-   "peak_change": -3.8,
+   "peak_change": -4.5,
    "first_seen": "2026-12-02T15:07:20+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 455.54,
-    "change_pct": -2.48
+    "price": 451.58,
+    "change_pct": -3.33
    },
    "chart": {
-    "ema8": -1.2,
-    "ema21": -8.2,
-    "sma50": -23.4,
-    "sma200": -25.1,
+    "ema8": -2.2,
+    "ema21": -9.3,
+    "sma50": -24.4,
+    "sma200": -26.0,
     "momentum": false
    },
    "headlines": [
@@ -171,26 +171,101 @@
    "brief": null
   },
   {
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "list": "portfolio",
+   "price": 99.04,
+   "prev_close": 103.64,
+   "change_pct": -4.4,
+   "trigger_change": -4.4,
+   "peak_change": -4.4,
+   "first_seen": "2026-12-02T15:27:37+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 98.91,
+    "change_pct": -0.9
+   },
+   "chart": {
+    "ema8": 1.2,
+    "ema21": -13.3,
+    "sma50": -39.5,
+    "sma200": -44.9,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Nebius: The Nasdaq Scare Has Not Changed My Buy Rating",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMTNTZ19PYTRCZWtTM0h3ZzUwU1k2YVJUU1lnVExRa1VJYnk4NC1aemVjQzZEaW83Ym1QTE5pa0gxdjJSMm5Lb0trZnRSeEZId2xZaTl1MGNGZzNTR3o3bFRzaTRSVHY1Qzdab2l2TXh0eE1sbEtva3pYcnVXb0ttN1J4dHJwSEtZMGppclp0d1RhVEt3Y0ZoVFJB?oc=5",
+     "time": "2026-12-02T13:22:16+00:00"
+    },
+    {
+     "title": "CRWV vs. NBIS: One Neocloud Stock Offers 150%+ Upside, but Faces Greater Execution Risk",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVTdhTTVsaGZLY200cEdFVllnbC1JTDBQMWR3cVRRTkN3S2NlRWZPeS1ydUhYT3dCVXpxVlMzZjFobUZsbl9vZG9ZdHh5NmtUbENtcVg1WTNMX1JHVEd6LWk4MElKT0NMb2xoVEpaM21zY0xMYWNyX0pFcEpnOHJfd2FQdmRNRmZ3MEQtSlMzTFl2a3VoRS1ReE01Rm1hWms2cEJFR3Q5TEt0TkdoN2c4YzZ6cDBDYlQ4OXBFNA?oc=5",
+     "time": "2026-12-02T08:12:36+00:00"
+    },
+    {
+     "title": "Nebius Group (NASDAQ:NBIS) Stock Jumps 8.7% - What's Next?",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUhZVmJFLVN6Wlljd0p5V0duTlpOTEYydVVtS3VTX1FFVk9uQVQwQjU0NWJRaWprb1luemlZdUVlMnRxNndVZUNHaTdmN0dXamNIX2J5OTFNT2c4S0U5MXUxTFR3d0xuNHpBR3RwMTVCWjMyNU1LVWZmZFhzdTZQdExqSDJmdGdKQnd6TUZHaUVzYUFESXg3Vi1rSGNGRkFZbUthR2t3Y0RsQWFlM1cw?oc=5",
+     "time": "2026-12-01T22:23:34+00:00"
+    },
+    {
+     "title": "Nebius Stock News: NBIS Gains 10% as AI Cloud Partner Network Expands",
+     "publisher": "FXLeaders",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjY1VG9CdFI5UFlqdnVDRlgwd2FRMnI2ZjFQU3A0SDFyV0kwUGhIeTNRUEt1dTdZeGdiV1JsYlVkVmNiWGlRdnZjM3hqVUE0LWdsby1LYWlvLUZjY2plYUZGMjFhU3ZqdU8zX0w4VFRqWVJqTnJZbWVhZEVWdUs3dFBnemhVTmhQREoxWGVrZm13OWxrSWdpV2U3VQ?oc=5",
+     "time": "2026-12-01T20:08:44+00:00"
+    },
+    {
+     "title": "Nebius Stocks Jump 12.54% on Multiyear GPU Deal and Partner Expansion",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV0h3cmVXVmRRbUpFM1MyR2o1ZXZ5YlBDZVpCYWdpeFViNHB4WS1DVTlza3dzY3JVbGc0ank4M3VzQnlGS2kxTlN3cjdTU0dvZWdFSzNyYWpWRGdEZHZoM2IwYzJMWHJKLVo4cGY5alFocEhLVG5HZWtwUDFSTGdvR3ZaV3NrWS10UE9telM5ODVCelpmdlJtQ1k0ZjlvNXBST1gzenp1VzlDdHpuR1N4ZG5EM3VXbXVUUHQyNDUwaXBYbS1RUkxN?oc=5",
+     "time": "2026-12-01T19:41:57+00:00"
+    },
+    {
+     "title": "Nebius Stock Jumps 12.4% as New Partnerships Fuel a Sharp Recovery",
+     "publisher": "Blockonomi",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR1E0RnhEQmVpMWZwUjU3ZF9NTWhTU3NfTW9VcnNCT3oyV3pBXzAtZjVxcldyTWQxNWtndlc5ZjZaR3M3eVhBYkE2OWE1S0JES1VuTVFfU0Y4dW1aTktTUVpWMmE0VFBVSkpBODhnZC0wcmhnd3VwZkU3SlBBMlJYU0VZN284VlJHaWZKaVlJSnhrcm8?oc=5",
+     "time": "2026-12-01T19:23:48+00:00"
+    },
+    {
+     "title": "Nebius (NASDAQ:NBIS) Jumps 13% as a UBS Technology and AI Conference Fireside Chat Approaches",
+     "publisher": "Kalkine",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY2xubGxiWVo4MkFXMlNrRnc4RHloSjhXWDg1TFgtT0pVUHc0bEQwR3FNS0RZdEtTbDR4cGxERVREMkxfNTlNYVpTa1pCc09UQTRHUTg3MmlmUGVSNDJfVndDbVJKc0hzWFY4RGdOOGFKVnhOWlZhMHVTajV1NjNoNVNKTUxEbENkS3RwUFJEeG44LXhoZkhxQVZHY08yY29RWE9wOHJ4cTU4bk9HSnJaZEI2UFRlcUstanp2RzlUWnNTZ0pjVEhmYXVWMnlmTTk0NkxlMHpFTzM?oc=5",
+     "time": "2026-12-01T19:12:00+00:00"
+    },
+    {
+     "title": "Why Is Nebius Stock Up Today? Shares Jump 12.4% to $107.13",
+     "publisher": "Around Prague",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMVRsWW5nYTdpMnZkZUcxVE42YmNqWVlhNXpKS21zeXRHOXh6VDh0Q25GZHV0dFdGNTVSSndkazZqdFRCeFhnUGMySFVoM1J6YnBfdWlfVDRra3JMZUZTaUJzZC14MWR0RGN1bGRkNkpHdjctX3IxNzNrb2E1VllLZ29GM3hUWk5VWEVwcWhnZmtENjBJ?oc=5",
+     "time": "2026-12-01T17:52:37+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 228.04,
+   "price": 226.72,
    "prev_close": 232.97,
-   "change_pct": -2.1,
+   "change_pct": -2.7,
    "trigger_change": -3.0,
    "peak_change": -3.0,
    "first_seen": "2026-12-02T14:57:11+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.33,
-    "change_pct": -0.48
+    "price": 98.91,
+    "change_pct": -0.9
    },
    "chart": {
-    "ema8": 1.0,
-    "ema21": -0.4,
-    "sma50": -6.5,
-    "sma200": 26.5,
+    "ema8": 0.5,
+    "ema21": -0.9,
+    "sma50": -7.0,
+    "sma200": 25.8,
     "momentum": false
    },
    "headlines": [
