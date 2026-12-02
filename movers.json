@@ -1,121 +1,46 @@
 {
  "date": "2026-12-02",
  "threshold": 3.0,
- "updated": "2026-12-02T15:07:20+00:00",
+ "updated": "2026-12-02T15:12:30+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 739.95,
-   "change_pct": 0.12
+   "price": 739.65,
+   "change_pct": 0.08
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 666.7,
-   "change_pct": -0.49
+   "price": 666.05,
+   "change_pct": -0.59
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 79.83,
-   "change_pct": -0.07
+   "price": 79.84,
+   "change_pct": -0.04
   }
  },
  "movers": [
   {
-   "symbol": "NVDA",
-   "name": "Nvidia",
-   "list": "portfolio",
-   "price": 150.7,
-   "prev_close": 156.67,
-   "change_pct": -3.8,
-   "trigger_change": -3.8,
-   "peak_change": -3.8,
-   "first_seen": "2026-12-02T15:07:20+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 457.44,
-    "change_pct": -2.07
-   },
-   "chart": {
-    "ema8": -1.6,
-    "ema21": -8.7,
-    "sma50": -23.9,
-    "sma200": -25.5,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNWx2Zkl4SGlaWkFjVEpmNWlGaDByN013UWE1TFprV1dpMDZ1RXNSSmU4QnhUaTZkZ0xLYmVoUkd1S0NYeWtsYTh6M2ltd1RJOGVrLS1aV2hkNnZ2UXBWSHo5Sm5NVGxWcnZCcHBXX1NxUy1mWncyNDdjYUsyQmZMS0pkRjgwNVFSMmJDTWlqaVJORTIycXJDai1IdmJqTFNiNlRzTWQzUkdRU25KRllfOGVfU21DM1R4b3UyLWp0TWtNSExEOWVUY1VnRjJya1FzYmJEVVR3TFVoUQ?oc=5",
-     "time": "2026-12-02T14:14:02+00:00"
-    },
-    {
-     "title": "Colette Kress Just Delivered Fantastic News for Nvidia Investors",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTnUyRVdsTm05YTd6OWZZYkRPX2xEU2RkaHVwWFVUYS1fUXhiVlNUYkpPdHJtQ09WUmtLRW1YN0poaHpGbUIwckxIeEVOSTdEN2UxclNrdkF2eU9iVEJVU0tOVFhsSmhTZDlfTDkxN2MzZXNpakw2M2hDQko4NXBOcUxySmIxY2h2ajltR0JVQjU5aXFjdm9nLU1ZX1lSeG9QNjBpNkMteUhJV2s?oc=5",
-     "time": "2026-12-02T14:00:02+00:00"
-    },
-    {
-     "title": "Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0pySnhMbTFxcF9va1JxTkFIRjRQa2RKWko4LUNES2VvSG5rX3M0S184cnQ5VS1SclZMN29RaXdyZDIwLTNsY3hBMUhnRVRKZFJvZ0drRW1SWllSV29IalhnRGJ0T1I5dzJfWXBPaGhicUVWUmU1UG5Oa0ZNYUttS2tJUmYzOHN5MTMzZlZWQTgzSklZYXZwamhaajRWLS1fNUctbFVEQWtMZm9oVzJ2dWJZWQ?oc=5",
-     "time": "2026-12-02T13:55:02+00:00"
-    },
-    {
-     "title": "Nvidia\u2019s Washington Problem Isn\u2019t Over as the Stock Falls",
-     "publisher": "Barron's",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzeTNLMXhoX0hFX182OFVickRUNmlJN0ktY1RtY0lMdm1xQUNuUnBvY2Ftb1NacHVMd2g4aUpxdUt6cUpjQ1l0djlPQW5wWHNfWTR0ZWtpNlFFZklxeUtTSnJvdjBzcGdpWEwxY2lXRkpuUXhocHZNbw?oc=5",
-     "time": "2026-12-02T13:49:00+00:00"
-    },
-    {
-     "title": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing.",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSVlWQjEzWjM2LWtwMWJXZVNXc3o1bEFLTUo3TkxNZnVqcEJ0bEV0ZGU4aXY1SVctcVJvUnM4ZEJTczNEUHZQVmlNLUxsc2owTmxwRENyLWZWMFU2ampncnBfUHFHckxaTnN4b2tuWHZhS1VYbFJmYWtpdXZfSDlyb2ZxQVFGUUhaV3R5c0xiWXhocUZ5dEhPXzRJYnh4bVJPd0hIZHN6b21FNElteExkQzJzU1pnOWM1V09Qd0dXRnJ4Z0VRV0gtbzF4c0x3bkxC?oc=5",
-     "time": "2026-12-02T12:59:02+00:00"
-    },
-    {
-     "title": "Nvidia's deals with Israel, Qatar for GPUs signals wider adoption: Wedbush (NVDA:NASDAQ)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGhMbHpIenRXc2tyU2JrSUVNWElVV1NCaWJMN1d0RjJZUVpKaDBVRUdtcnp0VmRRTWZDUkpPdF9NOGZ4Z0ZTbk1vOW84MXNsOTB0N0FEZ2JfVHl1TmdqbERqZFVxVmdadnFaUmNWVzFCWVBoRkRsa01Qbm5RYU9tVk1GVVVzNmdWb1c4MGI2S3hGNkthakVIakZ2UUNqOGU0bloxQ1lBV2lOS1NmTnc?oc=5",
-     "time": "2026-12-02T12:52:40+00:00"
-    },
-    {
-     "title": "Nvidia (NVDA) Stock Slips Before the Open as Lawmakers Press Huang on China Chips",
-     "publisher": "Blockonomi",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeE14YUhYbUxQTjJSaHhBVThkMkxFZUVlbUItUko1VjB5OEd3dTlDWll2Rk5HaGk4clNuMzJiTVVlTTB3RDhiZHhqX21TLWtCaHJLYzJ2SEJmaHNPcDdqTDF3WmFRQy16WTBvdEIzYlJfT2NVN2pTaEZkZjJNbXJTN0t4N3ZyYVlRd0VKWHNKMjE0VVktX0FkUHF6c2xrYWUzclNlVkVR?oc=5",
-     "time": "2026-12-02T12:52:32+00:00"
-    },
-    {
-     "title": "Buy Nvidia Now, Before Jensen Huang Testifies",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS05FdVhyNXM4TjYteHh5X0szWTkxMjZIUHBKRDlzLUhEektXTTl2djJiQzZHQmE3Qk9aRzZObVQyR0lWZndsc2JXcEQ1dF9FRUNLU0ZudzhDWENfd0xpakRGSU1JV081QnFLSHZmODdQd3ZuVzNrMDgtTktIQ2hPSzVPN0s0RVBDdGRYQ1FVaGU?oc=5",
-     "time": "2026-12-02T12:31:01+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 333.35,
+   "price": 331.69,
    "prev_close": 345.56,
-   "change_pct": -3.5,
+   "change_pct": -4.0,
    "trigger_change": -3.5,
-   "peak_change": -3.5,
+   "peak_change": -4.0,
    "first_seen": "2026-12-02T15:07:20+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 457.44,
-    "change_pct": -2.07
+    "price": 455.54,
+    "change_pct": -2.48
    },
    "chart": {
-    "ema8": -0.3,
-    "ema21": -5.2,
-    "sma50": -18.8,
-    "sma200": -25.4,
+    "ema8": -0.7,
+    "ema21": -5.6,
+    "sma50": -19.2,
+    "sma200": -25.8,
     "momentum": false
    },
    "headlines": [
@@ -171,26 +96,101 @@
    "brief": null
   },
   {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "list": "portfolio",
+   "price": 151.51,
+   "prev_close": 156.67,
+   "change_pct": -3.3,
+   "trigger_change": -3.8,
+   "peak_change": -3.8,
+   "first_seen": "2026-12-02T15:07:20+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 455.54,
+    "change_pct": -2.48
+   },
+   "chart": {
+    "ema8": -1.2,
+    "ema21": -8.2,
+    "sma50": -23.4,
+    "sma200": -25.1,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNWx2Zkl4SGlaWkFjVEpmNWlGaDByN013UWE1TFprV1dpMDZ1RXNSSmU4QnhUaTZkZ0xLYmVoUkd1S0NYeWtsYTh6M2ltd1RJOGVrLS1aV2hkNnZ2UXBWSHo5Sm5NVGxWcnZCcHBXX1NxUy1mWncyNDdjYUsyQmZMS0pkRjgwNVFSMmJDTWlqaVJORTIycXJDai1IdmJqTFNiNlRzTWQzUkdRU25KRllfOGVfU21DM1R4b3UyLWp0TWtNSExEOWVUY1VnRjJya1FzYmJEVVR3TFVoUQ?oc=5",
+     "time": "2026-12-02T14:14:02+00:00"
+    },
+    {
+     "title": "Colette Kress Just Delivered Fantastic News for Nvidia Investors",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTnUyRVdsTm05YTd6OWZZYkRPX2xEU2RkaHVwWFVUYS1fUXhiVlNUYkpPdHJtQ09WUmtLRW1YN0poaHpGbUIwckxIeEVOSTdEN2UxclNrdkF2eU9iVEJVU0tOVFhsSmhTZDlfTDkxN2MzZXNpakw2M2hDQko4NXBOcUxySmIxY2h2ajltR0JVQjU5aXFjdm9nLU1ZX1lSeG9QNjBpNkMteUhJV2s?oc=5",
+     "time": "2026-12-02T14:00:02+00:00"
+    },
+    {
+     "title": "Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0pySnhMbTFxcF9va1JxTkFIRjRQa2RKWko4LUNES2VvSG5rX3M0S184cnQ5VS1SclZMN29RaXdyZDIwLTNsY3hBMUhnRVRKZFJvZ0drRW1SWllSV29IalhnRGJ0T1I5dzJfWXBPaGhicUVWUmU1UG5Oa0ZNYUttS2tJUmYzOHN5MTMzZlZWQTgzSklZYXZwamhaajRWLS1fNUctbFVEQWtMZm9oVzJ2dWJZWQ?oc=5",
+     "time": "2026-12-02T13:55:02+00:00"
+    },
+    {
+     "title": "Nvidia\u2019s Washington Problem Isn\u2019t Over as the Stock Falls",
+     "publisher": "Barron's",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzeTNLMXhoX0hFX182OFVickRUNmlJN0ktY1RtY0lMdm1xQUNuUnBvY2Ftb1NacHVMd2g4aUpxdUt6cUpjQ1l0djlPQW5wWHNfWTR0ZWtpNlFFZklxeUtTSnJvdjBzcGdpWEwxY2lXRkpuUXhocHZNbw?oc=5",
+     "time": "2026-12-02T13:49:00+00:00"
+    },
+    {
+     "title": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing.",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSVlWQjEzWjM2LWtwMWJXZVNXc3o1bEFLTUo3TkxNZnVqcEJ0bEV0ZGU4aXY1SVctcVJvUnM4ZEJTczNEUHZQVmlNLUxsc2owTmxwRENyLWZWMFU2ampncnBfUHFHckxaTnN4b2tuWHZhS1VYbFJmYWtpdXZfSDlyb2ZxQVFGUUhaV3R5c0xiWXhocUZ5dEhPXzRJYnh4bVJPd0hIZHN6b21FNElteExkQzJzU1pnOWM1V09Qd0dXRnJ4Z0VRV0gtbzF4c0x3bkxC?oc=5",
+     "time": "2026-12-02T12:59:02+00:00"
+    },
+    {
+     "title": "Nvidia's deals with Israel, Qatar for GPUs signals wider adoption: Wedbush (NVDA:NASDAQ)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGhMbHpIenRXc2tyU2JrSUVNWElVV1NCaWJMN1d0RjJZUVpKaDBVRUdtcnp0VmRRTWZDUkpPdF9NOGZ4Z0ZTbk1vOW84MXNsOTB0N0FEZ2JfVHl1TmdqbERqZFVxVmdadnFaUmNWVzFCWVBoRkRsa01Qbm5RYU9tVk1GVVVzNmdWb1c4MGI2S3hGNkthakVIakZ2UUNqOGU0bloxQ1lBV2lOS1NmTnc?oc=5",
+     "time": "2026-12-02T12:52:40+00:00"
+    },
+    {
+     "title": "Nvidia (NVDA) Stock Slips Before the Open as Lawmakers Press Huang on China Chips",
+     "publisher": "Blockonomi",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeE14YUhYbUxQTjJSaHhBVThkMkxFZUVlbUItUko1VjB5OEd3dTlDWll2Rk5HaGk4clNuMzJiTVVlTTB3RDhiZHhqX21TLWtCaHJLYzJ2SEJmaHNPcDdqTDF3WmFRQy16WTBvdEIzYlJfT2NVN2pTaEZkZjJNbXJTN0t4N3ZyYVlRd0VKWHNKMjE0VVktX0FkUHF6c2xrYWUzclNlVkVR?oc=5",
+     "time": "2026-12-02T12:52:32+00:00"
+    },
+    {
+     "title": "Buy Nvidia Now, Before Jensen Huang Testifies",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS05FdVhyNXM4TjYteHh5X0szWTkxMjZIUHBKRDlzLUhEektXTTl2djJiQzZHQmE3Qk9aRzZObVQyR0lWZndsc2JXcEQ1dF9FRUNLU0ZudzhDWENfd0xpakRGSU1JV081QnFLSHZmODdQd3ZuVzNrMDgtTktIQ2hPSzVPN0s0RVBDdGRYQ1FVaGU?oc=5",
+     "time": "2026-12-02T12:31:01+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 228.52,
+   "price": 228.04,
    "prev_close": 232.97,
-   "change_pct": -1.9,
+   "change_pct": -2.1,
    "trigger_change": -3.0,
    "peak_change": -3.0,
    "first_seen": "2026-12-02T14:57:11+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.44,
-    "change_pct": -0.37
+    "price": 99.33,
+    "change_pct": -0.48
    },
    "chart": {
-    "ema8": 1.2,
-    "ema21": -0.2,
-    "sma50": -6.3,
-    "sma200": 26.7,
+    "ema8": 1.0,
+    "ema21": -0.4,
+    "sma50": -6.5,
+    "sma200": 26.5,
     "momentum": false
    },
    "headlines": [
