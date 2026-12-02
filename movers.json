@@ -1,22 +1,22 @@
 {
  "date": "2026-12-02",
  "threshold": 3.0,
- "updated": "2026-12-02T15:27:37+00:00",
+ "updated": "2026-12-02T16:38:36+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 737.59,
-   "change_pct": -0.2
+   "price": 738.48,
+   "change_pct": -0.08
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 662.91,
-   "change_pct": -1.06
+   "price": 664.81,
+   "change_pct": -0.78
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 79.89,
-   "change_pct": 0.01
+   "price": 79.86,
+   "change_pct": -0.02
   }
  },
  "movers": [
@@ -24,31 +24,49 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 327.42,
+   "price": 331.58,
    "prev_close": 345.56,
-   "change_pct": -5.2,
+   "change_pct": -4.0,
    "trigger_change": -3.5,
    "peak_change": -5.2,
    "first_seen": "2026-12-02T15:07:20+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 451.58,
-    "change_pct": -3.33
+    "price": 455.03,
+    "change_pct": -2.59
    },
    "chart": {
-    "ema8": -1.7,
-    "ema21": -6.7,
-    "sma50": -20.3,
-    "sma200": -26.7,
+    "ema8": -0.7,
+    "ema21": -5.6,
+    "sma50": -19.3,
+    "sma200": -25.8,
     "momentum": false
    },
    "headlines": [
+    {
+     "title": "Applied Materials Drops 5% as Chip Stocks Retreat; Marvell Declines 4% Despite Raised Outlook, Arm Falls 3%",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeFlIWFNxOXB4ZnQ1MFJlZ2k2V3RFNjNYaFVkNXZWNkxXbE1xX2tUSG5tZTRKeDRoakczTFg2ejhiZF9CUEp1Z0h2WkZDYXdGQ3hEWUhTV0NwUjgyc0dYYThIS3VCZWN6UDRaNFhFazhrRHZpQnE4RWJNUGpQZDlqM1BWaV9OVmU4eXBJeWJCWGctM0tPTEpXMUZraHZ5dnpFbWVqSVFrN1pOTF9lZDJBWnMzalRNMmluRG9ndTBhT2VDVVgyUkY3S0Zsck11RUthYkozTjJVN1NxaE5EWjJV?oc=5",
+     "time": "2026-12-02T15:56:00+00:00"
+    },
+    {
+     "title": "SA analyst upgrades/downgrades: AMZN, AMAT, ANF, MRVL (SP500:)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRzhoMFNPRlpieWdUTlNxVGtuejdXUmFxaGdDZ0RJTnR3SWpaN1BnQTUweTJ6eWl1c29FZXhXeFFXSmd5TFdIeEhfY0FfLS0xOVdMcWxXd0NZck45eXBLakRmWmdCSmNMbE1hVy1xVllGcW9Ya3I1ekpnWGxHd29jU2cyM1htUV9JNzYzc2lkVQ?oc=5",
+     "time": "2026-12-02T15:15:08+00:00"
+    },
     {
      "title": "Applied Materials Inc Stock (AMAT) Opened Down by 3.93% on Dec 2: Key Drivers Unveiled",
      "publisher": "TradingKey",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSmRna04wXzR1d212TFNJM0E5ODNEOVdfaElrRmxWRVR4WkJoenpNODl3enB1cElYdTlRZUJBLVVVbHJ1OXZtQ0FROFpqUE14VW0wd0x1SnFyc201WG5VRkhxUHc0aGdDSTd2VDc3Tk9IUFV5QVF6aVZaU2RXNnkzV3B4NklUQ2hUTUhV?oc=5",
      "time": "2026-12-02T14:47:26+00:00"
+    },
+    {
+     "title": "AMAT Surges 30% in a Year: Time to Buy, Sell or Hold the Stock?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdkNDY3hLRThkYUlicVhySGVKWmJKZHhyNm92VzZPTlRqQW9PTGlkbnFfTGdJang2eXdTN1JjZENsYWsxVHlhVzFuMXpINHJhY1I1S2RpamRTRHpTX2kyc3lsWHpsdVh0d09kMVdRbjRFQklfdUpOUm1oUzlFVVJ2R2ZaUDM0WHlLTE1FZnZjSUwxdw?oc=5",
+     "time": "2026-12-02T14:40:00+00:00"
     },
     {
      "title": "Freedom Broker Cut Its Applied Materials Target to $490 After a Beat. It Still Sees 47% Upside",
@@ -73,52 +91,58 @@
      "publisher": "Benzinga",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0lpNUVGWm40ckJQMzRJNGhoNy13T2wtbXVuMm1icUVIYlpZd0g1SmkwRUhqVnFXaVlvU0hyU1hTdmtMZG5FeTZIVG1MMXFsenVmbnMxZEMtdnA5UkREd3o4UGZCQVltcFhQSUFtOGRndlRsVzR2WFRIRzYzTzRBMkZYdnN6RklGb0xwelo3RGcySmlFUnZfT1ZTakZhbmVWT05WcjdmNXR4aDhaWWZNN082Vm9TZw?oc=5",
      "time": "2026-12-01T20:45:48+00:00"
-    },
-    {
-     "title": "Applied Materials Inc Stock (AMAT) Moved Up by 3.05% on Dec 1: Drivers Behind the Movement",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeVlMVTNmQzFnNEJLenQ5Z2RIQVFncW95YVNyWHZWS1ZaeUNZZkp3N1pXbjRyME12STFlMU1tbHlwM05KVzJGNGxzUk95YjR6dTY3YkEtVW9rd0RhUnd3U0ctQkxrM1U3MmlCVmhMY3dya21qZE9OTGRaN1k5NEVnZEdacDBuUVBZX0FN?oc=5",
-     "time": "2026-12-01T19:15:30+00:00"
-    },
-    {
-     "title": "Applied Materials Is Up 31% in a Year. Its CEO Sees 2027 Chip Equipment Demand Up \u201cMore Than 30%\u201d",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONXFSVUE0V2FXYV9zZ292Z3dPTjZ5Y1dqOVQ5TXhIeTlBRmNzWXZnY3hESnpvejZ3bmd0UmUza2JJeHh6S21JVGZ0RG9QOXB2U3NCWXNZQWtVbWVScHJxRTRRNjloX2ViZ2M4UUg0OHdsd3U5VnlQc1dRcERHanhINDNVeXU5dHRrenozWEF3T0dqUlQwQlpSdXBqa1B3Y2hIT1ZsMlMxUDdZUkxRNWpTbGxsOTFrMExxUl9yOUFXeWRtZFBIcEt1SS12Zw?oc=5",
-     "time": "2026-12-01T15:33:45+00:00"
-    },
-    {
-     "title": "Applied Materials, Inc. (AMAT) is Officially the #21 Stock Among Hedge Funds",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM3kzNV84MXFIaTBYbzJxSGVwNXhyWkMwZHI5QXMzeWtqWm0zZkRHcWoxMHZUeVJ1X1JDLWJweXM2Mmg3Rl9qdUNKOUZ6cDFHc0dsZTlLaUlxMmtvcGVaeE5rcDNVVExyaVRDbFh1aEp3bkVhMVQ4b2RHV1d5ZEEwdTYwTEgzaDl4QWZuQkt6X2NDc3k0TnV3XzVvMXNPQnpBdW1Maw?oc=5",
-     "time": "2026-12-01T13:49:05+00:00"
     }
    ],
-   "brief": null
+   "brief": "2026-12-02-AMAT"
   },
   {
    "symbol": "NVDA",
    "name": "Nvidia",
    "list": "portfolio",
-   "price": 149.61,
+   "price": 151.28,
    "prev_close": 156.67,
-   "change_pct": -4.5,
+   "change_pct": -3.4,
    "trigger_change": -3.8,
    "peak_change": -4.5,
    "first_seen": "2026-12-02T15:07:20+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 451.58,
-    "change_pct": -3.33
+    "price": 455.03,
+    "change_pct": -2.59
    },
    "chart": {
-    "ema8": -2.2,
-    "ema21": -9.3,
-    "sma50": -24.4,
-    "sma200": -26.0,
+    "ema8": -1.3,
+    "ema21": -8.4,
+    "sma50": -23.6,
+    "sma200": -25.2,
     "momentum": false
    },
    "headlines": [
+    {
+     "title": "Nvidia Falls After CEO's Marathon Interview With Lawmakers",
+     "publisher": "Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkxaemZ0dnBTRHNMN25fbTJXZGFPSy1ONHVvTG95T2h1ZDAwd1BoLWx2UmQ3djZ0bUpkNHlNZU1obG1sRWo1ZWxvOVNtVUxwYmE4QVphQnpXNld4ZTdZb2FSaHVGQ0xRdXpBTGF5RkxnQVVSY1N3T1cxdm1iVjEzSGVhQVpLZkxuOVlrbG9nM2g4MmhPOFNoSUZqMDhQSFVoQWc?oc=5",
+     "time": "2026-12-02T15:46:00+00:00"
+    },
+    {
+     "title": "CEO Jensen Huang Reportedly Just Made a Startling Revelation. Here\u2019s How It Could Impact Nvidia Stock",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWHdDWGxKVmVMWFFsYWxPUmNicURpaXN4NGJlekhEdDRjbm1kQzJhaDNOZ0FieXpXSkp3NF9UZGdwZlhNbnJ4Y2RCajc0RjdwTEIzaEpicjFhWDZtVzl5YlJQVklZdEFFVkVuRW1SRFBmWlNQYW5QbGI2a3MxVTlwbUlwa0EzVHVCbXJUeFJucklicTFjakhBZmhzV19Iek1yUjZjOWh0TWNLZFU2clM5RHZsM3JDZmFXd0hJUTJZenF4a2tlZVA0VlNoOGNqXzEyQkRVTExMRXJvUms?oc=5",
+     "time": "2026-12-02T15:25:15+00:00"
+    },
+    {
+     "title": "Nvidia (NVDA) Begins Sweeping Governance And Compliance Overhaul",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeVRacUtLRUI3STc4WFNPOXVqY3BqM3gtTXJOQl9GakNFVGFTdktaRUdnT19xU1prdFFsazhmQm95UVpZcWdFS1pvMTludXV1a3VFSTFObWxwYzRnZ1BXYmVLc2dFUFdjempYc0ZmeUVvbWVTUGJaWnAta3ZYekl4V3d5T1pUVFNkQ2swYnJ6MVdDOFVWekJhbGR2MnFpMF9jYmo4eg?oc=5",
+     "time": "2026-12-02T15:14:01+00:00"
+    },
+    {
+     "title": "Nvidia\u2019s Washington Problem Isn\u2019t Over as the Stock Falls",
+     "publisher": "Barron's",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzeTNLMXhoX0hFX182OFVickRUNmlJN0ktY1RtY0lMdm1xQUNuUnBvY2Ftb1NacHVMd2g4aUpxdUt6cUpjQ1l0djlPQW5wWHNfWTR0ZWtpNlFFZklxeUtTSnJvdjBzcGdpWEwxY2lXRkpuUXhocHZNbw?oc=5",
+     "time": "2026-12-02T15:06:00+00:00"
+    },
     {
      "title": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.",
      "publisher": "The Motley Fool",
@@ -138,62 +162,44 @@
      "time": "2026-12-02T13:55:02+00:00"
     },
     {
-     "title": "Nvidia\u2019s Washington Problem Isn\u2019t Over as the Stock Falls",
-     "publisher": "Barron's",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzeTNLMXhoX0hFX182OFVickRUNmlJN0ktY1RtY0lMdm1xQUNuUnBvY2Ftb1NacHVMd2g4aUpxdUt6cUpjQ1l0djlPQW5wWHNfWTR0ZWtpNlFFZklxeUtTSnJvdjBzcGdpWEwxY2lXRkpuUXhocHZNbw?oc=5",
-     "time": "2026-12-02T13:49:00+00:00"
-    },
-    {
      "title": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing.",
      "publisher": "The Motley Fool",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSVlWQjEzWjM2LWtwMWJXZVNXc3o1bEFLTUo3TkxNZnVqcEJ0bEV0ZGU4aXY1SVctcVJvUnM4ZEJTczNEUHZQVmlNLUxsc2owTmxwRENyLWZWMFU2ampncnBfUHFHckxaTnN4b2tuWHZhS1VYbFJmYWtpdXZfSDlyb2ZxQVFGUUhaV3R5c0xiWXhocUZ5dEhPXzRJYnh4bVJPd0hIZHN6b21FNElteExkQzJzU1pnOWM1V09Qd0dXRnJ4Z0VRV0gtbzF4c0x3bkxC?oc=5",
      "time": "2026-12-02T12:59:02+00:00"
-    },
-    {
-     "title": "Nvidia's deals with Israel, Qatar for GPUs signals wider adoption: Wedbush (NVDA:NASDAQ)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGhMbHpIenRXc2tyU2JrSUVNWElVV1NCaWJMN1d0RjJZUVpKaDBVRUdtcnp0VmRRTWZDUkpPdF9NOGZ4Z0ZTbk1vOW84MXNsOTB0N0FEZ2JfVHl1TmdqbERqZFVxVmdadnFaUmNWVzFCWVBoRkRsa01Qbm5RYU9tVk1GVVVzNmdWb1c4MGI2S3hGNkthakVIakZ2UUNqOGU0bloxQ1lBV2lOS1NmTnc?oc=5",
-     "time": "2026-12-02T12:52:40+00:00"
-    },
-    {
-     "title": "Nvidia (NVDA) Stock Slips Before the Open as Lawmakers Press Huang on China Chips",
-     "publisher": "Blockonomi",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeE14YUhYbUxQTjJSaHhBVThkMkxFZUVlbUItUko1VjB5OEd3dTlDWll2Rk5HaGk4clNuMzJiTVVlTTB3RDhiZHhqX21TLWtCaHJLYzJ2SEJmaHNPcDdqTDF3WmFRQy16WTBvdEIzYlJfT2NVN2pTaEZkZjJNbXJTN0t4N3ZyYVlRd0VKWHNKMjE0VVktX0FkUHF6c2xrYWUzclNlVkVR?oc=5",
-     "time": "2026-12-02T12:52:32+00:00"
-    },
-    {
-     "title": "Buy Nvidia Now, Before Jensen Huang Testifies",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS05FdVhyNXM4TjYteHh5X0szWTkxMjZIUHBKRDlzLUhEektXTTl2djJiQzZHQmE3Qk9aRzZObVQyR0lWZndsc2JXcEQ1dF9FRUNLU0ZudzhDWENfd0xpakRGSU1JV081QnFLSHZmODdQd3ZuVzNrMDgtTktIQ2hPSzVPN0s0RVBDdGRYQ1FVaGU?oc=5",
-     "time": "2026-12-02T12:31:01+00:00"
     }
    ],
-   "brief": null
+   "brief": "2026-12-02-NVDA"
   },
   {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 99.04,
+   "price": 100.16,
    "prev_close": 103.64,
-   "change_pct": -4.4,
+   "change_pct": -3.4,
    "trigger_change": -4.4,
-   "peak_change": -4.4,
+   "peak_change": -4.6,
    "first_seen": "2026-12-02T15:27:37+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.91,
-    "change_pct": -0.9
+    "price": 99.15,
+    "change_pct": -0.66
    },
    "chart": {
-    "ema8": 1.2,
-    "ema21": -13.3,
-    "sma50": -39.5,
-    "sma200": -44.9,
+    "ema8": 2.1,
+    "ema21": -12.4,
+    "sma50": -38.8,
+    "sma200": -44.3,
     "momentum": false
    },
    "headlines": [
+    {
+     "title": "Nebius Expands Partner Ecosystem: Can Enterprise Demand Fuel Growth?",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTEsyY2FvMGlYRGx1WXg0cjFiM212Uk00V2FxNkJWWnZOX0RGTjc1Znc4RENUNjBSY2V4ZzdOVHJEZFNiUmFQOXJ1RVZqeU5YRWFGN2pWazBCWEhmS2ZLU3ZSMlUyWHA0eU9YN2JFSEJBb3dqdFhHeElyaGtjajNxZGpRbTNnbDVzZFlINncyMUdMMWJHX1Y2RWxiRkRJWnJQekZPWkFpaFpta19uVkZfUFppS3o3UGhITHRDVUxxTQ?oc=5",
+     "time": "2026-12-02T13:35:00+00:00"
+    },
     {
      "title": "Nebius: The Nasdaq Scare Has Not Changed My Buy Rating",
      "publisher": "Seeking Alpha",
@@ -205,6 +211,18 @@
      "publisher": "TipRanks",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVTdhTTVsaGZLY200cEdFVllnbC1JTDBQMWR3cVRRTkN3S2NlRWZPeS1ydUhYT3dCVXpxVlMzZjFobUZsbl9vZG9ZdHh5NmtUbENtcVg1WTNMX1JHVEd6LWk4MElKT0NMb2xoVEpaM21zY0xMYWNyX0pFcEpnOHJfd2FQdmRNRmZ3MEQtSlMzTFl2a3VoRS1ReE01Rm1hWms2cEJFR3Q5TEt0TkdoN2c4YzZ6cDBDYlQ4OXBFNA?oc=5",
      "time": "2026-12-02T08:12:36+00:00"
+    },
+    {
+     "title": "Nebius Targets Up to $13 Billion in 2027 Sales. Can Capacity Catch Up?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFFuYTNZMmdHZjBPdll3akVBa2d1WmJEZUNkSkVMSUFrWVRuRldiOXhyTUdpeFpLVE8tb3oxbWw0RFJ5aEFWaTM3V1V3bGcxcm5ZRjNJcUs0TUl3bkIwYU1KMzI1dkdFdHBacEREYTN4Q2JVMmdmQjA1U2U0NWdWWkFXSHN2b2kyRDg0Vk5JdVB6a204RXFyenVn?oc=5",
+     "time": "2026-12-02T00:18:00+00:00"
+    },
+    {
+     "title": "CoreWeave (CRWV), Nebius (NBIS) Rebound as Nvidia Defends Neocloud Model",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcGVrSl9kZzRreUM4VHY0dHB6UWlhM2ZSS1lhMEthVVlxblVRUVJYLTNETDFGOGs3Y0hrZWZnQjFhaGV2OTlZU1dmZG1lbTJUTzQ1U0ltaTZYM2tyYS02RFRuTjhoQTZEZ2hrSnJRQUJuazJveVVVTDZiSTdMNVVBN2dickFfaDJuUTFkM0ZxTUlBQlZuWEpBb0djRlNQcVF2LXFnX0xZNGpjQQ?oc=5",
+     "time": "2026-12-02T00:07:46+00:00"
     },
     {
      "title": "Nebius Group (NASDAQ:NBIS) Stock Jumps 8.7% - What's Next?",
@@ -223,24 +241,81 @@
      "publisher": "TradingView",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV0h3cmVXVmRRbUpFM1MyR2o1ZXZ5YlBDZVpCYWdpeFViNHB4WS1DVTlza3dzY3JVbGc0ank4M3VzQnlGS2kxTlN3cjdTU0dvZWdFSzNyYWpWRGdEZHZoM2IwYzJMWHJKLVo4cGY5alFocEhLVG5HZWtwUDFSTGdvR3ZaV3NrWS10UE9telM5ODVCelpmdlJtQ1k0ZjlvNXBST1gzenp1VzlDdHpuR1N4ZG5EM3VXbXVUUHQyNDUwaXBYbS1RUkxN?oc=5",
      "time": "2026-12-01T19:41:57+00:00"
+    }
+   ],
+   "brief": "2026-12-02-NBIS"
+  },
+  {
+   "symbol": "AXON",
+   "name": "Axon",
+   "list": "watchlist",
+   "price": 339.63,
+   "prev_close": 351.44,
+   "change_pct": -3.4,
+   "trigger_change": -3.4,
+   "peak_change": -3.4,
+   "first_seen": "2026-12-02T16:38:36+00:00",
+   "sector": {
+    "etf": "XLI",
+    "name": "Industrials",
+    "price": 170.83,
+    "change_pct": 0.48
+   },
+   "chart": {
+    "ema8": -0.1,
+    "ema21": -1.3,
+    "sma50": -11.1,
+    "sma200": -26.1,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "30 large-cap stocks flashing Sell ratings as year-end approaches (WY:NYSE)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbk1lX1NucEduWHMzQUJZeloyclR6cllhaDlVaDVTQ0Fkb2I4R1RsazZjTEhKWWJiYlFXMHBwX3dNX0FpbC1pVm1YbDZybF9sYXVvbnQ0TFRKcnFVOE41SWdieExhQm1QeFB5ZE5HVFpxLUdTakdHVXp6ODVQcjJlOWo5a08wb1lmS0todkU2aVNianpNZ2hycVYwblNBc1BNQ0pydzZZV3dpeU5NMmlxOTl4UER2bDl4QTRzUW8tUXdxTXJfYVJsTS1tNlB5cGNZeUh2N2k5bmpQaTBjWXRIcFN2MlM4LVYwaUlmX3VkajZua1Bzd0ZtVjBNRQ?oc=5",
+     "time": "2026-12-02T14:35:24+00:00"
     },
     {
-     "title": "Nebius Stock Jumps 12.4% as New Partnerships Fuel a Sharp Recovery",
-     "publisher": "Blockonomi",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR1E0RnhEQmVpMWZwUjU3ZF9NTWhTU3NfTW9VcnNCT3oyV3pBXzAtZjVxcldyTWQxNWtndlc5ZjZaR3M3eVhBYkE2OWE1S0JES1VuTVFfU0Y4dW1aTktTUVpWMmE0VFBVSkpBODhnZC0wcmhnd3VwZkU3SlBBMlJYU0VZN284VlJHaWZKaVlJSnhrcm8?oc=5",
-     "time": "2026-12-01T19:23:48+00:00"
+     "title": "Why Axon Enterprise (NASDAQ:AXON) Fell on the S&P 500: Counter-Drone Deployments Slipped Into 2027",
+     "publisher": "kalkine.com",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZlJuXzRNT0NIejd6VWZPYnphLU01ZkctOEpDeV9LcE4tQVBuVnZmWlJCdGhwdFpGbzdBNXRNSV9aVzZ1dkJ2U25Ma3k3VG5SY0p4ZEljaUFFZ3Fhd3otYVYwSmVsMHZBS2FmTEk0SFBWVE1VN1EyaG1zNF9xeXp5YXp2SlFNQjFud2VVMGdVQ0t2SGJmNXUxNngyNmZvSkdjVmh5XzFzM0c4U09ud3BNM24tOWZFNExBc3FubW55dGVuUi1MZU5yaTVB?oc=5",
+     "time": "2026-12-02T12:52:00+00:00"
     },
     {
-     "title": "Nebius (NASDAQ:NBIS) Jumps 13% as a UBS Technology and AI Conference Fireside Chat Approaches",
-     "publisher": "Kalkine",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY2xubGxiWVo4MkFXMlNrRnc4RHloSjhXWDg1TFgtT0pVUHc0bEQwR3FNS0RZdEtTbDR4cGxERVREMkxfNTlNYVpTa1pCc09UQTRHUTg3MmlmUGVSNDJfVndDbVJKc0hzWFY4RGdOOGFKVnhOWlZhMHVTajV1NjNoNVNKTUxEbENkS3RwUFJEeG44LXhoZkhxQVZHY08yY29RWE9wOHJ4cTU4bk9HSnJaZEI2UFRlcUstanp2RzlUWnNTZ0pjVEhmYXVWMnlmTTk0NkxlMHpFTzM?oc=5",
-     "time": "2026-12-01T19:12:00+00:00"
+     "title": "AXON Dec 2026 325.000 call (AXON261204C00325000) stock price, news, quote and history",
+     "publisher": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FdnU1eFVzcnVkUURmZW1VN09aTndyNktQX1N2NGZ5Z3VUX2J2OFpseV9hREtYWFg2Uk8yQ2ZoemxzY1BCQWg3d2hDRXVIZjUwZGg2VTh6MVFqRHl1Sy0wREFkSmI3UQ?oc=5",
+     "time": "2026-12-02T09:50:32+00:00"
     },
     {
-     "title": "Why Is Nebius Stock Up Today? Shares Jump 12.4% to $107.13",
-     "publisher": "Around Prague",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMVRsWW5nYTdpMnZkZUcxVE42YmNqWVlhNXpKS21zeXRHOXh6VDh0Q25GZHV0dFdGNTVSSndkazZqdFRCeFhnUGMySFVoM1J6YnBfdWlfVDRra3JMZUZTaUJzZC14MWR0RGN1bGRkNkpHdjctX3IxNzNrb2E1VllLZ29GM3hUWk5VWEVwcWhnZmtENjBJ?oc=5",
-     "time": "2026-12-01T17:52:37+00:00"
+     "title": "Astronics (ATRO) Stock Looks Near Fair Value After Its Huge Five Year Run",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX2c4cVJqTVQ0MVgzd2lxVjJldERESl9NcjZIZTZZdU9kOEF5NFo3Y05BaTMyMmpWWDlyZXBuWEJCM2lIS1JTZl9pbFVrUmcwVFNuZFVHaV90eDBqaGVfT1VnT0JuNGJveHlEM2F0dzctQVZzRHhfekJwYXFyLXAyRnNFTkFFRFR1NGFKcDRCeUpfR1ZQdFpVZC1PUm0?oc=5",
+     "time": "2026-12-02T00:15:00+00:00"
+    },
+    {
+     "title": "Is Axon Enterprise Inc (AXON) a Bargain After 4.1% Drop? GF Value Says Undervalued",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUUpwUE5BeWFEcEdlNjRxTmF5Q3Y4QUFLenJXUkN0M1c1cUZ0RUJHLWVTZ08wQXAtWTB2elVOLWJYWk9RMXQzdVJxdzZPWkJPOF96dUtBRE5NRGNsVVYzMFRFVUo4Uld5eTMzQ3Z1eHowTmwxR0k3bk1Dbkt0T1VxTWV1RHdUVWo4NGFzNlRwYnAzZk81cUhmY0gtaFhRYXBuWVN0Sl9IYUFqMHpqX3RBUDV3ZDNDZUk?oc=5",
+     "time": "2026-12-01T23:05:35+00:00"
+    },
+    {
+     "title": "Axon Enterprise Inc. stock underperforms Tuesday when compared to competitors",
+     "publisher": "MarketWatch",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORXFLRXB1M1lnUXJtcHJmOU5hZFFsTzZjek1INkFCV2lHa3ZTSDEzcUJ1ZnpwekNYNTJwX0dxT1ZzdTJfYl9Va21VYjBHLTdlU0kyMU1pM2FseHU2Rnc2TnE3eEp4eHljUk54T0V1aVBROTZtTDU4bUFSeVBEdkpmcFpsMHdKU0tPYWpwb3JWaTRNdkFZRURwOGhpbGFsREl3UlNmSTNmNlpYV01uUmFiWEJTSDZrQklzQmFUNFpWdWJnaU5LSTVtdzYzeEpEN1JOdkk4NGVReU1EMV9vd2E5cThZQVNwbUQ0R1E?oc=5",
+     "time": "2026-12-01T22:00:00+00:00"
+    },
+    {
+     "title": "Power Solutions International (NASDAQ:PSIX) Stock Surges 11% as Investors Look Past a Chairman\u2019s Resignation",
+     "publisher": "kalkine.com",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcU1ldmpkbW8taFdKZThuMThsblprZkpYY2dPT01yczVRcmFWSGxVOUJLLUhZMkZwXzdyd1VMZHhCR1hQSDl3M0FMVmUwMDU5d2Q3djZhZlRaVWlseDl4dXBUWEJYVjV3VFRDVlNPcERsVXFzN3JzUkUzeFlhcVU5OFhmdnRjTHRuS2k5bndxbjhKajRDejdXR0xnSTRmZ1htcmNiZGZ2QWtXMlZNaS1OdDk0MnRQRDdJTTVlaVQyem1hZlg5VXNkTUxWVnN5bTBSaVlHb2tkaw?oc=5",
+     "time": "2026-12-01T20:30:00+00:00"
+    },
+    {
+     "title": "Why Is Primoris Services (NYSE:PRIM) Stock Up 9% Today? A Bounce After a 74% Slide",
+     "publisher": "kalkine.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSG12TUpCdVB4dFhRc1VlNWlyYktuQjhOUU02OEh4Z1NaTG1LaHQwT1FlbDE1NlZIUjJZX3lKYXprZjFYbHFKTzF2LXg0YVh0ZzV1dFRVWGRISC1tVmpBdW1DeHlrSXlQQUo1ME9FRHg5ZEN2YVRlc2ZlVTd5LXZPOGhSSTVmdGVORlAxWUNQTTYwS05SWDZGcHBpajNkZkF0bE9PTVh5R0JOX3ZibnJpWXdkdw?oc=5",
+     "time": "2026-12-01T20:30:00+00:00"
     }
    ],
    "brief": null
@@ -249,23 +324,23 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 226.72,
+   "price": 228.27,
    "prev_close": 232.97,
-   "change_pct": -2.7,
+   "change_pct": -2.0,
    "trigger_change": -3.0,
-   "peak_change": -3.0,
+   "peak_change": -3.3,
    "first_seen": "2026-12-02T14:57:11+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.91,
-    "change_pct": -0.9
+    "price": 99.15,
+    "change_pct": -0.66
    },
    "chart": {
-    "ema8": 0.5,
-    "ema21": -0.9,
-    "sma50": -7.0,
-    "sma200": 25.8,
+    "ema8": 1.1,
+    "ema21": -0.3,
+    "sma50": -6.4,
+    "sma200": 26.6,
     "momentum": false
    },
    "headlines": [
@@ -274,6 +349,12 @@
      "publisher": "MarketBeat",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb3VJOVA5RUhkZEZIaHlKTkMwUWVBMzF2R0dCakxmUXRwbGNaTjRFOXdYS2FhT09tVGlTMElnUThINjE3b0tZaXdwa090bzlxVy1QNmp2QjU5cVUtWG9VVEdRTVU1S3ExSHFSNENCbDJNbFVrVl8tMV9WSDVPNmFBZS1hcXRrTjhjLTUwa0FrOHpSQlZXMUl4bWE3MnB0cFlWWVA1LUdueHBkMUp3NjRqZHBBcFJwLTJtRWc?oc=5",
      "time": "2026-12-02T13:43:21+00:00"
+    },
+    {
+     "title": "35 ETFs Add to CrowdStrike (CRWD) Holdings on Monday",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZHNKeWZBX3hiYi1GbHp2SURXVlJ4ZVYyS3BqU3ZfdjhXNVNsRk1RbWItWFNKOG5ORUpqUEtpN2RvOFVCbkZ1ZGJoTDdxN2FqTWhFNy1RdXIwWFY5N2RUWlcxanVKZkxPNkZieUI2akhEUms3czdSamR5T3RsTEcyc1dYcUQ4eG91bVdvVjRrc0R0ZHc?oc=5",
+     "time": "2026-12-02T11:52:40+00:00"
     },
     {
      "title": "Why Is CrowdStrike (NASDAQ:CRWD) Acquiring Zscaler in a Stock Deal?",
@@ -300,25 +381,19 @@
      "time": "2026-12-01T17:13:10+00:00"
     },
     {
+     "title": "CrowdStrike stock price today",
+     "publisher": "JournalArta",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSDdydTFqYWd5c3pPZFVxWjFkSzlwQnZkM2xmYkM1ejZzMGtWTVFMWkg0dUNxWUctMHNOYUd2V3pPZEQ2Q1l3Qk9NOUF2UVd6T29PS1F1VkRydmd5eHpsNHdxcVgzbXB3a1ljQ2VoOFdXaXNrX054dlNuVHNXOUNhTHZ0czBKMC1wRmJUd2ZDMGdHSEVNRkkxcDl1TUU3R1NLSUs3Z0Fyem9lNXB5MGl0RA?oc=5",
+     "time": "2026-12-01T16:13:56+00:00"
+    },
+    {
      "title": "CrowdStrike\u2019s $44 Billion Zscaler Deal Could Mean 16% Dilution for CRWD Stock Investors. Here\u2019s Why an Analyst Still Likes It.",
      "publisher": "Barchart.com",
      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMXhpVXBxNkpteXFORXBWR2p2VmZFN1NBVXhCaVFObnlEc3o5SmpmcmVlWXh5dWpoSG83d2FaQTkzOFphN1RvNUJ6M0xWUHhBOFozRS1Ebm5lb0trN1htY181bFdhRF9RMEdCeGIwOTRFeUs2NzJyck04UlNqa3VYUS1TczcySHhuVUc4dnJGY0Ewa0RkcXBDeWd1WFgzeWljcGh2ekdsRzlyV0tqUlpBSWtVbW9NckFBRjFXYjlHQUxhQzl3azJJUnJoQUNiZjhDWGpZLXZTTzh4cHotSGRsOUQ4bzRQczFNUUtnUExvczROZWV1Nnh3?oc=5",
      "time": "2026-12-01T16:07:58+00:00"
-    },
-    {
-     "title": "CrowdStrike (CRWD) expands AWS ties, size undisclosed",
-     "publisher": "Mugglehead Investment Magazine",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHF1dFdlQjdBSEdsdnpGYzFMWFpwa0k5ZTR6N1pWMTdHeHM1b0p1NXFJdEtpOHEySHZzY1VCNmVtZGVheGJuUFh3LUxKVmJIXzlpNi1OZEEzeFNSV1V2WkNhQjUybkEwWm5Ka1B6cGV3RnJvTE1CMnZadjk5cUZMOGh3NjhNbVND?oc=5",
-     "time": "2026-12-01T14:52:05+00:00"
-    },
-    {
-     "title": "CrowdStrike (CRWD) Expands AWS Pact With Multi-Billion-Dollar Commitment",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmpDOU5YY0NtNFNFdGFDTEF5N1hqdHBzeXZrS3B3QTBaNWNOTHNwZ3BsZ2tjRm5QOHJvLWxYaktrY19lWkhxcFlVUUhsSVFja1daNkxPekxaQnBUSzhmTkVWUTFUQVZjdGtnVTAyaENWdnV1VnVoRzkya3ZfMmxoNWFab1BWMUlWaFFRdWVGelNmRnpKWDZpRG5wQ2ROdWQxUnVhSklYbmxfamM?oc=5",
-     "time": "2026-12-01T14:08:15+00:00"
     }
    ],
-   "brief": null
+   "brief": "2026-12-02-CRWD"
   }
  ]
 }
