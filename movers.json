@@ -1,22 +1,22 @@
 {
  "date": "2026-12-03",
  "threshold": 3.0,
- "updated": "2026-12-03T19:00:17+00:00",
+ "updated": "2026-12-03T19:05:27+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 738.25,
-   "change_pct": -0.08
+   "price": 738.63,
+   "change_pct": -0.03
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 671.0,
-   "change_pct": 0.71
+   "price": 671.48,
+   "change_pct": 0.78
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 79.98,
-   "change_pct": 0.23
+   "price": 79.99,
+   "change_pct": 0.24
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 274.83,
+   "price": 275.97,
    "prev_close": 239.25,
-   "change_pct": 14.9,
+   "change_pct": 15.3,
    "trigger_change": 13.3,
    "peak_change": 16.2,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 102.96,
-    "change_pct": 2.55
+    "price": 103.12,
+    "change_pct": 2.71
    },
    "chart": {
-    "ema8": 15.2,
-    "ema21": 17.4,
-    "sma50": 12.5,
-    "sma200": 51.7,
+    "ema8": 15.5,
+    "ema21": 17.9,
+    "sma50": 12.9,
+    "sma200": 52.3,
     "momentum": true
    },
    "headlines": [
@@ -96,47 +96,26 @@
    "brief": "2026-12-03-CRWD"
   },
   {
-   "symbol": "BTC-USD",
-   "name": "Bitcoin",
-   "list": "watchlist",
-   "price": 51800.0,
-   "prev_close": 58865.8,
-   "change_pct": -12.0,
-   "trigger_change": -10.4,
-   "peak_change": -12.4,
-   "first_seen": "2026-12-03T14:56:58+00:00",
-   "sector": null,
-   "chart": {
-    "ema8": -10.8,
-    "ema21": -16.4,
-    "sma50": -27.4,
-    "sma200": -27.2,
-    "momentum": false
-   },
-   "headlines": [],
-   "brief": "2026-12-03-BTC-USD"
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 113.98,
+   "price": 114.55,
    "prev_close": 102.32,
-   "change_pct": 11.4,
+   "change_pct": 12.0,
    "trigger_change": 7.2,
    "peak_change": 14.1,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 102.96,
-    "change_pct": 2.55
+    "price": 103.12,
+    "change_pct": 2.71
    },
    "chart": {
-    "ema8": 11.8,
-    "ema21": -0.5,
-    "sma50": -29.4,
-    "sma200": -36.6,
+    "ema8": 12.2,
+    "ema21": -0.0,
+    "sma50": -29.1,
+    "sma200": -36.3,
     "momentum": false
    },
    "headlines": [
@@ -192,25 +171,46 @@
    "brief": "2026-12-03-NBIS"
   },
   {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "list": "watchlist",
+   "price": 51942.3,
+   "prev_close": 58865.8,
+   "change_pct": -11.8,
+   "trigger_change": -10.4,
+   "peak_change": -12.4,
+   "first_seen": "2026-12-03T14:56:58+00:00",
+   "sector": null,
+   "chart": {
+    "ema8": -10.6,
+    "ema21": -16.2,
+    "sma50": -27.2,
+    "sma200": -27.0,
+    "momentum": false
+   },
+   "headlines": [],
+   "brief": "2026-12-03-BTC-USD"
+  },
+  {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 399.27,
+   "price": 399.55,
    "prev_close": 422.37,
-   "change_pct": -5.5,
+   "change_pct": -5.4,
    "trigger_change": -4.0,
    "peak_change": -7.1,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 102.96,
-    "change_pct": 2.55
+    "price": 103.12,
+    "change_pct": 2.71
    },
    "chart": {
-    "ema8": -0.7,
+    "ema8": -0.6,
     "ema21": 5.8,
-    "sma50": 24.3,
+    "sma50": 24.4,
     "sma200": -1.1,
     "momentum": true
    },
@@ -270,7 +270,7 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 342.75,
+   "price": 342.77,
    "prev_close": 331.23,
    "change_pct": 3.5,
    "trigger_change": 3.8,
@@ -279,8 +279,8 @@
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 465.11,
-    "change_pct": 2.13
+    "price": 466.09,
+    "change_pct": 2.34
    },
    "chart": {
     "ema8": 2.1,
@@ -345,23 +345,23 @@
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 88.0,
+   "price": 88.24,
    "prev_close": 90.04,
-   "change_pct": -2.3,
+   "change_pct": -2.0,
    "trigger_change": -4.5,
    "peak_change": -5.3,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 102.96,
-    "change_pct": 2.55
+    "price": 103.12,
+    "change_pct": 2.71
    },
    "chart": {
-    "ema8": -3.1,
-    "ema21": -10.7,
-    "sma50": -26.8,
-    "sma200": -21.9,
+    "ema8": -2.9,
+    "ema21": -10.4,
+    "sma50": -26.6,
+    "sma200": -21.7,
     "momentum": false
    },
    "headlines": [
@@ -420,23 +420,23 @@
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 357.0,
+   "price": 358.46,
    "prev_close": 354.95,
-   "change_pct": 0.6,
+   "change_pct": 1.0,
    "trigger_change": -3.7,
    "peak_change": -4.5,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 172.49,
-    "change_pct": 0.94
+    "price": 172.66,
+    "change_pct": 1.04
    },
    "chart": {
-    "ema8": 3.1,
-    "ema21": 3.0,
-    "sma50": -6.2,
-    "sma200": -22.3,
+    "ema8": 3.4,
+    "ema21": 3.4,
+    "sma50": -5.8,
+    "sma200": -22.0,
     "momentum": false
    },
    "headlines": [
