@@ -1,22 +1,22 @@
 {
  "date": "2026-12-03",
  "threshold": 3.0,
- "updated": "2026-12-03T15:47:29+00:00",
+ "updated": "2026-12-03T15:57:33+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 735.88,
-   "change_pct": -0.4
+   "price": 736.98,
+   "change_pct": -0.25
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 669.24,
-   "change_pct": 0.45
+   "price": 671.3,
+   "change_pct": 0.76
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 79.86,
-   "change_pct": 0.08
+   "price": 79.78,
+   "change_pct": -0.02
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 273.29,
+   "price": 272.79,
    "prev_close": 239.25,
-   "change_pct": 14.2,
+   "change_pct": 14.0,
    "trigger_change": 13.3,
    "peak_change": 14.6,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 102.06,
-    "change_pct": 1.65
+    "price": 102.28,
+    "change_pct": 1.87
    },
    "chart": {
-    "ema8": 14.7,
-    "ema21": 16.8,
-    "sma50": 11.9,
-    "sma200": 50.8,
+    "ema8": 14.5,
+    "ema21": 16.6,
+    "sma50": 11.7,
+    "sma200": 50.5,
     "momentum": true
    },
    "headlines": [
@@ -99,23 +99,23 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 110.23,
+   "price": 112.22,
    "prev_close": 102.32,
-   "change_pct": 7.7,
+   "change_pct": 9.7,
    "trigger_change": 7.2,
-   "peak_change": 8.4,
+   "peak_change": 9.7,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 102.06,
-    "change_pct": 1.65
+    "price": 102.28,
+    "change_pct": 1.87
    },
    "chart": {
-    "ema8": 9.0,
-    "ema21": -3.5,
-    "sma50": -31.7,
-    "sma200": -38.7,
+    "ema8": 10.4,
+    "ema21": -1.9,
+    "sma50": -30.5,
+    "sma200": -37.6,
     "momentum": false
    },
    "headlines": [
@@ -174,18 +174,18 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 54355.9,
+   "price": 54527.3,
    "prev_close": 58865.8,
-   "change_pct": -7.7,
+   "change_pct": -7.4,
    "trigger_change": -10.4,
    "peak_change": -10.8,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": null,
    "chart": {
-    "ema8": -7.3,
-    "ema21": -12.6,
-    "sma50": -23.8,
-    "sma200": -23.6,
+    "ema8": -7.0,
+    "ema21": -12.4,
+    "sma50": -23.6,
+    "sma200": -23.4,
     "momentum": false
    },
    "headlines": [
@@ -244,23 +244,23 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 393.52,
+   "price": 393.16,
    "prev_close": 422.37,
-   "change_pct": -6.8,
+   "change_pct": -6.9,
    "trigger_change": -4.0,
    "peak_change": -7.1,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 102.06,
-    "change_pct": 1.65
+    "price": 102.28,
+    "change_pct": 1.87
    },
    "chart": {
-    "ema8": -1.8,
-    "ema21": 4.4,
-    "sma50": 22.6,
-    "sma200": -2.5,
+    "ema8": -1.9,
+    "ema21": 4.3,
+    "sma50": 22.5,
+    "sma200": -2.6,
     "momentum": true
    },
    "headlines": [
@@ -319,23 +319,23 @@
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 85.55,
+   "price": 85.73,
    "prev_close": 90.04,
-   "change_pct": -5.0,
+   "change_pct": -4.8,
    "trigger_change": -4.5,
    "peak_change": -5.3,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 102.06,
-    "change_pct": 1.65
+    "price": 102.28,
+    "change_pct": 1.87
    },
    "chart": {
-    "ema8": -5.3,
-    "ema21": -13.0,
-    "sma50": -28.8,
-    "sma200": -24.1,
+    "ema8": -5.1,
+    "ema21": -12.8,
+    "sma50": -28.6,
+    "sma200": -23.9,
     "momentum": false
    },
    "headlines": [
@@ -391,26 +391,101 @@
    "brief": null
   },
   {
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "list": "portfolio",
+   "price": 343.74,
+   "prev_close": 331.23,
+   "change_pct": 3.8,
+   "trigger_change": 3.8,
+   "peak_change": 3.8,
+   "first_seen": "2026-12-03T15:57:33+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 469.08,
+    "change_pct": 3.0
+   },
+   "chart": {
+    "ema8": 2.3,
+    "ema21": -2.0,
+    "sma50": -15.8,
+    "sma200": -23.1,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Chip Index Holds a 36% Gain for 2026 as December Begins",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPalBlekVrRDUwQTlXRFpfNE91anVkeEZza25LTUpaMUs3LVFqeEFpWDJSN3lra2tsdU4xbkJFRUZFRDN0eHBDTl9tUXJzcWdZajRNbWc5MVdYNnh0VWFFU1dyaVowNkFPYTU0eTVXMlJGQldxSGhfeFh4NkFlNFNRZ3lqNTNZaUdXODB2NTlpa2VJZjhu?oc=5",
+     "time": "2026-12-03T14:49:16+00:00"
+    },
+    {
+     "title": "Applied Materials Stock Price Falls 4.1% to US$331.23 as Investors Weigh AI Chip Demand and Growth Outlook",
+     "publisher": "Kotak Neo",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdERFOWc0dnhYeXN5ZjU2Q0lQQlpTZll5NEdIOTNSbl9xTzd3VnU4TUJIN0hsSlY5aWJma054cFlrNnY1Ry04Tmc4ckZ0TmF3TjNaYWVzeUltaDMyd2FMc29UZVhDTG5SMm9ZQ1ZwX2tXOE9Yb3JPdmZUWmtYSGhqVVk4dXViTEhHYzI5R0ZBQUVJT2lfZzJMX2UzTmdvSWRTbU1ZVnBrci1iSGowSEV6TXlOVjVCLUR0VnFVOWdSbE1mNE0tTUViME0ycUZCd0k?oc=5",
+     "time": "2026-12-03T12:31:32+00:00"
+    },
+    {
+     "title": "ASML Holding (ASML) vs. Applied Materials (AMAT): Which Chip Equipment Stock Has More Upside, According to Analysts?",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMzZJUEdHSEZDUjd1bDg0U25Pc3NnNjZ4eDBROTFZc3RNanNtWER6cTJneDl4T1JpS3laUU16MFBGS3JwdlhOSGpuSkFrdUxUZmlvYkxqa3JWY3NPNUQtQTRLUVhpcFlZeUw5MzBNTVdzWXhtbmszTE1EQzc3OTEwR2pUai1CRWU2WUVtdllRYmhXYTdTZW1SRmZXNzZzNTBqOVBxZTdxU0lpNkdjX1ZKLTcyaVFCeHFfcjVHMmlGRDMxaXJEb0xod2l2LURkeEt1Zm00akJYRXhQVkRZRzJr?oc=5",
+     "time": "2026-12-03T09:55:21+00:00"
+    },
+    {
+     "title": "Applied Materials (AMAT): New Buy Recommendation for This Technology Giant",
+     "publisher": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNV0VXaUxjTzdzbDI3UTlhOFJYd0Q3T01kUWE3NE9KalVvelB5X2dWMk54czRiZ203NThQT1ZWZzYzMmdEWG9wU282dE5DX29aU05FeUVsWFcyd3Fzeks3ZFVhTU1HaklxSk94T2tKOEJiRldwdHlMTzFDOFhDNFRUdlZ1ek9Xa3hFU3dpZDBucUhQMGVHU3dyaDJKcFRlQ0RkMjFNQjZ6M05Wbmt6ZlBQRUNwTS14OXpIWk1FVTRkVmdNSjg3b2JNTmVkNGpPSDBRUDFmbmw0Tl9nb2dmdXNzLWNMWEx0bUxDWDY1cA?oc=5",
+     "time": "2026-12-03T07:37:05+00:00"
+    },
+    {
+     "title": "Should Record Quarter Outlook Require Action From Applied Materials Stock Investors?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVDNSNVFGelB1dWgyMmxvUHlQT01kS1V5aDNmRHJOYmdqb0Fzc2c5VUdPWTJnMUFyOUJFTVVoX18wQlFRTm81MEJWMW5Wc25EMkJMY2xPb3VxYWY5Wng5Y3c4NnppMDR0cWFGSWFGMWhIdUxKTzg1ekRsWVdYMjNKNnh0Vy1tcUFRT2pPb3pMTVdFTjU1cUpqY2hOLWpidUF2M2hneA?oc=5",
+     "time": "2026-12-03T03:17:00+00:00"
+    },
+    {
+     "title": "\"Applied Materials Tokenized Stock (Robinhood)\" price data",
+     "publisher": "CryptoDaily",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUZ3RF82OWNZcVE2MjU5c1BNVHdBcnNBS0VOTFJLT05BNi1PYTFhalNtOEpJZmNfczB6ZFVEbTI4RHlpcEpTbjJxMElrMzNwU1k1eEtHQzVZT3VMZ190aHlIMmhSbTB0STV0azRFd19JeDhWOGhzQXF1OWdPUDVuVg?oc=5",
+     "time": "2026-12-03T03:03:25+00:00"
+    },
+    {
+     "title": "AMAT vs KLAC stock comparison - side by side",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zcHBmOEpRb21XaWhoTnR0dnE5cURLcFd3a0JHWkFaSnRkQkdUQTVxdHY0ZURPVDRITnRoU2FOc1lkUFU3WHZ0bmR6U0tDYlBnQkJxcVhldS0yNzg?oc=5",
+     "time": "2026-12-03T01:12:12+00:00"
+    },
+    {
+     "title": "AMAT vs TER stock comparison - side by side",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02ZWpYS1o5d0VYdlIyZFZoc3BGZXFqRjlndVRUY1V5MkVXbTY1Ml9RZUNQVVBvOVROdTNudGlnTk40YmdrN3lzSVFmNTBzTTlsWmlremlhV0RVUQ?oc=5",
+     "time": "2026-12-03T01:12:09+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 343.45,
+   "price": 344.31,
    "prev_close": 354.95,
-   "change_pct": -3.2,
+   "change_pct": -3.0,
    "trigger_change": -3.7,
    "peak_change": -4.5,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 171.94,
-    "change_pct": 0.62
+    "price": 172.04,
+    "change_pct": 0.68
    },
    "chart": {
-    "ema8": 0.0,
-    "ema21": -0.6,
-    "sma50": -9.7,
-    "sma200": -25.2,
+    "ema8": 0.2,
+    "ema21": -0.3,
+    "sma50": -9.4,
+    "sma200": -25.0,
     "momentum": false
    },
    "headlines": [
