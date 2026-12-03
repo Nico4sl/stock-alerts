@@ -1,22 +1,22 @@
 {
  "date": "2026-12-03",
  "threshold": 3.0,
- "updated": "2026-12-03T15:12:09+00:00",
+ "updated": "2026-12-03T15:47:29+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 735.53,
-   "change_pct": -0.45
+   "price": 735.88,
+   "change_pct": -0.4
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 667.44,
-   "change_pct": 0.18
+   "price": 669.24,
+   "change_pct": 0.45
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.0,
-   "change_pct": 0.24
+   "price": 79.86,
+   "change_pct": 0.08
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 266.46,
+   "price": 273.29,
    "prev_close": 239.25,
-   "change_pct": 11.4,
+   "change_pct": 14.2,
    "trigger_change": 13.3,
-   "peak_change": 13.4,
+   "peak_change": 14.6,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.5,
-    "change_pct": 1.1
+    "price": 102.06,
+    "change_pct": 1.65
    },
    "chart": {
-    "ema8": 12.5,
-    "ema21": 14.2,
-    "sma50": 9.1,
-    "sma200": 47.1,
+    "ema8": 14.7,
+    "ema21": 16.8,
+    "sma50": 11.9,
+    "sma200": 50.8,
     "momentum": true
    },
    "headlines": [
@@ -96,96 +96,26 @@
    "brief": null
   },
   {
-   "symbol": "BTC-USD",
-   "name": "Bitcoin",
-   "list": "watchlist",
-   "price": 52714.5,
-   "prev_close": 58865.8,
-   "change_pct": -10.4,
-   "trigger_change": -10.4,
-   "peak_change": -10.8,
-   "first_seen": "2026-12-03T14:56:58+00:00",
-   "sector": null,
-   "chart": {
-    "ema8": -9.5,
-    "ema21": -15.1,
-    "sma50": -26.1,
-    "sma200": -25.9,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "21shares and Bullish Return as Bond 4 of Bitcoin Staking With Stacks (STX) Sells Out at 1,045 BTC",
-     "publisher": "The Block",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcE0tc1dyODBkS2tZWklaanF3NHQ4LW1tUnIzXzNEZHBGTWwxWXlDaG45UXlxa2hIOVVveW1UUnBXbThlX1BaX1ZnN01mdjM1RU1CTnBDNGg3ZXdlSWRmNGZVTTIyZTRyQWhCT2toRGpkd1ZILXBUT18xTkh3NFB6b0d4cTlNMVlxbEVQRk5tWGlfR1RVelhwTl96TGlEM05yamVvQ0xkS29CN0stclV5UGRaVWlyaF8wZXktd0pmLUQ1VVZTd3g1T1BjWlV2bXNOUmtUbDQzd29CTll3S1d3?oc=5",
-     "time": "2026-12-03T15:01:00+00:00"
-    },
-    {
-     "title": "Bitcoin leads way as large cryptocurrencies decrease",
-     "publisher": "MarketWatch",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd0xvNkF1N25vMlJ5aWN3LUh0WUo1RTAwNzNvTWtaTTFiQVo0N05Ya3FuYTdJUktrLVF6WkQycVc5MlhVcHVvR0ktSXRnbWVpdmZiSjF2elZveU8yRnFDeXZ2SnpsTEZzN3dxODFiODUwRDUxV3c1SmI5NGlJUDlLZkhvLVREcV9SOUZucURfLVhkU0hXMmYxa0FkRzNxaTZISDBLSFBhRncySEttSC1QRDdn?oc=5",
-     "time": "2026-12-03T15:00:00+00:00"
-    },
-    {
-     "title": "GoMining Buys First Company-Owned Bitcoin Mine in Texas for $7 Million",
-     "publisher": "Bitcoin Magazine",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLV1VYRjhSajMzbXNWNkNVTG4xN3ZvMmowZkFIdTRNS3NQNzg4Q2dSVW5fcjZUTDEtRjZveHpmZ01QeE9iNjFuZ2swRFowMFNpNkpBMTNveENXeWdfOVFpSE5IT2lZN0txcFNFcS10TGs1OUU?oc=5",
-     "time": "2026-12-03T14:49:01+00:00"
-    },
-    {
-     "title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
-     "publisher": "The Block",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOejdaaWFkcndBenY2MkR5T04yWlpKMDk0aWdrVE9yeVpXVzFCNTBBWHppYVRSMjlWYVR2a0g4YjV2WVlkOHhnT0piTU4wRVJWNUYzRzJNWW03eVNvZlRVYktuVzVoaGRPM3pqazdRdzhJeGRYaDIxcmxXTmdHcFF3M25zVkl2M2ZOWXlxYXRzM0J0ZkZ0WTEySF9BNUpBQmFaLUNORTNEcU8tNTRYaFJKRnFxXzVmdHF3SThKLVR5TDFQUUVhU1J1V094aUNIaWVBdVE?oc=5",
-     "time": "2026-12-03T14:49:00+00:00"
-    },
-    {
-     "title": "Bitcoin falls, cybersecurity and quantum rise as encryption fears ripple through crypto market: AlphaCheck",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaDFsaERyZDZzMW00cllzOGJjYWY2bm94ZTZna3ZVV3N5amxpQzJHQVNRLWNEUDNxX3NBNmtLODhTeDVUX1JNWUJBNFZpOHFZNzY1SUluVzFiSGZURjRGWnJrV3ZGUTMwV2JRQ09sdm5VNnNDazlrbjl3SmFBZTRKazJOVTRXcy13S1hUcVZVSEd0eXAwWmJkcG1KSTQyajNOS0QtX1hJdmk3NzBuZGU2ZlQ3amFsWUd5VXdZN1Izb0Jnd2pySnlDbXBWNkc1ZnducUE?oc=5",
-     "time": "2026-12-03T14:47:45+00:00"
-    },
-    {
-     "title": "Bitcoin drops toward $53,000, and US stocks slip on worries about AI threats to encryption",
-     "publisher": "Idaho State Journal",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRWpGRUNySlZHQVFITFVKbVVaaTFoZnllUXlWNXJ4VTNPVjcxbjAyUkc3YWJ3Unpsdm5zUFlfakJlT1dpZ2FmdDVUVWwzU2xUM1JaVXdleXZ3R2hQbHlHUHc5ZUhHcUhwRnZHQXhrb2FPZjdCWFB4d2lwellSSmNua1F6c3FaM2lpSmRHSlJRUnl6V1JoUEdaQ2JXdGxuc3VxZUdlR1lldjlkLXVhUng0OTNIb1RpMU9rRXlmTE1WN1h1YUpWMmR0X3hxQUd4UXBVX3d4RmZuQjZaVlA0MXZ3aTNPVnFhd2Qxa3B6MHRwVEM0Y2phb0pyag?oc=5",
-     "time": "2026-12-03T14:47:37+00:00"
-    },
-    {
-     "title": "How Long Did Bitcoin Take to Recover From Its Last 3 Bear Market Lows?",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOXzFFaldXQzFFc0NBQ3BwTjVFVzdkYnhyZTA1SmxjcDZHUnBQUWpacXRxQTEtOUNCblZlbDZ1TG02QThEbFZnS1FoTlFQQkFvVGpMQXgwUzNocEJ2OG1qNEZhZHVlQXJjMEdBdkJFN1R4eHVfLWZmOVFvTS00WHpLQTZrcktvZVJRbWZuejBnU0kzOWw0TkJfRGdR?oc=5",
-     "time": "2026-12-03T14:47:26+00:00"
-    },
-    {
-     "title": "Strategy Shares Slide 14.5%, More Than Bitcoin",
-     "publisher": "The Defiant",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQVN3REtSTFd6UDhmbzEzeWlhcXlpUi1KTF9veW82X3ZhWjM5bDJMU3Z0QTBjdnBPVVZibjJ1OEhEV2F4Z2dJVDdVTnIxdFRzdFVHalNsRm9LQXJ3d3I5MHFVRkNKR25fZHFORVNTVUktVHVPdGZfdnlhUjlEOURMV2hhbnhRckdldmJv?oc=5",
-     "time": "2026-12-03T14:46:16+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 109.0,
+   "price": 110.23,
    "prev_close": 102.32,
-   "change_pct": 6.5,
+   "change_pct": 7.7,
    "trigger_change": 7.2,
-   "peak_change": 7.2,
+   "peak_change": 8.4,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.5,
-    "change_pct": 1.1
+    "price": 102.06,
+    "change_pct": 1.65
    },
    "chart": {
-    "ema8": 8.0,
-    "ema21": -4.4,
-    "sma50": -32.5,
-    "sma200": -39.4,
+    "ema8": 9.0,
+    "ema21": -3.5,
+    "sma50": -31.7,
+    "sma200": -38.7,
     "momentum": false
    },
    "headlines": [
@@ -241,26 +171,96 @@
    "brief": null
   },
   {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "list": "watchlist",
+   "price": 54355.9,
+   "prev_close": 58865.8,
+   "change_pct": -7.7,
+   "trigger_change": -10.4,
+   "peak_change": -10.8,
+   "first_seen": "2026-12-03T14:56:58+00:00",
+   "sector": null,
+   "chart": {
+    "ema8": -7.3,
+    "ema21": -12.6,
+    "sma50": -23.8,
+    "sma200": -23.6,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "21shares and Bullish Return as Bond 4 of Bitcoin Staking With Stacks (STX) Sells Out at 1,045 BTC",
+     "publisher": "The Block",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcE0tc1dyODBkS2tZWklaanF3NHQ4LW1tUnIzXzNEZHBGTWwxWXlDaG45UXlxa2hIOVVveW1UUnBXbThlX1BaX1ZnN01mdjM1RU1CTnBDNGg3ZXdlSWRmNGZVTTIyZTRyQWhCT2toRGpkd1ZILXBUT18xTkh3NFB6b0d4cTlNMVlxbEVQRk5tWGlfR1RVelhwTl96TGlEM05yamVvQ0xkS29CN0stclV5UGRaVWlyaF8wZXktd0pmLUQ1VVZTd3g1T1BjWlV2bXNOUmtUbDQzd29CTll3S1d3?oc=5",
+     "time": "2026-12-03T15:01:00+00:00"
+    },
+    {
+     "title": "Bitcoin leads way as large cryptocurrencies decrease",
+     "publisher": "MarketWatch",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd0xvNkF1N25vMlJ5aWN3LUh0WUo1RTAwNzNvTWtaTTFiQVo0N05Ya3FuYTdJUktrLVF6WkQycVc5MlhVcHVvR0ktSXRnbWVpdmZiSjF2elZveU8yRnFDeXZ2SnpsTEZzN3dxODFiODUwRDUxV3c1SmI5NGlJUDlLZkhvLVREcV9SOUZucURfLVhkU0hXMmYxa0FkRzNxaTZISDBLSFBhRncySEttSC1QRDdn?oc=5",
+     "time": "2026-12-03T15:00:00+00:00"
+    },
+    {
+     "title": "GoMining Buys First Company-Owned Bitcoin Mine in Texas for $7 Million",
+     "publisher": "Bitcoin Magazine",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLV1VYRjhSajMzbXNWNkNVTG4xN3ZvMmowZkFIdTRNS3NQNzg4Q2dSVW5fcjZUTDEtRjZveHpmZ01QeE9iNjFuZ2swRFowMFNpNkpBMTNveENXeWdfOVFpSE5IT2lZN0txcFNFcS10TGs1OUU?oc=5",
+     "time": "2026-12-03T14:49:01+00:00"
+    },
+    {
+     "title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
+     "publisher": "The Block",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOejdaaWFkcndBenY2MkR5T04yWlpKMDk0aWdrVE9yeVpXVzFCNTBBWHppYVRSMjlWYVR2a0g4YjV2WVlkOHhnT0piTU4wRVJWNUYzRzJNWW03eVNvZlRVYktuVzVoaGRPM3pqazdRdzhJeGRYaDIxcmxXTmdHcFF3M25zVkl2M2ZOWXlxYXRzM0J0ZkZ0WTEySF9BNUpBQmFaLUNORTNEcU8tNTRYaFJKRnFxXzVmdHF3SThKLVR5TDFQUUVhU1J1V094aUNIaWVBdVE?oc=5",
+     "time": "2026-12-03T14:49:00+00:00"
+    },
+    {
+     "title": "Bitcoin falls, cybersecurity and quantum rise as encryption fears ripple through crypto market: AlphaCheck",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaDFsaERyZDZzMW00cllzOGJjYWY2bm94ZTZna3ZVV3N5amxpQzJHQVNRLWNEUDNxX3NBNmtLODhTeDVUX1JNWUJBNFZpOHFZNzY1SUluVzFiSGZURjRGWnJrV3ZGUTMwV2JRQ09sdm5VNnNDazlrbjl3SmFBZTRKazJOVTRXcy13S1hUcVZVSEd0eXAwWmJkcG1KSTQyajNOS0QtX1hJdmk3NzBuZGU2ZlQ3amFsWUd5VXdZN1Izb0Jnd2pySnlDbXBWNkc1ZnducUE?oc=5",
+     "time": "2026-12-03T14:47:45+00:00"
+    },
+    {
+     "title": "Bitcoin drops toward $53,000, and US stocks slip on worries about AI threats to encryption",
+     "publisher": "Idaho State Journal",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRWpGRUNySlZHQVFITFVKbVVaaTFoZnllUXlWNXJ4VTNPVjcxbjAyUkc3YWJ3Unpsdm5zUFlfakJlT1dpZ2FmdDVUVWwzU2xUM1JaVXdleXZ3R2hQbHlHUHc5ZUhHcUhwRnZHQXhrb2FPZjdCWFB4d2lwellSSmNua1F6c3FaM2lpSmRHSlJRUnl6V1JoUEdaQ2JXdGxuc3VxZUdlR1lldjlkLXVhUng0OTNIb1RpMU9rRXlmTE1WN1h1YUpWMmR0X3hxQUd4UXBVX3d4RmZuQjZaVlA0MXZ3aTNPVnFhd2Qxa3B6MHRwVEM0Y2phb0pyag?oc=5",
+     "time": "2026-12-03T14:47:37+00:00"
+    },
+    {
+     "title": "How Long Did Bitcoin Take to Recover From Its Last 3 Bear Market Lows?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOXzFFaldXQzFFc0NBQ3BwTjVFVzdkYnhyZTA1SmxjcDZHUnBQUWpacXRxQTEtOUNCblZlbDZ1TG02QThEbFZnS1FoTlFQQkFvVGpMQXgwUzNocEJ2OG1qNEZhZHVlQXJjMEdBdkJFN1R4eHVfLWZmOVFvTS00WHpLQTZrcktvZVJRbWZuejBnU0kzOWw0TkJfRGdR?oc=5",
+     "time": "2026-12-03T14:47:26+00:00"
+    },
+    {
+     "title": "Strategy Shares Slide 14.5%, More Than Bitcoin",
+     "publisher": "The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQVN3REtSTFd6UDhmbzEzeWlhcXlpUi1KTF9veW82X3ZhWjM5bDJMU3Z0QTBjdnBPVVZibjJ1OEhEV2F4Z2dJVDdVTnIxdFRzdFVHalNsRm9LQXJ3d3I5MHFVRkNKR25fZHFORVNTVUktVHVPdGZfdnlhUjlEOURMV2hhbnhRckdldmJv?oc=5",
+     "time": "2026-12-03T14:46:16+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 399.37,
+   "price": 393.52,
    "prev_close": 422.37,
-   "change_pct": -5.4,
+   "change_pct": -6.8,
    "trigger_change": -4.0,
-   "peak_change": -5.4,
+   "peak_change": -7.1,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.5,
-    "change_pct": 1.1
+    "price": 102.06,
+    "change_pct": 1.65
    },
    "chart": {
-    "ema8": -0.7,
-    "ema21": 5.8,
-    "sma50": 24.3,
-    "sma200": -1.1,
+    "ema8": -1.8,
+    "ema21": 4.4,
+    "sma50": 22.6,
+    "sma200": -2.5,
     "momentum": true
    },
    "headlines": [
@@ -319,23 +319,23 @@
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 85.47,
+   "price": 85.55,
    "prev_close": 90.04,
-   "change_pct": -5.1,
+   "change_pct": -5.0,
    "trigger_change": -4.5,
-   "peak_change": -5.1,
+   "peak_change": -5.3,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.5,
-    "change_pct": 1.1
+    "price": 102.06,
+    "change_pct": 1.65
    },
    "chart": {
     "ema8": -5.3,
     "ema21": -13.0,
     "sma50": -28.8,
-    "sma200": -24.2,
+    "sma200": -24.1,
     "momentum": false
    },
    "headlines": [
@@ -394,23 +394,23 @@
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 339.0,
+   "price": 343.45,
    "prev_close": 354.95,
-   "change_pct": -4.5,
+   "change_pct": -3.2,
    "trigger_change": -3.7,
    "peak_change": -4.5,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 171.34,
-    "change_pct": 0.27
+    "price": 171.94,
+    "change_pct": 0.62
    },
    "chart": {
-    "ema8": -1.0,
-    "ema21": -1.7,
-    "sma50": -10.8,
-    "sma200": -26.2,
+    "ema8": 0.0,
+    "ema21": -0.6,
+    "sma50": -9.7,
+    "sma200": -25.2,
     "momentum": false
    },
    "headlines": [
