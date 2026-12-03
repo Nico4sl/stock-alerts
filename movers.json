@@ -1,22 +1,22 @@
 {
  "date": "2026-12-03",
  "threshold": 3.0,
- "updated": "2026-12-03T18:30:01+00:00",
+ "updated": "2026-12-03T18:40:07+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 738.79,
-   "change_pct": -0.01
+   "price": 737.92,
+   "change_pct": -0.13
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 672.02,
-   "change_pct": 0.86
+   "price": 670.38,
+   "change_pct": 0.62
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 79.78,
-   "change_pct": -0.02
+   "price": 79.88,
+   "change_pct": 0.09
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 275.01,
+   "price": 272.85,
    "prev_close": 239.25,
-   "change_pct": 14.9,
+   "change_pct": 14.0,
    "trigger_change": 13.3,
    "peak_change": 16.2,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 103.01,
-    "change_pct": 2.6
+    "price": 102.58,
+    "change_pct": 2.17
    },
    "chart": {
-    "ema8": 15.2,
-    "ema21": 17.5,
-    "sma50": 12.6,
-    "sma200": 51.8,
+    "ema8": 14.6,
+    "ema21": 16.7,
+    "sma50": 11.7,
+    "sma200": 50.6,
     "momentum": true
    },
    "headlines": [
@@ -96,96 +96,26 @@
    "brief": "2026-12-03-CRWD"
   },
   {
-   "symbol": "BTC-USD",
-   "name": "Bitcoin",
-   "list": "watchlist",
-   "price": 51897.5,
-   "prev_close": 58865.8,
-   "change_pct": -11.8,
-   "trigger_change": -10.4,
-   "peak_change": -12.4,
-   "first_seen": "2026-12-03T14:56:58+00:00",
-   "sector": null,
-   "chart": {
-    "ema8": -10.6,
-    "ema21": -16.3,
-    "sma50": -27.2,
-    "sma200": -27.1,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Bitcoin Plunges on AI-Driven Encryption Fears",
-     "publisher": "Morningstar",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUm9NaFVJQUZUcEZGNWJFWkk2SEZxN294bC1BMUxHZTBHV0FmMDhJUVIxWllGVVkyeWJGVS1KWkVUWVVwSnNpdnJmVF9ESzJiRUN3M25ESmpOR04zYm1WZncwVjdTSDNBYXpmdjBvOGMxSHNQUjRZOGpvYW1ib0xkQXhXMG04TnY3Wk1ZcFB5azI?oc=5",
-     "time": "2026-12-03T18:03:50+00:00"
-    },
-    {
-     "title": "Cloudflare Post-Quantum Deadline Moves to 2027",
-     "publisher": "Bitcoin Foundation",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWndoVFVsalU5bkRESU00c0pzalNaUzB0cW14cVRPU2UwX1g4MzlqMTV0cVZGSXp2V0tjOHdTbk5la1BlTVFUTVU5WERhd1M2VGo5SklGYjZ2TFZpcF9YNVJfTnZDLW1TSWlwSWZlQnU0WHJyMkNsV2E5ZEpidjFBeVd3RDZjQ1BVNThYNHE5TlZ6blpNeGcxRnkxdG0xMExZV180cDVLRXRINS1XSjNYY2tzQ09nVk11Qnhv?oc=5",
-     "time": "2026-12-03T18:03:42+00:00"
-    },
-    {
-     "title": "Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeTJwM1BqVDhpcEdnbG1lY3RkOEo5NDJPcTI4eXU2ZTJqaW15SHllUTVTMTZPTFY5VUpFTmZHa0V0cVRtdUVZR0ppZGRPeEhzQkRXVGRUQVJOQ0VGUVVYQmhaTEV1Uk9UOG02RTh0dnBudlREUS0xOEZvVTNTRXNyUVVPcnpyY3pUblRqa1VTSi16MV9tcUN6YlVsVUxGaEo4elhLeGdPMlVyRkxmVkRHQmR2d3hOWkxLTl9Tb3U4U3gtYm9xSmZUUnpCekU2MTlJWGd6Ym15aUR2Nklo?oc=5",
-     "time": "2026-12-03T18:00:56+00:00"
-    },
-    {
-     "title": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLWZpcDVOWUpGdlhSWWFfQ1dBUlh1anJwTjZXaE9FUy1SZktNYmxQQzVYVDdETE1QZmRCWE9YVGFsdmVqVUtqZGtUYk9IajFDQ0dRLTFlQ3FBVWJ3VkpsVzlsWWZyX1FnSzh1aDhRa2kxS29SeV9EQkV1MmlGdGNGYXJndzZleENFbHFXMzhBWV8xanphLTROdlZNZU9xbGdoeDJjRw?oc=5",
-     "time": "2026-12-03T17:57:49+00:00"
-    },
-    {
-     "title": "Bitcoin's biggest selling point is under threat \u2014 is it safe?",
-     "publisher": "Yahoo Finance Singapore",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbWk2cGxCZHNiMExYdnVmNmFjdGhOTDNYdHlUNU5zVVFEY0I0Mzd1YklLV1UzNlFxZnVCSzRKdGFESklqdGRBWVVpazFrakUtODBUQ1FkVXFwT1E5NDNrMnpYZERjYzF3UjM2a2tzeWlNbHZyR0xYRXdVNW9ObUt2SXRpb09UM2tOYmlab3FWU1FnZE1aUzBuOFVGY3g0WjJoSDJfWFk3SVotYUE?oc=5",
-     "time": "2026-12-03T17:43:57+00:00"
-    },
-    {
-     "title": "Bitcoin Hasn't Traded This Low Since July. Is It Time to Buy the Dip on Bitcoin?",
-     "publisher": "Nasdaq",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbjhLVkdGNHc1dmdmM2ktMFBMRTdEbGtCb3FlSTJMcWVMeUFKSFJkdmtCS0FkQndsZTUySjBQRllacHIweUFXanlsdTlMU0g0c1M0X2oxdTNMTVdiendTMzNVd00yUnBhdVJ4SVN5RUFZdzhTWmVDSlpSeGE0bnRCU2JlQ1pDclFfRXpiVnJR?oc=5",
-     "time": "2026-12-03T17:39:00+00:00"
-    },
-    {
-     "title": "Bitcoin tumbles on security fears; US, Japan pledge yen cooperation",
-     "publisher": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
-     "time": "2026-12-03T17:37:43+00:00"
-    },
-    {
-     "title": "Bitcoin wallets dormant for nearly 20 years are suddenly active as encryption threats shake markets",
-     "publisher": "Business Insider",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2E1bnRBZTUwamVLR254VnF4LXdCbWpXSWVYUGxFZEQ3NTd0b29FVFcxbFdGZGZPVVFkRGo2Z3FyTFVuM0dnT2ozNjd2WnAtWjctLXdQTmxoZDJTcWxoUXQ1TElMb1lNcXgtcWJqbW9GNHNEczZ4WGR1SDBVV09LU2l2WEtRUDdXa2FOeFA2WHZodkJ1ekgzQUZtOUNqY1dqVGRyb21wU011dUhhOHc?oc=5",
-     "time": "2026-12-03T17:27:00+00:00"
-    }
-   ],
-   "brief": "2026-12-03-BTC-USD"
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 113.99,
+   "price": 114.28,
    "prev_close": 102.32,
-   "change_pct": 11.4,
+   "change_pct": 11.7,
    "trigger_change": 7.2,
    "peak_change": 14.1,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 103.01,
-    "change_pct": 2.6
+    "price": 102.58,
+    "change_pct": 2.17
    },
    "chart": {
-    "ema8": 11.8,
-    "ema21": -0.5,
-    "sma50": -29.4,
-    "sma200": -36.6,
+    "ema8": 12.0,
+    "ema21": -0.2,
+    "sma50": -29.2,
+    "sma200": -36.5,
     "momentum": false
    },
    "headlines": [
@@ -241,26 +171,96 @@
    "brief": "2026-12-03-NBIS"
   },
   {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "list": "watchlist",
+   "price": 51951.4,
+   "prev_close": 58865.8,
+   "change_pct": -11.7,
+   "trigger_change": -10.4,
+   "peak_change": -12.4,
+   "first_seen": "2026-12-03T14:56:58+00:00",
+   "sector": null,
+   "chart": {
+    "ema8": -10.6,
+    "ema21": -16.2,
+    "sma50": -27.2,
+    "sma200": -27.0,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Bitcoin Plunges on AI-Driven Encryption Fears",
+     "publisher": "Morningstar",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUm9NaFVJQUZUcEZGNWJFWkk2SEZxN294bC1BMUxHZTBHV0FmMDhJUVIxWllGVVkyeWJGVS1KWkVUWVVwSnNpdnJmVF9ESzJiRUN3M25ESmpOR04zYm1WZncwVjdTSDNBYXpmdjBvOGMxSHNQUjRZOGpvYW1ib0xkQXhXMG04TnY3Wk1ZcFB5azI?oc=5",
+     "time": "2026-12-03T18:03:50+00:00"
+    },
+    {
+     "title": "Cloudflare Post-Quantum Deadline Moves to 2027",
+     "publisher": "Bitcoin Foundation",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWndoVFVsalU5bkRESU00c0pzalNaUzB0cW14cVRPU2UwX1g4MzlqMTV0cVZGSXp2V0tjOHdTbk5la1BlTVFUTVU5WERhd1M2VGo5SklGYjZ2TFZpcF9YNVJfTnZDLW1TSWlwSWZlQnU0WHJyMkNsV2E5ZEpidjFBeVd3RDZjQ1BVNThYNHE5TlZ6blpNeGcxRnkxdG0xMExZV180cDVLRXRINS1XSjNYY2tzQ09nVk11Qnhv?oc=5",
+     "time": "2026-12-03T18:03:42+00:00"
+    },
+    {
+     "title": "Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeTJwM1BqVDhpcEdnbG1lY3RkOEo5NDJPcTI4eXU2ZTJqaW15SHllUTVTMTZPTFY5VUpFTmZHa0V0cVRtdUVZR0ppZGRPeEhzQkRXVGRUQVJOQ0VGUVVYQmhaTEV1Uk9UOG02RTh0dnBudlREUS0xOEZvVTNTRXNyUVVPcnpyY3pUblRqa1VTSi16MV9tcUN6YlVsVUxGaEo4elhLeGdPMlVyRkxmVkRHQmR2d3hOWkxLTl9Tb3U4U3gtYm9xSmZUUnpCekU2MTlJWGd6Ym15aUR2Nklo?oc=5",
+     "time": "2026-12-03T18:00:56+00:00"
+    },
+    {
+     "title": "Bitcoin crash drags Strategy, Coinbase, Circle stocks down",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLWZpcDVOWUpGdlhSWWFfQ1dBUlh1anJwTjZXaE9FUy1SZktNYmxQQzVYVDdETE1QZmRCWE9YVGFsdmVqVUtqZGtUYk9IajFDQ0dRLTFlQ3FBVWJ3VkpsVzlsWWZyX1FnSzh1aDhRa2kxS29SeV9EQkV1MmlGdGNGYXJndzZleENFbHFXMzhBWV8xanphLTROdlZNZU9xbGdoeDJjRw?oc=5",
+     "time": "2026-12-03T17:57:49+00:00"
+    },
+    {
+     "title": "Bitcoin's biggest selling point is under threat \u2014 is it safe?",
+     "publisher": "Yahoo Finance Singapore",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbWk2cGxCZHNiMExYdnVmNmFjdGhOTDNYdHlUNU5zVVFEY0I0Mzd1YklLV1UzNlFxZnVCSzRKdGFESklqdGRBWVVpazFrakUtODBUQ1FkVXFwT1E5NDNrMnpYZERjYzF3UjM2a2tzeWlNbHZyR0xYRXdVNW9ObUt2SXRpb09UM2tOYmlab3FWU1FnZE1aUzBuOFVGY3g0WjJoSDJfWFk3SVotYUE?oc=5",
+     "time": "2026-12-03T17:43:57+00:00"
+    },
+    {
+     "title": "Bitcoin Hasn't Traded This Low Since July. Is It Time to Buy the Dip on Bitcoin?",
+     "publisher": "Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbjhLVkdGNHc1dmdmM2ktMFBMRTdEbGtCb3FlSTJMcWVMeUFKSFJkdmtCS0FkQndsZTUySjBQRllacHIweUFXanlsdTlMU0g0c1M0X2oxdTNMTVdiendTMzNVd00yUnBhdVJ4SVN5RUFZdzhTWmVDSlpSeGE0bnRCU2JlQ1pDclFfRXpiVnJR?oc=5",
+     "time": "2026-12-03T17:39:00+00:00"
+    },
+    {
+     "title": "Bitcoin tumbles on security fears; US, Japan pledge yen cooperation",
+     "publisher": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
+     "time": "2026-12-03T17:37:43+00:00"
+    },
+    {
+     "title": "Bitcoin wallets dormant for nearly 20 years are suddenly active as encryption threats shake markets",
+     "publisher": "Business Insider",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2E1bnRBZTUwamVLR254VnF4LXdCbWpXSWVYUGxFZEQ3NTd0b29FVFcxbFdGZGZPVVFkRGo2Z3FyTFVuM0dnT2ozNjd2WnAtWjctLXdQTmxoZDJTcWxoUXQ1TElMb1lNcXgtcWJqbW9GNHNEczZ4WGR1SDBVV09LU2l2WEtRUDdXa2FOeFA2WHZodkJ1ekgzQUZtOUNqY1dqVGRyb21wU011dUhhOHc?oc=5",
+     "time": "2026-12-03T17:27:00+00:00"
+    }
+   ],
+   "brief": "2026-12-03-BTC-USD"
+  },
+  {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 403.77,
+   "price": 399.8,
    "prev_close": 422.37,
-   "change_pct": -4.4,
+   "change_pct": -5.3,
    "trigger_change": -4.0,
    "peak_change": -7.1,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 103.01,
-    "change_pct": 2.6
+    "price": 102.58,
+    "change_pct": 2.17
    },
    "chart": {
-    "ema8": 0.2,
-    "ema21": 6.9,
-    "sma50": 25.7,
-    "sma200": -0.0,
+    "ema8": -0.6,
+    "ema21": 5.9,
+    "sma50": 24.5,
+    "sma200": -1.0,
     "momentum": true
    },
    "headlines": [
@@ -319,23 +319,23 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 344.2,
+   "price": 342.55,
    "prev_close": 331.23,
-   "change_pct": 3.9,
+   "change_pct": 3.4,
    "trigger_change": 3.8,
    "peak_change": 5.4,
    "first_seen": "2026-12-03T15:57:33+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 467.0,
-    "change_pct": 2.54
+    "price": 464.53,
+    "change_pct": 2.0
    },
    "chart": {
-    "ema8": 2.4,
-    "ema21": -1.9,
-    "sma50": -15.7,
-    "sma200": -23.0,
+    "ema8": 2.0,
+    "ema21": -2.3,
+    "sma50": -16.1,
+    "sma200": -23.3,
     "momentum": false
    },
    "headlines": [
@@ -394,23 +394,23 @@
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 87.89,
+   "price": 87.98,
    "prev_close": 90.04,
-   "change_pct": -2.4,
+   "change_pct": -2.3,
    "trigger_change": -4.5,
    "peak_change": -5.3,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 103.01,
-    "change_pct": 2.6
+    "price": 102.58,
+    "change_pct": 2.17
    },
    "chart": {
     "ema8": -3.2,
-    "ema21": -10.8,
-    "sma50": -26.9,
-    "sma200": -22.0,
+    "ema21": -10.7,
+    "sma50": -26.8,
+    "sma200": -21.9,
     "momentum": false
    },
    "headlines": [
@@ -469,23 +469,23 @@
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 357.67,
+   "price": 356.41,
    "prev_close": 354.95,
-   "change_pct": 0.8,
+   "change_pct": 0.4,
    "trigger_change": -3.7,
    "peak_change": -4.5,
    "first_seen": "2026-12-03T14:56:58+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 172.87,
-    "change_pct": 1.16
+    "price": 172.62,
+    "change_pct": 1.02
    },
    "chart": {
-    "ema8": 3.2,
-    "ema21": 3.2,
-    "sma50": -6.0,
-    "sma200": -22.1,
+    "ema8": 2.9,
+    "ema21": 2.8,
+    "sma50": -6.3,
+    "sma200": -22.4,
     "momentum": false
    },
    "headlines": [
