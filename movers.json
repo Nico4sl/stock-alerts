@@ -1,22 +1,22 @@
 {
  "date": "2026-12-04",
  "threshold": 3.0,
- "updated": "2026-12-04T16:27:27+00:00",
+ "updated": "2026-12-04T16:32:28+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 731.33,
-   "change_pct": -1.06
+   "price": 730.6,
+   "change_pct": -1.16
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 658.33,
-   "change_pct": -2.06
+   "price": 657.15,
+   "change_pct": -2.23
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.61,
-   "change_pct": 0.93
+   "price": 80.7,
+   "change_pct": 1.05
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 101.89,
+   "price": 101.67,
    "prev_close": 114.85,
-   "change_pct": -11.3,
+   "change_pct": -11.5,
    "trigger_change": -9.8,
    "peak_change": -13.2,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.79,
-    "change_pct": -0.45
+    "price": 101.51,
+    "change_pct": -0.72
    },
    "chart": {
-    "ema8": -0.2,
-    "ema21": -10.2,
-    "sma50": -35.8,
-    "sma200": -43.4,
+    "ema8": -0.4,
+    "ema21": -10.4,
+    "sma50": -35.9,
+    "sma200": -43.5,
     "momentum": false
    },
    "headlines": [
@@ -99,7 +99,7 @@
    "symbol": "NVDA",
    "name": "Nvidia",
    "list": "portfolio",
-   "price": 138.42,
+   "price": 138.33,
    "prev_close": 150.57,
    "change_pct": -8.1,
    "trigger_change": -6.8,
@@ -108,13 +108,13 @@
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 443.64,
-    "change_pct": -5.44
+    "price": 442.64,
+    "change_pct": -5.65
    },
    "chart": {
     "ema8": -7.5,
-    "ema21": -14.3,
-    "sma50": -28.9,
+    "ema21": -14.4,
+    "sma50": -29.0,
     "sma200": -31.4,
     "momentum": false
    },
@@ -174,23 +174,23 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 317.05,
+   "price": 317.96,
    "prev_close": 344.08,
-   "change_pct": -7.9,
+   "change_pct": -7.6,
    "trigger_change": -6.7,
    "peak_change": -9.0,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 443.64,
-    "change_pct": -5.44
+    "price": 442.64,
+    "change_pct": -5.65
    },
    "chart": {
-    "ema8": -3.3,
-    "ema21": -3.6,
-    "sma50": -6.0,
-    "sma200": -13.7,
+    "ema8": -3.1,
+    "ema21": -3.4,
+    "sma50": -5.8,
+    "sma200": -13.4,
     "momentum": false
    },
    "headlines": [
@@ -249,21 +249,21 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 323.86,
+   "price": 323.58,
    "prev_close": 344.08,
-   "change_pct": -5.9,
+   "change_pct": -6.0,
    "trigger_change": -5.5,
    "peak_change": -7.3,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 443.64,
-    "change_pct": -5.44
+    "price": 442.64,
+    "change_pct": -5.65
    },
    "chart": {
-    "ema8": -2.8,
-    "ema21": -7.0,
+    "ema8": -2.9,
+    "ema21": -7.1,
     "sma50": -20.1,
     "sma200": -27.5,
     "momentum": false
@@ -324,23 +324,23 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 382.34,
+   "price": 381.99,
    "prev_close": 400.83,
-   "change_pct": -4.6,
+   "change_pct": -4.7,
    "trigger_change": -3.8,
    "peak_change": -5.4,
    "first_seen": "2026-12-04T15:11:31+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.79,
-    "change_pct": -0.45
+    "price": 101.51,
+    "change_pct": -0.72
    },
    "chart": {
-    "ema8": -3.9,
+    "ema8": -4.0,
     "ema21": 1.1,
-    "sma50": 18.5,
-    "sma200": -5.3,
+    "sma50": 18.4,
+    "sma200": -5.4,
     "momentum": true
    },
    "headlines": [
@@ -396,26 +396,96 @@
    "brief": "2026-12-04-APP"
   },
   {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "list": "watchlist",
+   "price": 50642.8,
+   "prev_close": 52760.7,
+   "change_pct": -4.0,
+   "trigger_change": -3.5,
+   "peak_change": -4.0,
+   "first_seen": "2026-12-04T15:26:40+00:00",
+   "sector": null,
+   "chart": {
+    "ema8": -10.5,
+    "ema21": -17.0,
+    "sma50": -28.4,
+    "sma200": -28.7,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Espresso reveals 'quantum-safe' Bitcoin method behind unusual mainnet transaction",
+     "publisher": "The Block",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLWdjdmN2elhaNk1UZGk0LThYeFV4a1B5TFBnMmdYRTNhdE5ZRi1qc1hYRHhQYUFUVFYxQU8wY2hRdkhMal9MYmsxcGxtQmowYS1aVk5UTUc2ak9ZT3JOT1pEQk1FNVZnZjI0Vk5aSEk4d3pzckhyeTNnUm5xcGxqYmVwblg4SWhYSlI0eGJmVlFyR2FUOU1DdnV5cGNlbWctaDFPcDFBalgzOXZ3V2ZIaDN2TnN3ZHBQT1NLRUFIWWZFQU9wNnR0WkdwaGJuLXZfNV9r?oc=5",
+     "time": "2026-12-04T16:00:00+00:00"
+    },
+    {
+     "title": "Mercado Bitcoin Targets Dec. 17 for Crypto Withdrawals",
+     "publisher": "The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY016Y0lOYWdTZ0ZQOUNtaWE2d2Fzem90LVdNeXYtZ05Db0o4Zl81UzlGTHFFQzdXdUVEb0tnOWFDQW5Hb3duVXJTNFUxVkxuc1k3S1hmSE1XSmI5LXByVnpZVW1iYjZROGZGM19XYXpLck9SMzg4STJOTHdUclVyNkltMkM0T2ZOWkhJT3puYw?oc=5",
+     "time": "2026-12-04T15:53:42+00:00"
+    },
+    {
+     "title": "Before the bell: No rescue for Bitcoin ahead of jobs report",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1dMR0dDd2tXbnhTR3pweFRQY0Y5Q1ZfVVRoU1QyZkwtSk5qc2VTNFJYQ3VVaDczSVFfLWpLVHV3TEJqVG1LZ1JzWGF2Wkl1N0lFeEl6eHpSVnBIUDkwTHJROVpxSWVldmNlVkpkRWlydzlMRkJIWGJVNGR0RGJ5RmVneE45WHNvUUJSQmpaUlJGUVhKVEZfSg?oc=5",
+     "time": "2026-12-04T15:52:20+00:00"
+    },
+    {
+     "title": "Bitcoin Falls Back Below $51,000 -- Market Talk",
+     "publisher": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbWUtTV9Nd0M1M1hyM3Qzd1NqV3B0S083LUIwYTVqcVMtTER2dHBUZXJkNzUxb1hRUmdyQU16YzlXY1pKcUNlZ0R3blZSWjMwUF9Sc1hmemhHejhCakE5Si01aDJxbG5LRmI2NnFBM3NhUzRYcE1qRnBrOERVQ1Jabkl6YU1kdnlKZ3M0S0lKVQ?oc=5",
+     "time": "2026-12-04T15:46:01+00:00"
+    },
+    {
+     "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+     "publisher": "Decrypt",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3dYcERMQjh3S3BxLXhBWmxnY0lvTnd6Wk9WdndScVJFSFhxeVZnM3FXVk9VTTMxT0J3RF9kWC12MG1YeWVQWXBpNGp6S0dBU05BazdWdlBTWEFXOFZHTHJyNDV5QjdiOTBVQkN4OFF1R3JNSl9qeVFEOHl6UUNXMm9ESWMwcWNra3cwN3d1RVZZcXhPdnc3a3c5SVVheGljOU9j?oc=5",
+     "time": "2026-12-04T15:45:42+00:00"
+    },
+    {
+     "title": "Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs",
+     "publisher": "Bitcoin Magazine",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iVTR1UEw2dV96NkpOc01oRVkzTmZ2NXlGN25qanVvRDZBaXY3cDgxS0RNZXBvR1ZiQUpzTlZxdktscDdCaFhjMzFvbm1NOFA0STJENUhDVWkzOGZINXNJYXFtaHNpbVN5NU5faU9OVUhRckNGa1NCbUs0TQ?oc=5",
+     "time": "2026-12-04T15:35:00+00:00"
+    },
+    {
+     "title": "Will Mercado Bitcoin reopen crypto withdrawals on Dec. 17?",
+     "publisher": "Crypto News",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xNWhNUmttV3MwOENLODRRQlRobVBYTzFFWkZSU1VmQTdqNDlXSVFrOHhtdklKOGN6NFlKWUpWMHJVX2hrTjdiNk9VZmx4U2lBbEUxdk41ZF9DNTl0dHdBUUxoMV9MQ0NPRGFSVG8zVQ?oc=5",
+     "time": "2026-12-04T15:34:01+00:00"
+    },
+    {
+     "title": "Bitcoin slumps, crypto-exposed stocks fall amid AI security fears",
+     "publisher": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX05Yd05UbW55WFp5UnQ4VTcwcFlIV0Z5bVQ0QWI2OXNIMWhMc080N3A1VWxuRWhEcEtXcDRGRG00bXZyUDc3NGxidWJCQUtYX2VtT290aW1ZdlVRMERqSmY1VHRsZ3ByVWNXdS1ydFdVSFBhQ0NCYVRjOXBxYzdxOFd5YnlRZjBkN0JGalU2ZzBJT2czWVJrMUJjS1lRQ3l2MzZYYjlLLUw2YzBXNFBZQ1ZYWWt6SC10QkdrUkdmNWpSUQ?oc=5",
+     "time": "2026-12-04T15:27:13+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 194.44,
+   "price": 193.83,
    "prev_close": 201.15,
-   "change_pct": -3.3,
+   "change_pct": -3.6,
    "trigger_change": -5.0,
    "peak_change": -5.0,
    "first_seen": "2026-12-04T15:06:31+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 443.64,
-    "change_pct": -5.44
+    "price": 442.64,
+    "change_pct": -5.65
    },
    "chart": {
-    "ema8": 2.3,
-    "ema21": 4.4,
-    "sma50": 2.8,
-    "sma200": 14.0,
+    "ema8": 2.0,
+    "ema21": 4.1,
+    "sma50": 2.4,
+    "sma200": 13.6,
     "momentum": true
    },
    "headlines": [
@@ -483,8 +553,8 @@
    "sector": {
     "etf": "XLF",
     "name": "Financials",
-    "price": 56.67,
-    "change_pct": 0.12
+    "price": 56.66,
+    "change_pct": 0.1
    },
    "chart": {
     "ema8": -3.3,
@@ -541,76 +611,6 @@
      "publisher": "Yahoo! Finance Canada",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SS0NPempvZk16RFVTem90VXNfc0x6SUJ0bmExTzhlUElJZE8yMEtuMkVpTVd4bXVnLWlITlM0WU9ZTlpZVlBCRG5lekVDenVaYkJqRkxqZGRxX1VNdl9Pb1ZWT0E1QnRqNkMwelV3?oc=5",
      "time": "2026-12-03T15:12:49+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
-   "symbol": "BTC-USD",
-   "name": "Bitcoin",
-   "list": "watchlist",
-   "price": 51056.3,
-   "prev_close": 52760.7,
-   "change_pct": -3.2,
-   "trigger_change": -3.5,
-   "peak_change": -3.8,
-   "first_seen": "2026-12-04T15:26:40+00:00",
-   "sector": null,
-   "chart": {
-    "ema8": -9.9,
-    "ema21": -16.4,
-    "sma50": -27.8,
-    "sma200": -28.1,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Espresso reveals 'quantum-safe' Bitcoin method behind unusual mainnet transaction",
-     "publisher": "The Block",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLWdjdmN2elhaNk1UZGk0LThYeFV4a1B5TFBnMmdYRTNhdE5ZRi1qc1hYRHhQYUFUVFYxQU8wY2hRdkhMal9MYmsxcGxtQmowYS1aVk5UTUc2ak9ZT3JOT1pEQk1FNVZnZjI0Vk5aSEk4d3pzckhyeTNnUm5xcGxqYmVwblg4SWhYSlI0eGJmVlFyR2FUOU1DdnV5cGNlbWctaDFPcDFBalgzOXZ3V2ZIaDN2TnN3ZHBQT1NLRUFIWWZFQU9wNnR0WkdwaGJuLXZfNV9r?oc=5",
-     "time": "2026-12-04T16:00:00+00:00"
-    },
-    {
-     "title": "Mercado Bitcoin Targets Dec. 17 for Crypto Withdrawals",
-     "publisher": "The Defiant",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY016Y0lOYWdTZ0ZQOUNtaWE2d2Fzem90LVdNeXYtZ05Db0o4Zl81UzlGTHFFQzdXdUVEb0tnOWFDQW5Hb3duVXJTNFUxVkxuc1k3S1hmSE1XSmI5LXByVnpZVW1iYjZROGZGM19XYXpLck9SMzg4STJOTHdUclVyNkltMkM0T2ZOWkhJT3puYw?oc=5",
-     "time": "2026-12-04T15:53:42+00:00"
-    },
-    {
-     "title": "Before the bell: No rescue for Bitcoin ahead of jobs report",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1dMR0dDd2tXbnhTR3pweFRQY0Y5Q1ZfVVRoU1QyZkwtSk5qc2VTNFJYQ3VVaDczSVFfLWpLVHV3TEJqVG1LZ1JzWGF2Wkl1N0lFeEl6eHpSVnBIUDkwTHJROVpxSWVldmNlVkpkRWlydzlMRkJIWGJVNGR0RGJ5RmVneE45WHNvUUJSQmpaUlJGUVhKVEZfSg?oc=5",
-     "time": "2026-12-04T15:52:20+00:00"
-    },
-    {
-     "title": "Bitcoin Falls Back Below $51,000 -- Market Talk",
-     "publisher": "Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbWUtTV9Nd0M1M1hyM3Qzd1NqV3B0S083LUIwYTVqcVMtTER2dHBUZXJkNzUxb1hRUmdyQU16YzlXY1pKcUNlZ0R3blZSWjMwUF9Sc1hmemhHejhCakE5Si01aDJxbG5LRmI2NnFBM3NhUzRYcE1qRnBrOERVQ1Jabkl6YU1kdnlKZ3M0S0lKVQ?oc=5",
-     "time": "2026-12-04T15:46:01+00:00"
-    },
-    {
-     "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-     "publisher": "Decrypt",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3dYcERMQjh3S3BxLXhBWmxnY0lvTnd6Wk9WdndScVJFSFhxeVZnM3FXVk9VTTMxT0J3RF9kWC12MG1YeWVQWXBpNGp6S0dBU05BazdWdlBTWEFXOFZHTHJyNDV5QjdiOTBVQkN4OFF1R3JNSl9qeVFEOHl6UUNXMm9ESWMwcWNra3cwN3d1RVZZcXhPdnc3a3c5SVVheGljOU9j?oc=5",
-     "time": "2026-12-04T15:45:42+00:00"
-    },
-    {
-     "title": "Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs",
-     "publisher": "Bitcoin Magazine",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iVTR1UEw2dV96NkpOc01oRVkzTmZ2NXlGN25qanVvRDZBaXY3cDgxS0RNZXBvR1ZiQUpzTlZxdktscDdCaFhjMzFvbm1NOFA0STJENUhDVWkzOGZINXNJYXFtaHNpbVN5NU5faU9OVUhRckNGa1NCbUs0TQ?oc=5",
-     "time": "2026-12-04T15:35:00+00:00"
-    },
-    {
-     "title": "Will Mercado Bitcoin reopen crypto withdrawals on Dec. 17?",
-     "publisher": "Crypto News",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xNWhNUmttV3MwOENLODRRQlRobVBYTzFFWkZSU1VmQTdqNDlXSVFrOHhtdklKOGN6NFlKWUpWMHJVX2hrTjdiNk9VZmx4U2lBbEUxdk41ZF9DNTl0dHdBUUxoMV9MQ0NPRGFSVG8zVQ?oc=5",
-     "time": "2026-12-04T15:34:01+00:00"
-    },
-    {
-     "title": "Bitcoin slumps, crypto-exposed stocks fall amid AI security fears",
-     "publisher": "Investing.com",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX05Yd05UbW55WFp5UnQ4VTcwcFlIV0Z5bVQ0QWI2OXNIMWhMc080N3A1VWxuRWhEcEtXcDRGRG00bXZyUDc3NGxidWJCQUtYX2VtT290aW1ZdlVRMERqSmY1VHRsZ3ByVWNXdS1ydFdVSFBhQ0NCYVRjOXBxYzdxOFd5YnlRZjBkN0JGalU2ZzBJT2czWVJrMUJjS1lRQ3l2MzZYYjlLLUw2YzBXNFBZQ1ZYWWt6SC10QkdrUkdmNWpSUQ?oc=5",
-     "time": "2026-12-04T15:27:13+00:00"
     }
    ],
    "brief": null
