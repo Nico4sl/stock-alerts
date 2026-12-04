@@ -1,22 +1,22 @@
 {
  "date": "2026-12-04",
  "threshold": 3.0,
- "updated": "2026-12-04T16:02:07+00:00",
+ "updated": "2026-12-04T16:17:22+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 730.39,
-   "change_pct": -1.19
+   "price": 731.26,
+   "change_pct": -1.07
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 655.99,
-   "change_pct": -2.41
+   "price": 657.65,
+   "change_pct": -2.16
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.73,
-   "change_pct": 1.08
+   "price": 80.63,
+   "change_pct": 0.95
   }
  },
  "movers": [
@@ -24,9 +24,9 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 100.67,
+   "price": 101.54,
    "prev_close": 114.85,
-   "change_pct": -12.3,
+   "change_pct": -11.6,
    "trigger_change": -9.8,
    "peak_change": -13.2,
    "first_seen": "2026-12-04T14:56:26+00:00",
@@ -37,10 +37,10 @@
     "change_pct": -0.6
    },
    "chart": {
-    "ema8": -1.2,
-    "ema21": -11.2,
-    "sma50": -36.5,
-    "sma200": -44.0,
+    "ema8": -0.5,
+    "ema21": -10.5,
+    "sma50": -36.0,
+    "sma200": -43.5,
     "momentum": false
    },
    "headlines": [
@@ -96,101 +96,26 @@
    "brief": "2026-12-04-NBIS"
   },
   {
-   "symbol": "AVGO",
-   "name": "Broadcom",
-   "list": "portfolio",
-   "price": 313.26,
-   "prev_close": 344.08,
-   "change_pct": -9.0,
-   "trigger_change": -6.7,
-   "peak_change": -9.0,
-   "first_seen": "2026-12-04T14:56:26+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 439.35,
-    "change_pct": -6.36
-   },
-   "chart": {
-    "ema8": -4.2,
-    "ema21": -4.7,
-    "sma50": -7.1,
-    "sma200": -14.7,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Why Is Broadcom Stock Falling on Friday?",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZjhJYmZnOWJvWUpwZXRZdlhpMVRsRVExbVlGR3hjbUFLUU4yM3lOeGVTTG0zdW1BQTd2c0JEMUtuVWFUUi0tUGQ3Vi1RNUxRc2RVY0lWMmc5Vkw1SUFwc3ZtU0twdG90Wm1YVmdLU2NKUUdIbFFUV1lvakRuUFZLNjFBazVUeUQ1bC11R1EtdVRhZEZ1VDl3NHVPLXJ2Mlg0Unc?oc=5",
-     "time": "2026-12-04T15:56:02+00:00"
-    },
-    {
-     "title": "Broadcom (AVGO) Stock Is Down 8.4% Today: AI Chip Sell-Off on OpenAI Worries",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZFFXbHdwRVhxeGpWQ0NwRi1Ya19nRkcwSkFGUXBvUHZweXR4TTZLSXFxMUZBUDR4dEJXWTRiLWdwTkkwcGNfVUhKUEl4eGxxd09PY2RjZ0s0M3ZhVlRBamdMMVhaeVVCWHlQRGZVZkUzMEs5NWpEeTRKN2kzVElzSTU1dzhOZklHLTUzb0dudjJnUndyVHRrQWhMb2R3VnpKRXIzQjFBcmxVZHV5emc?oc=5",
-     "time": "2026-12-04T15:55:24+00:00"
-    },
-    {
-     "title": "AMD Just Sank 9% on a Report That OpenAI's Revenue Fell Short. Here's What It Means for a 63-Year-Old With $150,000 in AMD",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaFM0RlVBQi1jWDRwSDEybDNOX1d1WjdVU3Y4ZGo0Y1Fsb19ZU0R0alVKbHJxWWRLNVg2c0ltR2gta2pBZnA5LUhIS2pweTFXZmxJdzg5YW40S1F3NURYdF9tS012dXV5NklpQkZvbmFHdG9lQ3k3clFYdEZRUTM4aEtkRFl1MXBwRmI5bVd4UGpSUDFKT0V2V0h0S2V0WGRrcWEySTVPTXlIV3JlOE5JSmlnYTlZTno3ckx0LXdPM3lrQ1VJd1dPcFRkRFk4SUNZd0NKRV81dGo5LWR3VkZUa3p3RXIwcmpFN2RNODBiUzUzQQ?oc=5",
-     "time": "2026-12-04T15:54:00+00:00"
-    },
-    {
-     "title": "Broadcom Slides 7 Percent as Semiconductor Sector Faces Market Headwinds : \uae30\uc5c5\uc8fc\uc2dd\uc815\ubcf4 : JKN",
-     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpZ1MwNllfQkJJakh6dFVkYjVDU0xBRFU3cThaN2wzSGRXNDVwXzh3NW1TRW1LLXY5LWItSV9BeWdLV0U0T29teUcyaWdKazB6X2hDdGp0eTloTm1SS1FZQjl3?oc=5",
-     "time": "2026-12-04T15:16:00+00:00"
-    },
-    {
-     "title": "This AI Chip Company Could Be the Next Big Winner Nobody Is Paying Attention To",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWMyWU5PNlk1R3B5V0NLWEJiX3dJMWRQclQ3aGs4cFdPMXhQRzJOR195N3cwQWNpbGotdGxkUXdBNHdvaWNOZkl4WEZlQWNQS1VBcWUyTXZ5anpZLVN3a1RJaWN4N2Qya3dTazBnaTZPVGp3LWNzSVo3WEg5bHBFakhrRFViRnhRNVhzVzBxS1VLcXRlTXlISVdtckN4b1ktOE1FQkRvNnZpQlVGbXJER1BRVExON0xGWFhkOGRFbC0?oc=5",
-     "time": "2026-12-04T15:15:00+00:00"
-    },
-    {
-     "title": "Broadcom Inc Stock (AVGO) Opened Down by 6.49% on Dec 4: A Full Analysis",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN25EYlU2QWVXUWliaHFmc3RrclFidGlsRW1fc2JfSlcxQ2RLaEowbU1mT2s1VEtjRlNUYVBCSDR1MTdFWGM2RzNZMUxoTnIySlVTaTJ0QS16Q1A0dkdpY2xKSy1sSy1kcDk1TGhidzhpdmw1T1VXaEdZbV9CZElUbF9ITEUwenhKNGNr?oc=5",
-     "time": "2026-12-04T14:47:36+00:00"
-    },
-    {
-     "title": "Citigroup (C): Citi notes tied to Broadcom offer monthly coupons with downside risk",
-     "publisher": "Quantisnow",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRk5fc19WUlZTYmNmSEk3VTJFakU3THo1TVE1ZlNBcl83eGg0cXYwaDY2SjNlMWhOTkVoaEdlVDBpcnV1aFJKNjRnaWY3SGpGY1Z1a1B4UDVhNjVuVHh4dkladnYyZW9aQm5ncEdPRTBCNlVZTGIwblFSd0VuMm1TaDV5ZlI?oc=5",
-     "time": "2026-12-04T14:35:09+00:00"
-    },
-    {
-     "title": "The Week Ahead (7 Dec \u2013 11 Dec): Fed Decision, US Inflation, Broadcom & Chemring",
-     "publisher": "Stockopedia",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkNrRWk3Y3F3dkNBaG1ZSjZRNkVWUWI1a2hrUDRZamFqNkllRUZBVlZSU1d0TEtXZ0hiQ0dUV1k1M1VteDRILXdvODJ2TTdWWHJ1M0lRb09UUF80RzYwXzF1LU40N3BPSkowald3Z1RqdThPVHFpTWZpUUpGYkpEME9xUEtfV0RNd0RRck56eElmWTF4WnVSQWZMNDRyUHY4bGZYalh0SG44c2J4ZUdINXJsbDJfdGc?oc=5",
-     "time": "2026-12-04T14:30:00+00:00"
-    }
-   ],
-   "brief": "2026-12-04-AVGO"
-  },
-  {
    "symbol": "NVDA",
    "name": "Nvidia",
    "list": "portfolio",
-   "price": 137.18,
+   "price": 137.83,
    "prev_close": 150.57,
-   "change_pct": -8.9,
+   "change_pct": -8.5,
    "trigger_change": -6.8,
    "peak_change": -9.2,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 439.35,
-    "change_pct": -6.36
+    "price": 442.56,
+    "change_pct": -5.67
    },
    "chart": {
-    "ema8": -8.1,
-    "ema21": -15.0,
-    "sma50": -29.5,
-    "sma200": -32.0,
+    "ema8": -7.8,
+    "ema21": -14.6,
+    "sma50": -29.2,
+    "sma200": -31.7,
     "momentum": false
    },
    "headlines": [
@@ -246,26 +171,101 @@
    "brief": "2026-12-04-NVDA"
   },
   {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "list": "portfolio",
+   "price": 315.92,
+   "prev_close": 344.08,
+   "change_pct": -8.2,
+   "trigger_change": -6.7,
+   "peak_change": -9.0,
+   "first_seen": "2026-12-04T14:56:26+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 442.56,
+    "change_pct": -5.67
+   },
+   "chart": {
+    "ema8": -3.6,
+    "ema21": -3.9,
+    "sma50": -6.4,
+    "sma200": -14.0,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Why Is Broadcom Stock Falling on Friday?",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZjhJYmZnOWJvWUpwZXRZdlhpMVRsRVExbVlGR3hjbUFLUU4yM3lOeGVTTG0zdW1BQTd2c0JEMUtuVWFUUi0tUGQ3Vi1RNUxRc2RVY0lWMmc5Vkw1SUFwc3ZtU0twdG90Wm1YVmdLU2NKUUdIbFFUV1lvakRuUFZLNjFBazVUeUQ1bC11R1EtdVRhZEZ1VDl3NHVPLXJ2Mlg0Unc?oc=5",
+     "time": "2026-12-04T15:56:02+00:00"
+    },
+    {
+     "title": "Broadcom (AVGO) Stock Is Down 8.4% Today: AI Chip Sell-Off on OpenAI Worries",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZFFXbHdwRVhxeGpWQ0NwRi1Ya19nRkcwSkFGUXBvUHZweXR4TTZLSXFxMUZBUDR4dEJXWTRiLWdwTkkwcGNfVUhKUEl4eGxxd09PY2RjZ0s0M3ZhVlRBamdMMVhaeVVCWHlQRGZVZkUzMEs5NWpEeTRKN2kzVElzSTU1dzhOZklHLTUzb0dudjJnUndyVHRrQWhMb2R3VnpKRXIzQjFBcmxVZHV5emc?oc=5",
+     "time": "2026-12-04T15:55:24+00:00"
+    },
+    {
+     "title": "AMD Just Sank 9% on a Report That OpenAI's Revenue Fell Short. Here's What It Means for a 63-Year-Old With $150,000 in AMD",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaFM0RlVBQi1jWDRwSDEybDNOX1d1WjdVU3Y4ZGo0Y1Fsb19ZU0R0alVKbHJxWWRLNVg2c0ltR2gta2pBZnA5LUhIS2pweTFXZmxJdzg5YW40S1F3NURYdF9tS012dXV5NklpQkZvbmFHdG9lQ3k3clFYdEZRUTM4aEtkRFl1MXBwRmI5bVd4UGpSUDFKT0V2V0h0S2V0WGRrcWEySTVPTXlIV3JlOE5JSmlnYTlZTno3ckx0LXdPM3lrQ1VJd1dPcFRkRFk4SUNZd0NKRV81dGo5LWR3VkZUa3p3RXIwcmpFN2RNODBiUzUzQQ?oc=5",
+     "time": "2026-12-04T15:54:00+00:00"
+    },
+    {
+     "title": "Broadcom Slides 7 Percent as Semiconductor Sector Faces Market Headwinds : \uae30\uc5c5\uc8fc\uc2dd\uc815\ubcf4 : JKN",
+     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpZ1MwNllfQkJJakh6dFVkYjVDU0xBRFU3cThaN2wzSGRXNDVwXzh3NW1TRW1LLXY5LWItSV9BeWdLV0U0T29teUcyaWdKazB6X2hDdGp0eTloTm1SS1FZQjl3?oc=5",
+     "time": "2026-12-04T15:16:00+00:00"
+    },
+    {
+     "title": "This AI Chip Company Could Be the Next Big Winner Nobody Is Paying Attention To",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWMyWU5PNlk1R3B5V0NLWEJiX3dJMWRQclQ3aGs4cFdPMXhQRzJOR195N3cwQWNpbGotdGxkUXdBNHdvaWNOZkl4WEZlQWNQS1VBcWUyTXZ5anpZLVN3a1RJaWN4N2Qya3dTazBnaTZPVGp3LWNzSVo3WEg5bHBFakhrRFViRnhRNVhzVzBxS1VLcXRlTXlISVdtckN4b1ktOE1FQkRvNnZpQlVGbXJER1BRVExON0xGWFhkOGRFbC0?oc=5",
+     "time": "2026-12-04T15:15:00+00:00"
+    },
+    {
+     "title": "Broadcom Inc Stock (AVGO) Opened Down by 6.49% on Dec 4: A Full Analysis",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN25EYlU2QWVXUWliaHFmc3RrclFidGlsRW1fc2JfSlcxQ2RLaEowbU1mT2s1VEtjRlNUYVBCSDR1MTdFWGM2RzNZMUxoTnIySlVTaTJ0QS16Q1A0dkdpY2xKSy1sSy1kcDk1TGhidzhpdmw1T1VXaEdZbV9CZElUbF9ITEUwenhKNGNr?oc=5",
+     "time": "2026-12-04T14:47:36+00:00"
+    },
+    {
+     "title": "Citigroup (C): Citi notes tied to Broadcom offer monthly coupons with downside risk",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRk5fc19WUlZTYmNmSEk3VTJFakU3THo1TVE1ZlNBcl83eGg0cXYwaDY2SjNlMWhOTkVoaEdlVDBpcnV1aFJKNjRnaWY3SGpGY1Z1a1B4UDVhNjVuVHh4dkladnYyZW9aQm5ncEdPRTBCNlVZTGIwblFSd0VuMm1TaDV5ZlI?oc=5",
+     "time": "2026-12-04T14:35:09+00:00"
+    },
+    {
+     "title": "The Week Ahead (7 Dec \u2013 11 Dec): Fed Decision, US Inflation, Broadcom & Chemring",
+     "publisher": "Stockopedia",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkNrRWk3Y3F3dkNBaG1ZSjZRNkVWUWI1a2hrUDRZamFqNkllRUZBVlZSU1d0TEtXZ0hiQ0dUV1k1M1VteDRILXdvODJ2TTdWWHJ1M0lRb09UUF80RzYwXzF1LU40N3BPSkowald3Z1RqdThPVHFpTWZpUUpGYkpEME9xUEtfV0RNd0RRck56eElmWTF4WnVSQWZMNDRyUHY4bGZYalh0SG44c2J4ZUdINXJsbDJfdGc?oc=5",
+     "time": "2026-12-04T14:30:00+00:00"
+    }
+   ],
+   "brief": "2026-12-04-AVGO"
+  },
+  {
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 320.5,
+   "price": 321.69,
    "prev_close": 344.08,
-   "change_pct": -6.9,
+   "change_pct": -6.5,
    "trigger_change": -5.5,
    "peak_change": -7.3,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 439.35,
-    "change_pct": -6.36
+    "price": 442.56,
+    "change_pct": -5.67
    },
    "chart": {
-    "ema8": -3.6,
-    "ema21": -7.9,
-    "sma50": -20.9,
-    "sma200": -28.2,
+    "ema8": -3.4,
+    "ema21": -7.6,
+    "sma50": -20.6,
+    "sma200": -28.0,
     "momentum": false
    },
    "headlines": [
@@ -324,11 +324,11 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 380.6,
+   "price": 382.31,
    "prev_close": 400.83,
-   "change_pct": -5.0,
+   "change_pct": -4.6,
    "trigger_change": -3.8,
-   "peak_change": -5.1,
+   "peak_change": -5.4,
    "first_seen": "2026-12-04T15:11:31+00:00",
    "sector": {
     "etf": "IGV",
@@ -337,10 +337,10 @@
     "change_pct": -0.6
    },
    "chart": {
-    "ema8": -4.3,
-    "ema21": 0.7,
-    "sma50": 18.0,
-    "sma200": -5.7,
+    "ema8": -3.9,
+    "ema21": 1.1,
+    "sma50": 18.5,
+    "sma200": -5.3,
     "momentum": true
    },
    "headlines": [
@@ -399,23 +399,23 @@
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 193.22,
+   "price": 194.71,
    "prev_close": 201.15,
-   "change_pct": -3.9,
+   "change_pct": -3.2,
    "trigger_change": -5.0,
    "peak_change": -5.0,
    "first_seen": "2026-12-04T15:06:31+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 439.35,
-    "change_pct": -6.36
+    "price": 442.56,
+    "change_pct": -5.67
    },
    "chart": {
-    "ema8": 1.8,
-    "ema21": 3.8,
-    "sma50": 2.1,
-    "sma200": 13.3,
+    "ema8": 2.4,
+    "ema21": 4.5,
+    "sma50": 2.9,
+    "sma200": 14.2,
     "momentum": true
    },
    "headlines": [
@@ -474,23 +474,23 @@
    "symbol": "SOFI",
    "name": "SoFi",
    "list": "portfolio",
-   "price": 13.05,
+   "price": 13.07,
    "prev_close": 13.48,
-   "change_pct": -3.2,
+   "change_pct": -3.0,
    "trigger_change": -3.1,
    "peak_change": -3.4,
    "first_seen": "2026-12-04T15:26:40+00:00",
    "sector": {
     "etf": "XLF",
     "name": "Financials",
-    "price": 56.8,
-    "change_pct": 0.34
+    "price": 56.67,
+    "change_pct": 0.13
    },
    "chart": {
-    "ema8": -3.2,
-    "ema21": -7.7,
-    "sma50": -13.8,
-    "sma200": -22.4,
+    "ema8": -3.1,
+    "ema21": -7.6,
+    "sma50": -13.7,
+    "sma200": -22.3,
     "momentum": false
    },
    "headlines": [
@@ -549,18 +549,18 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 51130.0,
+   "price": 51290.5,
    "prev_close": 52760.7,
-   "change_pct": -3.1,
+   "change_pct": -2.8,
    "trigger_change": -3.5,
    "peak_change": -3.8,
    "first_seen": "2026-12-04T15:26:40+00:00",
    "sector": null,
    "chart": {
-    "ema8": -9.8,
-    "ema21": -16.3,
-    "sma50": -27.7,
-    "sma200": -28.0,
+    "ema8": -9.6,
+    "ema21": -16.0,
+    "sma50": -27.5,
+    "sma200": -27.8,
     "momentum": false
    },
    "headlines": [
