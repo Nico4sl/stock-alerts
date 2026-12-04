@@ -1,22 +1,22 @@
 {
  "date": "2026-12-04",
  "threshold": 3.0,
- "updated": "2026-12-04T16:32:28+00:00",
+ "updated": "2026-12-04T16:52:45+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 730.6,
-   "change_pct": -1.16
+   "price": 731.55,
+   "change_pct": -1.03
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 657.15,
-   "change_pct": -2.23
+   "price": 659.05,
+   "change_pct": -1.95
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.7,
-   "change_pct": 1.05
+   "price": 80.63,
+   "change_pct": 0.95
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 101.67,
+   "price": 102.59,
    "prev_close": 114.85,
-   "change_pct": -11.5,
+   "change_pct": -10.7,
    "trigger_change": -9.8,
    "peak_change": -13.2,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.51,
-    "change_pct": -0.72
+    "price": 101.72,
+    "change_pct": -0.52
    },
    "chart": {
-    "ema8": -0.4,
-    "ema21": -10.4,
-    "sma50": -35.9,
-    "sma200": -43.5,
+    "ema8": 0.3,
+    "ema21": -9.6,
+    "sma50": -35.3,
+    "sma200": -43.0,
     "momentum": false
    },
    "headlines": [
@@ -96,101 +96,26 @@
    "brief": "2026-12-04-NBIS"
   },
   {
-   "symbol": "NVDA",
-   "name": "Nvidia",
-   "list": "portfolio",
-   "price": 138.33,
-   "prev_close": 150.57,
-   "change_pct": -8.1,
-   "trigger_change": -6.8,
-   "peak_change": -9.2,
-   "first_seen": "2026-12-04T14:56:26+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 442.64,
-    "change_pct": -5.65
-   },
-   "chart": {
-    "ema8": -7.5,
-    "ema21": -14.4,
-    "sma50": -29.0,
-    "sma200": -31.4,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Why Nvidia (NVDA) Stock Is Falling Today: AI Sell-Off on OpenAI Revenue Report",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaGZHMWRmU1RBMWtmUHBaSDh5NFYwbUpCRG1zLTJuSWdXdzVDNnhfY01ScXJiRTRNY1A4NG1HbjBlekF4dXZsV3ZkcngxWjI4RTZaQnZOM1Bld19lX3lLVVBWMTZrRHFOOGVmY1czWVM1U09jdXVJVUktbklYZmhxMzBBMEtzMHYwWVZMN1o1OHF5SWZ3TTk1a0ZrU19GNjFzcnRrRnp2c2x0ZWVsWHZnQmNwSQ?oc=5",
-     "time": "2026-12-04T15:24:30+00:00"
-    },
-    {
-     "title": "Nvidia (NVDA) Shares Fall 7% on Possible 10-Q Delay; GF Value Points to Upside",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmZFM01tMmRzRUtjRDUxa010c0syNkFZU2ZWa2drMUV4ZThDdkljdlJ2dG5Yd3BTTExIU05RbWMwRjFNNDMySmhmb2RJOVExWWZSLVVnTDNWem9Za1VHcEx1U0tab3NpdlBFUi1GVGwxRGhLNG9WSUt2ek81X2lxR1dMdzBoNWlMY3FZNldGYXhLZm83WUJ5aWh0R3BHdkNkR3VvQVd1UVVsZHljbzJrZFJ3?oc=5",
-     "time": "2026-12-04T15:24:30+00:00"
-    },
-    {
-     "title": "Nvidia Stock Drops 7% as Uncertainty Grows Over Its SEC Filing",
-     "publisher": "Blockonomi",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmFZU3FzbUNpMFNvWFVIUGRGTFh3MS1GMmlIVDZrd1Yzd3ZXNGItWEpJdHFKTExBT3hjdXYyVURXYkdkejZ2bVp5Vjh0cnNDbTNUb1dta2sxRVVvdHNSYnZkRGFxZjJTeGhONFhqcS1KYjV6OXNVcEZKbTdTWEhvQzdCT0dmSi0weVpNMW9B?oc=5",
-     "time": "2026-12-04T15:16:10+00:00"
-    },
-    {
-     "title": "Nvidia shares fall 8% on report it will miss Friday's 10-Q deadline",
-     "publisher": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0dPTndYLWxxb0FjQlN0VVZoYzlSMTBXNFc2X0V5Ymx2dFBfckZtVzhSckN3RTRHcnJuWnNMal9fVllrVDVNUmd6UjNlNndsQXhWbVJkelo1d0FDdW1scVNKa0ZBUjEtZmVGWk9UUFV2TnFYaUtsNzlVeHpXU2FKQWNJaFNSTHA2b3hseWVNbw?oc=5",
-     "time": "2026-12-04T15:00:00+00:00"
-    },
-    {
-     "title": "Nvidia stock drops amid renewed AI trade jitters",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVS1UYURrWlR3WjZ6M1hscmstNnJsQ0txYUkxUmFNZUNkelBuT2V5azBlU3BtbFRxR2RPYWtFcVY4Q0d6alQyTXlJLWY4UHJwQWd2eGg2eFY1bEFhVE1DbWppMDRrTHpDSnBEZkZlVE5Ld3pfXzVoaDNUWkZVWTlkYWhxZURNaXdHSXMtV19na0t3c2ozVXR2dzR0QmJiX1VnNHpHNmtDV080Tzd0?oc=5",
-     "time": "2026-12-04T14:54:28+00:00"
-    },
-    {
-     "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
-     "publisher": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZUJTRXdUZTQ1YUZyYW5FVkhCU29uXzM3T1BlME9TNUVOTWIzXzdMQi1YSDNGZTFmekR1SjJkN0Z6anh5YlhPajFlSmtQNnJhbEhlQVJFcFNPdHVyNmJLVkxqSFY0NDBCdHY2d0VXUjNZR3o4VUt6VHdVQW0zTHMyT3FpV0pxaWQxUEtqeDNpUVBYNm1aUXk5bDQtMmo?oc=5",
-     "time": "2026-12-04T14:52:09+00:00"
-    },
-    {
-     "title": "Nvidia Reportedly Delays 10-Q Filing After Huang's Congressional Grilling",
-     "publisher": "Investor's Business Daily",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmxvNEFmdnlNQnhVVHJpRi1nMmVVUUxMYUE4b3pCQ3h4dnZUdl9YTDNEQjFBWE1xcHhOX1kwMmwyLTUtZE1HVmZHbXJTUVdzbS1WV2liMXFNVTFSMkZ5TGFuV2pWR2NMbTczMTgzaG1YU013YW5fMVRnRjg0aWh1ZTdfbWdSdm9oZ1JxYUh1QWtwSnY2?oc=5",
-     "time": "2026-12-04T14:23:00+00:00"
-    },
-    {
-     "title": "'I Personally Don't Want to Lose Babe Ruth,' Trump Says of Jensen Huang. NVIDIA Falls 4%. Here's What It Means for a 65-Year-Old With $150,000 in NVIDIA",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORzdDakRsQl9oYUFaSFRZbWpRVUpEdGhaVk93MnktaWdsSnZhU3RTRThGWE5LckR5aUd3ay10TmxNQ1NDZXdQWXZxZDczU2FUbk1QMTFlOUx0RWJfWGMyUC1kRTRhQmZlNW1BU3lrd0Nrb3lpTDQ5Z2NpZWQ0ZE11a3N4LVQ2LXFLSUhoby1HeUJfbjNuTF95V3BDT2VvMkwtcFlDeHptbjhfeGtDNGk3X0NYWm0wa3V2NGl6d1ctOHhuSV9yYk5CdG01OHR6bzVtMU5ZemtHNmFQWkFkWmtOUlMwR25lOGM3OG0wTVRiMElrTU10bDhWY3dReEthR1dBc3BIWkQ2NmpaZjhUWUsyU2dIVkw?oc=5",
-     "time": "2026-12-04T14:12:00+00:00"
-    }
-   ],
-   "brief": "2026-12-04-NVDA"
-  },
-  {
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 317.96,
+   "price": 318.22,
    "prev_close": 344.08,
-   "change_pct": -7.6,
+   "change_pct": -7.5,
    "trigger_change": -6.7,
    "peak_change": -9.0,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 442.64,
-    "change_pct": -5.65
+    "price": 446.06,
+    "change_pct": -4.93
    },
    "chart": {
     "ema8": -3.1,
-    "ema21": -3.4,
-    "sma50": -5.8,
-    "sma200": -13.4,
+    "ema21": -3.3,
+    "sma50": -5.7,
+    "sma200": -13.3,
     "momentum": false
    },
    "headlines": [
@@ -246,26 +171,101 @@
    "brief": "2026-12-04-AVGO"
   },
   {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "list": "portfolio",
+   "price": 139.22,
+   "prev_close": 150.57,
+   "change_pct": -7.5,
+   "trigger_change": -6.8,
+   "peak_change": -9.2,
+   "first_seen": "2026-12-04T14:56:26+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 446.06,
+    "change_pct": -4.93
+   },
+   "chart": {
+    "ema8": -7.0,
+    "ema21": -13.8,
+    "sma50": -28.5,
+    "sma200": -31.0,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Why Nvidia (NVDA) Stock Is Falling Today: AI Sell-Off on OpenAI Revenue Report",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaGZHMWRmU1RBMWtmUHBaSDh5NFYwbUpCRG1zLTJuSWdXdzVDNnhfY01ScXJiRTRNY1A4NG1HbjBlekF4dXZsV3ZkcngxWjI4RTZaQnZOM1Bld19lX3lLVVBWMTZrRHFOOGVmY1czWVM1U09jdXVJVUktbklYZmhxMzBBMEtzMHYwWVZMN1o1OHF5SWZ3TTk1a0ZrU19GNjFzcnRrRnp2c2x0ZWVsWHZnQmNwSQ?oc=5",
+     "time": "2026-12-04T15:24:30+00:00"
+    },
+    {
+     "title": "Nvidia (NVDA) Shares Fall 7% on Possible 10-Q Delay; GF Value Points to Upside",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmZFM01tMmRzRUtjRDUxa010c0syNkFZU2ZWa2drMUV4ZThDdkljdlJ2dG5Yd3BTTExIU05RbWMwRjFNNDMySmhmb2RJOVExWWZSLVVnTDNWem9Za1VHcEx1U0tab3NpdlBFUi1GVGwxRGhLNG9WSUt2ek81X2lxR1dMdzBoNWlMY3FZNldGYXhLZm83WUJ5aWh0R3BHdkNkR3VvQVd1UVVsZHljbzJrZFJ3?oc=5",
+     "time": "2026-12-04T15:24:30+00:00"
+    },
+    {
+     "title": "Nvidia Stock Drops 7% as Uncertainty Grows Over Its SEC Filing",
+     "publisher": "Blockonomi",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmFZU3FzbUNpMFNvWFVIUGRGTFh3MS1GMmlIVDZrd1Yzd3ZXNGItWEpJdHFKTExBT3hjdXYyVURXYkdkejZ2bVp5Vjh0cnNDbTNUb1dta2sxRVVvdHNSYnZkRGFxZjJTeGhONFhqcS1KYjV6OXNVcEZKbTdTWEhvQzdCT0dmSi0weVpNMW9B?oc=5",
+     "time": "2026-12-04T15:16:10+00:00"
+    },
+    {
+     "title": "Nvidia shares fall 8% on report it will miss Friday's 10-Q deadline",
+     "publisher": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0dPTndYLWxxb0FjQlN0VVZoYzlSMTBXNFc2X0V5Ymx2dFBfckZtVzhSckN3RTRHcnJuWnNMal9fVllrVDVNUmd6UjNlNndsQXhWbVJkelo1d0FDdW1scVNKa0ZBUjEtZmVGWk9UUFV2TnFYaUtsNzlVeHpXU2FKQWNJaFNSTHA2b3hseWVNbw?oc=5",
+     "time": "2026-12-04T15:00:00+00:00"
+    },
+    {
+     "title": "Nvidia stock drops amid renewed AI trade jitters",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVS1UYURrWlR3WjZ6M1hscmstNnJsQ0txYUkxUmFNZUNkelBuT2V5azBlU3BtbFRxR2RPYWtFcVY4Q0d6alQyTXlJLWY4UHJwQWd2eGg2eFY1bEFhVE1DbWppMDRrTHpDSnBEZkZlVE5Ld3pfXzVoaDNUWkZVWTlkYWhxZURNaXdHSXMtV19na0t3c2ozVXR2dzR0QmJiX1VnNHpHNmtDV080Tzd0?oc=5",
+     "time": "2026-12-04T14:54:28+00:00"
+    },
+    {
+     "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZUJTRXdUZTQ1YUZyYW5FVkhCU29uXzM3T1BlME9TNUVOTWIzXzdMQi1YSDNGZTFmekR1SjJkN0Z6anh5YlhPajFlSmtQNnJhbEhlQVJFcFNPdHVyNmJLVkxqSFY0NDBCdHY2d0VXUjNZR3o4VUt6VHdVQW0zTHMyT3FpV0pxaWQxUEtqeDNpUVBYNm1aUXk5bDQtMmo?oc=5",
+     "time": "2026-12-04T14:52:09+00:00"
+    },
+    {
+     "title": "Nvidia Reportedly Delays 10-Q Filing After Huang's Congressional Grilling",
+     "publisher": "Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmxvNEFmdnlNQnhVVHJpRi1nMmVVUUxMYUE4b3pCQ3h4dnZUdl9YTDNEQjFBWE1xcHhOX1kwMmwyLTUtZE1HVmZHbXJTUVdzbS1WV2liMXFNVTFSMkZ5TGFuV2pWR2NMbTczMTgzaG1YU013YW5fMVRnRjg0aWh1ZTdfbWdSdm9oZ1JxYUh1QWtwSnY2?oc=5",
+     "time": "2026-12-04T14:23:00+00:00"
+    },
+    {
+     "title": "'I Personally Don't Want to Lose Babe Ruth,' Trump Says of Jensen Huang. NVIDIA Falls 4%. Here's What It Means for a 65-Year-Old With $150,000 in NVIDIA",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORzdDakRsQl9oYUFaSFRZbWpRVUpEdGhaVk93MnktaWdsSnZhU3RTRThGWE5LckR5aUd3ay10TmxNQ1NDZXdQWXZxZDczU2FUbk1QMTFlOUx0RWJfWGMyUC1kRTRhQmZlNW1BU3lrd0Nrb3lpTDQ5Z2NpZWQ0ZE11a3N4LVQ2LXFLSUhoby1HeUJfbjNuTF95V3BDT2VvMkwtcFlDeHptbjhfeGtDNGk3X0NYWm0wa3V2NGl6d1ctOHhuSV9yYk5CdG01OHR6bzVtMU5ZemtHNmFQWkFkWmtOUlMwR25lOGM3OG0wTVRiMElrTU10bDhWY3dReEthR1dBc3BIWkQ2NmpaZjhUWUsyU2dIVkw?oc=5",
+     "time": "2026-12-04T14:12:00+00:00"
+    }
+   ],
+   "brief": "2026-12-04-NVDA"
+  },
+  {
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 323.58,
+   "price": 325.59,
    "prev_close": 344.08,
-   "change_pct": -6.0,
+   "change_pct": -5.4,
    "trigger_change": -5.5,
    "peak_change": -7.3,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 442.64,
-    "change_pct": -5.65
+    "price": 446.06,
+    "change_pct": -4.93
    },
    "chart": {
-    "ema8": -2.9,
-    "ema21": -7.1,
-    "sma50": -20.1,
-    "sma200": -27.5,
+    "ema8": -2.4,
+    "ema21": -6.6,
+    "sma50": -19.6,
+    "sma200": -27.1,
     "momentum": false
    },
    "headlines": [
@@ -324,23 +324,23 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 381.99,
+   "price": 384.53,
    "prev_close": 400.83,
-   "change_pct": -4.7,
+   "change_pct": -4.1,
    "trigger_change": -3.8,
    "peak_change": -5.4,
    "first_seen": "2026-12-04T15:11:31+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.51,
-    "change_pct": -0.72
+    "price": 101.72,
+    "change_pct": -0.52
    },
    "chart": {
-    "ema8": -4.0,
-    "ema21": 1.1,
-    "sma50": 18.4,
-    "sma200": -5.4,
+    "ema8": -3.5,
+    "ema21": 1.7,
+    "sma50": 19.2,
+    "sma200": -4.8,
     "momentum": true
    },
    "headlines": [
@@ -399,17 +399,17 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 50642.8,
+   "price": 50676.6,
    "prev_close": 52760.7,
    "change_pct": -4.0,
    "trigger_change": -3.5,
-   "peak_change": -4.0,
+   "peak_change": -4.2,
    "first_seen": "2026-12-04T15:26:40+00:00",
    "sector": null,
    "chart": {
-    "ema8": -10.5,
+    "ema8": -10.4,
     "ema21": -17.0,
-    "sma50": -28.4,
+    "sma50": -28.3,
     "sma200": -28.7,
     "momentum": false
    },
@@ -469,23 +469,23 @@
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 193.83,
+   "price": 194.52,
    "prev_close": 201.15,
-   "change_pct": -3.6,
+   "change_pct": -3.3,
    "trigger_change": -5.0,
    "peak_change": -5.0,
    "first_seen": "2026-12-04T15:06:31+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 442.64,
-    "change_pct": -5.65
+    "price": 446.06,
+    "change_pct": -4.93
    },
    "chart": {
-    "ema8": 2.0,
-    "ema21": 4.1,
-    "sma50": 2.4,
-    "sma200": 13.6,
+    "ema8": 2.3,
+    "ema21": 4.5,
+    "sma50": 2.8,
+    "sma200": 14.0,
     "momentum": true
    },
    "headlines": [
@@ -544,23 +544,23 @@
    "symbol": "SOFI",
    "name": "SoFi",
    "list": "portfolio",
-   "price": 13.04,
+   "price": 13.05,
    "prev_close": 13.48,
-   "change_pct": -3.3,
+   "change_pct": -3.2,
    "trigger_change": -3.1,
    "peak_change": -3.4,
    "first_seen": "2026-12-04T15:26:40+00:00",
    "sector": {
     "etf": "XLF",
     "name": "Financials",
-    "price": 56.66,
-    "change_pct": 0.1
+    "price": 56.59,
+    "change_pct": -0.03
    },
    "chart": {
-    "ema8": -3.3,
-    "ema21": -7.8,
-    "sma50": -13.9,
-    "sma200": -22.5,
+    "ema8": -3.2,
+    "ema21": -7.7,
+    "sma50": -13.8,
+    "sma200": -22.4,
     "momentum": false
    },
    "headlines": [
