@@ -1,12 +1,12 @@
 {
  "date": "2026-12-04",
  "threshold": 3.0,
- "updated": "2026-12-04T20:09:17+00:00",
+ "updated": "2026-12-04T20:14:18+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 727.64,
-   "change_pct": -1.56
+   "price": 727.42,
+   "change_pct": -1.59
   },
   "QQQ": {
    "name": "Nasdaq 100",
@@ -15,8 +15,8 @@
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.56,
-   "change_pct": 0.86
+   "price": 80.54,
+   "change_pct": 0.84
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 102.05,
+   "price": 102.46,
    "prev_close": 114.85,
-   "change_pct": -11.1,
+   "change_pct": -10.8,
    "trigger_change": -9.8,
    "peak_change": -13.2,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 100.81,
-    "change_pct": -1.41
+    "price": 100.74,
+    "change_pct": -1.48
    },
    "chart": {
-    "ema8": -0.1,
-    "ema21": -10.1,
-    "sma50": -35.7,
-    "sma200": -43.3,
+    "ema8": 0.2,
+    "ema21": -9.7,
+    "sma50": -35.4,
+    "sma200": -43.0,
     "momentum": false
    },
    "headlines": [
@@ -99,17 +99,17 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 48268.9,
+   "price": 48213.8,
    "prev_close": 52760.7,
-   "change_pct": -8.5,
+   "change_pct": -8.6,
    "trigger_change": -3.5,
-   "peak_change": -8.5,
+   "peak_change": -8.6,
    "first_seen": "2026-12-04T15:26:40+00:00",
    "sector": null,
    "chart": {
-    "ema8": -13.9,
-    "ema21": -20.6,
-    "sma50": -31.7,
+    "ema8": -14.0,
+    "ema21": -20.7,
+    "sma50": -31.8,
     "sma200": -32.1,
     "momentum": false
    },
@@ -169,21 +169,21 @@
    "symbol": "NVDA",
    "name": "Nvidia",
    "list": "portfolio",
-   "price": 137.95,
+   "price": 138.09,
    "prev_close": 150.57,
-   "change_pct": -8.4,
+   "change_pct": -8.3,
    "trigger_change": -6.8,
    "peak_change": -9.2,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 442.23,
-    "change_pct": -5.74
+    "price": 442.67,
+    "change_pct": -5.65
    },
    "chart": {
-    "ema8": -7.7,
-    "ema21": -14.6,
+    "ema8": -7.6,
+    "ema21": -14.5,
     "sma50": -29.1,
     "sma200": -31.6,
     "momentum": false
@@ -244,23 +244,23 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 315.8,
+   "price": 316.37,
    "prev_close": 344.08,
-   "change_pct": -8.2,
+   "change_pct": -8.1,
    "trigger_change": -6.7,
    "peak_change": -9.0,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 442.23,
-    "change_pct": -5.74
+    "price": 442.67,
+    "change_pct": -5.65
    },
    "chart": {
-    "ema8": -3.6,
-    "ema21": -4.0,
-    "sma50": -6.4,
-    "sma200": -14.0,
+    "ema8": -3.5,
+    "ema21": -3.8,
+    "sma50": -6.2,
+    "sma200": -13.8,
     "momentum": false
    },
    "headlines": [
@@ -319,23 +319,23 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 322.36,
+   "price": 323.06,
    "prev_close": 344.08,
-   "change_pct": -6.3,
+   "change_pct": -6.1,
    "trigger_change": -5.5,
    "peak_change": -7.3,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 442.23,
-    "change_pct": -5.74
+    "price": 442.67,
+    "change_pct": -5.65
    },
    "chart": {
-    "ema8": -3.2,
-    "ema21": -7.4,
-    "sma50": -20.4,
-    "sma200": -27.8,
+    "ema8": -3.0,
+    "ema21": -7.2,
+    "sma50": -20.2,
+    "sma200": -27.7,
     "momentum": false
    },
    "headlines": [
@@ -394,9 +394,9 @@
    "symbol": "SOFI",
    "name": "SoFi",
    "list": "portfolio",
-   "price": 12.9,
+   "price": 12.91,
    "prev_close": 13.48,
-   "change_pct": -4.3,
+   "change_pct": -4.2,
    "trigger_change": -3.1,
    "peak_change": -4.3,
    "first_seen": "2026-12-04T15:26:40+00:00",
@@ -407,9 +407,9 @@
     "change_pct": -0.45
    },
    "chart": {
-    "ema8": -4.1,
-    "ema21": -8.7,
-    "sma50": -14.8,
+    "ema8": -4.0,
+    "ema21": -8.6,
+    "sma50": -14.7,
     "sma200": -23.3,
     "momentum": false
    },
@@ -469,17 +469,17 @@
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 193.78,
+   "price": 193.82,
    "prev_close": 201.15,
-   "change_pct": -3.7,
+   "change_pct": -3.6,
    "trigger_change": -5.0,
    "peak_change": -5.0,
    "first_seen": "2026-12-04T15:06:31+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 442.23,
-    "change_pct": -5.74
+    "price": 442.67,
+    "change_pct": -5.65
    },
    "chart": {
     "ema8": 2.0,
@@ -544,23 +544,23 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 386.83,
+   "price": 387.99,
    "prev_close": 400.83,
-   "change_pct": -3.5,
+   "change_pct": -3.2,
    "trigger_change": -3.8,
    "peak_change": -5.4,
    "first_seen": "2026-12-04T15:11:31+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 100.81,
-    "change_pct": -1.41
+    "price": 100.74,
+    "change_pct": -1.48
    },
    "chart": {
-    "ema8": -3.0,
-    "ema21": 2.2,
-    "sma50": 19.9,
-    "sma200": -4.2,
+    "ema8": -2.8,
+    "ema21": 2.5,
+    "sma50": 20.2,
+    "sma200": -3.9,
     "momentum": true
    },
    "headlines": [
@@ -616,26 +616,101 @@
    "brief": "2026-12-04-APP"
   },
   {
+   "symbol": "NOW",
+   "name": "ServiceNow",
+   "list": "portfolio",
+   "price": 85.0,
+   "prev_close": 87.75,
+   "change_pct": -3.1,
+   "trigger_change": -3.1,
+   "peak_change": -3.1,
+   "first_seen": "2026-12-04T20:14:18+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 100.74,
+    "change_pct": -1.48
+   },
+   "chart": {
+    "ema8": -5.0,
+    "ema21": -12.6,
+    "sma50": -28.6,
+    "sma200": -24.5,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "My 2027 Software Outlook: 2 Stocks To Buy And 2 To Avoid",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOFkwMWhHazZMcHlvXzZ2WUVEbWNQLWMzU1JsLWw1STZndkRVVTVtYnVHZkRpQk4yYUYxNU9pd1l1V3JSeHVpRVBuYVA3SlNtVnhPSDFfUDljemFDUUxhLVBodnc5Zmd4cWwtQjVZeEhWcE5wOHprNFBFWndvcDVjenJKVnRmeFF1NEk5dU03SXFrNDJNamxtaTJzdHc?oc=5",
+     "time": "2026-12-04T19:39:18+00:00"
+    },
+    {
+     "title": "ServiceNow Trades at 19x Forward Earnings, Near Its Lowest Since at Least 2014. Its 5-Year Average Is 51x",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWjJpNkdFUm9ja3psM25XM3hXS3lKUTdQSDVBclNYbkhSdl94YjZVb3ZXeVRQeFgxUVMxTlBhTWxDUk1tMGNRRm9uOVh0emhfVHM5bjVuZnVUTE0tVXc3Z0hUZ1BDeFlBSFpQVHpnSXVtd0p2RmVMdHAwU1FlWnQzdWEyQXVfbzl2dVNvWkg2YnFhTzJwbm5YdTJoNTRJRGxFbEoyR1JlUlViWDRxOGxzaGRSV3FYT0tQQ3lod2ZHT19MTWF0dHdoVnln?oc=5",
+     "time": "2026-12-04T17:18:50+00:00"
+    },
+    {
+     "title": "HubSpot CEO: Software Becomes \u201cthe Arms and the Legs\u201d for Claude. That\u2019s a Test for Salesforce",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcW9XTEpNVGhYUVNrUXhOakg3T2pNU0c5bGsxZ2ZlanlCYktxY2d2MTdGTEVJUkl4cUo5LWJHaEdmVTROTUtHbjdCMGJHNjhIanMtQzFOTzlFbWtCclROUXJ3dHRQYWFua3NsVmxOU0NuTmVBM29HaFI0QWdjM0F1ZVB3ampFSjRZSlVoVks0c1E4OXNDN1RBUGhn?oc=5",
+     "time": "2026-12-04T17:05:37+00:00"
+    },
+    {
+     "title": "NOW Downgraded by KeyBanc: Price Target Cut to $80",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc0o3QkN2MUxjdEp3M1ZlZjl3THh3bEdQTzgtSEtyTVpEY2VGVVJfRmNNZGhoWlB1TGFpYkoyU0I2TkxKN1AxM0kzTWdkZ1RfMzVELVoySHoyc2xtZk5ydG01THY1ZVpTUk1VU3dBM2FFbkJ3UkE0NXlqNGVYX2lEWGljXzRLRTZTOE01Q1Rmdmc?oc=5",
+     "time": "2026-12-04T15:24:30+00:00"
+    },
+    {
+     "title": "ServiceNow (NOW) Positioned to Benefit from AI Adoption",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTElXdVR3czFuMVdIX05wUHJKa3RkSEcxOVE1OU81LWVfQ2p4Q0xWUnlpWmlTRFdkX0ZqR3dwY3NpT1NtYnYxUllCWjZRdXBxMEJabTFGS3dkNkdXTV91R1JwLWtFM2otZllCMWgxZi1ZTFFuYXVHU1ZIcEFETGlFWE04SG9WWGgzaTl6MklSck9rbURXR1pNVFpPOFlWbzFRR3c?oc=5",
+     "time": "2026-12-04T15:10:00+00:00"
+    },
+    {
+     "title": "Bernstein Sees Palantir as \u201ca Potential $100B+ ARR Decision-Making Platform.\u201d Here\u2019s What It Takes",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjYyRlptQW43OE95VjQyZjdiNjYwVlhyU0FLT25rV3ZWa0VodGtUZDZEX1dGNDVSb3lMOWx1ZXpoRkdISFFQeUdjRFBsNm9Iam1tY3NsMWtqT0M4Z0VQOE94clZmYVhKVXNDOW5lVXFVOGJTbWl0X2Y1am85TzJzeTdoeFdSREpOZjRzVllVazF2bDhGZl9fa3M5RXRqaDNvYVNIYXJPQ0FYNnJCdm1WNEFGSEM2Sk9pYll4QnA5Y1REcTQxMkF1UVVVNjN3N05zVHNYQk9TWFJ3TzRNVTk2WEVFVWt0RnV5UUNSdExDN3o?oc=5",
+     "time": "2026-12-04T12:43:15+00:00"
+    },
+    {
+     "title": "Build-A-Bear Part III: After the Fall, My Analysis",
+     "publisher": "Cassandra Unchained | Michael Burry",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FbnlqVkpoWmdYOThJVFJyYnJRZUxOWllWdlprRTEteE1mQ3E5aGZRZmc1SDdWODdRLVFDQnBrYjB1Qy1XV2RBS2RnbHAzQ1ZpRU5qa25FVmFWcmJva3M1azFiM1ZGZWFFYUxmQ0tTWlkxSmpnekVWd3JGWDBwZw?oc=5",
+     "time": "2026-12-04T11:11:12+00:00"
+    },
+    {
+     "title": "Datadog Just Dropped 14% in a Month. Is One AI Customer Really That Bad?",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWnl6R1dBNVhQNGlCOXIxM2dWRGR6MzVOOGt4NUFxa1dwcnk5OXBJcGltdXZMVkVEdW8xMTBmV3ZDdG5OMVNWLW5GNW1CdFRZZVYyQzc1cV9mU3dQMGc0WGhaUXliVW9lbXQ1WmNfdTFiWndrSmhvaDJwLTlneUQzR3VVUGJibnJOVnNEWmxqdF9Ic3d6bGx2WVdlQ18?oc=5",
+     "time": "2026-12-04T08:18:27+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 364.83,
+   "price": 365.19,
    "prev_close": 360.56,
-   "change_pct": 1.2,
+   "change_pct": 1.3,
    "trigger_change": 3.0,
    "peak_change": 3.1,
    "first_seen": "2026-12-04T17:02:46+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 170.65,
-    "change_pct": -0.96
+    "price": 170.61,
+    "change_pct": -0.98
    },
    "chart": {
-    "ema8": 3.9,
+    "ema8": 4.0,
     "ema21": 4.7,
-    "sma50": -3.7,
-    "sma200": -20.5,
+    "sma50": -3.6,
+    "sma200": -20.4,
     "momentum": true
    },
    "headlines": [
@@ -694,22 +769,22 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 268.47,
+   "price": 268.52,
    "prev_close": 271.62,
-   "change_pct": -1.2,
+   "change_pct": -1.1,
    "trigger_change": -3.2,
    "peak_change": -3.4,
    "first_seen": "2026-12-04T18:03:19+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 100.81,
-    "change_pct": -1.41
+    "price": 100.74,
+    "change_pct": -1.48
    },
    "chart": {
     "ema8": 9.7,
     "ema21": 13.3,
-    "sma50": 9.8,
+    "sma50": 9.9,
     "sma200": 47.5,
     "momentum": true
    },
