@@ -1,7 +1,324 @@
 {
  "date": "2026-12-04",
  "threshold": 3.0,
- "updated": "2026-12-04T14:51:24+00:00",
- "market": {},
- "movers": []
+ "updated": "2026-12-04T14:56:26+00:00",
+ "market": {
+  "SPY": {
+   "name": "S&P 500",
+   "price": 733.83,
+   "change_pct": -0.72
+  },
+  "QQQ": {
+   "name": "Nasdaq 100",
+   "price": 661.16,
+   "change_pct": -1.64
+  },
+  "TLT": {
+   "name": "Long Treasuries",
+   "price": 80.56,
+   "change_pct": 0.87
+  }
+ },
+ "movers": [
+  {
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "list": "portfolio",
+   "price": 103.6,
+   "prev_close": 114.85,
+   "change_pct": -9.8,
+   "trigger_change": -9.8,
+   "peak_change": -9.8,
+   "first_seen": "2026-12-04T14:56:26+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 102.29,
+    "change_pct": 0.04
+   },
+   "chart": {
+    "ema8": 1.1,
+    "ema21": -8.8,
+    "sma50": -34.7,
+    "sma200": -42.4,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Nebius Stock: Don't Mistake A Relief Rally For A Trend Reversal (NASDAQ:NBIS)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV1E0WXpacGpwWkNZR2VhQ21oVElpdmZJaVgzMTFTSkRTMlJhMkN4ckJ4blJLb0hCVklnRE5sRVlFUWRRX0phZDVWVW80OG1jVDV2NHBJVE9oV2RTX3g0UE16QzBEZjNRVnF0aU5ONG1pbmlpMTdjWkMta3VJM0xrdVI5dHVsYTZ1NV9kTGRYSWtBeHpRek5mQTlR?oc=5",
+     "time": "2026-12-04T14:29:32+00:00"
+    },
+    {
+     "title": "Nebius: Still A Very Risky Gamble",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03WTZsVWV6aFZoaklicGJmQWZNVWpaUXhQTUFrR0MtbktrVzZMampNWGp2ZmZqNUlobk9NZXFpejhmcGxadUFqeVRNMmtCYlJpcC0tZ0MtckNocXpwa25WWXZkS3libkZRMVFXSXQwR0JhalFlbnp6c2V6TEJBUQ?oc=5",
+     "time": "2026-12-04T13:17:42+00:00"
+    },
+    {
+     "title": "Rosenblatt Securities Reaffirms Their Buy Rating on Nebius Group (NBIS)",
+     "publisher": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRGw5bTY2blZIbFFxZ2FJel81ZkVtZWk1V1ZyS2x5TDZPQUlOUEVQRU05V1pmYWVwN0piYWxsb21JMTM5S19xUTNQbTExbjdvWXAyRkRRSGgzcEw3TUdzdTh6RktZcFhEODlhemxjUDllWXQ0dEU1aVlzMzluN3BXZ2VrcE5iaFdfc091cGJ5TjZaV1VVMXV5UzlRYzYyNmVlS1hHX20za213TDBsdDZDbzhxQXpEcGhhSndFMW1LNmtPNFNOUVFxLTBUSW9YS3VGRlI2RlVrTzUzOFpGeHoxbzZYcVVBUU9CRVE?oc=5",
+     "time": "2026-12-04T12:55:19+00:00"
+    },
+    {
+     "title": "Nebius: Deep Dive After Q3 Results And Why I'm Back In The Stock (Rating Upgrade)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOXl6MVhGeUdvc01wVlptTnJSZkpSRmR3TnRXd0JVM1JOY0ZwRXBLQ3huOHY0VEpUdEVJY1k0ZWFWa3FGQzdwWHZESS1nXzl3NmxkTFFxdFVLUmdRa1Z3ZnllSmI0Z3laa3NrUVN0ZGE5QjVOTGdhQk5fblZzQW9jRWJ5OWQwd1VDSGllNVFaZGJsVExlaHRoaQ?oc=5",
+     "time": "2026-12-04T11:40:20+00:00"
+    },
+    {
+     "title": "Nebius Group (NBIS) Could Be 56% Undervalued As AI Cloud Deals Draw Focus",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNzAxV0lOcjRpa3JRVmZKREpwZVZnbjI4b1ZFTUU5MXVKQW40MFcwbGdtbU5iZEJ1NElBcExjWlhNWG1CLUtpR2JPZ3p6RmR5amtsRXQtNVJqT1l3YXd4QXdNQ2dSZmd5dUcxT0J2OVNOck1RdnRkZ1Y0aEU2Z2lIVTFvZGoxZmpKajFUOTZaUGp3bXN5ZTFFOGtRQk4zMDN3RDZmQlJwY0dBQU8wa2dmVjhnSTZLdVVwSFctWkFnNC02V25DcVJCQUQ4SFIxZjTSAc8BQVVfeXFMTTcwMVdJTnI0aWtyUVZmSkRKcGVWZ24yOG9WRU1FOTF1SkFuNDBXMGxnbW1OYmRCdTRJQXBMY1pYTVhtQi1LaUdiT2d6ekZkeWprbEV0LTVSak9Zd2F3eEF3TUNnUmZneXVHMU9CdjlTTnJNUXZ0ZGdWNGhFNmdpSFUxb2RqMWZqSmoxVDk2WlBqd21zeWUxRThrUUJOMzAzd0Q2ZkJScGNHQUFPMGtnZlY4Z0k2S3VVcEhXLVpBZzQtNlduQ3FSQkFEOEhSMWY0?oc=5",
+     "time": "2026-12-04T05:17:33+00:00"
+    },
+    {
+     "title": "NBIS Stock Could Be More Than \u2018Just Another Neocloud,\u2019 Says Analyst",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZEwzUzdaYWJfVEdsM3N1SWQ4TG50VHVBeE1LMFYxMWtoYTlmNWszdXkyel9NX09xZnlvR3dmTlNLN3BQYXJKOEk4TjNfNzR0amduYWwtanhEZkNHQjNwakp2YlktNHBaMElTdHJXVW5WZnVtbGYxVE52dHpkeTVUbHBpaDFZa2YycEk0by1NLUxkYUxiTlhFMFhSdEZlNkhJVWl0LVRKZ2tEOTdGYTZIcW1yd1pRb1RYdkFaOFlaRTc4b0x5c29LZVN0dEpFTTRNSjRITDgtTXNuT1ZuYTZpUHNnVDk1VUEzRGdMaUEyNUo3WGp1bHZCUVBreVgzWXBZN2c?oc=5",
+     "time": "2026-12-04T01:33:23+00:00"
+    },
+    {
+     "title": "$Nebius(NBIS.US) $Dell Tech(DELL.US) $Sandisk(SNDK.US)\u2026",
+     "publisher": "Longbridge",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wZ3hLaVhsSVBqd2FZZnZLNDNheFlDdjlZOElha0FBaEZTbmFlNzZVVWlKUUR2dDRlcmFuRElCVVBGVDJ6dDZrd084alFhYzhvTFMycFVPOXI?oc=5",
+     "time": "2026-12-04T00:35:43+00:00"
+    },
+    {
+     "title": "Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis\u2019 Dylan Patel Says It \u201cStruck Gold\u201d",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdVcxN2oxTnI3QVlySnBQN0Z5LVNuaDlIWTcyTWxSOXNhelBYTjVITm1YTDM2YndmRXhlNWJaTEk3b3QxMTE5RzlxT01DSmpDQzg3dmYxQl9TTWRJWC16enNHNVptbWFwZ212OGZ1V0xWWGZ4SXNJTkZrSXFvY01ZcjYtdUQzbTRlYkc2b2dsOVFwUWlDM2lRNXNpMzdySXFxZ1VMRGxPREVGQVVkeVFoVkpNNjJ6U092US0yZ0QzbHVjYWdLTE95a0RQQi1wNDR3Q1dnWnFCel9GN1M1aUYxcVpPOEtLZTha?oc=5",
+     "time": "2026-12-03T23:37:30+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "list": "portfolio",
+   "price": 140.38,
+   "prev_close": 150.57,
+   "change_pct": -6.8,
+   "trigger_change": -6.8,
+   "peak_change": -6.8,
+   "first_seen": "2026-12-04T14:56:26+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 446.67,
+    "change_pct": -4.8
+   },
+   "chart": {
+    "ema8": -6.4,
+    "ema21": -13.2,
+    "sma50": -27.9,
+    "sma200": -30.4,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZUJTRXdUZTQ1YUZyYW5FVkhCU29uXzM3T1BlME9TNUVOTWIzXzdMQi1YSDNGZTFmekR1SjJkN0Z6anh5YlhPajFlSmtQNnJhbEhlQVJFcFNPdHVyNmJLVkxqSFY0NDBCdHY2d0VXUjNZR3o4VUt6VHdVQW0zTHMyT3FpV0pxaWQxUEtqeDNpUVBYNm1aUXk5bDQtMmo?oc=5",
+     "time": "2026-12-04T14:52:09+00:00"
+    },
+    {
+     "title": "Nvidia likely to delay its quarterly financial report, Semafor reports",
+     "publisher": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
+     "time": "2026-12-04T14:27:08+00:00"
+    },
+    {
+     "title": "Nvidia Reportedly Delays 10-Q Filing After Huang's Congressional Grilling",
+     "publisher": "Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmxvNEFmdnlNQnhVVHJpRi1nMmVVUUxMYUE4b3pCQ3h4dnZUdl9YTDNEQjFBWE1xcHhOX1kwMmwyLTUtZE1HVmZHbXJTUVdzbS1WV2liMXFNVTFSMkZ5TGFuV2pWR2NMbTczMTgzaG1YU013YW5fMVRnRjg0aWh1ZTdfbWdSdm9oZ1JxYUh1QWtwSnY2?oc=5",
+     "time": "2026-12-04T14:23:00+00:00"
+    },
+    {
+     "title": "'I Personally Don't Want to Lose Babe Ruth,' Trump Says of Jensen Huang. NVIDIA Falls 4%. Here's What It Means for a 65-Year-Old With $150,000 in NVIDIA",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORzdDakRsQl9oYUFaSFRZbWpRVUpEdGhaVk93MnktaWdsSnZhU3RTRThGWE5LckR5aUd3ay10TmxNQ1NDZXdQWXZxZDczU2FUbk1QMTFlOUx0RWJfWGMyUC1kRTRhQmZlNW1BU3lrd0Nrb3lpTDQ5Z2NpZWQ0ZE11a3N4LVQ2LXFLSUhoby1HeUJfbjNuTF95V3BDT2VvMkwtcFlDeHptbjhfeGtDNGk3X0NYWm0wa3V2NGl6d1ctOHhuSV9yYk5CdG01OHR6bzVtMU5ZemtHNmFQWkFkWmtOUlMwR25lOGM3OG0wTVRiMElrTU10bDhWY3dReEthR1dBc3BIWkQ2NmpaZjhUWUsyU2dIVkw?oc=5",
+     "time": "2026-12-04T14:12:00+00:00"
+    },
+    {
+     "title": "Nvidia: The Huang Handicap Is Now 9.2x",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQWU1b2JRLTgtSlJVb21WdlBRN0FPOFBKTzRjRXZkYmp5TW01Q2R2RVRZbVpqOWV3WGY2OHNia1lPZThEcGdNcmJlT3dkblU3cXVFWTI4NFhpQk0xcUt5TlNwekhCZm05bmF5cUFoUEFKMzZDX1ZNdVZVQkNmYmt4R2FBcWU?oc=5",
+     "time": "2026-12-04T13:38:09+00:00"
+    },
+    {
+     "title": "Wall Street Analyst Says It's Time to \"Own the Leader\" in AI. He's Not Talking About NVIDIA, OpenAI, or SpaceX.",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVjZRRnF5LTZMdFVOZ3piN0Znc3Z0UWlIVzB0T29FbHFPQkFKaXd3Qzd2ckxuRjdrd3pCOWM5eG44QVFjSGdpVVhWREZLbkttVC1XRGNQRGMxTzRlMl91WGotRnBJNFZhcXNuUFlXQkNKSlYwRHd5aEJJWHhjOV9tTXZ0Rk1fMUF4N3JqT2ZyZll5QndDNHhXeS12Zl9fMHdXQ2I5NkpfNS1yVTJ6eEkzVEFZQnUwWXh0WVRrMXphcEVoX0hXWjJPSVpySVFsVmhQLWc2WjdLRVEzLWEzeG51Qm5n?oc=5",
+     "time": "2026-12-04T13:11:01+00:00"
+    },
+    {
+     "title": "NVIDIA Is Shockingly Cheap Right Now. Could This Stock Double in 3 Years?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONVhXbmYtTGM3TDN1NkpmUklCWGFWNDRtTEFWOWIzampRaHc2Y0VrVHdTNWlQZ2FZQXFEdGVTY0VmQjh0OGk2WFlrQVg5ci0tMmFVeWhBSUNQaXI0ZUE5OTM3Rmg3OHZ2NHd5eW9vM09kam1nVGJyZkN5U3A2Szl6aUdBcjh6Q3BYT2JjVjdneTJRd2UwMmc1V2FQYk1UdTA?oc=5",
+     "time": "2026-12-04T13:04:08+00:00"
+    },
+    {
+     "title": "NVDA: Cathie Wood Sees AI Scarcity Driving Efficiency and Nvidia Share Falling",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcmlWVUFXbWtldkNnZU5CYTVqaWh4dko0V1I5M3JCenhSUXhsZTVHekFucWVYa0VuNWZIQkw5YkI2VzNSbnA3TFhkLU5iWFAwa2hvV1dCLVhoVHFzTFhYX0d5ekgza2M1d1BadjMwX1E1V1A3U3FLamxtN1NrRlBCZS1ldW1EdjUtYlhldmdyOXMzeE1mOTE1UkIxWjVOeTNCR2ZkRkZ3WVhYM25oTlhSUlhyeGcyRDA?oc=5",
+     "time": "2026-12-04T12:56:15+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "list": "portfolio",
+   "price": 321.09,
+   "prev_close": 344.08,
+   "change_pct": -6.7,
+   "trigger_change": -6.7,
+   "peak_change": -6.7,
+   "first_seen": "2026-12-04T14:56:26+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 446.67,
+    "change_pct": -4.8
+   },
+   "chart": {
+    "ema8": -2.4,
+    "ema21": -2.5,
+    "sma50": -4.9,
+    "sma200": -12.6,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Broadcom Inc Stock (AVGO) Opened Down by 6.49% on Dec 4: A Full Analysis",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN25EYlU2QWVXUWliaHFmc3RrclFidGlsRW1fc2JfSlcxQ2RLaEowbU1mT2s1VEtjRlNUYVBCSDR1MTdFWGM2RzNZMUxoTnIySlVTaTJ0QS16Q1A0dkdpY2xKSy1sSy1kcDk1TGhidzhpdmw1T1VXaEdZbV9CZElUbF9ITEUwenhKNGNr?oc=5",
+     "time": "2026-12-04T14:47:36+00:00"
+    },
+    {
+     "title": "Michael Wilson Added Broadcom to Morgan Stanley\u2019s Buy List Monday. Today It\u2019s Down 5% as OpenAI\u2019s Revenue Report Hits AI Chips",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmR1bF9KM3BBSXExRzJUcklmZ3dXRmdZRk1MZl9EdExXbmVNOFExYy01TVVuNDNBbHBLdENrX2NHVUtvaWRBRFpta3BkVm4zalYzQWQ3a2cxMzRMTWNxWlpzRmJ3TTVvNERUOFg1VmVfQzRMb3dfSnh2SWljcUhHaW5YZEUzRHVtYm5Da2hFY0pmX2poMmp1YTBla2pJeTZ4Unc?oc=5",
+     "time": "2026-12-04T14:18:11+00:00"
+    },
+    {
+     "title": "Broadcom Shares Fall 4% Before Dec. 9 Fiscal Earnings Report",
+     "publisher": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yUkVxSkpObFd5MHZzaE9fbmhPX2V4SWd5QjlFZjdxVTJoVDBORm5Gandfak02VFdIbWVqOXBYTUpwNEZ0aGVHMFFNTjVzb0VCVXUtOFREbEc?oc=5",
+     "time": "2026-12-04T14:06:09+00:00"
+    },
+    {
+     "title": "Nvidia Isn\u2019t the Only AI Chip Stock That Could Make Investors Rich",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkZMNVZRaDAydkpDSUhRY2tfd3A2NTJ2SkVxSHVyTWRCLXNKN0tIbFU4a2I0RlZnMHp1MVJoOUxCLXVVSE5TTGowSy1ZSGRGcF90NTFOSGZkUnVrRjFsbGlOcEIxZ2NsWjNwNDhVeHVTREhIVWVOR3MtRk1ZalNkYkEydy1NdWJNSWdMTm1NR1RrWHNzZmVHTjVkZ0t0cUVQY2JPZl9HanBSWl9pSWc?oc=5",
+     "time": "2026-12-04T14:03:00+00:00"
+    },
+    {
+     "title": "Broadcom (AVGO) Stock Slides Before Earnings as OpenAI Sales Report Hits AI Trade",
+     "publisher": "Blockonomi",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcUozUUxhVlpnUDJrYURDZlcxVzhMY203eWdnZkpFaWpqUlctY3Y1dkU4R25QMVF1X3hYVnZNVHI1c2FmZGk0Q29TMUNpR01kdWtLQzFRX280ZVhNenJkMTkydVljdnB0QVZXSTFpdmRVc1NvY2d0OW9QNlpKQlFJb1FvaEdOMHpFQXhoU2RfcTJhRGcwcFRwYnBjZGtBbmc4OVhmZ2VB?oc=5",
+     "time": "2026-12-04T14:00:46+00:00"
+    },
+    {
+     "title": "Why Broadcom shares are down over 4% in premarket on Friday?",
+     "publisher": "Invezz",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSWFJaGJKQm51V09sUEVxR0R3alJQOWlyQ1cwVXkxZG91Z2JhQlQ2STFOUXV6S3lKcV9pb0Nfc3RWM0NyWlJvSkM4b3RZbWJQRlFWMWVnZjFNODNNRExYSnBvUk9zcHRMZGJlakZHR1BIbVZTU3NmUmRjdFY2bzBkV09aTENsWEpxVGFpQVFiOFdrVjNjcXVXcmVR?oc=5",
+     "time": "2026-12-04T13:22:49+00:00"
+    },
+    {
+     "title": "Broadcom: The Risk Is The Shift From Toll Booth To Lender (Earnings Preview)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUEp6QUpPcktmR0ExVnZ3czdSaVVsTHR0TE1ZS25YVGxfMklQYTc3WXNDbXFFR1ZmbU5HSzNIdDNuOWJieDhyUFltSFg4dFE2OEhjc1YzY1ZEUE1WdUkxR01ULUE0c2RrUi1rcldVb1VKbWN2ZGtMME03Smh4eThHQVlIWEhFYW1oWGZOTEItV0FMS0owX09ZTjQ0MWhfa1lUbkY4WmhVdzk1bzJtMzNrUWJSQQ?oc=5",
+     "time": "2026-12-04T13:00:00+00:00"
+    },
+    {
+     "title": "Broadcom Q4 Earnings Preview: Here\u2019s What Options Traders and Analysts Expect from AVGO Stock",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3ByMXZpbEhWVE5PaGNReGp2aklKMkl1aVZjck9IQ2FKQXNCS3ZXM1dsVFRuaWgzV0F4LVNUeTdzRzB3NkpZcUtTVEg1ckJfQmJNUHZOTmNjc0NnWjZ6RkZTTlFPS1UzVEFHY0tkMkJwVUhpVmVRekxYMXQ5c2p1c0Jxc0V4UnctU2xsNExKalZuSjdNWWtYQUJLRENFWWVWMzNxOWFLcVNBOXZtZTY2MUdsRm8tdjZZSkZNUnVB?oc=5",
+     "time": "2026-12-04T13:00:00+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "list": "portfolio",
+   "price": 325.1,
+   "prev_close": 344.08,
+   "change_pct": -5.5,
+   "trigger_change": -5.5,
+   "peak_change": -5.5,
+   "first_seen": "2026-12-04T14:56:26+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 446.67,
+    "change_pct": -4.8
+   },
+   "chart": {
+    "ema8": -2.6,
+    "ema21": -6.7,
+    "sma50": -19.7,
+    "sma200": -27.2,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "AMAT Stock Quote Price and Forecast",
+     "publisher": "CNN",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01d0hqbmgzSUQxZDJmZ3RXaElXLUFtLVVBb1FOMnRtMnZwZ1YteUpybDhTWUhMY1NEV3FEeHBSQW9GQWMtakNkdnN4NUMzN043?oc=5",
+     "time": "2026-12-04T08:39:15+00:00"
+    },
+    {
+     "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDBTWkV0bkg2NHZvd19JUEQzNEZlY2tvUzQyS3RjdGlZSUVHbEpKSm9mOHdpM2hDUFJCYlV4TDgxVXJrQllZWU1Bb0lrLWdDS3A0VXpvSG1hTVk4b1c2dlNKRnhnWVFYa2hJR1hmWnc5V3MyWFdheFJZaFI5cHNTVE9WSXgtM2NPdGhERFBvN1B6WWdfeFpGNHB0bGNveEpWaFJfSmJ6UGlnRVgwX2s3Tk53SWMwQkJu?oc=5",
+     "time": "2026-12-03T19:42:00+00:00"
+    },
+    {
+     "title": "Applied Materials (NASDAQ:AMAT) Jumps 5% as Two Banks Push Back on Chip Equipment Sell-Off",
+     "publisher": "kalkine.ca",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0trWDJNZENuVy0xTDgxdEVrQVFCeVAxUFNJYWEwQUlrSkZqaVU3RVJHRzUxMTlXOTR3ampNTlZ5ZEdhTE50Tm1WUWREMXV3d3pDN0pSaEhzOTZqdkNnVWJQMnRIbThxOGQwUVdBdUNwcDBBc1lmLWtRZDlVLXd6MjdkTzRSUnI1R2lEa2t1MTBTeUtMU2Q4V3M2Ym5RSVAxRWpPLTFLMUJSZWpiMm5pcTM4YlV1VkQ5bjZMTWJn?oc=5",
+     "time": "2026-12-03T19:31:00+00:00"
+    },
+    {
+     "title": "Applied Materials (NASDAQ:AMAT) Stock Climbs 5% as Two Banks Push Back on MATCH Act Sell-Off in Chip Equipment",
+     "publisher": "Kalkine",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUmd6NmlQbFVMeWlmRktGejFaa2NLanpaempBcENXUEVnQWpxTkZhUHJnVlE1bk82Nk1aY1FHUzRBSVRGcGxmdmh2dk9uazJwblJaZ3M3LUVQTWlmMGtuUndxSzY5dUM3ejBpNTJBZFh6eGdkczZjVkJxU256eUM3NmNyN1hxVGoyWW9vNEIxWjVhNjJtSno5MkZSc0FHLTZKRy1Yb0xBZkNrZGNnSVRHM1pNMGxRNy1UZ3dtblN6V2E2TzJMSGxMVWZUTFZNOG9XR1ppazA5YmdFempRTEE?oc=5",
+     "time": "2026-12-03T19:19:00+00:00"
+    },
+    {
+     "title": "Marvell Rallies 6% as Chip Stocks Rebound During Huang's Senate Testimony; Arm and Applied Materials Gain 5%",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbnE0Zml2VWktcWlraS1UeDcxT21vQnZOMUV3dVZRekZVOVZYdkVQZlowaERMb0xEdmIyYm1YZjhYcmdOaHVrU1g0VkM2cjJxTnFPanREcjVlOHBCS2gzR0gwWDg1TkVib1QxTGZ1QzdkZGppdU01TWkyMk42dzlfZ2VqOThBSXZwTDA4S05QV2tCQ09SaVdKODhnRzdyNkJ1aVBGZkhRMDMxcE5xMDljZERnRURjWjFkd2Y2TXd1Xy1JQW1ta0tkYzJfUzFld0hReGtGSEhKbkNBajlYQ2N6TVp3?oc=5",
+     "time": "2026-12-03T16:53:00+00:00"
+    },
+    {
+     "title": "Applied Materials Inc Stock (AMAT) Moved Up by 4.65% on Dec 3: A Full Analysis",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd1h1TDJDVm5wS0NyTEpuM2FTQTQ4b1U1S0tNUnF4VmVrTUxhb1A2Sl9EWjdEaHVMY3diX1hFNHlETU9ZZ250YS1sS2NWMkNZWnZNY08yVVVfQ0UzN1owb3pVZmtJM1VzZkZGb0NFdmJqSDhrLWZheHNxdDd5Ql94OTVpM0lXV24xUGw4?oc=5",
+     "time": "2026-12-03T16:15:33+00:00"
+    },
+    {
+     "title": "Can AMAT's EPIC Center Collaborations Strengthen Its Technology Edge?",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTDZyV0pUeFJ3b3RyUnQtdlRWcW1KT1NuYl9PWkFQdmhIVUdqMXRoWTJzNjJUMU9vQ0c5Nkk4VE9NazJ2aEpBSm43TkxINnItRnk0cFpiNGQyRl8yU25uQ3lIRkZic3VGWktkaVBGNWFQTm5MQWszUnY1M1V3elBxdGxaWGlvV3M5NE9WMVhMQ3hVTWU1SzI4QkdLYmpNZWlIX3ZQUXlsZnM3ZklJbXljc1JJSy04WEZnVzFpMDUzaktLUQ?oc=5",
+     "time": "2026-12-03T14:53:00+00:00"
+    },
+    {
+     "title": "Chip Index Holds a 36% Gain for 2026 as December Begins",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPalBlekVrRDUwQTlXRFpfNE91anVkeEZza25LTUpaMUs3LVFqeEFpWDJSN3lra2tsdU4xbkJFRUZFRDN0eHBDTl9tUXJzcWdZajRNbWc5MVdYNnh0VWFFU1dyaVowNkFPYTU0eTVXMlJGQldxSGhfeFh4NkFlNFNRZ3lqNTNZaUdXODB2NTlpa2VJZjhu?oc=5",
+     "time": "2026-12-03T14:49:16+00:00"
+    }
+   ],
+   "brief": null
+  }
+ ]
 }

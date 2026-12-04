@@ -1,5 +1,38 @@
 {
  "date": "2026-12-04",
  "threshold": 3.0,
- "movers": []
+ "movers": [
+  {
+   "id": "2026-12-04-NBIS",
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "list": "portfolio",
+   "trigger_change": -9.8,
+   "first_seen": "2026-12-04T14:56:26+00:00"
+  },
+  {
+   "id": "2026-12-04-NVDA",
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "list": "portfolio",
+   "trigger_change": -6.8,
+   "first_seen": "2026-12-04T14:56:26+00:00"
+  },
+  {
+   "id": "2026-12-04-AVGO",
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "list": "portfolio",
+   "trigger_change": -6.7,
+   "first_seen": "2026-12-04T14:56:26+00:00"
+  },
+  {
+   "id": "2026-12-04-AMAT",
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "list": "portfolio",
+   "trigger_change": -5.5,
+   "first_seen": "2026-12-04T14:56:26+00:00"
+  }
+ ]
 }
