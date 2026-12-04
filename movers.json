@@ -1,22 +1,22 @@
 {
  "date": "2026-12-04",
  "threshold": 3.0,
- "updated": "2026-12-04T20:14:18+00:00",
+ "updated": "2026-12-04T20:24:24+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 727.42,
-   "change_pct": -1.59
+   "price": 725.89,
+   "change_pct": -1.8
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 654.6,
-   "change_pct": -2.61
+   "price": 652.32,
+   "change_pct": -2.95
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.54,
-   "change_pct": 0.84
+   "price": 80.59,
+   "change_pct": 0.9
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 102.46,
+   "price": 102.11,
    "prev_close": 114.85,
-   "change_pct": -10.8,
+   "change_pct": -11.1,
    "trigger_change": -9.8,
    "peak_change": -13.2,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 100.74,
-    "change_pct": -1.48
+    "price": 100.62,
+    "change_pct": -1.59
    },
    "chart": {
-    "ema8": 0.2,
-    "ema21": -9.7,
-    "sma50": -35.4,
-    "sma200": -43.0,
+    "ema8": -0.1,
+    "ema21": -10.0,
+    "sma50": -35.6,
+    "sma200": -43.2,
     "momentum": false
    },
    "headlines": [
@@ -99,18 +99,18 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 48213.8,
+   "price": 48122.7,
    "prev_close": 52760.7,
-   "change_pct": -8.6,
+   "change_pct": -8.8,
    "trigger_change": -3.5,
-   "peak_change": -8.6,
+   "peak_change": -8.8,
    "first_seen": "2026-12-04T15:26:40+00:00",
    "sector": null,
    "chart": {
-    "ema8": -14.0,
-    "ema21": -20.7,
-    "sma50": -31.8,
-    "sma200": -32.1,
+    "ema8": -14.1,
+    "ema21": -20.8,
+    "sma50": -31.9,
+    "sma200": -32.3,
     "momentum": false
    },
    "headlines": [
@@ -166,101 +166,26 @@
    "brief": "2026-12-04-BTC-USD"
   },
   {
-   "symbol": "NVDA",
-   "name": "Nvidia",
-   "list": "portfolio",
-   "price": 138.09,
-   "prev_close": 150.57,
-   "change_pct": -8.3,
-   "trigger_change": -6.8,
-   "peak_change": -9.2,
-   "first_seen": "2026-12-04T14:56:26+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 442.67,
-    "change_pct": -5.65
-   },
-   "chart": {
-    "ema8": -7.6,
-    "ema21": -14.5,
-    "sma50": -29.1,
-    "sma200": -31.6,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Nvidia\u2019s stock slides as report says the company may miss its 10-Q filing deadline",
-     "publisher": "MarketWatch",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObHhUVGM5TExmaWp6VWJGSG8zdDdpc0FkS0xHaDRVSUgyWE02bVNfLXJtVkhhb094T3BmYzV1Q0FidFJ4R1JQSW9iNHp1LTRGNURpT0NaOThTczU0MHBFMlJKNC1ZZ3NwYmEzdzR6TG5uOHVFUGszbjBQR3gtTW5aNkhOUDBib2JRSXliRFZySndBeFpmcTBtYmVvWXozODdfbVZzRW9SZ3prSmUxOVNLQThWSVVLa2F4QjBSUFI2d0x4UQ?oc=5",
-     "time": "2026-12-04T19:30:00+00:00"
-    },
-    {
-     "title": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQanFIQldnNEE1WVZ4TGYzX19OQWJEQVA0cjlPNnZwR2dqa2pBX002NTk2MFJiMkNZNkhHalBBN29QWFVxRERCV2c2NkxQYTh2ajRyRnlseWZCNERDVm1BaDljQkxDeDg4SGFjcFY2MnN6SXJEc3lfdGpkSXBOY0w4cGQzSnh5RDRhOW9sQ0ZMNWFxT2tHXzZuR2R1ZkdGbldjc3VzTjJDeTVrM3hyUTJJLXhucTVvYjVuSzV5aWplWnNzNGVVOVpQU1BGeDdHY0FxaDFwcDZFX0ZMVGFKd3V3Vk9lUnhYTmRqN2xXU3lOUDVBS05qVTR0V3VHOHFtMGhXUlk1MWlKSUFZY2dvcnhnOVN0cko?oc=5",
-     "time": "2026-12-04T19:22:02+00:00"
-    },
-    {
-     "title": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia\u2019s November Selloff Sent Shockwaves Through ETFs",
-     "publisher": "Stocktwits",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdEJFb3ZMbFNZVE1CQ245ZEk3aFdkeFFaMy1yYVhkNGVOSmVkd2FfenJBSkJzczV0eThSUzNPRFJMV0NTaTBFa2txNXltSmNzd2VUa2o2cXJhcFNmejdMNjRmN1hUV09TdENZdDZjTDZjNzRsX3pjNnBvTldDeEV0SloxOVlqbDRmbndBN3JkN2JHM01mek5ndzJ1WGhDd2poZU94Mlk0bDh6NU1YaDR4TmNiTjRYYWFaMFktNDNkU0VJNEJ2VEhKZXVPU2I5Tk1zVjkwdVBpR2l3Y1VRUDYtbFJEUDZLQmFHNmhsd241Zmt6N1dadnc?oc=5",
-     "time": "2026-12-04T19:17:22+00:00"
-    },
-    {
-     "title": "SpaceX Wants to Launch What Is Estimated to Be $19 Billion of AI Chips Into Space Every Year. Here's 1 Stock That Would Almost Certainly Benefit if That Were to Happen.",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPdnFWWUhaUFhxa0poSzdYV0lZbEt3UUJ2a1JWQ19QQ2pXcEpERVExMzRONXI0ZFZKNjdxcURZZjBOeHVzRmpmWXg2LVJOcGtPSS03NGV3M0hqVTNDZ3YzeDJHTHh3MzFXSWlXZnYybmtyTGIxaVJodFN4QXhmM3N4dWtuYmlGMmVqU0RmUGdyZWpTcEJwakNXVmxOX21fY1ZmbDhxVWJGNFMzLTBzbXNhNmJZTFZlS1lWYmc5c3czQ1FhX1pMak1PTVVvMGpRVG1FblJsaS1pVWpuaDBmWGlISjFfdEV3VnAxbUtnX2dtTWVERF9NZFhsSXFnTGJJVTU1ZE1iRHE1NDMwMHAwQXU4aU1iTDB2SWZGVWg1TlFFOW9Db3dUWkxpaHZSQnAyc3l2cmdMUWV3?oc=5",
-     "time": "2026-12-04T18:45:02+00:00"
-    },
-    {
-     "title": "Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead?",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQUM5NDdmc3BKT3dRN2RRZTJ6TFRWb0JEaUpRTFUzNXZQd08yd1RUaXZmMkg3X2F3aWxEUVVVZDg3dVBHVVU1ZHBuZWl3WHhRbFlMTy14ckxpaHRsQ21PUkpnVGRvRF93cW1sME1XeDF5TExUaERSQVdVU2hWSDVKdng0MlVqN2p3MlprRVRFQ0s3YjFRR2thRzNXMjlaSUJDLVJyMGpMcU8ycWxjQURqanZxS1llZw?oc=5",
-     "time": "2026-12-04T17:54:02+00:00"
-    },
-    {
-     "title": "Sen. Elizabeth Warren Suggests Breaking Up Nvidia. What a Split Would Mean for NVDA Stock \u2014 and for the Broader Market.",
-     "publisher": "Barchart.com",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMlBtWEFuU0JCZF81dGV1dUx2a2NUdDFyQVBtdlBsckk2V0lTWktmeDJQR3lQRHZ0TGd6cS1fTVJ1ZUpfX0FXdlVjb21wWk5COVJ4eWM2em11NktDSmV6M1NzcnJNQk91YUVqdjJ6NG9PeFBFOW1FNkoxZ3JKOWdHOHN6d09Zb0pLR2ozek9lZ3hsdzFwRUZNRDFuSTFVZzhTUnJ5WGxwOTF0WUtvajZaNFdYdUxoZ2c1a0xaYkdFZzhtYV9VOWx5MG9qa21iZndtWjlmeklYOUpfVkE4UnNUWFNDREFwdzhIQkFOZ01TRQ?oc=5",
-     "time": "2026-12-04T17:52:11+00:00"
-    },
-    {
-     "title": "Why Nvidia Stock Just Dropped Again",
-     "publisher": "Nasdaq",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NN3pOejdnay0tS21scFotZnpBRjBSdll0NVJrNjUyTjJNUGNVQWNMalBwVWZHMEhYMzQza1hualRjRFdWUEF6OWhCUldfblNDRkNVMnBsQzVhS0JUR0ItbU9lekFpbVNJZUdZMHJiRHpPaWpOWWc?oc=5",
-     "time": "2026-12-04T17:45:00+00:00"
-    },
-    {
-     "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0U1UDBKaUhjUGVFcnNUOWJOcmNhWlFvMXY5SXI4UzJBSmxiakpndm44UFhQQVRiaXRSNGFCMmdrQ2Z4YlY1QS1zOTVISzRybWUwUm9uSWFKWFRZaUZLSHNNak1VXzYwQzNvb1RnbzI5NURUeHdCZkY0S3llRzlWLUVJZTFEaHdSak1naEJ6T1Zxc3VJZGxGMEF0YkNaTmIxeFpYVXl3ZkFwVHpFVDk1bA?oc=5",
-     "time": "2026-12-04T17:28:56+00:00"
-    }
-   ],
-   "brief": "2026-12-04-NVDA"
-  },
-  {
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 316.37,
+   "price": 314.45,
    "prev_close": 344.08,
-   "change_pct": -8.1,
+   "change_pct": -8.6,
    "trigger_change": -6.7,
    "peak_change": -9.0,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 442.67,
-    "change_pct": -5.65
+    "price": 440.21,
+    "change_pct": -6.17
    },
    "chart": {
-    "ema8": -3.5,
-    "ema21": -3.8,
-    "sma50": -6.2,
-    "sma200": -13.8,
+    "ema8": -4.0,
+    "ema21": -4.3,
+    "sma50": -6.8,
+    "sma200": -14.4,
     "momentum": false
    },
    "headlines": [
@@ -316,26 +241,101 @@
    "brief": "2026-12-04-AVGO"
   },
   {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "list": "portfolio",
+   "price": 137.56,
+   "prev_close": 150.57,
+   "change_pct": -8.6,
+   "trigger_change": -6.8,
+   "peak_change": -9.2,
+   "first_seen": "2026-12-04T14:56:26+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 440.21,
+    "change_pct": -6.17
+   },
+   "chart": {
+    "ema8": -7.9,
+    "ema21": -14.8,
+    "sma50": -29.3,
+    "sma200": -31.8,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Nvidia\u2019s stock slides as report says the company may miss its 10-Q filing deadline",
+     "publisher": "MarketWatch",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObHhUVGM5TExmaWp6VWJGSG8zdDdpc0FkS0xHaDRVSUgyWE02bVNfLXJtVkhhb094T3BmYzV1Q0FidFJ4R1JQSW9iNHp1LTRGNURpT0NaOThTczU0MHBFMlJKNC1ZZ3NwYmEzdzR6TG5uOHVFUGszbjBQR3gtTW5aNkhOUDBib2JRSXliRFZySndBeFpmcTBtYmVvWXozODdfbVZzRW9SZ3prSmUxOVNLQThWSVVLa2F4QjBSUFI2d0x4UQ?oc=5",
+     "time": "2026-12-04T19:30:00+00:00"
+    },
+    {
+     "title": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQanFIQldnNEE1WVZ4TGYzX19OQWJEQVA0cjlPNnZwR2dqa2pBX002NTk2MFJiMkNZNkhHalBBN29QWFVxRERCV2c2NkxQYTh2ajRyRnlseWZCNERDVm1BaDljQkxDeDg4SGFjcFY2MnN6SXJEc3lfdGpkSXBOY0w4cGQzSnh5RDRhOW9sQ0ZMNWFxT2tHXzZuR2R1ZkdGbldjc3VzTjJDeTVrM3hyUTJJLXhucTVvYjVuSzV5aWplWnNzNGVVOVpQU1BGeDdHY0FxaDFwcDZFX0ZMVGFKd3V3Vk9lUnhYTmRqN2xXU3lOUDVBS05qVTR0V3VHOHFtMGhXUlk1MWlKSUFZY2dvcnhnOVN0cko?oc=5",
+     "time": "2026-12-04T19:22:02+00:00"
+    },
+    {
+     "title": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia\u2019s November Selloff Sent Shockwaves Through ETFs",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdEJFb3ZMbFNZVE1CQ245ZEk3aFdkeFFaMy1yYVhkNGVOSmVkd2FfenJBSkJzczV0eThSUzNPRFJMV0NTaTBFa2txNXltSmNzd2VUa2o2cXJhcFNmejdMNjRmN1hUV09TdENZdDZjTDZjNzRsX3pjNnBvTldDeEV0SloxOVlqbDRmbndBN3JkN2JHM01mek5ndzJ1WGhDd2poZU94Mlk0bDh6NU1YaDR4TmNiTjRYYWFaMFktNDNkU0VJNEJ2VEhKZXVPU2I5Tk1zVjkwdVBpR2l3Y1VRUDYtbFJEUDZLQmFHNmhsd241Zmt6N1dadnc?oc=5",
+     "time": "2026-12-04T19:17:22+00:00"
+    },
+    {
+     "title": "SpaceX Wants to Launch What Is Estimated to Be $19 Billion of AI Chips Into Space Every Year. Here's 1 Stock That Would Almost Certainly Benefit if That Were to Happen.",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPdnFWWUhaUFhxa0poSzdYV0lZbEt3UUJ2a1JWQ19QQ2pXcEpERVExMzRONXI0ZFZKNjdxcURZZjBOeHVzRmpmWXg2LVJOcGtPSS03NGV3M0hqVTNDZ3YzeDJHTHh3MzFXSWlXZnYybmtyTGIxaVJodFN4QXhmM3N4dWtuYmlGMmVqU0RmUGdyZWpTcEJwakNXVmxOX21fY1ZmbDhxVWJGNFMzLTBzbXNhNmJZTFZlS1lWYmc5c3czQ1FhX1pMak1PTVVvMGpRVG1FblJsaS1pVWpuaDBmWGlISjFfdEV3VnAxbUtnX2dtTWVERF9NZFhsSXFnTGJJVTU1ZE1iRHE1NDMwMHAwQXU4aU1iTDB2SWZGVWg1TlFFOW9Db3dUWkxpaHZSQnAyc3l2cmdMUWV3?oc=5",
+     "time": "2026-12-04T18:45:02+00:00"
+    },
+    {
+     "title": "Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead?",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQUM5NDdmc3BKT3dRN2RRZTJ6TFRWb0JEaUpRTFUzNXZQd08yd1RUaXZmMkg3X2F3aWxEUVVVZDg3dVBHVVU1ZHBuZWl3WHhRbFlMTy14ckxpaHRsQ21PUkpnVGRvRF93cW1sME1XeDF5TExUaERSQVdVU2hWSDVKdng0MlVqN2p3MlprRVRFQ0s3YjFRR2thRzNXMjlaSUJDLVJyMGpMcU8ycWxjQURqanZxS1llZw?oc=5",
+     "time": "2026-12-04T17:54:02+00:00"
+    },
+    {
+     "title": "Sen. Elizabeth Warren Suggests Breaking Up Nvidia. What a Split Would Mean for NVDA Stock \u2014 and for the Broader Market.",
+     "publisher": "Barchart.com",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMlBtWEFuU0JCZF81dGV1dUx2a2NUdDFyQVBtdlBsckk2V0lTWktmeDJQR3lQRHZ0TGd6cS1fTVJ1ZUpfX0FXdlVjb21wWk5COVJ4eWM2em11NktDSmV6M1NzcnJNQk91YUVqdjJ6NG9PeFBFOW1FNkoxZ3JKOWdHOHN6d09Zb0pLR2ozek9lZ3hsdzFwRUZNRDFuSTFVZzhTUnJ5WGxwOTF0WUtvajZaNFdYdUxoZ2c1a0xaYkdFZzhtYV9VOWx5MG9qa21iZndtWjlmeklYOUpfVkE4UnNUWFNDREFwdzhIQkFOZ01TRQ?oc=5",
+     "time": "2026-12-04T17:52:11+00:00"
+    },
+    {
+     "title": "Why Nvidia Stock Just Dropped Again",
+     "publisher": "Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NN3pOejdnay0tS21scFotZnpBRjBSdll0NVJrNjUyTjJNUGNVQWNMalBwVWZHMEhYMzQza1hualRjRFdWUEF6OWhCUldfblNDRkNVMnBsQzVhS0JUR0ItbU9lekFpbVNJZUdZMHJiRHpPaWpOWWc?oc=5",
+     "time": "2026-12-04T17:45:00+00:00"
+    },
+    {
+     "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0U1UDBKaUhjUGVFcnNUOWJOcmNhWlFvMXY5SXI4UzJBSmxiakpndm44UFhQQVRiaXRSNGFCMmdrQ2Z4YlY1QS1zOTVISzRybWUwUm9uSWFKWFRZaUZLSHNNak1VXzYwQzNvb1RnbzI5NURUeHdCZkY0S3llRzlWLUVJZTFEaHdSak1naEJ6T1Zxc3VJZGxGMEF0YkNaTmIxeFpYVXl3ZkFwVHpFVDk1bA?oc=5",
+     "time": "2026-12-04T17:28:56+00:00"
+    }
+   ],
+   "brief": "2026-12-04-NVDA"
+  },
+  {
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 323.06,
+   "price": 321.73,
    "prev_close": 344.08,
-   "change_pct": -6.1,
+   "change_pct": -6.5,
    "trigger_change": -5.5,
    "peak_change": -7.3,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 442.67,
-    "change_pct": -5.65
+    "price": 440.21,
+    "change_pct": -6.17
    },
    "chart": {
-    "ema8": -3.0,
-    "ema21": -7.2,
-    "sma50": -20.2,
-    "sma200": -27.7,
+    "ema8": -3.4,
+    "ema21": -7.6,
+    "sma50": -20.6,
+    "sma200": -27.9,
     "momentum": false
    },
    "headlines": [
@@ -394,23 +394,23 @@
    "symbol": "SOFI",
    "name": "SoFi",
    "list": "portfolio",
-   "price": 12.91,
+   "price": 12.88,
    "prev_close": 13.48,
-   "change_pct": -4.2,
+   "change_pct": -4.5,
    "trigger_change": -3.1,
-   "peak_change": -4.3,
+   "peak_change": -4.5,
    "first_seen": "2026-12-04T15:26:40+00:00",
    "sector": {
     "etf": "XLF",
     "name": "Financials",
-    "price": 56.34,
-    "change_pct": -0.45
+    "price": 56.27,
+    "change_pct": -0.57
    },
    "chart": {
-    "ema8": -4.0,
-    "ema21": -8.6,
-    "sma50": -14.7,
-    "sma200": -23.3,
+    "ema8": -4.2,
+    "ema21": -8.8,
+    "sma50": -15.0,
+    "sma200": -23.5,
     "momentum": false
    },
    "headlines": [
@@ -469,23 +469,23 @@
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 193.82,
+   "price": 194.09,
    "prev_close": 201.15,
-   "change_pct": -3.6,
+   "change_pct": -3.5,
    "trigger_change": -5.0,
    "peak_change": -5.0,
    "first_seen": "2026-12-04T15:06:31+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 442.67,
-    "change_pct": -5.65
+    "price": 440.21,
+    "change_pct": -6.17
    },
    "chart": {
-    "ema8": 2.0,
-    "ema21": 4.1,
-    "sma50": 2.4,
-    "sma200": 13.6,
+    "ema8": 2.1,
+    "ema21": 4.2,
+    "sma50": 2.6,
+    "sma200": 13.8,
     "momentum": true
    },
    "headlines": [
@@ -541,101 +541,26 @@
    "brief": "2026-12-04-ANET"
   },
   {
-   "symbol": "APP",
-   "name": "AppLovin",
-   "list": "portfolio",
-   "price": 387.99,
-   "prev_close": 400.83,
-   "change_pct": -3.2,
-   "trigger_change": -3.8,
-   "peak_change": -5.4,
-   "first_seen": "2026-12-04T15:11:31+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 100.74,
-    "change_pct": -1.48
-   },
-   "chart": {
-    "ema8": -2.8,
-    "ema21": 2.5,
-    "sma50": 20.2,
-    "sma200": -3.9,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "Applovin Corp Stock (APP) Moved Down by 4.84% on Dec 4: What Investors Need To Know",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSXhzY1Z2RTVPY29PQ2VrbEx5ckN5MG8zM2tGVGplcHVCdG1ialVQOXduRjQxUnFoUmdrZ2dXOHFJbFlvTDIwNk9nczRzVFZlWng5OUczZEpMRDJTNXlQaHRXbnluSEhkd01JVGoyc2ZIa2pOTWVteVJ6QmRGYUZrUE9MUUlZcU41X1E?oc=5",
-     "time": "2026-12-04T18:15:28+00:00"
-    },
-    {
-     "title": "AppLovin vs. Snap: Which Stock Is a Better Buy for 2027?",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1BLSk5yMFo3bXNuN2l0NUlyeUNxRGR5a040aUZLWjZKYkF1UFdad1dNRWRWcnNId25IeHctNnIzLXg4Rl9uN2RVMFV1MUNUSTlSSG4xenJDZk91aUFiYlhZeFZSd0t5Y0ttYndfRmt0NXM3MUhpelU2U0E5d2JrREVhVFoyNDRlbjdSOVYtQXVrQWNWU2RPYTlReGlGSTNOb2F5NDNlb3ZtQQ?oc=5",
-     "time": "2026-12-04T16:32:41+00:00"
-    },
-    {
-     "title": "AppLovin (APP) Up 12.6% Since Last Earnings Report: Can It Continue?",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQXUzMERIQXFWYTF4NTFYdGFFV3QyQVB4TzBZaUoxbGlQSWtTb185TFBCd1BKc001V19pWnhTczVXX05UOThnRFppQ3JnejFJcGRVNzFzTEhXOUVVUnM0cXpLQTNKbGtFN0pFQWUxUm9VSTNYczJibklJaG9uSUdKZmlQcENKNU9ZRU1mWUV6WVpvdw?oc=5",
-     "time": "2026-12-04T15:30:18+00:00"
-    },
-    {
-     "title": "How Is AppLovin\u2019s Stock Performance Compared to Other Communication Stocks",
-     "publisher": "Barchart.com",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOEJTakNMazFsUlVKQWJEZWRPTkRoSXZQYkpQUU01LTRwbzNQZy1CSzlTa0lZWkhEMlJTbUloc1NLNEJLQzlMdlktbjcyaTBJZkZuT25NcUFlWFptMEE4RjU0RnVfb1RDR3dTSXZLeDhRajBjbWNzOGZuVjJrT2tsb1ZxRmp4emRxYlBKWEdyRURDdkNDWjVINnp6cUh4anpxekRzTTQ5N05nRzJLUkI1WUdBdS1pbFZI?oc=5",
-     "time": "2026-12-04T14:38:24+00:00"
-    },
-    {
-     "title": "AppLovin Corporation (APP) Is a Trending Stock: Facts to Know Before Betting on It",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3lCU2pac3RIeF94TlJBSFA1LUQ2aUhDaEIyaTRrUW92ckRtOHIzaVhJVlN5anpRRXh2a2RXTGsxSFNfdFVnNlVTWHBGZnZLNEtIQ2ttM1lmQ3Qxc2stcFl2Q2RzNnVSRld1aTdIWDNlQlJUNGV4YTNrY2Jwdmt1Vm5OcFFzMkZvY2o0NTEwTm9LSDE2X0p2d0Zqd1hjUkh1Sjh4Y3l0cw?oc=5",
-     "time": "2026-12-04T13:00:05+00:00"
-    },
-    {
-     "title": "AppLovin (APP)'s True Worth: A Complete Analysis of Its Market Value",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGhTdTRxUHkxRXpuN2JQcnVRbFp2Ylk5a1dGYXl6QVFsd0hxbFhTaTdBQzFxSzZtWnNfOHc5RzBoclU5M0pHYTNCM2xZb0Q2OW81cGpHanZXMXQ0UHpEb19mdkx5aDVEZVFHQmstY2FEWUw1NTZYNl8xZGpWQVlZRHdnQ0lyUzFCODM1dmxRWmxHRHh3SHByZmhWeFRudVcybWRDbjlB?oc=5",
-     "time": "2026-12-04T01:37:51+00:00"
-    },
-    {
-     "title": "APP Stock Dips Below $300 For First Time In Over A Year \u2014 Analyst Cuts Target By $60, But Believes Business Remains High Quality",
-     "publisher": "Stocktwits",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSXlZV0hFZVF5R0l2UVllc3Bab1hocTgwRmtiWFFkWXR1cDVfZFpKWE84LUl4d200WlQxRTc3VGpyZnNBTUVOVFZva2VIekRQSjNDTFF0S3J4d1VVNFJHZ3Y2dXhRazBiMVhBc2Y3dEsyY0FraTdhbThMYzg4TnhyMTNEVDFqUkRYS0ZvbUJzRmVCcG5iSU1zdkFqWFJ0SFowWEZWVGV6cXZscTY1V3lVVndueXNYUjVjOEQwcEVNVzE5VkRqUjFNblkxTUVGemREQnpwSllVbVY2QVVuOVR1Q2tkUzBDaWJWVGJscVBpV3FzQXB1ODU5Qi1lQmI0Q3dtbzNGSUFoYThJUDNFalhyRlFCRWNLdw?oc=5",
-     "time": "2026-12-04T00:14:40+00:00"
-    },
-    {
-     "title": "AppLovin Is Still Down 39% in a Year. With \u201cEvery Mobile Gaming Company Live,\u201d Is It Time to Load Up?",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVEhEVVEwQ3ZaYlY5RlRyWTZlMWZpZHg0ZkFreFFzR1d0ekRFSGRSVnh4UmNhV094Wnk2SzZjanIxd0Y5VmttTHI0dUEwazlxeG1lU3JreE5pM0JUbDBTX01pYkNLd1JsS2swTzVJYzdqWEVoUzM2eGtnWVdCNEJ4eF9GRU54RkNyU2FxUzBlX0kzcHJiRFd1aVF4eGJNSVJ0S3ZmMEtrNzQtSEN4TVBLdHhTTnkxTDJVUTdXZnJn?oc=5",
-     "time": "2026-12-04T00:11:15+00:00"
-    }
-   ],
-   "brief": "2026-12-04-APP"
-  },
-  {
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 85.0,
+   "price": 84.67,
    "prev_close": 87.75,
-   "change_pct": -3.1,
+   "change_pct": -3.5,
    "trigger_change": -3.1,
-   "peak_change": -3.1,
+   "peak_change": -3.5,
    "first_seen": "2026-12-04T20:14:18+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 100.74,
-    "change_pct": -1.48
+    "price": 100.62,
+    "change_pct": -1.59
    },
    "chart": {
-    "ema8": -5.0,
-    "ema21": -12.6,
-    "sma50": -28.6,
-    "sma200": -24.5,
+    "ema8": -5.3,
+    "ema21": -12.9,
+    "sma50": -28.9,
+    "sma200": -24.8,
     "momentum": false
    },
    "headlines": [
@@ -691,26 +616,101 @@
    "brief": null
   },
   {
+   "symbol": "APP",
+   "name": "AppLovin",
+   "list": "portfolio",
+   "price": 387.01,
+   "prev_close": 400.83,
+   "change_pct": -3.4,
+   "trigger_change": -3.8,
+   "peak_change": -5.4,
+   "first_seen": "2026-12-04T15:11:31+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 100.62,
+    "change_pct": -1.59
+   },
+   "chart": {
+    "ema8": -3.0,
+    "ema21": 2.3,
+    "sma50": 19.9,
+    "sma200": -4.1,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Applovin Corp Stock (APP) Moved Down by 4.84% on Dec 4: What Investors Need To Know",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSXhzY1Z2RTVPY29PQ2VrbEx5ckN5MG8zM2tGVGplcHVCdG1ialVQOXduRjQxUnFoUmdrZ2dXOHFJbFlvTDIwNk9nczRzVFZlWng5OUczZEpMRDJTNXlQaHRXbnluSEhkd01JVGoyc2ZIa2pOTWVteVJ6QmRGYUZrUE9MUUlZcU41X1E?oc=5",
+     "time": "2026-12-04T18:15:28+00:00"
+    },
+    {
+     "title": "AppLovin vs. Snap: Which Stock Is a Better Buy for 2027?",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1BLSk5yMFo3bXNuN2l0NUlyeUNxRGR5a040aUZLWjZKYkF1UFdad1dNRWRWcnNId25IeHctNnIzLXg4Rl9uN2RVMFV1MUNUSTlSSG4xenJDZk91aUFiYlhZeFZSd0t5Y0ttYndfRmt0NXM3MUhpelU2U0E5d2JrREVhVFoyNDRlbjdSOVYtQXVrQWNWU2RPYTlReGlGSTNOb2F5NDNlb3ZtQQ?oc=5",
+     "time": "2026-12-04T16:32:41+00:00"
+    },
+    {
+     "title": "AppLovin (APP) Up 12.6% Since Last Earnings Report: Can It Continue?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQXUzMERIQXFWYTF4NTFYdGFFV3QyQVB4TzBZaUoxbGlQSWtTb185TFBCd1BKc001V19pWnhTczVXX05UOThnRFppQ3JnejFJcGRVNzFzTEhXOUVVUnM0cXpLQTNKbGtFN0pFQWUxUm9VSTNYczJibklJaG9uSUdKZmlQcENKNU9ZRU1mWUV6WVpvdw?oc=5",
+     "time": "2026-12-04T15:30:18+00:00"
+    },
+    {
+     "title": "How Is AppLovin\u2019s Stock Performance Compared to Other Communication Stocks",
+     "publisher": "Barchart.com",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOEJTakNMazFsUlVKQWJEZWRPTkRoSXZQYkpQUU01LTRwbzNQZy1CSzlTa0lZWkhEMlJTbUloc1NLNEJLQzlMdlktbjcyaTBJZkZuT25NcUFlWFptMEE4RjU0RnVfb1RDR3dTSXZLeDhRajBjbWNzOGZuVjJrT2tsb1ZxRmp4emRxYlBKWEdyRURDdkNDWjVINnp6cUh4anpxekRzTTQ5N05nRzJLUkI1WUdBdS1pbFZI?oc=5",
+     "time": "2026-12-04T14:38:24+00:00"
+    },
+    {
+     "title": "AppLovin Corporation (APP) Is a Trending Stock: Facts to Know Before Betting on It",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3lCU2pac3RIeF94TlJBSFA1LUQ2aUhDaEIyaTRrUW92ckRtOHIzaVhJVlN5anpRRXh2a2RXTGsxSFNfdFVnNlVTWHBGZnZLNEtIQ2ttM1lmQ3Qxc2stcFl2Q2RzNnVSRld1aTdIWDNlQlJUNGV4YTNrY2Jwdmt1Vm5OcFFzMkZvY2o0NTEwTm9LSDE2X0p2d0Zqd1hjUkh1Sjh4Y3l0cw?oc=5",
+     "time": "2026-12-04T13:00:05+00:00"
+    },
+    {
+     "title": "AppLovin (APP)'s True Worth: A Complete Analysis of Its Market Value",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGhTdTRxUHkxRXpuN2JQcnVRbFp2Ylk5a1dGYXl6QVFsd0hxbFhTaTdBQzFxSzZtWnNfOHc5RzBoclU5M0pHYTNCM2xZb0Q2OW81cGpHanZXMXQ0UHpEb19mdkx5aDVEZVFHQmstY2FEWUw1NTZYNl8xZGpWQVlZRHdnQ0lyUzFCODM1dmxRWmxHRHh3SHByZmhWeFRudVcybWRDbjlB?oc=5",
+     "time": "2026-12-04T01:37:51+00:00"
+    },
+    {
+     "title": "APP Stock Dips Below $300 For First Time In Over A Year \u2014 Analyst Cuts Target By $60, But Believes Business Remains High Quality",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSXlZV0hFZVF5R0l2UVllc3Bab1hocTgwRmtiWFFkWXR1cDVfZFpKWE84LUl4d200WlQxRTc3VGpyZnNBTUVOVFZva2VIekRQSjNDTFF0S3J4d1VVNFJHZ3Y2dXhRazBiMVhBc2Y3dEsyY0FraTdhbThMYzg4TnhyMTNEVDFqUkRYS0ZvbUJzRmVCcG5iSU1zdkFqWFJ0SFowWEZWVGV6cXZscTY1V3lVVndueXNYUjVjOEQwcEVNVzE5VkRqUjFNblkxTUVGemREQnpwSllVbVY2QVVuOVR1Q2tkUzBDaWJWVGJscVBpV3FzQXB1ODU5Qi1lQmI0Q3dtbzNGSUFoYThJUDNFalhyRlFCRWNLdw?oc=5",
+     "time": "2026-12-04T00:14:40+00:00"
+    },
+    {
+     "title": "AppLovin Is Still Down 39% in a Year. With \u201cEvery Mobile Gaming Company Live,\u201d Is It Time to Load Up?",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVEhEVVEwQ3ZaYlY5RlRyWTZlMWZpZHg0ZkFreFFzR1d0ekRFSGRSVnh4UmNhV094Wnk2SzZjanIxd0Y5VmttTHI0dUEwazlxeG1lU3JreE5pM0JUbDBTX01pYkNLd1JsS2swTzVJYzdqWEVoUzM2eGtnWVdCNEJ4eF9GRU54RkNyU2FxUzBlX0kzcHJiRFd1aVF4eGJNSVJ0S3ZmMEtrNzQtSEN4TVBLdHhTTnkxTDJVUTdXZnJn?oc=5",
+     "time": "2026-12-04T00:11:15+00:00"
+    }
+   ],
+   "brief": "2026-12-04-APP"
+  },
+  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 365.19,
+   "price": 365.7,
    "prev_close": 360.56,
-   "change_pct": 1.3,
+   "change_pct": 1.4,
    "trigger_change": 3.0,
    "peak_change": 3.1,
    "first_seen": "2026-12-04T17:02:46+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 170.61,
-    "change_pct": -0.98
+    "price": 170.49,
+    "change_pct": -1.05
    },
    "chart": {
-    "ema8": 4.0,
-    "ema21": 4.7,
-    "sma50": -3.6,
-    "sma200": -20.4,
+    "ema8": 4.1,
+    "ema21": 4.9,
+    "sma50": -3.5,
+    "sma200": -20.3,
     "momentum": true
    },
    "headlines": [
@@ -769,7 +769,7 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 268.52,
+   "price": 268.55,
    "prev_close": 271.62,
    "change_pct": -1.1,
    "trigger_change": -3.2,
@@ -778,14 +778,14 @@
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 100.74,
-    "change_pct": -1.48
+    "price": 100.62,
+    "change_pct": -1.59
    },
    "chart": {
     "ema8": 9.7,
     "ema21": 13.3,
     "sma50": 9.9,
-    "sma200": 47.5,
+    "sma200": 47.6,
     "momentum": true
    },
    "headlines": [
