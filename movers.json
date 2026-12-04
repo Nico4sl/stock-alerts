@@ -1,22 +1,22 @@
 {
  "date": "2026-12-04",
  "threshold": 3.0,
- "updated": "2026-12-04T15:26:40+00:00",
+ "updated": "2026-12-04T15:36:45+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 729.82,
-   "change_pct": -1.27
+   "price": 730.64,
+   "change_pct": -1.16
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 654.73,
-   "change_pct": -2.59
+   "price": 655.79,
+   "change_pct": -2.44
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.72,
-   "change_pct": 1.06
+   "price": 80.69,
+   "change_pct": 1.03
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 99.69,
+   "price": 100.11,
    "prev_close": 114.85,
-   "change_pct": -13.2,
+   "change_pct": -12.8,
    "trigger_change": -9.8,
    "peak_change": -13.2,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.7,
-    "change_pct": -0.54
+    "price": 101.48,
+    "change_pct": -0.75
    },
    "chart": {
-    "ema8": -1.9,
-    "ema21": -12.0,
-    "sma50": -37.2,
-    "sma200": -44.6,
+    "ema8": -1.6,
+    "ema21": -11.6,
+    "sma50": -36.9,
+    "sma200": -44.3,
     "momentum": false
    },
    "headlines": [
@@ -96,99 +96,24 @@
    "brief": null
   },
   {
-   "symbol": "NVDA",
-   "name": "Nvidia",
-   "list": "portfolio",
-   "price": 136.9,
-   "prev_close": 150.57,
-   "change_pct": -9.1,
-   "trigger_change": -6.8,
-   "peak_change": -9.1,
-   "first_seen": "2026-12-04T14:56:26+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 437.97,
-    "change_pct": -6.65
-   },
-   "chart": {
-    "ema8": -8.3,
-    "ema21": -15.2,
-    "sma50": -29.7,
-    "sma200": -32.1,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
-     "publisher": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZUJTRXdUZTQ1YUZyYW5FVkhCU29uXzM3T1BlME9TNUVOTWIzXzdMQi1YSDNGZTFmekR1SjJkN0Z6anh5YlhPajFlSmtQNnJhbEhlQVJFcFNPdHVyNmJLVkxqSFY0NDBCdHY2d0VXUjNZR3o4VUt6VHdVQW0zTHMyT3FpV0pxaWQxUEtqeDNpUVBYNm1aUXk5bDQtMmo?oc=5",
-     "time": "2026-12-04T14:52:09+00:00"
-    },
-    {
-     "title": "Nvidia likely to delay its quarterly financial report, Semafor reports",
-     "publisher": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
-     "time": "2026-12-04T14:27:08+00:00"
-    },
-    {
-     "title": "Nvidia Reportedly Delays 10-Q Filing After Huang's Congressional Grilling",
-     "publisher": "Investor's Business Daily",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmxvNEFmdnlNQnhVVHJpRi1nMmVVUUxMYUE4b3pCQ3h4dnZUdl9YTDNEQjFBWE1xcHhOX1kwMmwyLTUtZE1HVmZHbXJTUVdzbS1WV2liMXFNVTFSMkZ5TGFuV2pWR2NMbTczMTgzaG1YU013YW5fMVRnRjg0aWh1ZTdfbWdSdm9oZ1JxYUh1QWtwSnY2?oc=5",
-     "time": "2026-12-04T14:23:00+00:00"
-    },
-    {
-     "title": "'I Personally Don't Want to Lose Babe Ruth,' Trump Says of Jensen Huang. NVIDIA Falls 4%. Here's What It Means for a 65-Year-Old With $150,000 in NVIDIA",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORzdDakRsQl9oYUFaSFRZbWpRVUpEdGhaVk93MnktaWdsSnZhU3RTRThGWE5LckR5aUd3ay10TmxNQ1NDZXdQWXZxZDczU2FUbk1QMTFlOUx0RWJfWGMyUC1kRTRhQmZlNW1BU3lrd0Nrb3lpTDQ5Z2NpZWQ0ZE11a3N4LVQ2LXFLSUhoby1HeUJfbjNuTF95V3BDT2VvMkwtcFlDeHptbjhfeGtDNGk3X0NYWm0wa3V2NGl6d1ctOHhuSV9yYk5CdG01OHR6bzVtMU5ZemtHNmFQWkFkWmtOUlMwR25lOGM3OG0wTVRiMElrTU10bDhWY3dReEthR1dBc3BIWkQ2NmpaZjhUWUsyU2dIVkw?oc=5",
-     "time": "2026-12-04T14:12:00+00:00"
-    },
-    {
-     "title": "Nvidia: The Huang Handicap Is Now 9.2x",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQWU1b2JRLTgtSlJVb21WdlBRN0FPOFBKTzRjRXZkYmp5TW01Q2R2RVRZbVpqOWV3WGY2OHNia1lPZThEcGdNcmJlT3dkblU3cXVFWTI4NFhpQk0xcUt5TlNwekhCZm05bmF5cUFoUEFKMzZDX1ZNdVZVQkNmYmt4R2FBcWU?oc=5",
-     "time": "2026-12-04T13:38:09+00:00"
-    },
-    {
-     "title": "Wall Street Analyst Says It's Time to \"Own the Leader\" in AI. He's Not Talking About NVIDIA, OpenAI, or SpaceX.",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVjZRRnF5LTZMdFVOZ3piN0Znc3Z0UWlIVzB0T29FbHFPQkFKaXd3Qzd2ckxuRjdrd3pCOWM5eG44QVFjSGdpVVhWREZLbkttVC1XRGNQRGMxTzRlMl91WGotRnBJNFZhcXNuUFlXQkNKSlYwRHd5aEJJWHhjOV9tTXZ0Rk1fMUF4N3JqT2ZyZll5QndDNHhXeS12Zl9fMHdXQ2I5NkpfNS1yVTJ6eEkzVEFZQnUwWXh0WVRrMXphcEVoX0hXWjJPSVpySVFsVmhQLWc2WjdLRVEzLWEzeG51Qm5n?oc=5",
-     "time": "2026-12-04T13:11:01+00:00"
-    },
-    {
-     "title": "NVIDIA Is Shockingly Cheap Right Now. Could This Stock Double in 3 Years?",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONVhXbmYtTGM3TDN1NkpmUklCWGFWNDRtTEFWOWIzampRaHc2Y0VrVHdTNWlQZ2FZQXFEdGVTY0VmQjh0OGk2WFlrQVg5ci0tMmFVeWhBSUNQaXI0ZUE5OTM3Rmg3OHZ2NHd5eW9vM09kam1nVGJyZkN5U3A2Szl6aUdBcjh6Q3BYT2JjVjdneTJRd2UwMmc1V2FQYk1UdTA?oc=5",
-     "time": "2026-12-04T13:04:08+00:00"
-    },
-    {
-     "title": "NVDA: Cathie Wood Sees AI Scarcity Driving Efficiency and Nvidia Share Falling",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcmlWVUFXbWtldkNnZU5CYTVqaWh4dko0V1I5M3JCenhSUXhsZTVHekFucWVYa0VuNWZIQkw5YkI2VzNSbnA3TFhkLU5iWFAwa2hvV1dCLVhoVHFzTFhYX0d5ekgza2M1d1BadjMwX1E1V1A3U3FLamxtN1NrRlBCZS1ldW1EdjUtYlhldmdyOXMzeE1mOTE1UkIxWjVOeTNCR2ZkRkZ3WVhYM25oTlhSUlhyeGcyRDA?oc=5",
-     "time": "2026-12-04T12:56:15+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 313.21,
+   "price": 313.33,
    "prev_close": 344.08,
-   "change_pct": -9.0,
+   "change_pct": -8.9,
    "trigger_change": -6.7,
    "peak_change": -9.0,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 437.97,
-    "change_pct": -6.65
+    "price": 439.69,
+    "change_pct": -6.28
    },
    "chart": {
-    "ema8": -4.3,
-    "ema21": -4.7,
+    "ema8": -4.2,
+    "ema21": -4.6,
     "sma50": -7.1,
     "sma200": -14.7,
     "momentum": false
@@ -246,26 +171,101 @@
    "brief": null
   },
   {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "list": "portfolio",
+   "price": 137.22,
+   "prev_close": 150.57,
+   "change_pct": -8.9,
+   "trigger_change": -6.8,
+   "peak_change": -9.1,
+   "first_seen": "2026-12-04T14:56:26+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 439.69,
+    "change_pct": -6.28
+   },
+   "chart": {
+    "ema8": -8.1,
+    "ema21": -15.0,
+    "sma50": -29.5,
+    "sma200": -32.0,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZUJTRXdUZTQ1YUZyYW5FVkhCU29uXzM3T1BlME9TNUVOTWIzXzdMQi1YSDNGZTFmekR1SjJkN0Z6anh5YlhPajFlSmtQNnJhbEhlQVJFcFNPdHVyNmJLVkxqSFY0NDBCdHY2d0VXUjNZR3o4VUt6VHdVQW0zTHMyT3FpV0pxaWQxUEtqeDNpUVBYNm1aUXk5bDQtMmo?oc=5",
+     "time": "2026-12-04T14:52:09+00:00"
+    },
+    {
+     "title": "Nvidia likely to delay its quarterly financial report, Semafor reports",
+     "publisher": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
+     "time": "2026-12-04T14:27:08+00:00"
+    },
+    {
+     "title": "Nvidia Reportedly Delays 10-Q Filing After Huang's Congressional Grilling",
+     "publisher": "Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmxvNEFmdnlNQnhVVHJpRi1nMmVVUUxMYUE4b3pCQ3h4dnZUdl9YTDNEQjFBWE1xcHhOX1kwMmwyLTUtZE1HVmZHbXJTUVdzbS1WV2liMXFNVTFSMkZ5TGFuV2pWR2NMbTczMTgzaG1YU013YW5fMVRnRjg0aWh1ZTdfbWdSdm9oZ1JxYUh1QWtwSnY2?oc=5",
+     "time": "2026-12-04T14:23:00+00:00"
+    },
+    {
+     "title": "'I Personally Don't Want to Lose Babe Ruth,' Trump Says of Jensen Huang. NVIDIA Falls 4%. Here's What It Means for a 65-Year-Old With $150,000 in NVIDIA",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORzdDakRsQl9oYUFaSFRZbWpRVUpEdGhaVk93MnktaWdsSnZhU3RTRThGWE5LckR5aUd3ay10TmxNQ1NDZXdQWXZxZDczU2FUbk1QMTFlOUx0RWJfWGMyUC1kRTRhQmZlNW1BU3lrd0Nrb3lpTDQ5Z2NpZWQ0ZE11a3N4LVQ2LXFLSUhoby1HeUJfbjNuTF95V3BDT2VvMkwtcFlDeHptbjhfeGtDNGk3X0NYWm0wa3V2NGl6d1ctOHhuSV9yYk5CdG01OHR6bzVtMU5ZemtHNmFQWkFkWmtOUlMwR25lOGM3OG0wTVRiMElrTU10bDhWY3dReEthR1dBc3BIWkQ2NmpaZjhUWUsyU2dIVkw?oc=5",
+     "time": "2026-12-04T14:12:00+00:00"
+    },
+    {
+     "title": "Nvidia: The Huang Handicap Is Now 9.2x",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQWU1b2JRLTgtSlJVb21WdlBRN0FPOFBKTzRjRXZkYmp5TW01Q2R2RVRZbVpqOWV3WGY2OHNia1lPZThEcGdNcmJlT3dkblU3cXVFWTI4NFhpQk0xcUt5TlNwekhCZm05bmF5cUFoUEFKMzZDX1ZNdVZVQkNmYmt4R2FBcWU?oc=5",
+     "time": "2026-12-04T13:38:09+00:00"
+    },
+    {
+     "title": "Wall Street Analyst Says It's Time to \"Own the Leader\" in AI. He's Not Talking About NVIDIA, OpenAI, or SpaceX.",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVjZRRnF5LTZMdFVOZ3piN0Znc3Z0UWlIVzB0T29FbHFPQkFKaXd3Qzd2ckxuRjdrd3pCOWM5eG44QVFjSGdpVVhWREZLbkttVC1XRGNQRGMxTzRlMl91WGotRnBJNFZhcXNuUFlXQkNKSlYwRHd5aEJJWHhjOV9tTXZ0Rk1fMUF4N3JqT2ZyZll5QndDNHhXeS12Zl9fMHdXQ2I5NkpfNS1yVTJ6eEkzVEFZQnUwWXh0WVRrMXphcEVoX0hXWjJPSVpySVFsVmhQLWc2WjdLRVEzLWEzeG51Qm5n?oc=5",
+     "time": "2026-12-04T13:11:01+00:00"
+    },
+    {
+     "title": "NVIDIA Is Shockingly Cheap Right Now. Could This Stock Double in 3 Years?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONVhXbmYtTGM3TDN1NkpmUklCWGFWNDRtTEFWOWIzampRaHc2Y0VrVHdTNWlQZ2FZQXFEdGVTY0VmQjh0OGk2WFlrQVg5ci0tMmFVeWhBSUNQaXI0ZUE5OTM3Rmg3OHZ2NHd5eW9vM09kam1nVGJyZkN5U3A2Szl6aUdBcjh6Q3BYT2JjVjdneTJRd2UwMmc1V2FQYk1UdTA?oc=5",
+     "time": "2026-12-04T13:04:08+00:00"
+    },
+    {
+     "title": "NVDA: Cathie Wood Sees AI Scarcity Driving Efficiency and Nvidia Share Falling",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcmlWVUFXbWtldkNnZU5CYTVqaWh4dko0V1I5M3JCenhSUXhsZTVHekFucWVYa0VuNWZIQkw5YkI2VzNSbnA3TFhkLU5iWFAwa2hvV1dCLVhoVHFzTFhYX0d5ekgza2M1d1BadjMwX1E1V1A3U3FLamxtN1NrRlBCZS1ldW1EdjUtYlhldmdyOXMzeE1mOTE1UkIxWjVOeTNCR2ZkRkZ3WVhYM25oTlhSUlhyeGcyRDA?oc=5",
+     "time": "2026-12-04T12:56:15+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 319.06,
+   "price": 320.1,
    "prev_close": 344.08,
-   "change_pct": -7.3,
+   "change_pct": -7.0,
    "trigger_change": -5.5,
    "peak_change": -7.3,
    "first_seen": "2026-12-04T14:56:26+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 437.97,
-    "change_pct": -6.65
+    "price": 439.69,
+    "change_pct": -6.28
    },
    "chart": {
-    "ema8": -4.0,
-    "ema21": -8.3,
-    "sma50": -21.2,
-    "sma200": -28.5,
+    "ema8": -3.7,
+    "ema21": -8.0,
+    "sma50": -21.0,
+    "sma200": -28.3,
     "momentum": false
    },
    "headlines": [
@@ -321,101 +321,26 @@
    "brief": null
   },
   {
-   "symbol": "ANET",
-   "name": "Arista Networks",
-   "list": "portfolio",
-   "price": 191.71,
-   "prev_close": 201.15,
-   "change_pct": -4.7,
-   "trigger_change": -5.0,
-   "peak_change": -5.0,
-   "first_seen": "2026-12-04T15:06:31+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 437.97,
-    "change_pct": -6.65
-   },
-   "chart": {
-    "ema8": 1.2,
-    "ema21": 3.1,
-    "sma50": 1.3,
-    "sma200": 12.4,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "Arista Networks CFO sells $114,750 in company stock",
-     "publisher": "Investing.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXFfOXZfWml0Nmgwcm5nUGtJSmQ4Ti00Mk1Tal93UmNIMU9WR3NfZXFRTHp2amt6SzBMa0E1cmhBM3YxemRxRHQ5d2F2Rzd3eTBKQTJvVnhnZHFqdlJYaTNWMHRGMFJvbVBidzZONFI4UU03emk4MmdiX00ybGhDNVJNRUEycEFMU05EOEtmUXVoRVhENWJwQW5hdHpwMHp4bGRwc2l4NjNGTmVETVAxMncwdlI?oc=5",
-     "time": "2026-12-04T05:04:45+00:00"
-    },
-    {
-     "title": "Arista Networks director Mark Templeton sells $959,338 in stock",
-     "publisher": "Investing.com",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVUVTWUx2Vk5DRTdpQlBZLW83bW5JNklHSWV3YjlibENVcGxIeGVEbnVLeDZ6a0pjQTJjOXdaR1hqQlhJMHpJb0ZUeUFGNTRKTjZsV1hrRUNjX1pJMkNMUzVHdWxCMTNkMlJZS1hsSGJhYmNfVGhYbWJaTUZMbzFzeWNYWDhGbkl1VXJ4WmkxQ0VQRUVGYkdCWG5rU1FmT01vWUlzNzBUTWdWUWdoRkxkalRZanAzWkpXbV9OSWltZkVxNVQ0?oc=5",
-     "time": "2026-12-04T05:04:45+00:00"
-    },
-    {
-     "title": "Arista Networks (ANET) CFO Chantelle Breithaupt Sells 612 Shares",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRGZlTUlwY3JoX2pvLXJseTVMbmdoQS1SdnhNRE9qYzB6emJUVE96blUtQnJnSEwwTTNQbHpqck5BMWNaZS1xRTgzWGcxV2NfYlBHYzlSdHBuRDFGeVlvekFSZEpWVUItVm5ONkJmZmcyVjZPWGxNU3BGNnpNQkNqNHFyVWZuRzk0REJtcmpjQ2hSaWJNWlVJSUs3VG1ybjl2QWFv?oc=5",
-     "time": "2026-12-04T02:46:08+00:00"
-    },
-    {
-     "title": "Arista Networks (NYSE:ANET) Stock: Insider Mark Templeton Sells 5,000 Shares",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa2NCRGljcllpNkxjTUNJV19tOEN1OWRqTDUxU256ejdPZGhiNE1icHlKWVp2ODNMZVBleTdJVnpveW81RmM2T0YwUkVxcHlqd004X1ZpRUpGRDNLUG50QlRETnY4MFJ2Vi1Cc0ZyaWtJSk9xcFRsMU9hYjEtSDdRaDVjT1VCaDVoU25maDJ3WU00ZXBMS1hsbFVSaHN4bFlTSF9ob2FVREZPYWdHR3JuV3Ywb1k2QThhU2hReS1YajNKWl9rYjdZd3FMTmxDbVU?oc=5",
-     "time": "2026-12-04T02:12:02+00:00"
-    },
-    {
-     "title": "Arista Networks (NYSE:ANET) CFO Sells 612 Shares of Stock",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUnoxVm1ia0w0QjNtSjI2a0hITkJYWXVMcThHTnVVeVV4Z0w2STJ1MTlFZnhaWm5JU19aN00xT1hKdnllOGhydl9YYW42djU3MDV2dnZxOWw5UjJCLXZfNnNmQ0NWVzE2Y3E1M0lwTXM5czBQZWo2STBmaUh0Y29iWTBqWHJZWDNzbXdBd0xUQzZtdUp5dWNXOGhyclJtYnpzVEhkQzVTeV9wdVM5Nm1CdDF2dUVzRkxt?oc=5",
-     "time": "2026-12-04T02:12:01+00:00"
-    },
-    {
-     "title": "ANET Stock Price Rises 1.14% to $201.15",
-     "publisher": "JournalArta",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1VxS1BpbDgzRjROYzlYaWhfTXcxZWkxNUN5OFBEeG51bjdHRzJfTGlEZ1AxeVhXNy1qMWhGcUotM2ZDV1NlVkRwYTJ2dmFPSFdzUnNlQ3JmMjZkVWlBQm83dl81S3YwenFMVW0xN2o0SVZNUWJ5a19JSFdUeXpOLS1YOFVDaXlaTEhTSGpOTHF4MHhtaEo4TGxFdFk1WjI5UmktS0drNWs2UQ?oc=5",
-     "time": "2026-12-04T00:20:00+00:00"
-    },
-    {
-     "title": "Across nine trades, director Mark B. Templeton sold 5,000 Arista Networks (ANET) shares under a plan.",
-     "publisher": "Stock Titan",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWWJfQ0ZpTlVFVW5fSEI1b0JDX3lXaE5YZ29ILXlYVEZMUXc2cU9mcVFEaXB4bVNWN3h4QlVWdG40LVZ3czNJNlhlWDBBdWZqVGIwNlRxX1lyTkt0bGh6TVB3ZllOdnBZcnRGYzZNd1pjZzg5aXJMMkFwd2lVSDRFSkF2UmUxRHJWbkpWaUtDOGdMdVV5Z050RXBXb1ZxSUNwaVVkc0hleEMweGQtU3BvUUhFSQ?oc=5",
-     "time": "2026-12-04T00:15:00+00:00"
-    },
-    {
-     "title": "Under a trading plan, Arista Networks (ANET) CFO Breithaupt sold 612 shares at $187.50 each.",
-     "publisher": "Stock Titan",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMkdrOXZvVHduWTNULThKbWFvdy1TY1VTdDVDdnk2Z1NKa0pGSlJIUHZ2a2l6SVJuUFNSczZEdXZjcGdwM01OaWM4c1YzU2hDRExXSFhYSFhuMjNvZy1mTjhtMmhyVzVHdzl3OGExd0RDUjc5SldRZFR6clkxNGFZeFRhQlIyekYtQ0JJWElEU3hFU3dNeEc1TEluQXNTRmFheE8zdm9vdnNyRjZmVUtpM0wzSQ?oc=5",
-     "time": "2026-12-04T00:14:00+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 385.18,
+   "price": 381.03,
    "prev_close": 400.83,
-   "change_pct": -3.9,
+   "change_pct": -4.9,
    "trigger_change": -3.8,
-   "peak_change": -4.0,
+   "peak_change": -4.9,
    "first_seen": "2026-12-04T15:11:31+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.7,
-    "change_pct": -0.54
+    "price": 101.48,
+    "change_pct": -0.75
    },
    "chart": {
-    "ema8": -3.4,
-    "ema21": 1.8,
-    "sma50": 19.4,
-    "sma200": -4.6,
+    "ema8": -4.2,
+    "ema21": 0.8,
+    "sma50": 18.1,
+    "sma200": -5.6,
     "momentum": true
    },
    "headlines": [
@@ -471,71 +396,76 @@
    "brief": null
   },
   {
-   "symbol": "BTC-USD",
-   "name": "Bitcoin",
-   "list": "watchlist",
-   "price": 50935.2,
-   "prev_close": 52760.7,
-   "change_pct": -3.5,
-   "trigger_change": -3.5,
-   "peak_change": -3.5,
-   "first_seen": "2026-12-04T15:26:40+00:00",
-   "sector": null,
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "list": "portfolio",
+   "price": 193.22,
+   "prev_close": 201.15,
+   "change_pct": -3.9,
+   "trigger_change": -5.0,
+   "peak_change": -5.0,
+   "first_seen": "2026-12-04T15:06:31+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 439.69,
+    "change_pct": -6.28
+   },
    "chart": {
-    "ema8": -10.1,
-    "ema21": -16.6,
-    "sma50": -28.0,
-    "sma200": -28.3,
-    "momentum": false
+    "ema8": 1.8,
+    "ema21": 3.8,
+    "sma50": 2.1,
+    "sma200": 13.3,
+    "momentum": true
    },
    "headlines": [
     {
-     "title": "Bitcoin Eyes 9th Weekly Loss: What Happened the Last Time",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaUtxdk9tUGx4UDRDQVIxWmVkTk1WYlZReGZhQy1aMTdldzFvRVZiYWJvNHNVSURqdnNhd1F6UFJrVkxvREFRSWwtU0l4dm84MGRqaXotZmJGOGxYM00wV2dNUlNxem5pZjFRYW5YTVBWcnMzdDU5U0lIaDNka21kYTNnWm1yRlFtNUFhbDRMS01NSHFNMzJySTVNNTFUSmRKd3FDUXJoNDM4Vl9pZzRmRmJib1B3a0szNF8zclBKaVRRUQ?oc=5",
-     "time": "2026-12-04T15:19:09+00:00"
+     "title": "Arista Networks CFO sells $114,750 in company stock",
+     "publisher": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXFfOXZfWml0Nmgwcm5nUGtJSmQ4Ti00Mk1Tal93UmNIMU9WR3NfZXFRTHp2amt6SzBMa0E1cmhBM3YxemRxRHQ5d2F2Rzd3eTBKQTJvVnhnZHFqdlJYaTNWMHRGMFJvbVBidzZONFI4UU03emk4MmdiX00ybGhDNVJNRUEycEFMU05EOEtmUXVoRVhENWJwQW5hdHpwMHp4bGRwc2l4NjNGTmVETVAxMncwdlI?oc=5",
+     "time": "2026-12-04T05:04:45+00:00"
     },
     {
-     "title": "How Bitcoin Could Open Malawi To The World",
-     "publisher": "Forbes",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcW1xOV9xWVVTbXc4bUdqTnBYOVk4dzZrakczREpKZ01FSFR3TDhtc0JnQnppYWt4TGl1UEdMMTdyczl6alVNR3h0dlZLa2Itb0xfRVE1VmRMUk1YYXB5cXNUYU1RajVKSmhTU3kyYkoxb3ZVc1B5SVR5eHhqaC0tM3ZZdHluSnc2NVNBeHIyM3BxSkh5NjFHd0pVVHhvREk?oc=5",
-     "time": "2026-12-04T15:12:42+00:00"
+     "title": "Arista Networks director Mark Templeton sells $959,338 in stock",
+     "publisher": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVUVTWUx2Vk5DRTdpQlBZLW83bW5JNklHSWV3YjlibENVcGxIeGVEbnVLeDZ6a0pjQTJjOXdaR1hqQlhJMHpJb0ZUeUFGNTRKTjZsV1hrRUNjX1pJMkNMUzVHdWxCMTNkMlJZS1hsSGJhYmNfVGhYbWJaTUZMbzFzeWNYWDhGbkl1VXJ4WmkxQ0VQRUVGYkdCWG5rU1FmT01vWUlzNzBUTWdWUWdoRkxkalRZanAzWkpXbV9OSWltZkVxNVQ0?oc=5",
+     "time": "2026-12-04T05:04:45+00:00"
     },
     {
-     "title": "British Housebuilders and Bitcoin Feel the Pain",
-     "publisher": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDhfM2FiWjVSc2djcnRhODFmcFVNcVpRbVFMWkJuRlpjZlJSYjNyY2lKV3ZHSmNhQ3l0Ui1sZ3RXTWh2U2Z6cTh4U2xhSlVfcVlEOWJDelpfZmNVTzhLVHMyMktqUW93eTVoQjZMemVNZjF5cENkVXR3c0I0ZlliR1RGT2x2OGdLcG81NFVpZ3NBZlF4VFlyaG1teER4cFZhcTZ4Y1c3S1NuSmdoNWZhWWlobEZxbmhBeEQ3QjlNSQ?oc=5",
-     "time": "2026-12-04T14:43:35+00:00"
+     "title": "Arista Networks (ANET) CFO Chantelle Breithaupt Sells 612 Shares",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRGZlTUlwY3JoX2pvLXJseTVMbmdoQS1SdnhNRE9qYzB6emJUVE96blUtQnJnSEwwTTNQbHpqck5BMWNaZS1xRTgzWGcxV2NfYlBHYzlSdHBuRDFGeVlvekFSZEpWVUItVm5ONkJmZmcyVjZPWGxNU3BGNnpNQkNqNHFyVWZuRzk0REJtcmpjQ2hSaWJNWlVJSUs3VG1ybjl2QWFv?oc=5",
+     "time": "2026-12-04T02:46:08+00:00"
     },
     {
-     "title": "Will Strategy Sell Bitcoin Monday? Metaplanet Says It May Offload 15% of Its Holdings",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeDVzaUZGOUFUN0xsNDVYeDlfb2E2N1dITVZYUVg4SlBtVXBjdGtKV0xXVlVkT2JMNnFieFdLWUpqdlJnQkR0ZGk5S3l1eFQ5d1p3OVVzS3lwRjlQamxYbGw4TzRnT1NJRzUxMUxhVDlybkMxRTJUNEdxbTBVSThWZ2FCcS1OdUNsN19kRWd0MHZ1N2hRaFhabGZlOTBna0xTRWY1T1hPYzVFMkRzY1ctVjNXc3luWWpfMjcwelFsaXVHS3ZIU0tQci1WM2V5d0ZBTFZqZ1hWcE5xdmwyRFE?oc=5",
-     "time": "2026-12-04T14:40:34+00:00"
+     "title": "Arista Networks (NYSE:ANET) Stock: Insider Mark Templeton Sells 5,000 Shares",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa2NCRGljcllpNkxjTUNJV19tOEN1OWRqTDUxU256ejdPZGhiNE1icHlKWVp2ODNMZVBleTdJVnpveW81RmM2T0YwUkVxcHlqd004X1ZpRUpGRDNLUG50QlRETnY4MFJ2Vi1Cc0ZyaWtJSk9xcFRsMU9hYjEtSDdRaDVjT1VCaDVoU25maDJ3WU00ZXBMS1hsbFVSaHN4bFlTSF9ob2FVREZPYWdHR3JuV3Ywb1k2QThhU2hReS1YajNKWl9rYjdZd3FMTmxDbVU?oc=5",
+     "time": "2026-12-04T02:12:02+00:00"
     },
     {
-     "title": "Bitcoin tumbles to $51,000 as AI security fears wipe $190 billion from crypto market",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXRWRUNYWjRrd1I3aEV2OEhCVU5BaUtqcTczQVMtNHpMZWJOVUt4Ull6NlFQY0pxaENQQmo5WFdwMFhueks4dDNvaHNhQnZFenhoczBXMTIzQWc5aVNCU0ZvMGRkRlBobFc1S2VuQXB6NEVhU0o2TFlpZ1lCYng3Z2FwaXFpVWpWZ2xxaW85UGZLRkdx?oc=5",
-     "time": "2026-12-04T14:38:00+00:00"
+     "title": "Arista Networks (NYSE:ANET) CFO Sells 612 Shares of Stock",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUnoxVm1ia0w0QjNtSjI2a0hITkJYWXVMcThHTnVVeVV4Z0w2STJ1MTlFZnhaWm5JU19aN00xT1hKdnllOGhydl9YYW42djU3MDV2dnZxOWw5UjJCLXZfNnNmQ0NWVzE2Y3E1M0lwTXM5czBQZWo2STBmaUh0Y29iWTBqWHJZWDNzbXdBd0xUQzZtdUp5dWNXOGhyclJtYnpzVEhkQzVTeV9wdVM5Nm1CdDF2dUVzRkxt?oc=5",
+     "time": "2026-12-04T02:12:01+00:00"
     },
     {
-     "title": "Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFdqZUNqckwtNUQ1VjlEaEtHckdUSUlWdlZCbGp0NVhuX055Qkt1ZTBwdXNNd2VJXzVVTHJOV1RvZGllUlQxNlNOc2xBeHFKU2R6UkR2SV9UZGlwNkZvR0w4c09ISEVrdUQ2YVVfR2xrQ1E0NGVidEVaU3piYWtBcy1hRXFVWDVMWWZ3NUl6NElTdW4zZ2EwMA?oc=5",
-     "time": "2026-12-04T14:36:00+00:00"
+     "title": "ANET Stock Price Rises 1.14% to $201.15",
+     "publisher": "JournalArta",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1VxS1BpbDgzRjROYzlYaWhfTXcxZWkxNUN5OFBEeG51bjdHRzJfTGlEZ1AxeVhXNy1qMWhGcUotM2ZDV1NlVkRwYTJ2dmFPSFdzUnNlQ3JmMjZkVWlBQm83dl81S3YwenFMVW0xN2o0SVZNUWJ5a19JSFdUeXpOLS1YOFVDaXlaTEhTSGpOTHF4MHhtaEo4TGxFdFk1WjI5UmktS0drNWs2UQ?oc=5",
+     "time": "2026-12-04T00:20:00+00:00"
     },
     {
-     "title": "Bitget Commits A Dedicated Research Team to Post-Quantum Security for Bitcoin",
-     "publisher": "markets.businessinsider.com",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkVnS28yOHE1QTNWYWxoZnNqdWRRVVJWaUpMbW9zam13aTB3TmlEVVN4M0NPbU5iVXFSTTgyOXVfV1hhdk5UZFFKUFpwTEVKTU1QRGhzY00xbkdRUGR3dnJZUjF4Ykc4cEk2ekItTGtxOGpnN2RMUEg2SGVwc2lhR2ljei1uMVZITklZVnhPY01qbXlPYzFuUVg0SnRBY2p5dmw1bjZCSldrYmhRcG1hSTYza2FpR05ESkFlV1ExV0lHcTNPV05aQ1k4UXdqVUtuZ0E?oc=5",
-     "time": "2026-12-04T14:11:11+00:00"
+     "title": "Across nine trades, director Mark B. Templeton sold 5,000 Arista Networks (ANET) shares under a plan.",
+     "publisher": "Stock Titan",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWWJfQ0ZpTlVFVW5fSEI1b0JDX3lXaE5YZ29ILXlYVEZMUXc2cU9mcVFEaXB4bVNWN3h4QlVWdG40LVZ3czNJNlhlWDBBdWZqVGIwNlRxX1lyTkt0bGh6TVB3ZllOdnBZcnRGYzZNd1pjZzg5aXJMMkFwd2lVSDRFSkF2UmUxRHJWbkpWaUtDOGdMdVV5Z050RXBXb1ZxSUNwaVVkc0hleEMweGQtU3BvUUhFSQ?oc=5",
+     "time": "2026-12-04T00:15:00+00:00"
     },
     {
-     "title": "What Bitcoin Needs for a 2027 Rebound",
-     "publisher": "Nasdaq",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZbnpkZ0hKaUlGN21tamZoZWMxUkI1UGEzbGYwU0xZc2xoR3JoSFhZazZiTHFZX3BtNVFyZVJHbUlSNU5iYksxbEJpZ2IyVi1qNXhhTGJWMDUxV21qazlMOWpBOVA2V3Z0RS1fd21LU1g?oc=5",
-     "time": "2026-12-04T14:07:00+00:00"
+     "title": "Under a trading plan, Arista Networks (ANET) CFO Breithaupt sold 612 shares at $187.50 each.",
+     "publisher": "Stock Titan",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMkdrOXZvVHduWTNULThKbWFvdy1TY1VTdDVDdnk2Z1NKa0pGSlJIUHZ2a2l6SVJuUFNSczZEdXZjcGdwM01OaWM4c1YzU2hDRExXSFhYSFhuMjNvZy1mTjhtMmhyVzVHdzl3OGExd0RDUjc5SldRZFR6clkxNGFZeFRhQlIyekYtQ0JJWElEU3hFU3dNeEc1TEluQXNTRmFheE8zdm9vdnNyRjZmVUtpM0wzSQ?oc=5",
+     "time": "2026-12-04T00:14:00+00:00"
     }
    ],
    "brief": null
@@ -544,23 +474,23 @@
    "symbol": "SOFI",
    "name": "SoFi",
    "list": "portfolio",
-   "price": 13.06,
+   "price": 13.05,
    "prev_close": 13.48,
-   "change_pct": -3.1,
+   "change_pct": -3.2,
    "trigger_change": -3.1,
-   "peak_change": -3.1,
+   "peak_change": -3.2,
    "first_seen": "2026-12-04T15:26:40+00:00",
    "sector": {
     "etf": "XLF",
     "name": "Financials",
-    "price": 56.86,
-    "change_pct": 0.46
+    "price": 56.87,
+    "change_pct": 0.48
    },
    "chart": {
-    "ema8": -3.1,
-    "ema21": -7.6,
-    "sma50": -13.7,
-    "sma200": -22.4,
+    "ema8": -3.2,
+    "ema21": -7.7,
+    "sma50": -13.8,
+    "sma200": -22.5,
     "momentum": false
    },
    "headlines": [
@@ -611,6 +541,76 @@
      "publisher": "Yahoo Finance UK",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UQU9hSUhSejFyUHN2VXZ5MGFTZVVRb2xlMWZBSGhDYlJXOUlpLTdzS2hlRS1GaDZ6ZC1HRWdPakNmMVFhRHVpMFppWnRhZVRKWmtoNTJZREtRRVFOLXBjajFpNXdzV2JtVFA3eGJ3?oc=5",
      "time": "2026-12-04T01:40:19+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "list": "watchlist",
+   "price": 51057.5,
+   "prev_close": 52760.7,
+   "change_pct": -3.2,
+   "trigger_change": -3.5,
+   "peak_change": -3.8,
+   "first_seen": "2026-12-04T15:26:40+00:00",
+   "sector": null,
+   "chart": {
+    "ema8": -9.9,
+    "ema21": -16.4,
+    "sma50": -27.8,
+    "sma200": -28.1,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Bitcoin Eyes 9th Weekly Loss: What Happened the Last Time",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaUtxdk9tUGx4UDRDQVIxWmVkTk1WYlZReGZhQy1aMTdldzFvRVZiYWJvNHNVSURqdnNhd1F6UFJrVkxvREFRSWwtU0l4dm84MGRqaXotZmJGOGxYM00wV2dNUlNxem5pZjFRYW5YTVBWcnMzdDU5U0lIaDNka21kYTNnWm1yRlFtNUFhbDRMS01NSHFNMzJySTVNNTFUSmRKd3FDUXJoNDM4Vl9pZzRmRmJib1B3a0szNF8zclBKaVRRUQ?oc=5",
+     "time": "2026-12-04T15:19:09+00:00"
+    },
+    {
+     "title": "How Bitcoin Could Open Malawi To The World",
+     "publisher": "Forbes",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcW1xOV9xWVVTbXc4bUdqTnBYOVk4dzZrakczREpKZ01FSFR3TDhtc0JnQnppYWt4TGl1UEdMMTdyczl6alVNR3h0dlZLa2Itb0xfRVE1VmRMUk1YYXB5cXNUYU1RajVKSmhTU3kyYkoxb3ZVc1B5SVR5eHhqaC0tM3ZZdHluSnc2NVNBeHIyM3BxSkh5NjFHd0pVVHhvREk?oc=5",
+     "time": "2026-12-04T15:12:42+00:00"
+    },
+    {
+     "title": "British Housebuilders and Bitcoin Feel the Pain",
+     "publisher": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDhfM2FiWjVSc2djcnRhODFmcFVNcVpRbVFMWkJuRlpjZlJSYjNyY2lKV3ZHSmNhQ3l0Ui1sZ3RXTWh2U2Z6cTh4U2xhSlVfcVlEOWJDelpfZmNVTzhLVHMyMktqUW93eTVoQjZMemVNZjF5cENkVXR3c0I0ZlliR1RGT2x2OGdLcG81NFVpZ3NBZlF4VFlyaG1teER4cFZhcTZ4Y1c3S1NuSmdoNWZhWWlobEZxbmhBeEQ3QjlNSQ?oc=5",
+     "time": "2026-12-04T14:43:35+00:00"
+    },
+    {
+     "title": "Will Strategy Sell Bitcoin Monday? Metaplanet Says It May Offload 15% of Its Holdings",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeDVzaUZGOUFUN0xsNDVYeDlfb2E2N1dITVZYUVg4SlBtVXBjdGtKV0xXVlVkT2JMNnFieFdLWUpqdlJnQkR0ZGk5S3l1eFQ5d1p3OVVzS3lwRjlQamxYbGw4TzRnT1NJRzUxMUxhVDlybkMxRTJUNEdxbTBVSThWZ2FCcS1OdUNsN19kRWd0MHZ1N2hRaFhabGZlOTBna0xTRWY1T1hPYzVFMkRzY1ctVjNXc3luWWpfMjcwelFsaXVHS3ZIU0tQci1WM2V5d0ZBTFZqZ1hWcE5xdmwyRFE?oc=5",
+     "time": "2026-12-04T14:40:34+00:00"
+    },
+    {
+     "title": "Bitcoin tumbles to $51,000 as AI security fears wipe $190 billion from crypto market",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXRWRUNYWjRrd1I3aEV2OEhCVU5BaUtqcTczQVMtNHpMZWJOVUt4Ull6NlFQY0pxaENQQmo5WFdwMFhueks4dDNvaHNhQnZFenhoczBXMTIzQWc5aVNCU0ZvMGRkRlBobFc1S2VuQXB6NEVhU0o2TFlpZ1lCYng3Z2FwaXFpVWpWZ2xxaW85UGZLRkdx?oc=5",
+     "time": "2026-12-04T14:38:00+00:00"
+    },
+    {
+     "title": "Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFdqZUNqckwtNUQ1VjlEaEtHckdUSUlWdlZCbGp0NVhuX055Qkt1ZTBwdXNNd2VJXzVVTHJOV1RvZGllUlQxNlNOc2xBeHFKU2R6UkR2SV9UZGlwNkZvR0w4c09ISEVrdUQ2YVVfR2xrQ1E0NGVidEVaU3piYWtBcy1hRXFVWDVMWWZ3NUl6NElTdW4zZ2EwMA?oc=5",
+     "time": "2026-12-04T14:36:00+00:00"
+    },
+    {
+     "title": "Bitget Commits A Dedicated Research Team to Post-Quantum Security for Bitcoin",
+     "publisher": "markets.businessinsider.com",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkVnS28yOHE1QTNWYWxoZnNqdWRRVVJWaUpMbW9zam13aTB3TmlEVVN4M0NPbU5iVXFSTTgyOXVfV1hhdk5UZFFKUFpwTEVKTU1QRGhzY00xbkdRUGR3dnJZUjF4Ykc4cEk2ekItTGtxOGpnN2RMUEg2SGVwc2lhR2ljei1uMVZITklZVnhPY01qbXlPYzFuUVg0SnRBY2p5dmw1bjZCSldrYmhRcG1hSTYza2FpR05ESkFlV1ExV0lHcTNPV05aQ1k4UXdqVUtuZ0E?oc=5",
+     "time": "2026-12-04T14:11:11+00:00"
+    },
+    {
+     "title": "What Bitcoin Needs for a 2027 Rebound",
+     "publisher": "Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZbnpkZ0hKaUlGN21tamZoZWMxUkI1UGEzbGYwU0xZc2xoR3JoSFhZazZiTHFZX3BtNVFyZVJHbUlSNU5iYksxbEJpZ2IyVi1qNXhhTGJWMDUxV21qazlMOWpBOVA2V3Z0RS1fd21LU1g?oc=5",
+     "time": "2026-12-04T14:07:00+00:00"
     }
    ],
    "brief": null
