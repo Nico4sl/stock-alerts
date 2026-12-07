@@ -1,121 +1,46 @@
 {
  "date": "2026-12-07",
  "threshold": 3.0,
- "updated": "2026-12-07T17:12:26+00:00",
+ "updated": "2026-12-07T17:27:42+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 721.85,
-   "change_pct": -0.86
+   "price": 720.09,
+   "change_pct": -1.1
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 644.86,
-   "change_pct": -1.46
+   "price": 643.11,
+   "change_pct": -1.73
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.45,
-   "change_pct": -0.07
+   "price": 80.47,
+   "change_pct": -0.04
   }
  },
  "movers": [
   {
-   "symbol": "NBIS",
-   "name": "Nebius",
-   "list": "portfolio",
-   "price": 93.72,
-   "prev_close": 101.65,
-   "change_pct": -7.8,
-   "trigger_change": -5.6,
-   "peak_change": -8.0,
-   "first_seen": "2026-12-07T14:56:30+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 99.2,
-    "change_pct": -1.7
-   },
-   "chart": {
-    "ema8": -6.5,
-    "ema21": -16.0,
-    "sma50": -39.8,
-    "sma200": -47.9,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "$1000 Invested In Nebius Group 10 Years Ago Would Be Worth This Much Today",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjBrakRaUnNUYjB0bGVKVmNISmxpejRUUnlMTEQzQlFxaGoxTnlxNGJuYnU1WE1EeW9zQ3VCMlZzOWlMZnhmaXdYZjVRTU5VNWV0Q2xnam53ekRqNDFPUVAwTG5VZE5lZEVqcG0tYldpaFluZVlJam83QUdYSWUzLWFWRFZvSzBPTmgxY0NzZDVPUUkzdWlFZ1NZYm1IdHZLbzBLZDV5M1V6MUF0UDhN?oc=5",
-     "time": "2026-12-07T16:00:46+00:00"
-    },
-    {
-     "title": "CoreWeave CFO Nitin Agrawal Says 'We've Spent Years Developing and Proving This Model.' The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPZHJSSUdxbTJSTkRYa1dDQV9CZF8wbUNaV2s0ZUp5U3NXYzlvVVpmdmd1MUp6NUF6aTVqdzBCbnFnNUpaeTZqNmJ0cEx3Y3ppMHlxZjB5cXFwcDdDX3prRlBaazlkTEhnTi1FVGFkeWlfYjRRcW94eU1Xazl3WHliUzVoZXdTa1pLUWJqeG5abHJGdTI1UHdrNFlIQUtObjVZUnRLVnZib09EcWM0RmNTb00yRXFiYkVRRHZiQmEzdkdhYWdSdFdwSTFBNHl0TlVnME0za1gxY0x0cEsyT2xNUHZ5d2xNd3VSMlA4aDBsOGlwZ0dYSDV4N29NVGhreVFqMy1FYXVXNHNNS0pmQVRuWEZkbVhfM2ZfcjhCak02bEcxN3NsYUVYTlJZTzM?oc=5",
-     "time": "2026-12-07T15:58:00+00:00"
-    },
-    {
-     "title": "Nebius Group Stock Tumbles on Data Center Delays and Funding Concerns\u2014What\u2019s Next?",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWUp6MjRKbThUQ3ZuREVJUWM4U0dpcDUzVUxvTGFQYkE1OUppSFdkN3o0RGhjcTk1T1dNN2phOENKcG5VQkxnNktVWEVJTVpsd0d4Skdkd3BGM2Z3SWxhdkVtdTlEMGVXOV9ibjQtUm5EWDhHUndrYThsX25jMTNiWjFtOHJfQ3FrZ0Y0cC1sYnZUVWY4eDlxN21nMl9KQV9TREd0ZVptbjlNMHJxNjYzdWFRM0U0U3BtZW9NRldTd1lLamFrb09UZ1ZaQzNmdw?oc=5",
-     "time": "2026-12-07T15:52:59+00:00"
-    },
-    {
-     "title": "Nebius Sinks 5% as Neocloud Spending Forecast Is Cut 40%: \u201cNearly Every Enabling Condition Has Since Weakened\u201d",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSlNSSV9lNUxGMnBYak5tM3FSMzJwZ1Z2b2Z6UzBoczVrVUdDY0FEaFZNcVFFSlpIMVMyWGs0ZXhRV1ZNOVA1NXdJYzRNb1ZwbG5lVEppaG1qS2VZanRKZlA4YmdtNWh4SXpzVTFKT3FYeWQwanpZRFNPbV9JblhhQzlQeHdTekpKb1JLRnhlUlNORmpPSTlJTWJ3NFZQdTJBd0MzMG4wS2RYNkNVekJhUTVRbG9RNnI2amotdWY1YzRfemVOa0hiX200UGxCdERnWDZDbG1XcnJsVkt6NE85d09ET05vR2NsN1RhLWhadFJyLWRiOE5LRUlvX2xqaW1mWnc?oc=5",
-     "time": "2026-12-07T15:41:16+00:00"
-    },
-    {
-     "title": "Why Is Nebius (NBIS) Stock Down in Premarket Trading Today? AI Growth Doubts Hit Peers",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQXlCWmFQa3ZmUGZRczF6T3NnTWRQbWlVeFVDSk50VE9EMXFJdVMxbks0ckgzcHVsa2F6VGFMVXpNQ18zUXc0QmJVemREenVaU0xuMncxakViTjVZUjlXeHI4d0l4dlZqMnp0TzNlS2lPUFdjb19nMzNtT3g3ZFVFQTBRVWxQa0tvWW5lcHcyWkMwcmljbGRzSTB5X0xfcG9xOTRoUWNNN1JYNDRVamEtV3dEZi1FcXo0OTRNVzIzdw?oc=5",
-     "time": "2026-12-07T13:55:07+00:00"
-    },
-    {
-     "title": "AI Spending Cuts Pressure CoreWeave and Nebius Outlook",
-     "publisher": "Demokratis.co.id",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxYWlmVE42ZTMtSEZyUEVuaklVYUNwWkF3RnVrWmR2UEhoWFJ6QkgzVTJ0dUZKSDNMY3Vza20tbWpSMmcwYTJjUkloSjcxbzZ0T1VUQUxVWDgtSm4zdFdfY3BibExfSVFveEFzSGN3?oc=5",
-     "time": "2026-12-07T13:49:17+00:00"
-    },
-    {
-     "title": "Nebius Stock Has Rebounded More Than 50%\u2014But Has It Really Found a Bottom?",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTjlCclBfbVpIWjNzdVA1d1lpRlA4MXc3OHFaZEpibWdERDdDdndKeWtEbWh2Wkh3dnRGM19nN0QtbThGU0lUdmZRLVNQdWRPNUpOOGZ1d1NKeTNXM01EcHRIUTdPRzhuVkhzRzF3QVBjUWl6Vk5kSjZPakItZmpNcVB2MllzWl8zOVRodWVSRXlqNXpqSllnRUJBNnJDd2tXWExuYVBTTzI3aU56?oc=5",
-     "time": "2026-12-07T12:39:12+00:00"
-    },
-    {
-     "title": "2 Stocks with over 100% Upside Giving Hope to Hikaru\u2019s Investment Portfolio \u2013 NBIS, USAR",
-     "publisher": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcWtYT1FRcDEwTzhlbFBTZzExbTFBM3JPMFNMRTBYbjFzbEMwUzRFWEVHZDZfU1d5bFZ5bFRoQUNZWmZ5bldNaGFkVHAtRjZnYWRiQnh5TTd2YmF4S0dsclBLbVYxbENlSEFFQ0MzZGhpeldHRlZwMWZBV3NEQWdWLXZRcm94YVFlSFVaNGdCWWFLZ25OdUwzODVoYm5BTk9JMThKTkNFVTZaNWVHVERNX0d1bw?oc=5",
-     "time": "2026-12-07T12:30:28+00:00"
-    }
-   ],
-   "brief": "2026-12-07-NBIS"
-  },
-  {
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 246.9,
+   "price": 246.13,
    "prev_close": 267.31,
-   "change_pct": -7.6,
+   "change_pct": -7.9,
    "trigger_change": -4.9,
    "peak_change": -8.1,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.2,
-    "change_pct": -1.7
+    "price": 98.76,
+    "change_pct": -2.14
    },
    "chart": {
-    "ema8": 0.8,
-    "ema21": 3.9,
-    "sma50": 1.1,
-    "sma200": 35.1,
+    "ema8": 0.5,
+    "ema21": 3.6,
+    "sma50": 0.8,
+    "sma200": 34.7,
     "momentum": true
    },
    "headlines": [
@@ -171,26 +96,101 @@
    "brief": "2026-12-07-CRWD"
   },
   {
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "list": "portfolio",
+   "price": 93.84,
+   "prev_close": 101.65,
+   "change_pct": -7.7,
+   "trigger_change": -5.6,
+   "peak_change": -8.0,
+   "first_seen": "2026-12-07T14:56:30+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 98.76,
+    "change_pct": -2.14
+   },
+   "chart": {
+    "ema8": -6.4,
+    "ema21": -15.9,
+    "sma50": -39.8,
+    "sma200": -47.8,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "$1000 Invested In Nebius Group 10 Years Ago Would Be Worth This Much Today",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjBrakRaUnNUYjB0bGVKVmNISmxpejRUUnlMTEQzQlFxaGoxTnlxNGJuYnU1WE1EeW9zQ3VCMlZzOWlMZnhmaXdYZjVRTU5VNWV0Q2xnam53ekRqNDFPUVAwTG5VZE5lZEVqcG0tYldpaFluZVlJam83QUdYSWUzLWFWRFZvSzBPTmgxY0NzZDVPUUkzdWlFZ1NZYm1IdHZLbzBLZDV5M1V6MUF0UDhN?oc=5",
+     "time": "2026-12-07T16:00:46+00:00"
+    },
+    {
+     "title": "CoreWeave CFO Nitin Agrawal Says 'We've Spent Years Developing and Proving This Model.' The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPZHJSSUdxbTJSTkRYa1dDQV9CZF8wbUNaV2s0ZUp5U3NXYzlvVVpmdmd1MUp6NUF6aTVqdzBCbnFnNUpaeTZqNmJ0cEx3Y3ppMHlxZjB5cXFwcDdDX3prRlBaazlkTEhnTi1FVGFkeWlfYjRRcW94eU1Xazl3WHliUzVoZXdTa1pLUWJqeG5abHJGdTI1UHdrNFlIQUtObjVZUnRLVnZib09EcWM0RmNTb00yRXFiYkVRRHZiQmEzdkdhYWdSdFdwSTFBNHl0TlVnME0za1gxY0x0cEsyT2xNUHZ5d2xNd3VSMlA4aDBsOGlwZ0dYSDV4N29NVGhreVFqMy1FYXVXNHNNS0pmQVRuWEZkbVhfM2ZfcjhCak02bEcxN3NsYUVYTlJZTzM?oc=5",
+     "time": "2026-12-07T15:58:00+00:00"
+    },
+    {
+     "title": "Nebius Group Stock Tumbles on Data Center Delays and Funding Concerns\u2014What\u2019s Next?",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWUp6MjRKbThUQ3ZuREVJUWM4U0dpcDUzVUxvTGFQYkE1OUppSFdkN3o0RGhjcTk1T1dNN2phOENKcG5VQkxnNktVWEVJTVpsd0d4Skdkd3BGM2Z3SWxhdkVtdTlEMGVXOV9ibjQtUm5EWDhHUndrYThsX25jMTNiWjFtOHJfQ3FrZ0Y0cC1sYnZUVWY4eDlxN21nMl9KQV9TREd0ZVptbjlNMHJxNjYzdWFRM0U0U3BtZW9NRldTd1lLamFrb09UZ1ZaQzNmdw?oc=5",
+     "time": "2026-12-07T15:52:59+00:00"
+    },
+    {
+     "title": "Nebius Sinks 5% as Neocloud Spending Forecast Is Cut 40%: \u201cNearly Every Enabling Condition Has Since Weakened\u201d",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSlNSSV9lNUxGMnBYak5tM3FSMzJwZ1Z2b2Z6UzBoczVrVUdDY0FEaFZNcVFFSlpIMVMyWGs0ZXhRV1ZNOVA1NXdJYzRNb1ZwbG5lVEppaG1qS2VZanRKZlA4YmdtNWh4SXpzVTFKT3FYeWQwanpZRFNPbV9JblhhQzlQeHdTekpKb1JLRnhlUlNORmpPSTlJTWJ3NFZQdTJBd0MzMG4wS2RYNkNVekJhUTVRbG9RNnI2amotdWY1YzRfemVOa0hiX200UGxCdERnWDZDbG1XcnJsVkt6NE85d09ET05vR2NsN1RhLWhadFJyLWRiOE5LRUlvX2xqaW1mWnc?oc=5",
+     "time": "2026-12-07T15:41:16+00:00"
+    },
+    {
+     "title": "Why Is Nebius (NBIS) Stock Down in Premarket Trading Today? AI Growth Doubts Hit Peers",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQXlCWmFQa3ZmUGZRczF6T3NnTWRQbWlVeFVDSk50VE9EMXFJdVMxbks0ckgzcHVsa2F6VGFMVXpNQ18zUXc0QmJVemREenVaU0xuMncxakViTjVZUjlXeHI4d0l4dlZqMnp0TzNlS2lPUFdjb19nMzNtT3g3ZFVFQTBRVWxQa0tvWW5lcHcyWkMwcmljbGRzSTB5X0xfcG9xOTRoUWNNN1JYNDRVamEtV3dEZi1FcXo0OTRNVzIzdw?oc=5",
+     "time": "2026-12-07T13:55:07+00:00"
+    },
+    {
+     "title": "AI Spending Cuts Pressure CoreWeave and Nebius Outlook",
+     "publisher": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxYWlmVE42ZTMtSEZyUEVuaklVYUNwWkF3RnVrWmR2UEhoWFJ6QkgzVTJ0dUZKSDNMY3Vza20tbWpSMmcwYTJjUkloSjcxbzZ0T1VUQUxVWDgtSm4zdFdfY3BibExfSVFveEFzSGN3?oc=5",
+     "time": "2026-12-07T13:49:17+00:00"
+    },
+    {
+     "title": "Nebius Stock Has Rebounded More Than 50%\u2014But Has It Really Found a Bottom?",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTjlCclBfbVpIWjNzdVA1d1lpRlA4MXc3OHFaZEpibWdERDdDdndKeWtEbWh2Wkh3dnRGM19nN0QtbThGU0lUdmZRLVNQdWRPNUpOOGZ1d1NKeTNXM01EcHRIUTdPRzhuVkhzRzF3QVBjUWl6Vk5kSjZPakItZmpNcVB2MllzWl8zOVRodWVSRXlqNXpqSllnRUJBNnJDd2tXWExuYVBTTzI3aU56?oc=5",
+     "time": "2026-12-07T12:39:12+00:00"
+    },
+    {
+     "title": "2 Stocks with over 100% Upside Giving Hope to Hikaru\u2019s Investment Portfolio \u2013 NBIS, USAR",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcWtYT1FRcDEwTzhlbFBTZzExbTFBM3JPMFNMRTBYbjFzbEMwUzRFWEVHZDZfU1d5bFZ5bFRoQUNZWmZ5bldNaGFkVHAtRjZnYWRiQnh5TTd2YmF4S0dsclBLbVYxbENlSEFFQ0MzZGhpeldHRlZwMWZBV3NEQWdWLXZRcm94YVFlSFVaNGdCWWFLZ25OdUwzODVoYm5BTk9JMThKTkNFVTZaNWVHVERNX0d1bw?oc=5",
+     "time": "2026-12-07T12:30:28+00:00"
+    }
+   ],
+   "brief": "2026-12-07-NBIS"
+  },
+  {
    "symbol": "NVDA",
    "name": "Nvidia",
    "list": "portfolio",
-   "price": 130.76,
+   "price": 130.48,
    "prev_close": 138.81,
-   "change_pct": -5.8,
+   "change_pct": -6.0,
    "trigger_change": -7.1,
    "peak_change": -7.1,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 424.05,
-    "change_pct": -3.8
+    "price": 421.84,
+    "change_pct": -4.3
    },
    "chart": {
-    "ema8": -10.1,
-    "ema21": -17.6,
-    "sma50": -32.2,
-    "sma200": -35.1,
+    "ema8": -10.3,
+    "ema21": -17.8,
+    "sma50": -32.3,
+    "sma200": -35.2,
     "momentum": false
    },
    "headlines": [
@@ -249,23 +249,23 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 409.31,
+   "price": 404.99,
    "prev_close": 387.49,
-   "change_pct": 5.6,
+   "change_pct": 4.5,
    "trigger_change": 4.6,
    "peak_change": 6.4,
    "first_seen": "2026-12-07T15:01:31+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.2,
-    "change_pct": -1.7
+    "price": 98.76,
+    "change_pct": -2.14
    },
    "chart": {
-    "ema8": 2.0,
-    "ema21": 7.3,
-    "sma50": 26.1,
-    "sma200": 1.4,
+    "ema8": 1.2,
+    "ema21": 6.3,
+    "sma50": 24.8,
+    "sma200": 0.3,
     "momentum": true
    },
    "headlines": [
@@ -306,23 +306,23 @@
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 655.15,
+   "price": 652.49,
    "prev_close": 625.7,
-   "change_pct": 4.7,
+   "change_pct": 4.3,
    "trigger_change": 3.8,
    "peak_change": 5.0,
    "first_seen": "2026-12-07T15:01:31+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 110.55,
-    "change_pct": 2.33
+    "price": 110.1,
+    "change_pct": 1.92
    },
    "chart": {
-    "ema8": 3.5,
-    "ema21": 4.1,
-    "sma50": -0.7,
-    "sma200": 4.5,
+    "ema8": 3.1,
+    "ema21": 3.7,
+    "sma50": -1.1,
+    "sma200": 4.0,
     "momentum": true
    },
    "headlines": [
@@ -381,23 +381,23 @@
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 383.38,
+   "price": 381.66,
    "prev_close": 367.14,
-   "change_pct": 4.4,
+   "change_pct": 4.0,
    "trigger_change": 4.3,
    "peak_change": 4.6,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 167.38,
-    "change_pct": -1.91
+    "price": 166.69,
+    "change_pct": -2.32
    },
    "chart": {
-    "ema8": 6.9,
-    "ema21": 8.9,
-    "sma50": 1.4,
-    "sma200": -16.4,
+    "ema8": 6.5,
+    "ema21": 8.5,
+    "sma50": 1.0,
+    "sma200": -16.8,
     "momentum": true
    },
    "headlines": [
@@ -456,23 +456,23 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 312.95,
+   "price": 312.11,
    "prev_close": 321.6,
-   "change_pct": -2.7,
+   "change_pct": -3.0,
    "trigger_change": -4.8,
    "peak_change": -4.8,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 424.05,
-    "change_pct": -3.8
+    "price": 421.84,
+    "change_pct": -4.3
    },
    "chart": {
-    "ema8": -4.7,
-    "ema21": -9.3,
-    "sma50": -22.1,
-    "sma200": -29.9,
+    "ema8": -4.9,
+    "ema21": -9.5,
+    "sma50": -22.3,
+    "sma200": -30.1,
     "momentum": false
    },
    "headlines": [
@@ -528,96 +528,26 @@
    "brief": "2026-12-07-AMAT"
   },
   {
-   "symbol": "BTC-USD",
-   "name": "Bitcoin",
-   "list": "watchlist",
-   "price": 47426.1,
-   "prev_close": 46385.8,
-   "change_pct": 2.2,
-   "trigger_change": 3.0,
-   "peak_change": 3.2,
-   "first_seen": "2026-12-07T16:06:53+00:00",
-   "sector": null,
-   "chart": {
-    "ema8": -5.9,
-    "ema21": -16.6,
-    "sma50": -30.7,
-    "sma200": -32.8,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-     "publisher": "TechCrunch",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRUFfZkFGR1FxbzZOWnFxc0dIVVByc0EwNGJLQ3RtQW81cFBWN0gxYjQyaEFTa1hoVEZOWFVfSnpUQm1NVnQ4NE12cnNMb2xxVm9KSV84TlBfMGhadUk1MV80OFE2TENZZzE4dVhSMkFWenZaWkhLUWNaelU0bVN3S0N1Z3hrbmQtT2VyMHdtckEtX1RLM3prSmlYSUpfeFRlMGRWV1pBY0Y4QQ?oc=5",
-     "time": "2026-12-07T17:00:03+00:00"
-    },
-    {
-     "title": "Bitcoin Price (BTC - USD) price chart",
-     "publisher": "Business Insider",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHQWRxTlBFa2I4ek8tWVkzZGN4bFk0TDBuVEQ4VG83clNuWkJkVFBCaFMwTUhlRDZPMEZxamtkNzhGc2t2d1BvZWszaUhmNjV0MVJCenhLaFBMcElUUUtpR1phWFQ?oc=5",
-     "time": "2026-12-07T16:55:45+00:00"
-    },
-    {
-     "title": "Bitcoin Option Traders Bet on Dip Below $40K -- Market Talk",
-     "publisher": "Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWFlCVjVJVlcyMXpIb0c4VlBxdUYzbEZHc1E5bkNpZmZPVmRVWmdWUzFtaG82eTVTeDB1TEFzeV9sT3ZrZjdFMmtvSGdlYTAyYUdQWm44T3ZvRjhYa0xsc1dhcWo0RmJSSkZXME12WnhxTWg3TS14SC1TT0ptUEE3dURLLTBwT3FXdVVMVkdCS3E3UjhlaTN1M3RvWWxiY3Yt?oc=5",
-     "time": "2026-12-07T16:48:21+00:00"
-    },
-    {
-     "title": "Bitcoin reached $40,800 as realized losses reach a record $8.1 billion",
-     "publisher": "CoinDesk",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTEZ0VDNkRkJNeWlvaC04aFBnN2lSZkFkcU1rYzRrT0lQR2ZwWnRSUHVfQlc3YWFtaWpLekxZUUlUOGJDVEl1dHhKdXB5MHluVUVURGFid09Ob3ZYOTB3RlJtVGFEUjJrVDhfUEQ0XzFGcW5mSFNlY2xCWlRLZzNnVU9RQzFXeXk5NFhRT3dsVDVRYlk5RnQ3eWJkc2FEMjVrYk5IazdFc0VIb3hCVVhQdkY4alJ6NERmSnRVS0FsUQ?oc=5",
-     "time": "2026-12-07T16:47:27+00:00"
-    },
-    {
-     "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
-     "publisher": "Decrypt",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMWRYXzUwc2J4ZlczRmp0TWpaaWVhRjlwUUI3RnBsc2lWcTJ1VmlHbEZZdVJ3NWJEVWpMN2pmd3ZHU0pKLVNwVUN3aXI0NUdVMVNCWUhJaDNzcnVJSi15anNScng4cFRPbGlwSlR6NGsyS044aUgzQkZNRFNwc3R6dmVITVFVam8?oc=5",
-     "time": "2026-12-07T16:46:02+00:00"
-    },
-    {
-     "title": "Musk Reassures Bitcoin Holders as Tesla and SpaceX End Merger Talks",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkt1WkM0NGFDc2g5dHNiajNvZXhPWVFFRlpSeVJjWWtMcEVlVkJ4NHY0OTk1WkxkWTR1d1BsQUhFSFA4SmFVM2dsSXNnUjNGejdFRTFoVVVhNEhBd1A3dWZwT0tVcWVkNDc4ZzVXamM4ZVljdWl0Z2VFTW1ZcmRSWFdzY1paSEZYOS11anJFYy1YMU9pb29WU2tDYXpVMmR5MXMw?oc=5",
-     "time": "2026-12-07T16:40:00+00:00"
-    },
-    {
-     "title": "Quantum Fears Drag Bitcoin Below $50K",
-     "publisher": "Briefs Finance",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbUtmTTVzYUVVQkhVb01pLWlOVXQtc1laLVNqUENibnBPZ1NSdWZQRlloTktJcmduSjJsa1BXUWlGV0NMTDVScGU0RXdVM1JhY1lJcEN0T1k3VWJfR2xoazJtNG9XOUd0TGVjUlhkdFJTTU9tQjlIZFczazFLX0FJaTMzdkJMZk1GdnUyaWh5UGhBdw?oc=5",
-     "time": "2026-12-07T16:30:00+00:00"
-    },
-    {
-     "title": "Long-term Bitcoin holders move a record 99,000 BTC in three days",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZUlCVXBLNkJqY1BFeFU1WkgyaFkydkFLRU9QVUNkOEhKZy1GelZUU0NmTUNZVzNGaUVMMWRCTnBTcldUWjR4ZnprTHBsWWJ2RHpiU0JSRENKODBTaTFBa1YzdEU4ZlVvelNZal9YQXdKSTdVNGtnNTJEbGQtZWpXNDVRUmY3bjdMd21qN0VRdjhVTzM1UG1vZDFhaTBjd0czVWp5UjdfdURkVGgxXzhzUDRIcWF1aGZER2I4R2JaSFVhZVBGcG84dA?oc=5",
-     "time": "2026-12-07T16:29:36+00:00"
-    }
-   ],
-   "brief": "2026-12-07-BTC-USD"
-  },
-  {
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 310.43,
+   "price": 310.06,
    "prev_close": 317.18,
-   "change_pct": -2.1,
+   "change_pct": -2.2,
    "trigger_change": -3.5,
    "peak_change": -3.5,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 424.05,
-    "change_pct": -3.8
+    "price": 421.84,
+    "change_pct": -4.3
    },
    "chart": {
-    "ema8": -4.2,
-    "ema21": -5.1,
-    "sma50": -7.8,
-    "sma200": -15.4,
+    "ema8": -4.3,
+    "ema21": -5.2,
+    "sma50": -7.9,
+    "sma200": -15.5,
     "momentum": false
    },
    "headlines": [
@@ -671,6 +601,76 @@
     }
    ],
    "brief": "2026-12-07-AVGO"
+  },
+  {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "list": "watchlist",
+   "price": 47246.8,
+   "prev_close": 46385.8,
+   "change_pct": 1.9,
+   "trigger_change": 3.0,
+   "peak_change": 3.2,
+   "first_seen": "2026-12-07T16:06:53+00:00",
+   "sector": null,
+   "chart": {
+    "ema8": -6.2,
+    "ema21": -16.9,
+    "sma50": -31.0,
+    "sma200": -33.0,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+     "publisher": "TechCrunch",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRUFfZkFGR1FxbzZOWnFxc0dIVVByc0EwNGJLQ3RtQW81cFBWN0gxYjQyaEFTa1hoVEZOWFVfSnpUQm1NVnQ4NE12cnNMb2xxVm9KSV84TlBfMGhadUk1MV80OFE2TENZZzE4dVhSMkFWenZaWkhLUWNaelU0bVN3S0N1Z3hrbmQtT2VyMHdtckEtX1RLM3prSmlYSUpfeFRlMGRWV1pBY0Y4QQ?oc=5",
+     "time": "2026-12-07T17:00:03+00:00"
+    },
+    {
+     "title": "Bitcoin Price (BTC - USD) price chart",
+     "publisher": "Business Insider",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHQWRxTlBFa2I4ek8tWVkzZGN4bFk0TDBuVEQ4VG83clNuWkJkVFBCaFMwTUhlRDZPMEZxamtkNzhGc2t2d1BvZWszaUhmNjV0MVJCenhLaFBMcElUUUtpR1phWFQ?oc=5",
+     "time": "2026-12-07T16:55:45+00:00"
+    },
+    {
+     "title": "Bitcoin Option Traders Bet on Dip Below $40K -- Market Talk",
+     "publisher": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWFlCVjVJVlcyMXpIb0c4VlBxdUYzbEZHc1E5bkNpZmZPVmRVWmdWUzFtaG82eTVTeDB1TEFzeV9sT3ZrZjdFMmtvSGdlYTAyYUdQWm44T3ZvRjhYa0xsc1dhcWo0RmJSSkZXME12WnhxTWg3TS14SC1TT0ptUEE3dURLLTBwT3FXdVVMVkdCS3E3UjhlaTN1M3RvWWxiY3Yt?oc=5",
+     "time": "2026-12-07T16:48:21+00:00"
+    },
+    {
+     "title": "Bitcoin reached $40,800 as realized losses reach a record $8.1 billion",
+     "publisher": "CoinDesk",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTEZ0VDNkRkJNeWlvaC04aFBnN2lSZkFkcU1rYzRrT0lQR2ZwWnRSUHVfQlc3YWFtaWpLekxZUUlUOGJDVEl1dHhKdXB5MHluVUVURGFid09Ob3ZYOTB3RlJtVGFEUjJrVDhfUEQ0XzFGcW5mSFNlY2xCWlRLZzNnVU9RQzFXeXk5NFhRT3dsVDVRYlk5RnQ3eWJkc2FEMjVrYk5IazdFc0VIb3hCVVhQdkY4alJ6NERmSnRVS0FsUQ?oc=5",
+     "time": "2026-12-07T16:47:27+00:00"
+    },
+    {
+     "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
+     "publisher": "Decrypt",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMWRYXzUwc2J4ZlczRmp0TWpaaWVhRjlwUUI3RnBsc2lWcTJ1VmlHbEZZdVJ3NWJEVWpMN2pmd3ZHU0pKLVNwVUN3aXI0NUdVMVNCWUhJaDNzcnVJSi15anNScng4cFRPbGlwSlR6NGsyS044aUgzQkZNRFNwc3R6dmVITVFVam8?oc=5",
+     "time": "2026-12-07T16:46:02+00:00"
+    },
+    {
+     "title": "Musk Reassures Bitcoin Holders as Tesla and SpaceX End Merger Talks",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkt1WkM0NGFDc2g5dHNiajNvZXhPWVFFRlpSeVJjWWtMcEVlVkJ4NHY0OTk1WkxkWTR1d1BsQUhFSFA4SmFVM2dsSXNnUjNGejdFRTFoVVVhNEhBd1A3dWZwT0tVcWVkNDc4ZzVXamM4ZVljdWl0Z2VFTW1ZcmRSWFdzY1paSEZYOS11anJFYy1YMU9pb29WU2tDYXpVMmR5MXMw?oc=5",
+     "time": "2026-12-07T16:40:00+00:00"
+    },
+    {
+     "title": "Quantum Fears Drag Bitcoin Below $50K",
+     "publisher": "Briefs Finance",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbUtmTTVzYUVVQkhVb01pLWlOVXQtc1laLVNqUENibnBPZ1NSdWZQRlloTktJcmduSjJsa1BXUWlGV0NMTDVScGU0RXdVM1JhY1lJcEN0T1k3VWJfR2xoazJtNG9XOUd0TGVjUlhkdFJTTU9tQjlIZFczazFLX0FJaTMzdkJMZk1GdnUyaWh5UGhBdw?oc=5",
+     "time": "2026-12-07T16:30:00+00:00"
+    },
+    {
+     "title": "Long-term Bitcoin holders move a record 99,000 BTC in three days",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZUlCVXBLNkJqY1BFeFU1WkgyaFkydkFLRU9QVUNkOEhKZy1GelZUU0NmTUNZVzNGaUVMMWRCTnBTcldUWjR4ZnprTHBsWWJ2RHpiU0JSRENKODBTaTFBa1YzdEU4ZlVvelNZal9YQXdKSTdVNGtnNTJEbGQtZWpXNDVRUmY3bjdMd21qN0VRdjhVTzM1UG1vZDFhaTBjd0czVWp5UjdfdURkVGgxXzhzUDRIcWF1aGZER2I4R2JaSFVhZVBGcG84dA?oc=5",
+     "time": "2026-12-07T16:29:36+00:00"
+    }
+   ],
+   "brief": "2026-12-07-BTC-USD"
   }
  ]
 }
