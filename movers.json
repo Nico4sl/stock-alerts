@@ -1,121 +1,46 @@
 {
  "date": "2026-12-07",
  "threshold": 3.0,
- "updated": "2026-12-07T17:42:47+00:00",
+ "updated": "2026-12-07T17:47:47+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 719.75,
-   "change_pct": -1.14
+   "price": 719.46,
+   "change_pct": -1.18
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 642.5,
-   "change_pct": -1.82
+   "price": 642.26,
+   "change_pct": -1.86
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.49,
-   "change_pct": -0.02
+   "price": 80.52,
+   "change_pct": 0.01
   }
  },
  "movers": [
   {
-   "symbol": "CRWD",
-   "name": "CrowdStrike",
-   "list": "portfolio",
-   "price": 246.76,
-   "prev_close": 267.31,
-   "change_pct": -7.7,
-   "trigger_change": -4.9,
-   "peak_change": -8.3,
-   "first_seen": "2026-12-07T14:56:30+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 98.82,
-    "change_pct": -2.08
-   },
-   "chart": {
-    "ema8": 0.7,
-    "ema21": 3.8,
-    "sma50": 1.0,
-    "sma200": 35.0,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "CrowdStrike Is Up 16.5% Since Its $43.9 Billion Zscaler Bet. Is the Rally Getting Ahead of Itself?",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMkcxdlk3X2hrdkhnakJsbDlKQmJXTjlXNEtHWk41RE5BRWd4REw4QjNrbUlPbW01dC1qWEJNNEZBTHBrNUp0MEswMzZhSmxfbmhTQkxqTUJUS1JjQ1E4Z1JpbkFkNXIxNTNqdkRGRzNSUFdQNXdzWHBlSzlSWnZSb1JMaGtQNVNwYlN6Y2hlMW9zbkVRWEhEMGEyU0lCcXZaNW5KY1pKLVFmemttMDdPdUtRbmNVRG9VeVJoUg?oc=5",
-     "time": "2026-12-07T16:25:45+00:00"
-    },
-    {
-     "title": "CrowdStrike (CRWD) Stock Is Down 7.6% Today as Tech Selloff Hits Software",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdHNhR1ZvUl9XdWZFakNBUHpqcFV0amlfS29YVlVrQUVvdlhzRm4tUDhkb3VLRlItOEdWdjE4aFdIQWExUHlkUFN5SllTUFNqckRmOVF6Y2ZMQUsyWHpnYUtzT0ZvZWFQZERxZ1FUUEJnRnFfR2dhR0pGWThGdVdjQ1lQR2UtS0cyY2taTzRmeHk3Mi1UQ2FqdTIwTThHcnB1SmRldVd0UGdwenJ0?oc=5",
-     "time": "2026-12-07T16:23:42+00:00"
-    },
-    {
-     "title": "CrowdStrike Holdings Inc Stock (CRWD) Moved Down by 7.45% on Dec 7: Facts Behind the Movement",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWGhIa1J0SFhkWGdaSUs1REt4NUFfV2x2UDV5dWVfUlhnbmpmU09lc2d4Tzk2U2VPVlNOS0JPSHlsXzhpNFByYnlwSHJIOGtJQlpCb2ktbzBRNVVYRWttY0ZMbG9fNDl0cFBKRWF3V3NQV1VFaVB4NDdRUGl1NDAyVWo4NTNfWjJmeFEw?oc=5",
-     "time": "2026-12-07T16:15:31+00:00"
-    },
-    {
-     "title": "CrowdStrike retreats 7% amid technology-sector weakness (CRWD:NASDAQ)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWJQMHlKSDdhWXo4TjJPY21mTmNIUDg0b3V6SGJCTlpkdXdySDkwbndZOWhDRUV0T0VRMHIyR1BPNzVubnI4Yl9HYjJpcC1lTUV1aVhpbDF1cmg4TFUyQzlXVnZiZG5WWklaYmRjY2lPWkVTLUMwVG5WYVBxQVJIM3hqTEJrN2EtT1pUNkJ1cTdZNlNKTFRRUlpLSkJLTmNHNWc?oc=5",
-     "time": "2026-12-07T16:02:10+00:00"
-    },
-    {
-     "title": "CrowdStrike Shares Retreat Amid Broad Cybersecurity Sector Headwinds : \uae30\uc5c5\uc8fc\uc2dd\uc815\ubcf4 : JKN",
-     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94eW1EVFJIUXdXb0NNSzRvSHg2NDhiVjg1ZDJIU19ycWlScHdZWkN4X211cndoemhELVlDTFdUVkxIdy1kTGJfU2RGbXlEWmpGMl9hTmc5cXd3emJrUjh4ZmpR?oc=5",
-     "time": "2026-12-07T15:54:00+00:00"
-    },
-    {
-     "title": "CrowdStrike's 500% Rally Leaves Valuation Near 208x Forward Earnings",
-     "publisher": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LRk5yM0ZZWUhFOVg0UzB6WjVlaEEtYnZKMldwSkNNRVoydFNIRjhXbjJ3anZFeXdqMjVhZE40and0bG5xRk5vTVBKSzVMc3k2aUdFVlc5MnRJTDc4QTNLUjdqYl92cjM3b2hxVUNwZi1QV0dETnc?oc=5",
-     "time": "2026-12-07T15:35:00+00:00"
-    },
-    {
-     "title": "CrowdStrike (CRWD) Joins Federal Push To Protect Critical Infrastructure From AI Threats",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONlVPSVlCZTR6U29MdUJ0MlJETWlRN2gycDZDaS1BQ3hPTFd2S2tfRGVOX3lBQjFNdlphMEd4dUpIQkNVTG5wanA4bkFPVXVoSzc0eWpYemJQajlsa1BQRTlzamgyeGFjalVLemNnUFF6SjJpY2xuMmhLLVZROWhRZkUxa3RoRks3UkRMeUQ2bVZreWlZSGIzZHN3MEFDaDBMNU1yQXNoZDdBenBreTJ2OF9xNmpoNVpMaVFGZmNKNnJCbjNFVHdacV8tRFFvWVNGVnRSaDV30gHbAUFVX3lxTE0xYnhmeGdhRXhibDNObEZxWmxCY19OTUpiZVIxWGpiSDBHekoyQmFQN0RGc0ZlbC1XVWVQWnRZWHRENUVlR1hROFNvWG52WGxVaG1xb1dfVGxSa0lGb1Fxc0lRWC04UWZ2WEkzU1QxMFR6NEt4aXFaNjZJTm5Gbnk0Nkw2aVJHeGpPcERXSWhYX1pQX0lwVW5DMFY4M2JSemxUekIzcWVtTlJ3YXpnUERlcFRwSmJuczNRV0RkOXdBTTlkR1VTazFvcExjR21nUkRxT25VUjNRX1g2MA?oc=5",
-     "time": "2026-12-07T15:10:20+00:00"
-    },
-    {
-     "title": "CrowdStrike (NASDAQ:CRWD) Firms 3.25% Before the Open: Zscaler Deal in View",
-     "publisher": "Kalkine",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcHV3aVdLNVA0NEFnaGFVOVdrT1VpY0p2QjFkbm1EdHNFZ1l1M0t0MjhVQ3FrVWxkQWR5eVFfNVl2dGVzUFV2LU5MWDNYYl9nM3NBYTE4YlQ1MjRidE95TnNRWWF2R09JcEZnTTBUVkJXMWI3QkE0QUNSeU1JUnVubVRhVXEwTWtUem9aU0xaN2EzNFFJUFJfZFFtSEJfT1gzeWxMN2dKZkJUa0R5?oc=5",
-     "time": "2026-12-07T13:46:00+00:00"
-    }
-   ],
-   "brief": "2026-12-07-CRWD"
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 94.48,
+   "price": 94.32,
    "prev_close": 101.65,
-   "change_pct": -7.1,
+   "change_pct": -7.2,
    "trigger_change": -5.6,
    "peak_change": -8.0,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.82,
-    "change_pct": -2.08
+    "price": 98.85,
+    "change_pct": -2.05
    },
    "chart": {
-    "ema8": -5.9,
-    "ema21": -15.4,
-    "sma50": -39.4,
-    "sma200": -47.5,
+    "ema8": -6.0,
+    "ema21": -15.5,
+    "sma50": -39.5,
+    "sma200": -47.6,
     "momentum": false
    },
    "headlines": [
@@ -171,26 +96,101 @@
    "brief": "2026-12-07-NBIS"
   },
   {
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "list": "portfolio",
+   "price": 248.06,
+   "prev_close": 267.31,
+   "change_pct": -7.2,
+   "trigger_change": -4.9,
+   "peak_change": -8.3,
+   "first_seen": "2026-12-07T14:56:30+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 98.85,
+    "change_pct": -2.05
+   },
+   "chart": {
+    "ema8": 1.1,
+    "ema21": 4.3,
+    "sma50": 1.5,
+    "sma200": 35.7,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "CrowdStrike Is Up 16.5% Since Its $43.9 Billion Zscaler Bet. Is the Rally Getting Ahead of Itself?",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMkcxdlk3X2hrdkhnakJsbDlKQmJXTjlXNEtHWk41RE5BRWd4REw4QjNrbUlPbW01dC1qWEJNNEZBTHBrNUp0MEswMzZhSmxfbmhTQkxqTUJUS1JjQ1E4Z1JpbkFkNXIxNTNqdkRGRzNSUFdQNXdzWHBlSzlSWnZSb1JMaGtQNVNwYlN6Y2hlMW9zbkVRWEhEMGEyU0lCcXZaNW5KY1pKLVFmemttMDdPdUtRbmNVRG9VeVJoUg?oc=5",
+     "time": "2026-12-07T16:25:45+00:00"
+    },
+    {
+     "title": "CrowdStrike (CRWD) Stock Is Down 7.6% Today as Tech Selloff Hits Software",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdHNhR1ZvUl9XdWZFakNBUHpqcFV0amlfS29YVlVrQUVvdlhzRm4tUDhkb3VLRlItOEdWdjE4aFdIQWExUHlkUFN5SllTUFNqckRmOVF6Y2ZMQUsyWHpnYUtzT0ZvZWFQZERxZ1FUUEJnRnFfR2dhR0pGWThGdVdjQ1lQR2UtS0cyY2taTzRmeHk3Mi1UQ2FqdTIwTThHcnB1SmRldVd0UGdwenJ0?oc=5",
+     "time": "2026-12-07T16:23:42+00:00"
+    },
+    {
+     "title": "CrowdStrike Holdings Inc Stock (CRWD) Moved Down by 7.45% on Dec 7: Facts Behind the Movement",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWGhIa1J0SFhkWGdaSUs1REt4NUFfV2x2UDV5dWVfUlhnbmpmU09lc2d4Tzk2U2VPVlNOS0JPSHlsXzhpNFByYnlwSHJIOGtJQlpCb2ktbzBRNVVYRWttY0ZMbG9fNDl0cFBKRWF3V3NQV1VFaVB4NDdRUGl1NDAyVWo4NTNfWjJmeFEw?oc=5",
+     "time": "2026-12-07T16:15:31+00:00"
+    },
+    {
+     "title": "CrowdStrike retreats 7% amid technology-sector weakness (CRWD:NASDAQ)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWJQMHlKSDdhWXo4TjJPY21mTmNIUDg0b3V6SGJCTlpkdXdySDkwbndZOWhDRUV0T0VRMHIyR1BPNzVubnI4Yl9HYjJpcC1lTUV1aVhpbDF1cmg4TFUyQzlXVnZiZG5WWklaYmRjY2lPWkVTLUMwVG5WYVBxQVJIM3hqTEJrN2EtT1pUNkJ1cTdZNlNKTFRRUlpLSkJLTmNHNWc?oc=5",
+     "time": "2026-12-07T16:02:10+00:00"
+    },
+    {
+     "title": "CrowdStrike Shares Retreat Amid Broad Cybersecurity Sector Headwinds : \uae30\uc5c5\uc8fc\uc2dd\uc815\ubcf4 : JKN",
+     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94eW1EVFJIUXdXb0NNSzRvSHg2NDhiVjg1ZDJIU19ycWlScHdZWkN4X211cndoemhELVlDTFdUVkxIdy1kTGJfU2RGbXlEWmpGMl9hTmc5cXd3emJrUjh4ZmpR?oc=5",
+     "time": "2026-12-07T15:54:00+00:00"
+    },
+    {
+     "title": "CrowdStrike's 500% Rally Leaves Valuation Near 208x Forward Earnings",
+     "publisher": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LRk5yM0ZZWUhFOVg0UzB6WjVlaEEtYnZKMldwSkNNRVoydFNIRjhXbjJ3anZFeXdqMjVhZE40and0bG5xRk5vTVBKSzVMc3k2aUdFVlc5MnRJTDc4QTNLUjdqYl92cjM3b2hxVUNwZi1QV0dETnc?oc=5",
+     "time": "2026-12-07T15:35:00+00:00"
+    },
+    {
+     "title": "CrowdStrike (CRWD) Joins Federal Push To Protect Critical Infrastructure From AI Threats",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONlVPSVlCZTR6U29MdUJ0MlJETWlRN2gycDZDaS1BQ3hPTFd2S2tfRGVOX3lBQjFNdlphMEd4dUpIQkNVTG5wanA4bkFPVXVoSzc0eWpYemJQajlsa1BQRTlzamgyeGFjalVLemNnUFF6SjJpY2xuMmhLLVZROWhRZkUxa3RoRks3UkRMeUQ2bVZreWlZSGIzZHN3MEFDaDBMNU1yQXNoZDdBenBreTJ2OF9xNmpoNVpMaVFGZmNKNnJCbjNFVHdacV8tRFFvWVNGVnRSaDV30gHbAUFVX3lxTE0xYnhmeGdhRXhibDNObEZxWmxCY19OTUpiZVIxWGpiSDBHekoyQmFQN0RGc0ZlbC1XVWVQWnRZWHRENUVlR1hROFNvWG52WGxVaG1xb1dfVGxSa0lGb1Fxc0lRWC04UWZ2WEkzU1QxMFR6NEt4aXFaNjZJTm5Gbnk0Nkw2aVJHeGpPcERXSWhYX1pQX0lwVW5DMFY4M2JSemxUekIzcWVtTlJ3YXpnUERlcFRwSmJuczNRV0RkOXdBTTlkR1VTazFvcExjR21nUkRxT25VUjNRX1g2MA?oc=5",
+     "time": "2026-12-07T15:10:20+00:00"
+    },
+    {
+     "title": "CrowdStrike (NASDAQ:CRWD) Firms 3.25% Before the Open: Zscaler Deal in View",
+     "publisher": "Kalkine",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcHV3aVdLNVA0NEFnaGFVOVdrT1VpY0p2QjFkbm1EdHNFZ1l1M0t0MjhVQ3FrVWxkQWR5eVFfNVl2dGVzUFV2LU5MWDNYYl9nM3NBYTE4YlQ1MjRidE95TnNRWWF2R09JcEZnTTBUVkJXMWI3QkE0QUNSeU1JUnVubVRhVXEwTWtUem9aU0xaN2EzNFFJUFJfZFFtSEJfT1gzeWxMN2dKZkJUa0R5?oc=5",
+     "time": "2026-12-07T13:46:00+00:00"
+    }
+   ],
+   "brief": "2026-12-07-CRWD"
+  },
+  {
    "symbol": "NVDA",
    "name": "Nvidia",
    "list": "portfolio",
-   "price": 129.86,
+   "price": 129.6,
    "prev_close": 138.81,
-   "change_pct": -6.4,
+   "change_pct": -6.6,
    "trigger_change": -7.1,
    "peak_change": -7.1,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 421.55,
-    "change_pct": -4.37
+    "price": 421.29,
+    "change_pct": -4.42
    },
    "chart": {
-    "ema8": -10.6,
-    "ema21": -18.2,
-    "sma50": -32.6,
-    "sma200": -35.5,
+    "ema8": -10.8,
+    "ema21": -18.3,
+    "sma50": -32.8,
+    "sma200": -35.7,
     "momentum": false
    },
    "headlines": [
@@ -249,23 +249,23 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 407.77,
+   "price": 407.99,
    "prev_close": 387.49,
-   "change_pct": 5.2,
+   "change_pct": 5.3,
    "trigger_change": 4.6,
    "peak_change": 6.4,
    "first_seen": "2026-12-07T15:01:31+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.82,
-    "change_pct": -2.08
+    "price": 98.85,
+    "change_pct": -2.05
    },
    "chart": {
     "ema8": 1.7,
     "ema21": 7.0,
-    "sma50": 25.6,
-    "sma200": 1.0,
+    "sma50": 25.7,
+    "sma200": 1.1,
     "momentum": true
    },
    "headlines": [
@@ -306,23 +306,23 @@
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 654.0,
+   "price": 652.91,
    "prev_close": 625.7,
-   "change_pct": 4.5,
+   "change_pct": 4.3,
    "trigger_change": 3.8,
    "peak_change": 5.0,
    "first_seen": "2026-12-07T15:01:31+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 110.25,
-    "change_pct": 2.05
+    "price": 110.19,
+    "change_pct": 2.0
    },
    "chart": {
-    "ema8": 3.3,
-    "ema21": 3.9,
-    "sma50": -0.9,
-    "sma200": 4.3,
+    "ema8": 3.2,
+    "ema21": 3.8,
+    "sma50": -1.0,
+    "sma200": 4.1,
     "momentum": true
    },
    "headlines": [
@@ -381,23 +381,23 @@
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 378.98,
+   "price": 379.52,
    "prev_close": 367.14,
-   "change_pct": 3.2,
+   "change_pct": 3.4,
    "trigger_change": 4.3,
    "peak_change": 4.6,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 166.55,
-    "change_pct": -2.4
+    "price": 166.54,
+    "change_pct": -2.41
    },
    "chart": {
-    "ema8": 6.0,
-    "ema21": 7.8,
-    "sma50": 0.3,
-    "sma200": -17.4,
+    "ema8": 6.1,
+    "ema21": 7.9,
+    "sma50": 0.4,
+    "sma200": -17.3,
     "momentum": true
    },
    "headlines": [
@@ -456,22 +456,22 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 311.51,
+   "price": 311.32,
    "prev_close": 321.6,
-   "change_pct": -3.1,
+   "change_pct": -3.2,
    "trigger_change": -4.8,
    "peak_change": -4.8,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 421.55,
-    "change_pct": -4.37
+    "price": 421.29,
+    "change_pct": -4.42
    },
    "chart": {
     "ema8": -5.1,
-    "ema21": -9.6,
-    "sma50": -22.4,
+    "ema21": -9.7,
+    "sma50": -22.5,
     "sma200": -30.2,
     "momentum": false
    },
@@ -531,23 +531,23 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 308.64,
+   "price": 308.38,
    "prev_close": 317.18,
-   "change_pct": -2.7,
+   "change_pct": -2.8,
    "trigger_change": -3.5,
    "peak_change": -3.5,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 421.55,
-    "change_pct": -4.37
+    "price": 421.29,
+    "change_pct": -4.42
    },
    "chart": {
     "ema8": -4.7,
-    "ema21": -5.6,
-    "sma50": -8.3,
-    "sma200": -15.9,
+    "ema21": -5.7,
+    "sma50": -8.4,
+    "sma200": -16.0,
     "momentum": false
    },
    "headlines": [
@@ -606,18 +606,18 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 47426.9,
+   "price": 47518.2,
    "prev_close": 46385.8,
-   "change_pct": 2.2,
+   "change_pct": 2.4,
    "trigger_change": 3.0,
    "peak_change": 3.2,
    "first_seen": "2026-12-07T16:06:53+00:00",
    "sector": null,
    "chart": {
-    "ema8": -5.9,
-    "ema21": -16.6,
-    "sma50": -30.7,
-    "sma200": -32.8,
+    "ema8": -5.8,
+    "ema21": -16.5,
+    "sma50": -30.6,
+    "sma200": -32.6,
     "momentum": false
    },
    "headlines": [
