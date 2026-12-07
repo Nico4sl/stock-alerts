@@ -1,121 +1,46 @@
 {
  "date": "2026-12-07",
  "threshold": 3.0,
- "updated": "2026-12-07T15:16:37+00:00",
+ "updated": "2026-12-07T15:21:38+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 723.05,
-   "change_pct": -0.69
+   "price": 723.95,
+   "change_pct": -0.57
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 646.41,
-   "change_pct": -1.22
+   "price": 646.93,
+   "change_pct": -1.14
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.47,
-   "change_pct": -0.05
+   "price": 80.36,
+   "change_pct": -0.19
   }
  },
  "movers": [
   {
-   "symbol": "NBIS",
-   "name": "Nebius",
-   "list": "portfolio",
-   "price": 95.27,
-   "prev_close": 101.65,
-   "change_pct": -6.3,
-   "trigger_change": -5.6,
-   "peak_change": -6.3,
-   "first_seen": "2026-12-07T14:56:30+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 100.5,
-    "change_pct": -0.41
-   },
-   "chart": {
-    "ema8": -5.3,
-    "ema21": -14.8,
-    "sma50": -38.9,
-    "sma200": -47.0,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Why Is Nebius (NBIS) Stock Down in Premarket Trading Today? AI Growth Doubts Hit Peers",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQXlCWmFQa3ZmUGZRczF6T3NnTWRQbWlVeFVDSk50VE9EMXFJdVMxbks0ckgzcHVsa2F6VGFMVXpNQ18zUXc0QmJVemREenVaU0xuMncxakViTjVZUjlXeHI4d0l4dlZqMnp0TzNlS2lPUFdjb19nMzNtT3g3ZFVFQTBRVWxQa0tvWW5lcHcyWkMwcmljbGRzSTB5X0xfcG9xOTRoUWNNN1JYNDRVamEtV3dEZi1FcXo0OTRNVzIzdw?oc=5",
-     "time": "2026-12-07T13:55:07+00:00"
-    },
-    {
-     "title": "AI Spending Cuts Pressure CoreWeave and Nebius Outlook",
-     "publisher": "Demokratis.co.id",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxYWlmVE42ZTMtSEZyUEVuaklVYUNwWkF3RnVrWmR2UEhoWFJ6QkgzVTJ0dUZKSDNMY3Vza20tbWpSMmcwYTJjUkloSjcxbzZ0T1VUQUxVWDgtSm4zdFdfY3BibExfSVFveEFzSGN3?oc=5",
-     "time": "2026-12-07T13:49:17+00:00"
-    },
-    {
-     "title": "CRWV And NBIS Could Win In All 3 AI Scenarios, Says Morgan Stanley \u2014 Neocloud Spending Forecast Falls 40%",
-     "publisher": "Stocktwits",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNelIwNWtfb2tDSV9CMU1qZzV2VDJFQnN1RWhHZjR5OS1SVUxzM1AwSXNKNmFwMFlaTDlFMjVEN1V0ZzNWd2NvQ2JYMThEYklJc2RSMG1XUFJSMS1SX3ZyQy0zTjFjQkZPTnZ1a0JERW1qZTNYaTU4ZGlZbFpvYm95Z1BIdWc5MkRlVzVIemIwZ0hlam56VXZtSlB2dThRcTJZTkw2S0NVTENxU0xGUzhJVml4QmxyMkVPMUJOQk1zM0pKQURzcFg0WjBFS19JWDc3VmdLMzU4RQ?oc=5",
-     "time": "2026-12-07T13:44:13+00:00"
-    },
-    {
-     "title": "Nebius Stock Has Rebounded More Than 50%\u2014But Has It Really Found a Bottom?",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTjlCclBfbVpIWjNzdVA1d1lpRlA4MXc3OHFaZEpibWdERDdDdndKeWtEbWh2Wkh3dnRGM19nN0QtbThGU0lUdmZRLVNQdWRPNUpOOGZ1d1NKeTNXM01EcHRIUTdPRzhuVkhzRzF3QVBjUWl6Vk5kSjZPakItZmpNcVB2MllzWl8zOVRodWVSRXlqNXpqSllnRUJBNnJDd2tXWExuYVBTTzI3aU56?oc=5",
-     "time": "2026-12-07T12:39:12+00:00"
-    },
-    {
-     "title": "2 Stocks with over 100% Upside Giving Hope to Hikaru\u2019s Investment Portfolio \u2013 NBIS, USAR",
-     "publisher": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcWtYT1FRcDEwTzhlbFBTZzExbTFBM3JPMFNMRTBYbjFzbEMwUzRFWEVHZDZfU1d5bFZ5bFRoQUNZWmZ5bldNaGFkVHAtRjZnYWRiQnh5TTd2YmF4S0dsclBLbVYxbENlSEFFQ0MzZGhpeldHRlZwMWZBV3NEQWdWLXZRcm94YVFlSFVaNGdCWWFLZ25OdUwzODVoYm5BTk9JMThKTkNFVTZaNWVHVERNX0d1bw?oc=5",
-     "time": "2026-12-07T12:30:28+00:00"
-    },
-    {
-     "title": "Nvidia\u2019s 75% Margins Are \u201cNot Going to Last in Perpetuity,\u201d Warns Guy Adami. Here\u2019s What the Stock Prices In",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXRwcF9SRk92RjJZTFRxS3c4emVlc3JqNUVZdWt0LVhtbllLZkVmUGtWNzU1cmt3NVhDMVYtRndocWp6SGZjaGFZUWp3YU1yeFlkdVdFNmNrZkFoNHZBT0hJMUxzSVFGZF9Qb1BHakxSSk1yRkliLXpOZHZuY184UDFXZlNBZVVyMm1LRmpnLXBtZHF1cUU5ZU50OTJocDNDaUFaRFM0YU84eVYzWi10U0p2c3Rxbk5EZEFmWTk0RVJDRUlyV2c?oc=5",
-     "time": "2026-12-07T12:29:32+00:00"
-    },
-    {
-     "title": "CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR0kzVnMwQXlhTFh0X2pIeUhseVZVQXJOOEhpZkR6UmhUek5OS2dkSGJLcmVLWTJIOVAzNHh2aXREaDVHdGt0WFo2YUsyR0dBelkzOEQxRDRsMnJzQkJYa0I4dVdqNnNMNy1UaW13cUNrTHUwb3V5SDJxUERTUFVoX0lDRGQwTEZwcTRHbE5vYzR1S1pRM3NuQ09EODFVSktzcWp4V3dZampQUENMRWxTXzZ0RklGWXduSFVfRTV6RDZFUmlQelE?oc=5",
-     "time": "2026-12-07T12:11:39+00:00"
-    },
-    {
-     "title": "Morgan Stanley identifies a \"universal winners\" list across three AI scenarios: CoreWeave (CRWV.US) and NEBIUS (NBIS.US) are both included, but financing and delivery capabilities remain the key thresholds for realizing value.",
-     "publisher": "Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeXItSU9SQkpXSXpPQnFVNjV5Rmo1d0tCMUh5RUkzNE4tVk5sbHg1Y1BmZG5RMjhmVWpzQ29fZkpQWi10aUF2b3puV0JMSG1SWV84ZUZLdDhlOFptTDVYMUxJRlVCR2Q0MVpSQ2xxMVlZNUFQM0FfWGpsMk5LdVdTMkl6a0VFSVJlRG91TFVPSEI3Z0pQTm9OajBNZkRFc0RQd0Ffb0hmcy1uZzBhUjY4?oc=5",
-     "time": "2026-12-07T11:38:45+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "NVDA",
    "name": "Nvidia",
    "list": "portfolio",
-   "price": 130.06,
+   "price": 130.66,
    "prev_close": 138.81,
-   "change_pct": -6.3,
+   "change_pct": -5.9,
    "trigger_change": -7.1,
    "peak_change": -7.1,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 422.97,
-    "change_pct": -4.04
+    "price": 424.44,
+    "change_pct": -3.71
    },
    "chart": {
-    "ema8": -10.5,
-    "ema21": -18.0,
-    "sma50": -32.5,
-    "sma200": -35.4,
+    "ema8": -10.2,
+    "ema21": -17.7,
+    "sma50": -32.2,
+    "sma200": -35.1,
     "momentum": false
    },
    "headlines": [
@@ -171,26 +96,101 @@
    "brief": null
   },
   {
-   "symbol": "CRWD",
-   "name": "CrowdStrike",
+   "symbol": "NBIS",
+   "name": "Nebius",
    "list": "portfolio",
-   "price": 253.7,
-   "prev_close": 267.31,
-   "change_pct": -5.1,
-   "trigger_change": -4.9,
-   "peak_change": -5.1,
+   "price": 95.9,
+   "prev_close": 101.65,
+   "change_pct": -5.7,
+   "trigger_change": -5.6,
+   "peak_change": -6.3,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 100.5,
-    "change_pct": -0.41
+    "price": 100.52,
+    "change_pct": -0.4
    },
    "chart": {
-    "ema8": 2.9,
-    "ema21": 6.4,
-    "sma50": 3.8,
-    "sma200": 38.8,
+    "ema8": -4.8,
+    "ema21": -14.2,
+    "sma50": -38.5,
+    "sma200": -46.7,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Why Is Nebius (NBIS) Stock Down in Premarket Trading Today? AI Growth Doubts Hit Peers",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQXlCWmFQa3ZmUGZRczF6T3NnTWRQbWlVeFVDSk50VE9EMXFJdVMxbks0ckgzcHVsa2F6VGFMVXpNQ18zUXc0QmJVemREenVaU0xuMncxakViTjVZUjlXeHI4d0l4dlZqMnp0TzNlS2lPUFdjb19nMzNtT3g3ZFVFQTBRVWxQa0tvWW5lcHcyWkMwcmljbGRzSTB5X0xfcG9xOTRoUWNNN1JYNDRVamEtV3dEZi1FcXo0OTRNVzIzdw?oc=5",
+     "time": "2026-12-07T13:55:07+00:00"
+    },
+    {
+     "title": "AI Spending Cuts Pressure CoreWeave and Nebius Outlook",
+     "publisher": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxYWlmVE42ZTMtSEZyUEVuaklVYUNwWkF3RnVrWmR2UEhoWFJ6QkgzVTJ0dUZKSDNMY3Vza20tbWpSMmcwYTJjUkloSjcxbzZ0T1VUQUxVWDgtSm4zdFdfY3BibExfSVFveEFzSGN3?oc=5",
+     "time": "2026-12-07T13:49:17+00:00"
+    },
+    {
+     "title": "CRWV And NBIS Could Win In All 3 AI Scenarios, Says Morgan Stanley \u2014 Neocloud Spending Forecast Falls 40%",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNelIwNWtfb2tDSV9CMU1qZzV2VDJFQnN1RWhHZjR5OS1SVUxzM1AwSXNKNmFwMFlaTDlFMjVEN1V0ZzNWd2NvQ2JYMThEYklJc2RSMG1XUFJSMS1SX3ZyQy0zTjFjQkZPTnZ1a0JERW1qZTNYaTU4ZGlZbFpvYm95Z1BIdWc5MkRlVzVIemIwZ0hlam56VXZtSlB2dThRcTJZTkw2S0NVTENxU0xGUzhJVml4QmxyMkVPMUJOQk1zM0pKQURzcFg0WjBFS19JWDc3VmdLMzU4RQ?oc=5",
+     "time": "2026-12-07T13:44:13+00:00"
+    },
+    {
+     "title": "Nebius Stock Has Rebounded More Than 50%\u2014But Has It Really Found a Bottom?",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTjlCclBfbVpIWjNzdVA1d1lpRlA4MXc3OHFaZEpibWdERDdDdndKeWtEbWh2Wkh3dnRGM19nN0QtbThGU0lUdmZRLVNQdWRPNUpOOGZ1d1NKeTNXM01EcHRIUTdPRzhuVkhzRzF3QVBjUWl6Vk5kSjZPakItZmpNcVB2MllzWl8zOVRodWVSRXlqNXpqSllnRUJBNnJDd2tXWExuYVBTTzI3aU56?oc=5",
+     "time": "2026-12-07T12:39:12+00:00"
+    },
+    {
+     "title": "2 Stocks with over 100% Upside Giving Hope to Hikaru\u2019s Investment Portfolio \u2013 NBIS, USAR",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcWtYT1FRcDEwTzhlbFBTZzExbTFBM3JPMFNMRTBYbjFzbEMwUzRFWEVHZDZfU1d5bFZ5bFRoQUNZWmZ5bldNaGFkVHAtRjZnYWRiQnh5TTd2YmF4S0dsclBLbVYxbENlSEFFQ0MzZGhpeldHRlZwMWZBV3NEQWdWLXZRcm94YVFlSFVaNGdCWWFLZ25OdUwzODVoYm5BTk9JMThKTkNFVTZaNWVHVERNX0d1bw?oc=5",
+     "time": "2026-12-07T12:30:28+00:00"
+    },
+    {
+     "title": "Nvidia\u2019s 75% Margins Are \u201cNot Going to Last in Perpetuity,\u201d Warns Guy Adami. Here\u2019s What the Stock Prices In",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXRwcF9SRk92RjJZTFRxS3c4emVlc3JqNUVZdWt0LVhtbllLZkVmUGtWNzU1cmt3NVhDMVYtRndocWp6SGZjaGFZUWp3YU1yeFlkdVdFNmNrZkFoNHZBT0hJMUxzSVFGZF9Qb1BHakxSSk1yRkliLXpOZHZuY184UDFXZlNBZVVyMm1LRmpnLXBtZHF1cUU5ZU50OTJocDNDaUFaRFM0YU84eVYzWi10U0p2c3Rxbk5EZEFmWTk0RVJDRUlyV2c?oc=5",
+     "time": "2026-12-07T12:29:32+00:00"
+    },
+    {
+     "title": "CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR0kzVnMwQXlhTFh0X2pIeUhseVZVQXJOOEhpZkR6UmhUek5OS2dkSGJLcmVLWTJIOVAzNHh2aXREaDVHdGt0WFo2YUsyR0dBelkzOEQxRDRsMnJzQkJYa0I4dVdqNnNMNy1UaW13cUNrTHUwb3V5SDJxUERTUFVoX0lDRGQwTEZwcTRHbE5vYzR1S1pRM3NuQ09EODFVSktzcWp4V3dZampQUENMRWxTXzZ0RklGWXduSFVfRTV6RDZFUmlQelE?oc=5",
+     "time": "2026-12-07T12:11:39+00:00"
+    },
+    {
+     "title": "Morgan Stanley identifies a \"universal winners\" list across three AI scenarios: CoreWeave (CRWV.US) and NEBIUS (NBIS.US) are both included, but financing and delivery capabilities remain the key thresholds for realizing value.",
+     "publisher": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeXItSU9SQkpXSXpPQnFVNjV5Rmo1d0tCMUh5RUkzNE4tVk5sbHg1Y1BmZG5RMjhmVWpzQ29fZkpQWi10aUF2b3puV0JMSG1SWV84ZUZLdDhlOFptTDVYMUxJRlVCR2Q0MVpSQ2xxMVlZNUFQM0FfWGpsMk5LdVdTMkl6a0VFSVJlRG91TFVPSEI3Z0pQTm9OajBNZkRFc0RQd0Ffb0hmcy1uZzBhUjY4?oc=5",
+     "time": "2026-12-07T11:38:45+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "list": "portfolio",
+   "price": 253.26,
+   "prev_close": 267.31,
+   "change_pct": -5.3,
+   "trigger_change": -4.9,
+   "peak_change": -5.3,
+   "first_seen": "2026-12-07T14:56:30+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 100.52,
+    "change_pct": -0.4
+   },
+   "chart": {
+    "ema8": 2.8,
+    "ema21": 6.3,
+    "sma50": 3.6,
+    "sma200": 38.6,
     "momentum": true
    },
    "headlines": [
@@ -249,23 +249,23 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 406.52,
+   "price": 404.57,
    "prev_close": 387.49,
-   "change_pct": 4.9,
+   "change_pct": 4.4,
    "trigger_change": 4.6,
    "peak_change": 5.0,
    "first_seen": "2026-12-07T15:01:31+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 100.5,
-    "change_pct": -0.41
+    "price": 100.52,
+    "change_pct": -0.4
    },
    "chart": {
-    "ema8": 1.4,
-    "ema21": 6.7,
-    "sma50": 25.2,
-    "sma200": 0.7,
+    "ema8": 1.1,
+    "ema21": 6.2,
+    "sma50": 24.6,
+    "sma200": 0.2,
     "momentum": true
    },
    "headlines": [
@@ -306,23 +306,23 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 309.28,
+   "price": 310.03,
    "prev_close": 321.6,
-   "change_pct": -3.8,
+   "change_pct": -3.6,
    "trigger_change": -4.8,
    "peak_change": -4.8,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 422.97,
-    "change_pct": -4.04
+    "price": 424.44,
+    "change_pct": -3.71
    },
    "chart": {
-    "ema8": -5.6,
-    "ema21": -10.2,
-    "sma50": -23.0,
-    "sma200": -30.7,
+    "ema8": -5.4,
+    "ema21": -10.0,
+    "sma50": -22.8,
+    "sma200": -30.5,
     "momentum": false
    },
    "headlines": [
@@ -375,7 +375,7 @@
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 648.14,
+   "price": 648.46,
    "prev_close": 625.7,
    "change_pct": 3.6,
    "trigger_change": 3.8,
@@ -384,11 +384,11 @@
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 110.34,
-    "change_pct": 2.14
+    "price": 110.39,
+    "change_pct": 2.18
    },
    "chart": {
-    "ema8": 2.6,
+    "ema8": 2.7,
     "ema21": 3.1,
     "sma50": -1.7,
     "sma200": 3.4,
@@ -450,7 +450,7 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 307.85,
+   "price": 308.13,
    "prev_close": 317.18,
    "change_pct": -2.9,
    "trigger_change": -3.5,
@@ -459,13 +459,13 @@
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 422.97,
-    "change_pct": -4.04
+    "price": 424.44,
+    "change_pct": -3.71
    },
    "chart": {
     "ema8": -4.8,
-    "ema21": -5.9,
-    "sma50": -8.5,
+    "ema21": -5.8,
+    "sma50": -8.4,
     "sma200": -16.1,
     "momentum": false
    },
@@ -525,23 +525,23 @@
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 376.95,
+   "price": 376.16,
    "prev_close": 367.14,
-   "change_pct": 2.7,
+   "change_pct": 2.5,
    "trigger_change": 4.3,
    "peak_change": 4.3,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 167.95,
-    "change_pct": -1.58
+    "price": 168.18,
+    "change_pct": -1.45
    },
    "chart": {
-    "ema8": 5.5,
-    "ema21": 7.3,
-    "sma50": -0.3,
-    "sma200": -17.8,
+    "ema8": 5.3,
+    "ema21": 7.1,
+    "sma50": -0.5,
+    "sma200": -18.0,
     "momentum": true
    },
    "headlines": [
