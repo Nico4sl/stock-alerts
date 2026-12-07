@@ -1,46 +1,121 @@
 {
  "date": "2026-12-07",
  "threshold": 3.0,
- "updated": "2026-12-07T15:26:39+00:00",
+ "updated": "2026-12-07T15:31:41+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 724.14,
-   "change_pct": -0.54
+   "price": 723.83,
+   "change_pct": -0.58
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 647.04,
-   "change_pct": -1.13
+   "price": 646.76,
+   "change_pct": -1.17
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.39,
-   "change_pct": -0.16
+   "price": 80.38,
+   "change_pct": -0.17
   }
  },
  "movers": [
   {
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "list": "portfolio",
+   "price": 95.58,
+   "prev_close": 101.65,
+   "change_pct": -6.0,
+   "trigger_change": -5.6,
+   "peak_change": -6.3,
+   "first_seen": "2026-12-07T14:56:30+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 100.38,
+    "change_pct": -0.54
+   },
+   "chart": {
+    "ema8": -5.0,
+    "ema21": -14.5,
+    "sma50": -38.7,
+    "sma200": -46.9,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Why Is Nebius (NBIS) Stock Down in Premarket Trading Today? AI Growth Doubts Hit Peers",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQXlCWmFQa3ZmUGZRczF6T3NnTWRQbWlVeFVDSk50VE9EMXFJdVMxbks0ckgzcHVsa2F6VGFMVXpNQ18zUXc0QmJVemREenVaU0xuMncxakViTjVZUjlXeHI4d0l4dlZqMnp0TzNlS2lPUFdjb19nMzNtT3g3ZFVFQTBRVWxQa0tvWW5lcHcyWkMwcmljbGRzSTB5X0xfcG9xOTRoUWNNN1JYNDRVamEtV3dEZi1FcXo0OTRNVzIzdw?oc=5",
+     "time": "2026-12-07T13:55:07+00:00"
+    },
+    {
+     "title": "AI Spending Cuts Pressure CoreWeave and Nebius Outlook",
+     "publisher": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxYWlmVE42ZTMtSEZyUEVuaklVYUNwWkF3RnVrWmR2UEhoWFJ6QkgzVTJ0dUZKSDNMY3Vza20tbWpSMmcwYTJjUkloSjcxbzZ0T1VUQUxVWDgtSm4zdFdfY3BibExfSVFveEFzSGN3?oc=5",
+     "time": "2026-12-07T13:49:17+00:00"
+    },
+    {
+     "title": "CRWV And NBIS Could Win In All 3 AI Scenarios, Says Morgan Stanley \u2014 Neocloud Spending Forecast Falls 40%",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNelIwNWtfb2tDSV9CMU1qZzV2VDJFQnN1RWhHZjR5OS1SVUxzM1AwSXNKNmFwMFlaTDlFMjVEN1V0ZzNWd2NvQ2JYMThEYklJc2RSMG1XUFJSMS1SX3ZyQy0zTjFjQkZPTnZ1a0JERW1qZTNYaTU4ZGlZbFpvYm95Z1BIdWc5MkRlVzVIemIwZ0hlam56VXZtSlB2dThRcTJZTkw2S0NVTENxU0xGUzhJVml4QmxyMkVPMUJOQk1zM0pKQURzcFg0WjBFS19JWDc3VmdLMzU4RQ?oc=5",
+     "time": "2026-12-07T13:44:13+00:00"
+    },
+    {
+     "title": "Nebius Stock Has Rebounded More Than 50%\u2014But Has It Really Found a Bottom?",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTjlCclBfbVpIWjNzdVA1d1lpRlA4MXc3OHFaZEpibWdERDdDdndKeWtEbWh2Wkh3dnRGM19nN0QtbThGU0lUdmZRLVNQdWRPNUpOOGZ1d1NKeTNXM01EcHRIUTdPRzhuVkhzRzF3QVBjUWl6Vk5kSjZPakItZmpNcVB2MllzWl8zOVRodWVSRXlqNXpqSllnRUJBNnJDd2tXWExuYVBTTzI3aU56?oc=5",
+     "time": "2026-12-07T12:39:12+00:00"
+    },
+    {
+     "title": "2 Stocks with over 100% Upside Giving Hope to Hikaru\u2019s Investment Portfolio \u2013 NBIS, USAR",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcWtYT1FRcDEwTzhlbFBTZzExbTFBM3JPMFNMRTBYbjFzbEMwUzRFWEVHZDZfU1d5bFZ5bFRoQUNZWmZ5bldNaGFkVHAtRjZnYWRiQnh5TTd2YmF4S0dsclBLbVYxbENlSEFFQ0MzZGhpeldHRlZwMWZBV3NEQWdWLXZRcm94YVFlSFVaNGdCWWFLZ25OdUwzODVoYm5BTk9JMThKTkNFVTZaNWVHVERNX0d1bw?oc=5",
+     "time": "2026-12-07T12:30:28+00:00"
+    },
+    {
+     "title": "Nvidia\u2019s 75% Margins Are \u201cNot Going to Last in Perpetuity,\u201d Warns Guy Adami. Here\u2019s What the Stock Prices In",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXRwcF9SRk92RjJZTFRxS3c4emVlc3JqNUVZdWt0LVhtbllLZkVmUGtWNzU1cmt3NVhDMVYtRndocWp6SGZjaGFZUWp3YU1yeFlkdVdFNmNrZkFoNHZBT0hJMUxzSVFGZF9Qb1BHakxSSk1yRkliLXpOZHZuY184UDFXZlNBZVVyMm1LRmpnLXBtZHF1cUU5ZU50OTJocDNDaUFaRFM0YU84eVYzWi10U0p2c3Rxbk5EZEFmWTk0RVJDRUlyV2c?oc=5",
+     "time": "2026-12-07T12:29:32+00:00"
+    },
+    {
+     "title": "CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR0kzVnMwQXlhTFh0X2pIeUhseVZVQXJOOEhpZkR6UmhUek5OS2dkSGJLcmVLWTJIOVAzNHh2aXREaDVHdGt0WFo2YUsyR0dBelkzOEQxRDRsMnJzQkJYa0I4dVdqNnNMNy1UaW13cUNrTHUwb3V5SDJxUERTUFVoX0lDRGQwTEZwcTRHbE5vYzR1S1pRM3NuQ09EODFVSktzcWp4V3dZampQUENMRWxTXzZ0RklGWXduSFVfRTV6RDZFUmlQelE?oc=5",
+     "time": "2026-12-07T12:11:39+00:00"
+    },
+    {
+     "title": "Morgan Stanley identifies a \"universal winners\" list across three AI scenarios: CoreWeave (CRWV.US) and NEBIUS (NBIS.US) are both included, but financing and delivery capabilities remain the key thresholds for realizing value.",
+     "publisher": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeXItSU9SQkpXSXpPQnFVNjV5Rmo1d0tCMUh5RUkzNE4tVk5sbHg1Y1BmZG5RMjhmVWpzQ29fZkpQWi10aUF2b3puV0JMSG1SWV84ZUZLdDhlOFptTDVYMUxJRlVCR2Q0MVpSQ2xxMVlZNUFQM0FfWGpsMk5LdVdTMkl6a0VFSVJlRG91TFVPSEI3Z0pQTm9OajBNZkRFc0RQd0Ffb0hmcy1uZzBhUjY4?oc=5",
+     "time": "2026-12-07T11:38:45+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "NVDA",
    "name": "Nvidia",
    "list": "portfolio",
-   "price": 130.59,
+   "price": 130.72,
    "prev_close": 138.81,
-   "change_pct": -5.9,
+   "change_pct": -5.8,
    "trigger_change": -7.1,
    "peak_change": -7.1,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 424.62,
-    "change_pct": -3.67
+    "price": 424.28,
+    "change_pct": -3.75
    },
    "chart": {
-    "ema8": -10.2,
+    "ema8": -10.1,
     "ema21": -17.7,
-    "sma50": -32.3,
-    "sma200": -35.2,
+    "sma50": -32.2,
+    "sma200": -35.1,
     "momentum": false
    },
    "headlines": [
@@ -99,7 +174,7 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 252.14,
+   "price": 252.19,
    "prev_close": 267.31,
    "change_pct": -5.7,
    "trigger_change": -4.9,
@@ -113,7 +188,7 @@
    },
    "chart": {
     "ema8": 2.4,
-    "ema21": 5.8,
+    "ema21": 5.9,
     "sma50": 3.2,
     "sma200": 38.0,
     "momentum": true
@@ -171,87 +246,12 @@
    "brief": null
   },
   {
-   "symbol": "NBIS",
-   "name": "Nebius",
-   "list": "portfolio",
-   "price": 96.6,
-   "prev_close": 101.65,
-   "change_pct": -5.0,
-   "trigger_change": -5.6,
-   "peak_change": -6.3,
-   "first_seen": "2026-12-07T14:56:30+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 100.38,
-    "change_pct": -0.54
-   },
-   "chart": {
-    "ema8": -4.2,
-    "ema21": -13.7,
-    "sma50": -38.0,
-    "sma200": -46.3,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Why Is Nebius (NBIS) Stock Down in Premarket Trading Today? AI Growth Doubts Hit Peers",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQXlCWmFQa3ZmUGZRczF6T3NnTWRQbWlVeFVDSk50VE9EMXFJdVMxbks0ckgzcHVsa2F6VGFMVXpNQ18zUXc0QmJVemREenVaU0xuMncxakViTjVZUjlXeHI4d0l4dlZqMnp0TzNlS2lPUFdjb19nMzNtT3g3ZFVFQTBRVWxQa0tvWW5lcHcyWkMwcmljbGRzSTB5X0xfcG9xOTRoUWNNN1JYNDRVamEtV3dEZi1FcXo0OTRNVzIzdw?oc=5",
-     "time": "2026-12-07T13:55:07+00:00"
-    },
-    {
-     "title": "AI Spending Cuts Pressure CoreWeave and Nebius Outlook",
-     "publisher": "Demokratis.co.id",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxYWlmVE42ZTMtSEZyUEVuaklVYUNwWkF3RnVrWmR2UEhoWFJ6QkgzVTJ0dUZKSDNMY3Vza20tbWpSMmcwYTJjUkloSjcxbzZ0T1VUQUxVWDgtSm4zdFdfY3BibExfSVFveEFzSGN3?oc=5",
-     "time": "2026-12-07T13:49:17+00:00"
-    },
-    {
-     "title": "CRWV And NBIS Could Win In All 3 AI Scenarios, Says Morgan Stanley \u2014 Neocloud Spending Forecast Falls 40%",
-     "publisher": "Stocktwits",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNelIwNWtfb2tDSV9CMU1qZzV2VDJFQnN1RWhHZjR5OS1SVUxzM1AwSXNKNmFwMFlaTDlFMjVEN1V0ZzNWd2NvQ2JYMThEYklJc2RSMG1XUFJSMS1SX3ZyQy0zTjFjQkZPTnZ1a0JERW1qZTNYaTU4ZGlZbFpvYm95Z1BIdWc5MkRlVzVIemIwZ0hlam56VXZtSlB2dThRcTJZTkw2S0NVTENxU0xGUzhJVml4QmxyMkVPMUJOQk1zM0pKQURzcFg0WjBFS19JWDc3VmdLMzU4RQ?oc=5",
-     "time": "2026-12-07T13:44:13+00:00"
-    },
-    {
-     "title": "Nebius Stock Has Rebounded More Than 50%\u2014But Has It Really Found a Bottom?",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTjlCclBfbVpIWjNzdVA1d1lpRlA4MXc3OHFaZEpibWdERDdDdndKeWtEbWh2Wkh3dnRGM19nN0QtbThGU0lUdmZRLVNQdWRPNUpOOGZ1d1NKeTNXM01EcHRIUTdPRzhuVkhzRzF3QVBjUWl6Vk5kSjZPakItZmpNcVB2MllzWl8zOVRodWVSRXlqNXpqSllnRUJBNnJDd2tXWExuYVBTTzI3aU56?oc=5",
-     "time": "2026-12-07T12:39:12+00:00"
-    },
-    {
-     "title": "2 Stocks with over 100% Upside Giving Hope to Hikaru\u2019s Investment Portfolio \u2013 NBIS, USAR",
-     "publisher": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcWtYT1FRcDEwTzhlbFBTZzExbTFBM3JPMFNMRTBYbjFzbEMwUzRFWEVHZDZfU1d5bFZ5bFRoQUNZWmZ5bldNaGFkVHAtRjZnYWRiQnh5TTd2YmF4S0dsclBLbVYxbENlSEFFQ0MzZGhpeldHRlZwMWZBV3NEQWdWLXZRcm94YVFlSFVaNGdCWWFLZ25OdUwzODVoYm5BTk9JMThKTkNFVTZaNWVHVERNX0d1bw?oc=5",
-     "time": "2026-12-07T12:30:28+00:00"
-    },
-    {
-     "title": "Nvidia\u2019s 75% Margins Are \u201cNot Going to Last in Perpetuity,\u201d Warns Guy Adami. Here\u2019s What the Stock Prices In",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXRwcF9SRk92RjJZTFRxS3c4emVlc3JqNUVZdWt0LVhtbllLZkVmUGtWNzU1cmt3NVhDMVYtRndocWp6SGZjaGFZUWp3YU1yeFlkdVdFNmNrZkFoNHZBT0hJMUxzSVFGZF9Qb1BHakxSSk1yRkliLXpOZHZuY184UDFXZlNBZVVyMm1LRmpnLXBtZHF1cUU5ZU50OTJocDNDaUFaRFM0YU84eVYzWi10U0p2c3Rxbk5EZEFmWTk0RVJDRUlyV2c?oc=5",
-     "time": "2026-12-07T12:29:32+00:00"
-    },
-    {
-     "title": "CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR0kzVnMwQXlhTFh0X2pIeUhseVZVQXJOOEhpZkR6UmhUek5OS2dkSGJLcmVLWTJIOVAzNHh2aXREaDVHdGt0WFo2YUsyR0dBelkzOEQxRDRsMnJzQkJYa0I4dVdqNnNMNy1UaW13cUNrTHUwb3V5SDJxUERTUFVoX0lDRGQwTEZwcTRHbE5vYzR1S1pRM3NuQ09EODFVSktzcWp4V3dZampQUENMRWxTXzZ0RklGWXduSFVfRTV6RDZFUmlQelE?oc=5",
-     "time": "2026-12-07T12:11:39+00:00"
-    },
-    {
-     "title": "Morgan Stanley identifies a \"universal winners\" list across three AI scenarios: CoreWeave (CRWV.US) and NEBIUS (NBIS.US) are both included, but financing and delivery capabilities remain the key thresholds for realizing value.",
-     "publisher": "Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeXItSU9SQkpXSXpPQnFVNjV5Rmo1d0tCMUh5RUkzNE4tVk5sbHg1Y1BmZG5RMjhmVWpzQ29fZkpQWi10aUF2b3puV0JMSG1SWV84ZUZLdDhlOFptTDVYMUxJRlVCR2Q0MVpSQ2xxMVlZNUFQM0FfWGpsMk5LdVdTMkl6a0VFSVJlRG91TFVPSEI3Z0pQTm9OajBNZkRFc0RQd0Ffb0hmcy1uZzBhUjY4?oc=5",
-     "time": "2026-12-07T11:38:45+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 405.97,
+   "price": 405.88,
    "prev_close": 387.49,
-   "change_pct": 4.8,
+   "change_pct": 4.7,
    "trigger_change": 4.6,
    "peak_change": 5.0,
    "first_seen": "2026-12-07T15:01:31+00:00",
@@ -263,8 +263,8 @@
    },
    "chart": {
     "ema8": 1.3,
-    "ema21": 6.6,
-    "sma50": 25.1,
+    "ema21": 6.5,
+    "sma50": 25.0,
     "sma200": 0.6,
     "momentum": true
    },
@@ -303,20 +303,89 @@
    "brief": null
   },
   {
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "list": "portfolio",
+   "price": 307.89,
+   "prev_close": 321.6,
+   "change_pct": -4.3,
+   "trigger_change": -4.8,
+   "peak_change": -4.8,
+   "first_seen": "2026-12-07T14:56:30+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 424.28,
+    "change_pct": -3.75
+   },
+   "chart": {
+    "ema8": -5.9,
+    "ema21": -10.6,
+    "sma50": -23.3,
+    "sma200": -31.0,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Applied Materials (AMAT) Stock Falls 9.6% Premarket: AI Chip Selloff",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV004X3RTWlU5UkJHbmJpQl9xYTZoTnpoRVdKZTIzYTlHNm15Y001TUgxZVk1Nmo0RXZUQmM2WWJxREtNYkxYSGxfbS1pcWhCMmwzZUVuUkE3ZGVjSFFwODZWSVNUMFFISkdwZFZkTTVzbzQ0TzctbHhEY1FQakVsRTBCaGpoTU5vSmdmcVRwMlppdTF5bW5wX2tGVUpPTGtsZGFJNA?oc=5",
+     "time": "2026-12-07T14:21:17+00:00"
+    },
+    {
+     "title": "Applied Materials (AMAT) Stock Looks Fully Priced on Cash Flow",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRnNqaEdKdi1CNjZzd2drN2pqd0JNbmZDeVliZFhLRXNVUUdEa1RMRkF2Y1pwLWRLVUxVclM5OWhHZ09QRFREcWpGbnpRRzEwR0VUVU8taUljYnFJQW1ENi1ER1pqYlRIWDN5N0dQem52X1F2Z0lYZWdnZGNtZnl4Yl9qR2RtQWItVHdjU0FLOWoxOTM1aXBhZm8wSzhoLXJ6d3NsWXJuVzg2LWVObm5kR0dfQ1pTQmEyWlNZMWtCT2J4ajdpLUpZRVhYeW1hcWNRVmVDdzRTSkpod9IB3wFBVV95cUxOZjlKai02UURMb1RjTzkxMmVVRWJoZ1VhdHl6ZFZIeEJIbWRYU05VVkdtQW9jcGNaRmxPWHE2NUJaWGl2bU5LUVRZUEFnOUFnRHZ4TFBjUTZZSjMwMFJiR0lNZi1EZFdmOXQ4YnpWTWozR3VwSTMwa3d1VXV2VUhId3BsbVd3UnJxOTlPaFVvWlFlX21xZXJnWnVsSTNqTTZfQjlkVzhic3RMeGRWb2tURThEVkw0WnBsdS1uOVdaY3pWdWxoRmU1d0Nlc0xLdmFoZFU4YWNCRldOQ3NzS3gw?oc=5",
+     "time": "2026-12-07T12:11:25+00:00"
+    },
+    {
+     "title": "An Extra Week Complicates the Growth Picture for Jim Cramer\u2019s Applied Materials Pick",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORWU1SDQyQUw2TjBTelhROHpVMnpQMlV6UzdpRmxTVDgzdExOZHdZRWNWa0JtRzZzVlIyWUNKY1RTdUFHeU1CbkhtU1UzM2dSdWZlOFp6T3VsV0hNemktQ28ydEc0ZFhzZEx5YWVmUzBkWXZteUFfZHNfcHhYYUlNYjhtcDhOci1FTDZ6d3dnRlhpMGl4WDZiTEpDX0hXQy1CUS05Uw?oc=5",
+     "time": "2026-12-06T15:56:16+00:00"
+    },
+    {
+     "title": "Nomura VIP Balanced Series's Applied Materials Inc(AMAT) Holding History",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV3pjNDVZYXJDdDVNbjRQZE9RVUJ6UEJnT0JFQ1FkT3lHWGpKUER2bnVHU0VUQ3ZMb3lPaTAxa29ldXg4Sm5zaU92NXdwczdCRndYbjZQcGNZVmRlMTFVYmZCX2RpOGR2T1ZHNEd1dlo3SC1FdkJ4WHMtdFMtSTBCOHhTa1g?oc=5",
+     "time": "2026-12-06T11:22:14+00:00"
+    },
+    {
+     "title": "Applied Materials (AMAT) Dropped, So What Is Driving Attention Now?",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSjg4YkNGOFR6X2Z3MGY5WVdfQzRoZm1FWFk2RW93dnBOTU13R2w4RHhZd1FaYTJFQTJSLWRJMEx1ZTRRS2dxeVUzX1diZ2pWWVNHQ1JiMmIzQlktV3pWcXBVNjA3dm1LVjk0Z2JOZWVBb0pIMlA5YWlyQi1xc2FxNVR4cHRUcm5EN0d6YVJVT04tR2U2MFptUHBuZENBalBpMVd5UE9RZjVZOG9rQVotdkpMeGtTbGcwTG1IVXllbVZFNmJlZUk4Y1Q0eDhYemZjNWZ2ekxzcE_SAd4BQVVfeXFMTnk3Z0p5ZFVLRjNBYWlxRHRraEg2X05FclRaUW1xV1hZcFNCREpQVTBKcEpDSWdSVnhEZC1ZcnJtallLejBScDBZMW1VWE9vZ25CMGFCd3ZSLXJ3eV9KUXZQOTh5WkJ0a3NXUzNZVU01V1dMNm5OTDUyeUVWZC1MVjRxREtkOHJ6bzZCRUk3V3J4Y1VXTUFqVHRja1NSTnc4WkdBcEtfSjQwZWxiOGxVWEwzejlrMktpNXhzVkJ1RkxlcnRrMHdUU1d1bzRkZVhoQ3JBWlJrMkZiRlBfa19R?oc=5",
+     "time": "2026-12-06T08:11:03+00:00"
+    },
+    {
+     "title": "Lam Research Is Down 11% in a Month. TSMC\u2019s CEO Tells Customers \u201cI Don\u2019t Have Any More Wafers to Share\u201d",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeEFjWlE1bzNTeFVEbDljRVZfZXFoRjE4T09tS1B0X0VsUnJnOEtwdV91OWxNRUFjVVRQOElWRWVaaUpsTmJob3NpdUVTR3NuZko4OHJvMWlPRmkxc1g3a1dqY2JsNGg0LTBGNG1icElCaDV1SHcyTWFGQXdWbVdRNFNId3lRZnNpckRjSWI2Wk5aRUxtSENNZ0t2aGItSllBWVNpZlJXc0VrUVRnTzU4VnRzcEdiSkhHNXZiM0FLMlA?oc=5",
+     "time": "2026-12-05T23:51:11+00:00"
+    },
+    {
+     "title": "Applied Materials Is Up 20% in a Year. Stacy Rasgon Says Investors Price In \u201ca Peak Capex Probably in 2027\u201d",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNFo4UFo1aUZsMHd6QXVuM05VaFZMZmxSS3pyWmVzMHFvXzU4MUc1Umx0OWVQY3N2UTlNbUlZTW4wTGd4UDVwT21zSXhlM2NIVWZUZjBld1ZUTkFOeFk4bjVzS0QyNVBBMWZHaW1BT2ZKOUg4VGFyd2dkU3pkWXJNNWJvdzBTcENJVEJXS25qLXVqZ01nXzRWMWRpdE43eU1HQ18xRzZFdkNWSlR1R0ZjejRzeTdlcDdaNm9xbUV2U0J2QkxSeDdKNA?oc=5",
+     "time": "2026-12-05T19:21:16+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 649.72,
+   "price": 649.8,
    "prev_close": 625.7,
-   "change_pct": 3.8,
+   "change_pct": 3.9,
    "trigger_change": 3.8,
-   "peak_change": 3.8,
+   "peak_change": 3.9,
    "first_seen": "2026-12-07T15:01:31+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 110.38,
-    "change_pct": 2.17
+    "price": 110.4,
+    "change_pct": 2.19
    },
    "chart": {
     "ema8": 2.8,
@@ -378,95 +447,26 @@
    "brief": null
   },
   {
-   "symbol": "AMAT",
-   "name": "Applied Materials",
-   "list": "portfolio",
-   "price": 309.96,
-   "prev_close": 321.6,
-   "change_pct": -3.6,
-   "trigger_change": -4.8,
-   "peak_change": -4.8,
-   "first_seen": "2026-12-07T14:56:30+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 424.62,
-    "change_pct": -3.67
-   },
-   "chart": {
-    "ema8": -5.4,
-    "ema21": -10.0,
-    "sma50": -22.8,
-    "sma200": -30.5,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Applied Materials (AMAT) Stock Falls 9.6% Premarket: AI Chip Selloff",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV004X3RTWlU5UkJHbmJpQl9xYTZoTnpoRVdKZTIzYTlHNm15Y001TUgxZVk1Nmo0RXZUQmM2WWJxREtNYkxYSGxfbS1pcWhCMmwzZUVuUkE3ZGVjSFFwODZWSVNUMFFISkdwZFZkTTVzbzQ0TzctbHhEY1FQakVsRTBCaGpoTU5vSmdmcVRwMlppdTF5bW5wX2tGVUpPTGtsZGFJNA?oc=5",
-     "time": "2026-12-07T14:21:17+00:00"
-    },
-    {
-     "title": "Applied Materials (AMAT) Stock Looks Fully Priced on Cash Flow",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRnNqaEdKdi1CNjZzd2drN2pqd0JNbmZDeVliZFhLRXNVUUdEa1RMRkF2Y1pwLWRLVUxVclM5OWhHZ09QRFREcWpGbnpRRzEwR0VUVU8taUljYnFJQW1ENi1ER1pqYlRIWDN5N0dQem52X1F2Z0lYZWdnZGNtZnl4Yl9qR2RtQWItVHdjU0FLOWoxOTM1aXBhZm8wSzhoLXJ6d3NsWXJuVzg2LWVObm5kR0dfQ1pTQmEyWlNZMWtCT2J4ajdpLUpZRVhYeW1hcWNRVmVDdzRTSkpod9IB3wFBVV95cUxOZjlKai02UURMb1RjTzkxMmVVRWJoZ1VhdHl6ZFZIeEJIbWRYU05VVkdtQW9jcGNaRmxPWHE2NUJaWGl2bU5LUVRZUEFnOUFnRHZ4TFBjUTZZSjMwMFJiR0lNZi1EZFdmOXQ4YnpWTWozR3VwSTMwa3d1VXV2VUhId3BsbVd3UnJxOTlPaFVvWlFlX21xZXJnWnVsSTNqTTZfQjlkVzhic3RMeGRWb2tURThEVkw0WnBsdS1uOVdaY3pWdWxoRmU1d0Nlc0xLdmFoZFU4YWNCRldOQ3NzS3gw?oc=5",
-     "time": "2026-12-07T12:11:25+00:00"
-    },
-    {
-     "title": "An Extra Week Complicates the Growth Picture for Jim Cramer\u2019s Applied Materials Pick",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORWU1SDQyQUw2TjBTelhROHpVMnpQMlV6UzdpRmxTVDgzdExOZHdZRWNWa0JtRzZzVlIyWUNKY1RTdUFHeU1CbkhtU1UzM2dSdWZlOFp6T3VsV0hNemktQ28ydEc0ZFhzZEx5YWVmUzBkWXZteUFfZHNfcHhYYUlNYjhtcDhOci1FTDZ6d3dnRlhpMGl4WDZiTEpDX0hXQy1CUS05Uw?oc=5",
-     "time": "2026-12-06T15:56:16+00:00"
-    },
-    {
-     "title": "Nomura VIP Balanced Series's Applied Materials Inc(AMAT) Holding History",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV3pjNDVZYXJDdDVNbjRQZE9RVUJ6UEJnT0JFQ1FkT3lHWGpKUER2bnVHU0VUQ3ZMb3lPaTAxa29ldXg4Sm5zaU92NXdwczdCRndYbjZQcGNZVmRlMTFVYmZCX2RpOGR2T1ZHNEd1dlo3SC1FdkJ4WHMtdFMtSTBCOHhTa1g?oc=5",
-     "time": "2026-12-06T11:22:14+00:00"
-    },
-    {
-     "title": "Applied Materials (AMAT) Dropped, So What Is Driving Attention Now?",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSjg4YkNGOFR6X2Z3MGY5WVdfQzRoZm1FWFk2RW93dnBOTU13R2w4RHhZd1FaYTJFQTJSLWRJMEx1ZTRRS2dxeVUzX1diZ2pWWVNHQ1JiMmIzQlktV3pWcXBVNjA3dm1LVjk0Z2JOZWVBb0pIMlA5YWlyQi1xc2FxNVR4cHRUcm5EN0d6YVJVT04tR2U2MFptUHBuZENBalBpMVd5UE9RZjVZOG9rQVotdkpMeGtTbGcwTG1IVXllbVZFNmJlZUk4Y1Q0eDhYemZjNWZ2ekxzcE_SAd4BQVVfeXFMTnk3Z0p5ZFVLRjNBYWlxRHRraEg2X05FclRaUW1xV1hZcFNCREpQVTBKcEpDSWdSVnhEZC1ZcnJtallLejBScDBZMW1VWE9vZ25CMGFCd3ZSLXJ3eV9KUXZQOTh5WkJ0a3NXUzNZVU01V1dMNm5OTDUyeUVWZC1MVjRxREtkOHJ6bzZCRUk3V3J4Y1VXTUFqVHRja1NSTnc4WkdBcEtfSjQwZWxiOGxVWEwzejlrMktpNXhzVkJ1RkxlcnRrMHdUU1d1bzRkZVhoQ3JBWlJrMkZiRlBfa19R?oc=5",
-     "time": "2026-12-06T08:11:03+00:00"
-    },
-    {
-     "title": "Lam Research Is Down 11% in a Month. TSMC\u2019s CEO Tells Customers \u201cI Don\u2019t Have Any More Wafers to Share\u201d",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeEFjWlE1bzNTeFVEbDljRVZfZXFoRjE4T09tS1B0X0VsUnJnOEtwdV91OWxNRUFjVVRQOElWRWVaaUpsTmJob3NpdUVTR3NuZko4OHJvMWlPRmkxc1g3a1dqY2JsNGg0LTBGNG1icElCaDV1SHcyTWFGQXdWbVdRNFNId3lRZnNpckRjSWI2Wk5aRUxtSENNZ0t2aGItSllBWVNpZlJXc0VrUVRnTzU4VnRzcEdiSkhHNXZiM0FLMlA?oc=5",
-     "time": "2026-12-05T23:51:11+00:00"
-    },
-    {
-     "title": "Applied Materials Is Up 20% in a Year. Stacy Rasgon Says Investors Price In \u201ca Peak Capex Probably in 2027\u201d",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNFo4UFo1aUZsMHd6QXVuM05VaFZMZmxSS3pyWmVzMHFvXzU4MUc1Umx0OWVQY3N2UTlNbUlZTW4wTGd4UDVwT21zSXhlM2NIVWZUZjBld1ZUTkFOeFk4bjVzS0QyNVBBMWZHaW1BT2ZKOUg4VGFyd2dkU3pkWXJNNWJvdzBTcENJVEJXS25qLXVqZ01nXzRWMWRpdE43eU1HQ18xRzZFdkNWSlR1R0ZjejRzeTdlcDdaNm9xbUV2U0J2QkxSeDdKNA?oc=5",
-     "time": "2026-12-05T19:21:16+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 375.78,
+   "price": 376.35,
    "prev_close": 367.14,
-   "change_pct": 2.4,
+   "change_pct": 2.5,
    "trigger_change": 4.3,
    "peak_change": 4.3,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 168.15,
-    "change_pct": -1.46
+    "price": 167.97,
+    "change_pct": -1.57
    },
    "chart": {
-    "ema8": 5.3,
-    "ema21": 7.0,
-    "sma50": -0.6,
-    "sma200": -18.1,
+    "ema8": 5.4,
+    "ema21": 7.1,
+    "sma50": -0.4,
+    "sma200": -17.9,
     "momentum": true
    },
    "headlines": [
@@ -525,23 +525,23 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 309.73,
+   "price": 309.46,
    "prev_close": 317.18,
-   "change_pct": -2.3,
+   "change_pct": -2.4,
    "trigger_change": -3.5,
    "peak_change": -3.5,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 424.62,
-    "change_pct": -3.67
+    "price": 424.28,
+    "change_pct": -3.75
    },
    "chart": {
-    "ema8": -4.4,
-    "ema21": -5.3,
+    "ema8": -4.5,
+    "ema21": -5.4,
     "sma50": -8.0,
-    "sma200": -15.6,
+    "sma200": -15.7,
     "momentum": false
    },
    "headlines": [
