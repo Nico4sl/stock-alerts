@@ -1,21 +1,21 @@
 {
  "date": "2026-12-07",
  "threshold": 3.0,
- "updated": "2026-12-07T15:41:48+00:00",
+ "updated": "2026-12-07T15:46:48+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 723.17,
-   "change_pct": -0.67
+   "price": 722.1,
+   "change_pct": -0.82
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 646.03,
-   "change_pct": -1.28
+   "price": 644.82,
+   "change_pct": -1.47
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.38,
+   "price": 80.37,
    "change_pct": -0.17
   }
  },
@@ -24,23 +24,23 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 250.84,
+   "price": 249.07,
    "prev_close": 267.31,
-   "change_pct": -6.2,
+   "change_pct": -6.8,
    "trigger_change": -4.9,
-   "peak_change": -6.2,
+   "peak_change": -6.8,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.83,
-    "change_pct": -1.09
+    "price": 99.47,
+    "change_pct": -1.44
    },
    "chart": {
-    "ema8": 2.0,
-    "ema21": 5.4,
-    "sma50": 2.6,
-    "sma200": 37.2,
+    "ema8": 1.5,
+    "ema21": 4.7,
+    "sma50": 1.9,
+    "sma200": 36.3,
     "momentum": true
    },
    "headlines": [
@@ -96,101 +96,26 @@
    "brief": null
   },
   {
-   "symbol": "NVDA",
-   "name": "Nvidia",
-   "list": "portfolio",
-   "price": 131.25,
-   "prev_close": 138.81,
-   "change_pct": -5.4,
-   "trigger_change": -7.1,
-   "peak_change": -7.1,
-   "first_seen": "2026-12-07T14:56:30+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 423.34,
-    "change_pct": -3.96
-   },
-   "chart": {
-    "ema8": -9.8,
-    "ema21": -17.3,
-    "sma50": -31.9,
-    "sma200": -34.9,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEdETFVqbnRSOG1HV3VoejA5TjZFMkFucm5qejNhb1FQdWZINFBUUm1EUFVIWGZFX1pQV3o5elg0OE1ReGtXVlFNWjQ0RDAtSGpLNU5Za2ZOblEzM1F2UjZkLWk3SE1Ea3FoYlg1VnRWeTlMdzl4VFE1OEgwMmM4cUYzOTNka0Y5Y0ZqUlhjbmtNaFcyUlk0cjN4QmdDWG4tQXZVUmNRYUZuOFBlVldpSQ?oc=5",
-     "time": "2026-12-07T14:48:48+00:00"
-    },
-    {
-     "title": "Nvidia Sinks 7% on Delayed 10-Q as Filing Faults Management\u2019s \u201cTone at the Top\u201d",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSV9iRVFlaGpwcU51M3FPRTZwY2E2Q0RsQ1JnWnh0RDJod3JaYkt5RFVIblBWcHlYdzZsa1MtREZNUnNFaGwzRGEya1RMMzg1WUU1dlgwSVRQaENPMDE4Z1I3dm9SbVRhUmYtVjRiYk1CdmZBWG1FU3pCUjBUMVpUT0hqZVdpX0hVSjAtakxRUE5NNnJoRTZubklKZGlTTVNUYjJqVQ?oc=5",
-     "time": "2026-12-07T14:41:01+00:00"
-    },
-    {
-     "title": "Sands Capital Remains Bullish on NVIDIA (NVDA) Despite Supply Constraints",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUpEN0Y2WGc3TmliQ0toMEhrc09oTnZNMEJVYlVzT3cxVEdrR2tjaC1pNjRuRDBvTkJZNHZNNmdyQ1dDd0VvR2Q0Mjd2Z2Fxa2pkaFViTmxRN2kxNnhGQUkwLURsR2xMdVN2MjhObFN5QkpRd3BUVGpqYWltb1dMZVlsM2dmT1JBN25PaFNnT1ZhQ1YzYmE0MDBnN2JwOUJxWVZj?oc=5",
-     "time": "2026-12-07T14:31:50+00:00"
-    },
-    {
-     "title": "A Navy Cyber Captain With 20+ Years Joins a Vancouver AI Security Developer",
-     "publisher": "Quantisnow",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcEFwbi1Dei0weV94WFdOejNFZnNKWjNWSmswUUp5LWh4QWdfaXd3WVduTl9oWlJDNlBoX0RvdENXeGJ5RFhNM3VsdHpIT01TbTFfa2tETTVxdEhCRnNtWDg5c2d3c1hXNUtWUzdBYkIyRnFLOWExWHUycGd2a0xmcmNWZFdZaTZjOXFuNVlUcTRSMlExeHc?oc=5",
-     "time": "2026-12-07T14:15:17+00:00"
-    },
-    {
-     "title": "Why Is NVIDIA Stock Sinking Monday?",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR3BvSjdGeW9UTTA2b2EteVZYSnJwVy1kWERJY3VJeEUzTmY3cGp4OVJWb0RuM1VCN211R0ltY1JsTGQ1UVQ5TkxtSjRxR1BBeGhzTHJUNDBNUVJZT0RMSlJxVDlmRUFoQXBHUFFOTE1kYVN3MkRFal93ZXpXbmtzRmhxVWlrUzNoZDFNXzVLV00?oc=5",
-     "time": "2026-12-07T13:46:31+00:00"
-    },
-    {
-     "title": "Nvidia (NVDA) Is a Strong Business, but Its Stock Isn\u2019t for the Fainthearted",
-     "publisher": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGptQUh5bEhJSjRrYllpTkU4LVN4eUVNT3lKOVpYNUtjaVdhNDVZdjlSMkVYLWItUWhHZmpycUtqVG5jV296NzFCbGMwZXBtU3lwSEhGYVE5ZlE3dkJkSDg2Ulg2OXpNNmJDekpuMEJnYnhCeU01TDZLV3ZNTzB2RmQtYzVSdFpkaHc0WUdHU2J5alBtVk1tT2Rpd3lhaS1pU2tPbXhzU1pvYTZMV2g4?oc=5",
-     "time": "2026-12-07T13:39:00+00:00"
-    },
-    {
-     "title": "U.S. stock futures fall as 23-hour trading begins amid Nvidia slide",
-     "publisher": "Quartz",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXMGtPNk12bTByRzUwUzNtWUYycHlJTFpMZTF3bXg0ejhWRzF5S0dROC1MSVJpM1ZYRW1fZ0J4OFFBVVNEV2xlcWlTNElzdHFNWFdoYzAtbVpiemNDQmpXS3k2Ylo3SmNsbm9sQl9vS2ZSM1k?oc=5",
-     "time": "2026-12-07T13:25:14+00:00"
-    },
-    {
-     "title": "Techs Tumble: Nvidia Hits AI. Tesla, SpaceX End Merger Talks.",
-     "publisher": "Investor's Business Daily",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
-     "time": "2026-12-07T13:21:00+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 96.31,
+   "price": 95.41,
    "prev_close": 101.65,
-   "change_pct": -5.2,
+   "change_pct": -6.1,
    "trigger_change": -5.6,
    "peak_change": -6.3,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.83,
-    "change_pct": -1.09
+    "price": 99.47,
+    "change_pct": -1.44
    },
    "chart": {
-    "ema8": -4.4,
-    "ema21": -13.9,
-    "sma50": -38.2,
-    "sma200": -46.4,
+    "ema8": -5.1,
+    "ema21": -14.6,
+    "sma50": -38.8,
+    "sma200": -47.0,
     "momentum": false
    },
    "headlines": [
@@ -246,26 +171,101 @@
    "brief": null
   },
   {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "list": "portfolio",
+   "price": 130.8,
+   "prev_close": 138.81,
+   "change_pct": -5.8,
+   "trigger_change": -7.1,
+   "peak_change": -7.1,
+   "first_seen": "2026-12-07T14:56:30+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 422.18,
+    "change_pct": -4.22
+   },
+   "chart": {
+    "ema8": -10.1,
+    "ema21": -17.6,
+    "sma50": -32.2,
+    "sma200": -35.1,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEdETFVqbnRSOG1HV3VoejA5TjZFMkFucm5qejNhb1FQdWZINFBUUm1EUFVIWGZFX1pQV3o5elg0OE1ReGtXVlFNWjQ0RDAtSGpLNU5Za2ZOblEzM1F2UjZkLWk3SE1Ea3FoYlg1VnRWeTlMdzl4VFE1OEgwMmM4cUYzOTNka0Y5Y0ZqUlhjbmtNaFcyUlk0cjN4QmdDWG4tQXZVUmNRYUZuOFBlVldpSQ?oc=5",
+     "time": "2026-12-07T14:48:48+00:00"
+    },
+    {
+     "title": "Nvidia Sinks 7% on Delayed 10-Q as Filing Faults Management\u2019s \u201cTone at the Top\u201d",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSV9iRVFlaGpwcU51M3FPRTZwY2E2Q0RsQ1JnWnh0RDJod3JaYkt5RFVIblBWcHlYdzZsa1MtREZNUnNFaGwzRGEya1RMMzg1WUU1dlgwSVRQaENPMDE4Z1I3dm9SbVRhUmYtVjRiYk1CdmZBWG1FU3pCUjBUMVpUT0hqZVdpX0hVSjAtakxRUE5NNnJoRTZubklKZGlTTVNUYjJqVQ?oc=5",
+     "time": "2026-12-07T14:41:01+00:00"
+    },
+    {
+     "title": "Sands Capital Remains Bullish on NVIDIA (NVDA) Despite Supply Constraints",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUpEN0Y2WGc3TmliQ0toMEhrc09oTnZNMEJVYlVzT3cxVEdrR2tjaC1pNjRuRDBvTkJZNHZNNmdyQ1dDd0VvR2Q0Mjd2Z2Fxa2pkaFViTmxRN2kxNnhGQUkwLURsR2xMdVN2MjhObFN5QkpRd3BUVGpqYWltb1dMZVlsM2dmT1JBN25PaFNnT1ZhQ1YzYmE0MDBnN2JwOUJxWVZj?oc=5",
+     "time": "2026-12-07T14:31:50+00:00"
+    },
+    {
+     "title": "A Navy Cyber Captain With 20+ Years Joins a Vancouver AI Security Developer",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcEFwbi1Dei0weV94WFdOejNFZnNKWjNWSmswUUp5LWh4QWdfaXd3WVduTl9oWlJDNlBoX0RvdENXeGJ5RFhNM3VsdHpIT01TbTFfa2tETTVxdEhCRnNtWDg5c2d3c1hXNUtWUzdBYkIyRnFLOWExWHUycGd2a0xmcmNWZFdZaTZjOXFuNVlUcTRSMlExeHc?oc=5",
+     "time": "2026-12-07T14:15:17+00:00"
+    },
+    {
+     "title": "Why Is NVIDIA Stock Sinking Monday?",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR3BvSjdGeW9UTTA2b2EteVZYSnJwVy1kWERJY3VJeEUzTmY3cGp4OVJWb0RuM1VCN211R0ltY1JsTGQ1UVQ5TkxtSjRxR1BBeGhzTHJUNDBNUVJZT0RMSlJxVDlmRUFoQXBHUFFOTE1kYVN3MkRFal93ZXpXbmtzRmhxVWlrUzNoZDFNXzVLV00?oc=5",
+     "time": "2026-12-07T13:46:31+00:00"
+    },
+    {
+     "title": "Nvidia (NVDA) Is a Strong Business, but Its Stock Isn\u2019t for the Fainthearted",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGptQUh5bEhJSjRrYllpTkU4LVN4eUVNT3lKOVpYNUtjaVdhNDVZdjlSMkVYLWItUWhHZmpycUtqVG5jV296NzFCbGMwZXBtU3lwSEhGYVE5ZlE3dkJkSDg2Ulg2OXpNNmJDekpuMEJnYnhCeU01TDZLV3ZNTzB2RmQtYzVSdFpkaHc0WUdHU2J5alBtVk1tT2Rpd3lhaS1pU2tPbXhzU1pvYTZMV2g4?oc=5",
+     "time": "2026-12-07T13:39:00+00:00"
+    },
+    {
+     "title": "U.S. stock futures fall as 23-hour trading begins amid Nvidia slide",
+     "publisher": "Quartz",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXMGtPNk12bTByRzUwUzNtWUYycHlJTFpMZTF3bXg0ejhWRzF5S0dROC1MSVJpM1ZYRW1fZ0J4OFFBVVNEV2xlcWlTNElzdHFNWFdoYzAtbVpiemNDQmpXS3k2Ylo3SmNsbm9sQl9vS2ZSM1k?oc=5",
+     "time": "2026-12-07T13:25:14+00:00"
+    },
+    {
+     "title": "Techs Tumble: Nvidia Hits AI. Tesla, SpaceX End Merger Talks.",
+     "publisher": "Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+     "time": "2026-12-07T13:21:00+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 404.64,
+   "price": 405.25,
    "prev_close": 387.49,
-   "change_pct": 4.4,
+   "change_pct": 4.6,
    "trigger_change": 4.6,
    "peak_change": 5.0,
    "first_seen": "2026-12-07T15:01:31+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.83,
-    "change_pct": -1.09
+    "price": 99.47,
+    "change_pct": -1.44
    },
    "chart": {
-    "ema8": 1.1,
-    "ema21": 6.2,
-    "sma50": 24.7,
-    "sma200": 0.2,
+    "ema8": 1.2,
+    "ema21": 6.4,
+    "sma50": 24.8,
+    "sma200": 0.4,
     "momentum": true
    },
    "headlines": [
@@ -306,11 +306,11 @@
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 652.31,
+   "price": 653.01,
    "prev_close": 625.7,
-   "change_pct": 4.3,
+   "change_pct": 4.4,
    "trigger_change": 3.8,
-   "peak_change": 4.3,
+   "peak_change": 4.4,
    "first_seen": "2026-12-07T15:01:31+00:00",
    "sector": {
     "etf": "XLC",
@@ -319,10 +319,10 @@
     "change_pct": 1.98
    },
    "chart": {
-    "ema8": 3.1,
-    "ema21": 3.7,
-    "sma50": -1.1,
-    "sma200": 4.0,
+    "ema8": 3.2,
+    "ema21": 3.8,
+    "sma50": -1.0,
+    "sma200": 4.1,
     "momentum": true
    },
    "headlines": [
@@ -378,101 +378,26 @@
    "brief": null
   },
   {
-   "symbol": "AXON",
-   "name": "Axon",
-   "list": "watchlist",
-   "price": 381.03,
-   "prev_close": 367.14,
-   "change_pct": 3.8,
-   "trigger_change": 4.3,
-   "peak_change": 4.3,
-   "first_seen": "2026-12-07T14:56:30+00:00",
-   "sector": {
-    "etf": "XLI",
-    "name": "Industrials",
-    "price": 167.72,
-    "change_pct": -1.72
-   },
-   "chart": {
-    "ema8": 6.4,
-    "ema21": 8.3,
-    "sma50": 0.8,
-    "sma200": -16.9,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "How to Generate Income While Staying Bullish on Axon",
-     "publisher": "Barchart.com",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWlHY0x0WXVFNlFPcVZoLWNSOUxLZW5oVldkbVY4TVVzZGpCSTNibTRza1NCTnd6ZTM2OUFsZWRUcWxzWlVicURJWGREN3RIRjNucFoweG1JWkJnWUgzb2ZNZVJGWEhkdHZLUVN6cFNjcUdGTVBaLUNfbmtPYTNDM1dWOXQ5V2JzcTZtdmlmMVpSVkxHcE9peG4tMXA?oc=5",
-     "time": "2026-12-07T12:00:03+00:00"
-    },
-    {
-     "title": "AXON Dec 2026 297.500 put (AXON261211P00297500) Interactive Stock Chart - Yahoo Finance",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DWU9PanpJRWpNZFpBVFRzRm1USnBNR1pzVHZCZHdxRDBVcnF6dEc1TEF6RUpyVGZJak05LTJsczRjYzVUY256STJSc3BGWkZfLWZiZXc5YWpJdHFQNk8yM0ZsMGhQTk5FY3EzZnB3?oc=5",
-     "time": "2026-12-07T11:39:32+00:00"
-    },
-    {
-     "title": "AXON270319C00720000 Interactive Stock Chart | AXON Mar 2027 720.000 call Stock",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxb1ZzOFdxdmh4cFpFY01oWnEzMHQyR0dISzdPcklWQUFzdExReVM4bVg2Qng0OTVCOE9IYUhOa1E3UjNZblBwY3AxX1Q2YWhVSE1OX2w2YV9IeHFPVTJDcg?oc=5",
-     "time": "2026-12-07T07:30:04+00:00"
-    },
-    {
-     "title": "AXON Dec 2026 342.500 put (AXON261218P00342500) interactive stock chart",
-     "publisher": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84RWkxd2hBaFl6QTlfMEwxMEZwYWZMVXotcjczQjFCUmZ0V3NQOHpwcXpZTVRFeEhnN0Jwem15bXFLcHhWUXVVUDdMM3JpLVJ2emdpYTJQOGJuY1hZenotNmFUX0g1NWNkQ0dJSlhn?oc=5",
-     "time": "2026-12-07T02:33:18+00:00"
-    },
-    {
-     "title": "AXON Jan 2027 590.000 call (AXON270115C00590000) Interactive Stock Chart - Yahoo Finance",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vMWg4dWlmX2lGMTFVUkdNa05RaG55Tm12U3ROUjRfcWpfRWJua1ZuaXhZdTBnR0UwRUo5SzFSNGVYdGFQR08xQWh2ei1VZUNvdFVWc1BfYnBFenkxZjZ6RmRNUFhybXZnUHdOVF9R?oc=5",
-     "time": "2026-12-07T01:47:25+00:00"
-    },
-    {
-     "title": "AXON Jan 2027 400.000 call (AXON270108C00400000) Interactive Stock Chart - Yahoo Finance",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lSXdrczZMaEpSeGNVMVp2Snd6SXdsZGJNajNVaXRENVhEZ2N0ZXFSblR4T0VTWHZBdGllbUxMUTR6TDE2WGJ1SHVSUUJHUklvVWQ2Szg2dmZSUlo2NnZZUEMwWlpQX2hIUVB4NWxB?oc=5",
-     "time": "2026-12-06T23:41:16+00:00"
-    },
-    {
-     "title": "AXON Jan 2027 400.000 call (AXON270108C00400000) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sY3l1WVNESTVFVlZ5TGsxclZyMjBiM1pFZmJKNHh5NWNZbUF3SXVDeGxNNHRPVks5S3FSSXl0aHdCZjZzOXBfSzU1bXUzOWFuX09iLVFFYWNRb2Q4TnVRZHlxWVphUQ?oc=5",
-     "time": "2026-12-06T22:56:51+00:00"
-    },
-    {
-     "title": "AXON Dec 2026 415.000 call (AXON261211C00415000) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jakJMekpOcnVqZGpfdzE1a2tNYW5TdV9Uei1qTFlfeGNOVThNcWhzZDZTeDNWWG5sZElpUG1YbGc5UW5zMkdkMS1oODNidl91cDVhUnR3QnF3SEdjQ1JCOHRERkFVQQ?oc=5",
-     "time": "2026-12-06T17:12:01+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 309.63,
+   "price": 307.72,
    "prev_close": 321.6,
-   "change_pct": -3.7,
+   "change_pct": -4.3,
    "trigger_change": -4.8,
    "peak_change": -4.8,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 423.34,
-    "change_pct": -3.96
+    "price": 422.18,
+    "change_pct": -4.22
    },
    "chart": {
-    "ema8": -5.5,
-    "ema21": -10.1,
-    "sma50": -22.9,
-    "sma200": -30.6,
+    "ema8": -6.0,
+    "ema21": -10.6,
+    "sma50": -23.4,
+    "sma200": -31.0,
     "momentum": false
    },
    "headlines": [
@@ -525,23 +450,23 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 310.82,
+   "price": 309.55,
    "prev_close": 317.18,
-   "change_pct": -2.0,
+   "change_pct": -2.4,
    "trigger_change": -3.5,
    "peak_change": -3.5,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 423.34,
-    "change_pct": -3.96
+    "price": 422.18,
+    "change_pct": -4.22
    },
    "chart": {
-    "ema8": -4.1,
-    "ema21": -5.0,
-    "sma50": -7.6,
-    "sma200": -15.3,
+    "ema8": -4.4,
+    "ema21": -5.4,
+    "sma50": -8.0,
+    "sma200": -15.7,
     "momentum": false
    },
    "headlines": [
@@ -592,6 +517,81 @@
      "publisher": "TipRanks",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ1NJcTlxQ2l5bVE1cGJRWlhfalpFZFB4Q2lQTG83VjF2V3drVXlwX1FOdzNqTlBMcExqRjZNTGE4U1Uyd3UwWXZaOVRNdW12dzlsWlp1cjF5MVlMaURmLUY3UkU3NjNKVVpzTTdHVDhKUk1WMHo0bmlBQl9rbkpfeXZUYk9wckRRN3k2cnNUQlV1ODc3Q2hYNnJTaGRZWTBPYUF4VHFzWmgydmRLOERrRTBIZw?oc=5",
      "time": "2026-12-07T12:32:23+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "AXON",
+   "name": "Axon",
+   "list": "watchlist",
+   "price": 374.68,
+   "prev_close": 367.14,
+   "change_pct": 2.1,
+   "trigger_change": 4.3,
+   "peak_change": 4.3,
+   "first_seen": "2026-12-07T14:56:30+00:00",
+   "sector": {
+    "etf": "XLI",
+    "name": "Industrials",
+    "price": 167.56,
+    "change_pct": -1.81
+   },
+   "chart": {
+    "ema8": 5.0,
+    "ema21": 6.7,
+    "sma50": -0.8,
+    "sma200": -18.3,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "How to Generate Income While Staying Bullish on Axon",
+     "publisher": "Barchart.com",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWlHY0x0WXVFNlFPcVZoLWNSOUxLZW5oVldkbVY4TVVzZGpCSTNibTRza1NCTnd6ZTM2OUFsZWRUcWxzWlVicURJWGREN3RIRjNucFoweG1JWkJnWUgzb2ZNZVJGWEhkdHZLUVN6cFNjcUdGTVBaLUNfbmtPYTNDM1dWOXQ5V2JzcTZtdmlmMVpSVkxHcE9peG4tMXA?oc=5",
+     "time": "2026-12-07T12:00:03+00:00"
+    },
+    {
+     "title": "AXON Dec 2026 297.500 put (AXON261211P00297500) Interactive Stock Chart - Yahoo Finance",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DWU9PanpJRWpNZFpBVFRzRm1USnBNR1pzVHZCZHdxRDBVcnF6dEc1TEF6RUpyVGZJak05LTJsczRjYzVUY256STJSc3BGWkZfLWZiZXc5YWpJdHFQNk8yM0ZsMGhQTk5FY3EzZnB3?oc=5",
+     "time": "2026-12-07T11:39:32+00:00"
+    },
+    {
+     "title": "AXON270319C00720000 Interactive Stock Chart | AXON Mar 2027 720.000 call Stock",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxb1ZzOFdxdmh4cFpFY01oWnEzMHQyR0dISzdPcklWQUFzdExReVM4bVg2Qng0OTVCOE9IYUhOa1E3UjNZblBwY3AxX1Q2YWhVSE1OX2w2YV9IeHFPVTJDcg?oc=5",
+     "time": "2026-12-07T07:30:04+00:00"
+    },
+    {
+     "title": "AXON Dec 2026 342.500 put (AXON261218P00342500) interactive stock chart",
+     "publisher": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84RWkxd2hBaFl6QTlfMEwxMEZwYWZMVXotcjczQjFCUmZ0V3NQOHpwcXpZTVRFeEhnN0Jwem15bXFLcHhWUXVVUDdMM3JpLVJ2emdpYTJQOGJuY1hZenotNmFUX0g1NWNkQ0dJSlhn?oc=5",
+     "time": "2026-12-07T02:33:18+00:00"
+    },
+    {
+     "title": "AXON Jan 2027 590.000 call (AXON270115C00590000) Interactive Stock Chart - Yahoo Finance",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vMWg4dWlmX2lGMTFVUkdNa05RaG55Tm12U3ROUjRfcWpfRWJua1ZuaXhZdTBnR0UwRUo5SzFSNGVYdGFQR08xQWh2ei1VZUNvdFVWc1BfYnBFenkxZjZ6RmRNUFhybXZnUHdOVF9R?oc=5",
+     "time": "2026-12-07T01:47:25+00:00"
+    },
+    {
+     "title": "AXON Jan 2027 400.000 call (AXON270108C00400000) Interactive Stock Chart - Yahoo Finance",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lSXdrczZMaEpSeGNVMVp2Snd6SXdsZGJNajNVaXRENVhEZ2N0ZXFSblR4T0VTWHZBdGllbUxMUTR6TDE2WGJ1SHVSUUJHUklvVWQ2Szg2dmZSUlo2NnZZUEMwWlpQX2hIUVB4NWxB?oc=5",
+     "time": "2026-12-06T23:41:16+00:00"
+    },
+    {
+     "title": "AXON Jan 2027 400.000 call (AXON270108C00400000) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sY3l1WVNESTVFVlZ5TGsxclZyMjBiM1pFZmJKNHh5NWNZbUF3SXVDeGxNNHRPVks5S3FSSXl0aHdCZjZzOXBfSzU1bXUzOWFuX09iLVFFYWNRb2Q4TnVRZHlxWVphUQ?oc=5",
+     "time": "2026-12-06T22:56:51+00:00"
+    },
+    {
+     "title": "AXON Dec 2026 415.000 call (AXON261211C00415000) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jakJMekpOcnVqZGpfdzE1a2tNYW5TdV9Uei1qTFlfeGNOVThNcWhzZDZTeDNWWG5sZElpUG1YbGc5UW5zMkdkMS1oODNidl91cDVhUnR3QnF3SEdjQ1JCOHRERkFVQQ?oc=5",
+     "time": "2026-12-06T17:12:01+00:00"
     }
    ],
    "brief": null
