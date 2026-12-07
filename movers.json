@@ -1,22 +1,22 @@
 {
  "date": "2026-12-07",
  "threshold": 3.0,
- "updated": "2026-12-07T18:08:05+00:00",
+ "updated": "2026-12-07T18:28:16+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 720.25,
-   "change_pct": -1.08
+   "price": 720.81,
+   "change_pct": -1.0
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 642.55,
-   "change_pct": -1.81
+   "price": 643.52,
+   "change_pct": -1.66
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.47,
-   "change_pct": -0.05
+   "price": 80.42,
+   "change_pct": -0.11
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 246.95,
+   "price": 247.49,
    "prev_close": 267.31,
-   "change_pct": -7.6,
+   "change_pct": -7.4,
    "trigger_change": -4.9,
    "peak_change": -8.3,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.94,
-    "change_pct": -1.96
+    "price": 99.03,
+    "change_pct": -1.87
    },
    "chart": {
-    "ema8": 0.8,
-    "ema21": 3.9,
-    "sma50": 1.1,
-    "sma200": 35.1,
+    "ema8": 1.0,
+    "ema21": 4.1,
+    "sma50": 1.3,
+    "sma200": 35.4,
     "momentum": true
    },
    "headlines": [
@@ -99,7 +99,7 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 94.95,
+   "price": 94.93,
    "prev_close": 101.65,
    "change_pct": -6.6,
    "trigger_change": -5.6,
@@ -108,8 +108,8 @@
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.94,
-    "change_pct": -1.96
+    "price": 99.03,
+    "change_pct": -1.87
    },
    "chart": {
     "ema8": -5.5,
@@ -174,23 +174,23 @@
    "symbol": "NVDA",
    "name": "Nvidia",
    "list": "portfolio",
-   "price": 129.95,
+   "price": 129.83,
    "prev_close": 138.81,
-   "change_pct": -6.4,
+   "change_pct": -6.5,
    "trigger_change": -7.1,
    "peak_change": -7.1,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 421.91,
-    "change_pct": -4.28
+    "price": 423.11,
+    "change_pct": -4.01
    },
    "chart": {
     "ema8": -10.6,
-    "ema21": -18.1,
-    "sma50": -32.6,
-    "sma200": -35.5,
+    "ema21": -18.2,
+    "sma50": -32.7,
+    "sma200": -35.6,
     "momentum": false
    },
    "headlines": [
@@ -249,23 +249,23 @@
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 653.17,
+   "price": 653.8,
    "prev_close": 625.7,
-   "change_pct": 4.4,
+   "change_pct": 4.5,
    "trigger_change": 3.8,
    "peak_change": 5.0,
    "first_seen": "2026-12-07T15:01:31+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 110.11,
-    "change_pct": 1.93
+    "price": 110.29,
+    "change_pct": 2.09
    },
    "chart": {
-    "ema8": 3.2,
-    "ema21": 3.8,
-    "sma50": -1.0,
-    "sma200": 4.2,
+    "ema8": 3.3,
+    "ema21": 3.9,
+    "sma50": -0.9,
+    "sma200": 4.3,
     "momentum": true
    },
    "headlines": [
@@ -321,228 +321,21 @@
    "brief": "2026-12-07-META"
   },
   {
-   "symbol": "AXON",
-   "name": "Axon",
-   "list": "watchlist",
-   "price": 379.27,
-   "prev_close": 367.14,
-   "change_pct": 3.3,
-   "trigger_change": 4.3,
-   "peak_change": 4.6,
-   "first_seen": "2026-12-07T14:56:30+00:00",
-   "sector": {
-    "etf": "XLI",
-    "name": "Industrials",
-    "price": 166.6,
-    "change_pct": -2.37
-   },
-   "chart": {
-    "ema8": 6.0,
-    "ema21": 7.9,
-    "sma50": 0.3,
-    "sma200": -17.3,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "Axon gains as investors digest recent customer wins and drone expansion plans",
-     "publisher": "Quiver Quantitative",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUtpajRwcHdIcnJxU21abjZaMFR4SjExbWwzLURObFFGTkFna1VuMUZ2M2VkeVVuOHo4WU96ZjRlU0hiTUNHTVBLYmQtZ3RsbEZpWk5jcXp4TTBRZDIwQXp1UTdBSTV4ak42UWxmSmtKTnUzX0RXVVJ6WWMzb3owSko5R2NVV0Q2YmdiNE5RYlpQT3hDUjBQNXVncXItb2RWUVZ4c2F2SFFxR3B1OVEw?oc=5",
-     "time": "2026-12-07T17:34:00+00:00"
-    },
-    {
-     "title": "Best Defense Stocks To Watch Today - December 7th",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ1E1RG5vc1Bta1VSY1N5TUhaZVdxT0hNbzEtUGswaGgyUHZGOVNjSjZ1cTVMR2RudERtZ19tMVpVdnFwek1rV1hpVkVnZ1ZVWmZRNHNITWdTczU4YnBHZnBVR1ZKSFNvVWhkLUlSRzRZcGNsVHhWMl9fSmJhcW5hcHZKOUlNa1h5UG91OGxMSGlMLUlVY3IyTWtObXFaU21FNllwdW9pU2VlZw?oc=5",
-     "time": "2026-12-07T17:15:26+00:00"
-    },
-    {
-     "title": "AXON 261211 370.00P (AXON261211P370000) Stock Options Chain | Quotes & News",
-     "publisher": "Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPbkozQ3hfWmY0RWJYM0pYUVhxWVNGd244emZHMjVoQ2R6bWtLR1RDdWFrcXVhdFR5N2ZRSnk0aGJWSk1MSlI5ZUlSczRfWHlPTDdpNjBBRkZJTG96N3NIM3FUNEcyRnBQVGxUT3NFV0tEZ19yek5XNm1VMUdzdW5ndjF0ZkJkMWkzbGNMYjVKenZoWkNCaEtnQmJ4aUp1TlBsYnZ4dzRRMW9fQ3hrS0VsQ05rZFdYYzdDQS1mRnZQVDBZR2oxLXhKSHJtYWdZTmRsUGFSck1wcGxIdndVaXUzUi1lMEtaYXliZlZpSGxRb0VxT2pjUlc1a0ZIZ0ZITE1sVGtoSk5FT0xGbmhrbzVOeXY1SDlUcGRzUVpGUWxTX09PNGxWUm55WHVjMmZzekE?oc=5",
-     "time": "2026-12-07T15:43:00+00:00"
-    },
-    {
-     "title": "Axon's Software & Services Segment Fuels Growth: Can It Sustain?",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjV4YVhKcGtGX1lvQU5rZTkxc0lkVTJtWnVZc01NUnpXcDdzMm9ySlQxS2JtR0p0aWhMSDB5V0dEUVM2NnBJM0lwajFBRlM0XzYzaUU4TGo2ajdBQmZlaUE0SjZ4OWZtLVRVUGRmSHJlRFhOckdLMTZWNmh0YXhzRDZMQ2VIdENPcVV4RjJQZ0NQMEl3U1ViZkp6cXdLUGlvNEJQSw?oc=5",
-     "time": "2026-12-07T15:28:00+00:00"
-    },
-    {
-     "title": "Motorola Solutions downgraded by Truist with a new price target",
-     "publisher": "Quantisnow",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcEl1ZXRYd185T3ZhckViTHh4YVlNV2hhRzhoc3lOVVEtVXU5djNla2dPYkZ2WUExaTMwTjZoOXFnNHh1bUhyNF9EeVpVZWh1Tl81cHQ3ejZ4ZWw3eVIzNU52alhmaERUOEFjNTE5Z0hOTXZxLXY0aGZmNVIweUVBQlpsOHZuN1dvYVRkYWNTdGQ4cm5FZUV2YkJYSnhwNmtTSXM4dVcycXRSdw?oc=5",
-     "time": "2026-12-07T12:45:26+00:00"
-    },
-    {
-     "title": "Kratos Defense & Security Solutions Inc (WF5A.HA) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Xa3dJVUVmOGllQU5OV0ZVSUotVVItZzRhaHQ0ODhXX1FtMnRmRDhtRFZRSnd3TzNCaWh0WlBTRFVPR2Vmb2RIM05iQjBTQzR3bDVOMlFB?oc=5",
-     "time": "2026-12-07T12:10:57+00:00"
-    },
-    {
-     "title": "How to Generate Income While Staying Bullish on Axon",
-     "publisher": "Barchart.com",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWlHY0x0WXVFNlFPcVZoLWNSOUxLZW5oVldkbVY4TVVzZGpCSTNibTRza1NCTnd6ZTM2OUFsZWRUcWxzWlVicURJWGREN3RIRjNucFoweG1JWkJnWUgzb2ZNZVJGWEhkdHZLUVN6cFNjcUdGTVBaLUNfbmtPYTNDM1dWOXQ5V2JzcTZtdmlmMVpSVkxHcE9peG4tMXA?oc=5",
-     "time": "2026-12-07T12:00:03+00:00"
-    },
-    {
-     "title": "AXON Dec 2026 367.500 call (AXON261211C00367500) Interactive Stock Chart - Yahoo Finance",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPTmoxSXNOQXh4NHp2S1Q0cF9tSFQwUmt1eGVKN3d5OXliX1VIWEZsbE1jWFpfQlNhRU04VGs0LUF1MnRjV01ZMXB5OGNpQkVvS0RDVUZBcFVYdElTeWRuZURnOU9xSEdQQVIxc2FR?oc=5",
-     "time": "2026-12-07T10:29:40+00:00"
-    }
-   ],
-   "brief": "2026-12-07-AXON"
-  },
-  {
-   "symbol": "AMAT",
-   "name": "Applied Materials",
-   "list": "portfolio",
-   "price": 311.81,
-   "prev_close": 321.6,
-   "change_pct": -3.0,
-   "trigger_change": -4.8,
-   "peak_change": -4.8,
-   "first_seen": "2026-12-07T14:56:30+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 421.91,
-    "change_pct": -4.28
-   },
-   "chart": {
-    "ema8": -5.0,
-    "ema21": -9.6,
-    "sma50": -22.4,
-    "sma200": -30.1,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Applied Materials Inc Stock (AMAT) Moved Down by 4.53% on Dec 7: Facts Behind the Movement",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbHZmdHIwOGlmQlgxRnppREtCbUhLSU1xdFVjajRyT1E5eWJqeGtGTTJTMlg1VnQ4ZTZ2UzQwUXRucml0Uk54SWJSbjllbm9OeUIySU9TQm9acmczYjhtS0pWeW1QNWxpOWRSZHRDanBfOTRnRmdyVklBMUhjOHcxSjYyT1MtdDFkalRB?oc=5",
-     "time": "2026-12-07T16:15:31+00:00"
-    },
-    {
-     "title": "Applied Materials Shares Close Lower in Monday Trading Session : \uae30\uc5c5\uc8fc\uc2dd\uc815\ubcf4 : JKN",
-     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ra1l4WFNzaVhld3J4T3pNYjNlT01PaWhoNEZYRk8zbVp1T285d2N4VkFaTlFzOE8wRXoxSzhtcmc3NWV5MFdydHRkY3M5c1k5WG82R3JfZlhYQzA3R0FLalNB?oc=5",
-     "time": "2026-12-07T15:46:00+00:00"
-    },
-    {
-     "title": "Applied Materials (AMAT) Stock Looks Fairly Valued At Current Cash Flow Levels",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWHprZU50R2VjMm94MEhQbU0xdVVuX3d5REotY2hjSUVuWU1jOFY2WFdUVG03OXhSMTBNS0M5ajNZa1FmSkVNbXlsZEc0amFWLUcyWlNXOFAwSExfeDhVTE9ydGFUSk1kdVdYMndKeDRqQ3A2cW9odjBKZlRBVk1VSE1ydFM0MnhWS19zc19zZ3RjZ1ZXQzZOenY0RFdtV2J2?oc=5",
-     "time": "2026-12-07T15:09:09+00:00"
-    },
-    {
-     "title": "Applied Materials (AMAT) Stock Falls 9.6% Premarket: AI Chip Selloff",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV004X3RTWlU5UkJHbmJpQl9xYTZoTnpoRVdKZTIzYTlHNm15Y001TUgxZVk1Nmo0RXZUQmM2WWJxREtNYkxYSGxfbS1pcWhCMmwzZUVuUkE3ZGVjSFFwODZWSVNUMFFISkdwZFZkTTVzbzQ0TzctbHhEY1FQakVsRTBCaGpoTU5vSmdmcVRwMlppdTF5bW5wX2tGVUpPTGtsZGFJNA?oc=5",
-     "time": "2026-12-07T14:21:17+00:00"
-    },
-    {
-     "title": "Applied Materials (AMAT) Stock Looks Fully Priced on Cash Flow",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRnNqaEdKdi1CNjZzd2drN2pqd0JNbmZDeVliZFhLRXNVUUdEa1RMRkF2Y1pwLWRLVUxVclM5OWhHZ09QRFREcWpGbnpRRzEwR0VUVU8taUljYnFJQW1ENi1ER1pqYlRIWDN5N0dQem52X1F2Z0lYZWdnZGNtZnl4Yl9qR2RtQWItVHdjU0FLOWoxOTM1aXBhZm8wSzhoLXJ6d3NsWXJuVzg2LWVObm5kR0dfQ1pTQmEyWlNZMWtCT2J4ajdpLUpZRVhYeW1hcWNRVmVDdzRTSkpod9IB3wFBVV95cUxOZjlKai02UURMb1RjTzkxMmVVRWJoZ1VhdHl6ZFZIeEJIbWRYU05VVkdtQW9jcGNaRmxPWHE2NUJaWGl2bU5LUVRZUEFnOUFnRHZ4TFBjUTZZSjMwMFJiR0lNZi1EZFdmOXQ4YnpWTWozR3VwSTMwa3d1VXV2VUhId3BsbVd3UnJxOTlPaFVvWlFlX21xZXJnWnVsSTNqTTZfQjlkVzhic3RMeGRWb2tURThEVkw0WnBsdS1uOVdaY3pWdWxoRmU1d0Nlc0xLdmFoZFU4YWNCRldOQ3NzS3gw?oc=5",
-     "time": "2026-12-07T12:11:25+00:00"
-    },
-    {
-     "title": "An Extra Week Complicates the Growth Picture for Jim Cramer\u2019s Applied Materials Pick",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORWU1SDQyQUw2TjBTelhROHpVMnpQMlV6UzdpRmxTVDgzdExOZHdZRWNWa0JtRzZzVlIyWUNKY1RTdUFHeU1CbkhtU1UzM2dSdWZlOFp6T3VsV0hNemktQ28ydEc0ZFhzZEx5YWVmUzBkWXZteUFfZHNfcHhYYUlNYjhtcDhOci1FTDZ6d3dnRlhpMGl4WDZiTEpDX0hXQy1CUS05Uw?oc=5",
-     "time": "2026-12-06T15:56:16+00:00"
-    },
-    {
-     "title": "Nomura VIP Balanced Series's Applied Materials Inc(AMAT) Holding History",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV3pjNDVZYXJDdDVNbjRQZE9RVUJ6UEJnT0JFQ1FkT3lHWGpKUER2bnVHU0VUQ3ZMb3lPaTAxa29ldXg4Sm5zaU92NXdwczdCRndYbjZQcGNZVmRlMTFVYmZCX2RpOGR2T1ZHNEd1dlo3SC1FdkJ4WHMtdFMtSTBCOHhTa1g?oc=5",
-     "time": "2026-12-06T11:22:14+00:00"
-    },
-    {
-     "title": "Applied Materials (AMAT) Dropped, So What Is Driving Attention Now?",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSjg4YkNGOFR6X2Z3MGY5WVdfQzRoZm1FWFk2RW93dnBOTU13R2w4RHhZd1FaYTJFQTJSLWRJMEx1ZTRRS2dxeVUzX1diZ2pWWVNHQ1JiMmIzQlktV3pWcXBVNjA3dm1LVjk0Z2JOZWVBb0pIMlA5YWlyQi1xc2FxNVR4cHRUcm5EN0d6YVJVT04tR2U2MFptUHBuZENBalBpMVd5UE9RZjVZOG9rQVotdkpMeGtTbGcwTG1IVXllbVZFNmJlZUk4Y1Q0eDhYemZjNWZ2ekxzcE_SAd4BQVVfeXFMTnk3Z0p5ZFVLRjNBYWlxRHRraEg2X05FclRaUW1xV1hZcFNCREpQVTBKcEpDSWdSVnhEZC1ZcnJtallLejBScDBZMW1VWE9vZ25CMGFCd3ZSLXJ3eV9KUXZQOTh5WkJ0a3NXUzNZVU01V1dMNm5OTDUyeUVWZC1MVjRxREtkOHJ6bzZCRUk3V3J4Y1VXTUFqVHRja1NSTnc4WkdBcEtfSjQwZWxiOGxVWEwzejlrMktpNXhzVkJ1RkxlcnRrMHdUU1d1bzRkZVhoQ3JBWlJrMkZiRlBfa19R?oc=5",
-     "time": "2026-12-06T08:11:03+00:00"
-    }
-   ],
-   "brief": "2026-12-07-AMAT"
-  },
-  {
-   "symbol": "APP",
-   "name": "AppLovin",
-   "list": "portfolio",
-   "price": 398.41,
-   "prev_close": 387.49,
-   "change_pct": 2.8,
-   "trigger_change": 4.6,
-   "peak_change": 6.4,
-   "first_seen": "2026-12-07T15:01:31+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 98.94,
-    "change_pct": -1.96
-   },
-   "chart": {
-    "ema8": -0.1,
-    "ema21": 4.8,
-    "sma50": 22.8,
-    "sma200": -1.3,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "A London fireside chat with AppLovin will be webcast Dec. 8",
-     "publisher": "Stock Titan",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQTNDY2FtRlliQXlJZXA0QjlzeVZuYXV3YkVRRlBVWm0td1BUN1pnOVU0VDRXbXJESWQyOEtlRGFjdVRUNU5fTDJxLUlOTlIxUnNUVHJyZ3pvbzRHZU80em1Xamd4aFdBaXM4UlJzTFZ6cktIcEJUcDdVZUhiUk9GVFlDWnpIQ2p5M1Z4cVZ3b3EtRWg2LUdxdFpqN25tc0l4enJUeER5dVhSSm1NVmQ2amljaEpfWGpBcDdSbmgzOA?oc=5",
-     "time": "2026-12-07T08:30:00+00:00"
-    },
-    {
-     "title": "AppLovin: Consensus Is Too Low, May Come In Much Higher (APP)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNam51RWoxQ0JVbUxhemRwVVhUdXAya2VxRmNjR0N3bFZPeHVfVGhjRVBJRTN3QkVhNzBPRDFoYnJqTjFXaWlWN2liNGRTY2x5UnhOODR4ZUN0Q2cwNzJDZmFYcE1SYWtBTTRGaExlX2prS1BkWFJxTFVWdk5OM3pjQUExaS1LZDBqa2NKbEVvM2padFNzNDQ4SlVR?oc=5",
-     "time": "2026-12-07T07:00:00+00:00"
-    },
-    {
-     "title": "Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third.",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORldSbVBPZzdibW9NcnRpRXFkaXoxdEQ1Z0pBWDF3aXJ6WTlxSENwTWRDQ1MtSTM3MDBhc1EtTkd5OEtXUXFXVUFMbVRfY043NDRxMHA4NmZ1cm40T2xsRTJuRnd2NTN5M3lHWV8wRGFmMDdONWFFNG1HeDlMZ0p0TlRUMGcyb1FIQnZkWWp5YWszQ3ZsRDktNVdjaEY5NjFucXVnWmFJeFZQcUU3MVQyRUdYQVZMalIxbXhIcXdjaHZwOVJpbWNEWEhwdEdCRFdUWDQ1SWlMeGZBMmtLUkZqRlh5azVxbjhsemZz?oc=5",
-     "time": "2026-12-06T17:00:02+00:00"
-    },
-    {
-     "title": "Applovin (bStocks Tokenized Stock) (APPB) - $383.42",
-     "publisher": "Bleap",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90b3NrNkpqUVpDN0VJZHVUb2l0SU45RWFkd0dJZEVCUlpxVG1BMkpFa05mbFRCUjliZmt4cjlLWFE5YklPZTBVaUNCOGZZcXN6QUlBWEV5czhzRFE3elE?oc=5",
-     "time": "2026-12-06T12:03:00+00:00"
-    },
-    {
-     "title": "AppLovin Gained More Than 70% in a Single Month. Can the Rally Continue?",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWXR6OWtuME5RbHY0MExsX3VvczFHZTFMRmZMYjlVSDVJYzhFVU9URkhVZGNMQnVRSkNZU1FhRkNmMTlHbWNlMDlyN29kY1RVR2tDcHFQXzFDMXFWSXhFVm5GamNyX0h6S0VXLWkxR0tsUnJsSG45eGtNQk9uT0tEOHpCU1k5U0FIUzZkekZKZEEzMXRNcWF4VkxDQQ?oc=5",
-     "time": "2026-12-06T11:30:02+00:00"
-    }
-   ],
-   "brief": "2026-12-07-APP"
-  },
-  {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 47630.6,
+   "price": 48141.4,
    "prev_close": 46385.8,
-   "change_pct": 2.7,
+   "change_pct": 3.8,
    "trigger_change": 3.0,
-   "peak_change": 3.2,
+   "peak_change": 3.8,
    "first_seen": "2026-12-07T16:06:53+00:00",
    "sector": null,
    "chart": {
-    "ema8": -5.6,
-    "ema21": -16.3,
-    "sma50": -30.4,
-    "sma200": -32.5,
+    "ema8": -4.8,
+    "ema21": -15.4,
+    "sma50": -29.7,
+    "sma200": -31.8,
     "momentum": false
    },
    "headlines": [
@@ -598,10 +391,142 @@
    "brief": "2026-12-07-BTC-USD"
   },
   {
+   "symbol": "AXON",
+   "name": "Axon",
+   "list": "watchlist",
+   "price": 378.98,
+   "prev_close": 367.14,
+   "change_pct": 3.2,
+   "trigger_change": 4.3,
+   "peak_change": 4.6,
+   "first_seen": "2026-12-07T14:56:30+00:00",
+   "sector": {
+    "etf": "XLI",
+    "name": "Industrials",
+    "price": 166.92,
+    "change_pct": -2.19
+   },
+   "chart": {
+    "ema8": 6.0,
+    "ema21": 7.8,
+    "sma50": 0.3,
+    "sma200": -17.4,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Axon gains as investors digest recent customer wins and drone expansion plans",
+     "publisher": "Quiver Quantitative",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUtpajRwcHdIcnJxU21abjZaMFR4SjExbWwzLURObFFGTkFna1VuMUZ2M2VkeVVuOHo4WU96ZjRlU0hiTUNHTVBLYmQtZ3RsbEZpWk5jcXp4TTBRZDIwQXp1UTdBSTV4ak42UWxmSmtKTnUzX0RXVVJ6WWMzb3owSko5R2NVV0Q2YmdiNE5RYlpQT3hDUjBQNXVncXItb2RWUVZ4c2F2SFFxR3B1OVEw?oc=5",
+     "time": "2026-12-07T17:34:00+00:00"
+    },
+    {
+     "title": "Best Defense Stocks To Watch Today - December 7th",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ1E1RG5vc1Bta1VSY1N5TUhaZVdxT0hNbzEtUGswaGgyUHZGOVNjSjZ1cTVMR2RudERtZ19tMVpVdnFwek1rV1hpVkVnZ1ZVWmZRNHNITWdTczU4YnBHZnBVR1ZKSFNvVWhkLUlSRzRZcGNsVHhWMl9fSmJhcW5hcHZKOUlNa1h5UG91OGxMSGlMLUlVY3IyTWtObXFaU21FNllwdW9pU2VlZw?oc=5",
+     "time": "2026-12-07T17:15:26+00:00"
+    },
+    {
+     "title": "AXON 261211 370.00P (AXON261211P370000) Stock Options Chain | Quotes & News",
+     "publisher": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPbkozQ3hfWmY0RWJYM0pYUVhxWVNGd244emZHMjVoQ2R6bWtLR1RDdWFrcXVhdFR5N2ZRSnk0aGJWSk1MSlI5ZUlSczRfWHlPTDdpNjBBRkZJTG96N3NIM3FUNEcyRnBQVGxUT3NFV0tEZ19yek5XNm1VMUdzdW5ndjF0ZkJkMWkzbGNMYjVKenZoWkNCaEtnQmJ4aUp1TlBsYnZ4dzRRMW9fQ3hrS0VsQ05rZFdYYzdDQS1mRnZQVDBZR2oxLXhKSHJtYWdZTmRsUGFSck1wcGxIdndVaXUzUi1lMEtaYXliZlZpSGxRb0VxT2pjUlc1a0ZIZ0ZITE1sVGtoSk5FT0xGbmhrbzVOeXY1SDlUcGRzUVpGUWxTX09PNGxWUm55WHVjMmZzekE?oc=5",
+     "time": "2026-12-07T15:43:00+00:00"
+    },
+    {
+     "title": "Axon's Software & Services Segment Fuels Growth: Can It Sustain?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjV4YVhKcGtGX1lvQU5rZTkxc0lkVTJtWnVZc01NUnpXcDdzMm9ySlQxS2JtR0p0aWhMSDB5V0dEUVM2NnBJM0lwajFBRlM0XzYzaUU4TGo2ajdBQmZlaUE0SjZ4OWZtLVRVUGRmSHJlRFhOckdLMTZWNmh0YXhzRDZMQ2VIdENPcVV4RjJQZ0NQMEl3U1ViZkp6cXdLUGlvNEJQSw?oc=5",
+     "time": "2026-12-07T15:28:00+00:00"
+    },
+    {
+     "title": "Motorola Solutions downgraded by Truist with a new price target",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcEl1ZXRYd185T3ZhckViTHh4YVlNV2hhRzhoc3lOVVEtVXU5djNla2dPYkZ2WUExaTMwTjZoOXFnNHh1bUhyNF9EeVpVZWh1Tl81cHQ3ejZ4ZWw3eVIzNU52alhmaERUOEFjNTE5Z0hOTXZxLXY0aGZmNVIweUVBQlpsOHZuN1dvYVRkYWNTdGQ4cm5FZUV2YkJYSnhwNmtTSXM4dVcycXRSdw?oc=5",
+     "time": "2026-12-07T12:45:26+00:00"
+    },
+    {
+     "title": "Kratos Defense & Security Solutions Inc (WF5A.HA) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Xa3dJVUVmOGllQU5OV0ZVSUotVVItZzRhaHQ0ODhXX1FtMnRmRDhtRFZRSnd3TzNCaWh0WlBTRFVPR2Vmb2RIM05iQjBTQzR3bDVOMlFB?oc=5",
+     "time": "2026-12-07T12:10:57+00:00"
+    },
+    {
+     "title": "How to Generate Income While Staying Bullish on Axon",
+     "publisher": "Barchart.com",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWlHY0x0WXVFNlFPcVZoLWNSOUxLZW5oVldkbVY4TVVzZGpCSTNibTRza1NCTnd6ZTM2OUFsZWRUcWxzWlVicURJWGREN3RIRjNucFoweG1JWkJnWUgzb2ZNZVJGWEhkdHZLUVN6cFNjcUdGTVBaLUNfbmtPYTNDM1dWOXQ5V2JzcTZtdmlmMVpSVkxHcE9peG4tMXA?oc=5",
+     "time": "2026-12-07T12:00:03+00:00"
+    },
+    {
+     "title": "AXON Dec 2026 367.500 call (AXON261211C00367500) Interactive Stock Chart - Yahoo Finance",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPTmoxSXNOQXh4NHp2S1Q0cF9tSFQwUmt1eGVKN3d5OXliX1VIWEZsbE1jWFpfQlNhRU04VGs0LUF1MnRjV01ZMXB5OGNpQkVvS0RDVUZBcFVYdElTeWRuZURnOU9xSEdQQVIxc2FR?oc=5",
+     "time": "2026-12-07T10:29:40+00:00"
+    }
+   ],
+   "brief": "2026-12-07-AXON"
+  },
+  {
+   "symbol": "APP",
+   "name": "AppLovin",
+   "list": "portfolio",
+   "price": 399.06,
+   "prev_close": 387.49,
+   "change_pct": 3.0,
+   "trigger_change": 4.6,
+   "peak_change": 6.4,
+   "first_seen": "2026-12-07T15:01:31+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 99.03,
+    "change_pct": -1.87
+   },
+   "chart": {
+    "ema8": -0.0,
+    "ema21": 4.9,
+    "sma50": 23.0,
+    "sma200": -1.1,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "A London fireside chat with AppLovin will be webcast Dec. 8",
+     "publisher": "Stock Titan",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQTNDY2FtRlliQXlJZXA0QjlzeVZuYXV3YkVRRlBVWm0td1BUN1pnOVU0VDRXbXJESWQyOEtlRGFjdVRUNU5fTDJxLUlOTlIxUnNUVHJyZ3pvbzRHZU80em1Xamd4aFdBaXM4UlJzTFZ6cktIcEJUcDdVZUhiUk9GVFlDWnpIQ2p5M1Z4cVZ3b3EtRWg2LUdxdFpqN25tc0l4enJUeER5dVhSSm1NVmQ2amljaEpfWGpBcDdSbmgzOA?oc=5",
+     "time": "2026-12-07T08:30:00+00:00"
+    },
+    {
+     "title": "AppLovin: Consensus Is Too Low, May Come In Much Higher (APP)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNam51RWoxQ0JVbUxhemRwVVhUdXAya2VxRmNjR0N3bFZPeHVfVGhjRVBJRTN3QkVhNzBPRDFoYnJqTjFXaWlWN2liNGRTY2x5UnhOODR4ZUN0Q2cwNzJDZmFYcE1SYWtBTTRGaExlX2prS1BkWFJxTFVWdk5OM3pjQUExaS1LZDBqa2NKbEVvM2padFNzNDQ4SlVR?oc=5",
+     "time": "2026-12-07T07:00:00+00:00"
+    },
+    {
+     "title": "Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third.",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORldSbVBPZzdibW9NcnRpRXFkaXoxdEQ1Z0pBWDF3aXJ6WTlxSENwTWRDQ1MtSTM3MDBhc1EtTkd5OEtXUXFXVUFMbVRfY043NDRxMHA4NmZ1cm40T2xsRTJuRnd2NTN5M3lHWV8wRGFmMDdONWFFNG1HeDlMZ0p0TlRUMGcyb1FIQnZkWWp5YWszQ3ZsRDktNVdjaEY5NjFucXVnWmFJeFZQcUU3MVQyRUdYQVZMalIxbXhIcXdjaHZwOVJpbWNEWEhwdEdCRFdUWDQ1SWlMeGZBMmtLUkZqRlh5azVxbjhsemZz?oc=5",
+     "time": "2026-12-06T17:00:02+00:00"
+    },
+    {
+     "title": "Applovin (bStocks Tokenized Stock) (APPB) - $383.42",
+     "publisher": "Bleap",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90b3NrNkpqUVpDN0VJZHVUb2l0SU45RWFkd0dJZEVCUlpxVG1BMkpFa05mbFRCUjliZmt4cjlLWFE5YklPZTBVaUNCOGZZcXN6QUlBWEV5czhzRFE3elE?oc=5",
+     "time": "2026-12-06T12:03:00+00:00"
+    },
+    {
+     "title": "AppLovin Gained More Than 70% in a Single Month. Can the Rally Continue?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWXR6OWtuME5RbHY0MExsX3VvczFHZTFMRmZMYjlVSDVJYzhFVU9URkhVZGNMQnVRSkNZU1FhRkNmMTlHbWNlMDlyN29kY1RVR2tDcHFQXzFDMXFWSXhFVm5GamNyX0h6S0VXLWkxR0tsUnJsSG45eGtNQk9uT0tEOHpCU1k5U0FIUzZkekZKZEEzMXRNcWF4VkxDQQ?oc=5",
+     "time": "2026-12-06T11:30:02+00:00"
+    }
+   ],
+   "brief": "2026-12-07-APP"
+  },
+  {
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 308.94,
+   "price": 309.09,
    "prev_close": 317.18,
    "change_pct": -2.6,
    "trigger_change": -3.5,
@@ -610,12 +535,12 @@
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 421.91,
-    "change_pct": -4.28
+    "price": 423.11,
+    "change_pct": -4.01
    },
    "chart": {
-    "ema8": -4.6,
-    "ema21": -5.6,
+    "ema8": -4.5,
+    "ema21": -5.5,
     "sma50": -8.2,
     "sma200": -15.8,
     "momentum": false
@@ -671,6 +596,81 @@
     }
    ],
    "brief": "2026-12-07-AVGO"
+  },
+  {
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "list": "portfolio",
+   "price": 313.86,
+   "prev_close": 321.6,
+   "change_pct": -2.4,
+   "trigger_change": -4.8,
+   "peak_change": -4.8,
+   "first_seen": "2026-12-07T14:56:30+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 423.11,
+    "change_pct": -4.01
+   },
+   "chart": {
+    "ema8": -4.5,
+    "ema21": -9.0,
+    "sma50": -21.9,
+    "sma200": -29.7,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Applied Materials Inc Stock (AMAT) Moved Down by 4.53% on Dec 7: Facts Behind the Movement",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbHZmdHIwOGlmQlgxRnppREtCbUhLSU1xdFVjajRyT1E5eWJqeGtGTTJTMlg1VnQ4ZTZ2UzQwUXRucml0Uk54SWJSbjllbm9OeUIySU9TQm9acmczYjhtS0pWeW1QNWxpOWRSZHRDanBfOTRnRmdyVklBMUhjOHcxSjYyT1MtdDFkalRB?oc=5",
+     "time": "2026-12-07T16:15:31+00:00"
+    },
+    {
+     "title": "Applied Materials Shares Close Lower in Monday Trading Session : \uae30\uc5c5\uc8fc\uc2dd\uc815\ubcf4 : JKN",
+     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ra1l4WFNzaVhld3J4T3pNYjNlT01PaWhoNEZYRk8zbVp1T285d2N4VkFaTlFzOE8wRXoxSzhtcmc3NWV5MFdydHRkY3M5c1k5WG82R3JfZlhYQzA3R0FLalNB?oc=5",
+     "time": "2026-12-07T15:46:00+00:00"
+    },
+    {
+     "title": "Applied Materials (AMAT) Stock Looks Fairly Valued At Current Cash Flow Levels",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWHprZU50R2VjMm94MEhQbU0xdVVuX3d5REotY2hjSUVuWU1jOFY2WFdUVG03OXhSMTBNS0M5ajNZa1FmSkVNbXlsZEc0amFWLUcyWlNXOFAwSExfeDhVTE9ydGFUSk1kdVdYMndKeDRqQ3A2cW9odjBKZlRBVk1VSE1ydFM0MnhWS19zc19zZ3RjZ1ZXQzZOenY0RFdtV2J2?oc=5",
+     "time": "2026-12-07T15:09:09+00:00"
+    },
+    {
+     "title": "Applied Materials (AMAT) Stock Falls 9.6% Premarket: AI Chip Selloff",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV004X3RTWlU5UkJHbmJpQl9xYTZoTnpoRVdKZTIzYTlHNm15Y001TUgxZVk1Nmo0RXZUQmM2WWJxREtNYkxYSGxfbS1pcWhCMmwzZUVuUkE3ZGVjSFFwODZWSVNUMFFISkdwZFZkTTVzbzQ0TzctbHhEY1FQakVsRTBCaGpoTU5vSmdmcVRwMlppdTF5bW5wX2tGVUpPTGtsZGFJNA?oc=5",
+     "time": "2026-12-07T14:21:17+00:00"
+    },
+    {
+     "title": "Applied Materials (AMAT) Stock Looks Fully Priced on Cash Flow",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRnNqaEdKdi1CNjZzd2drN2pqd0JNbmZDeVliZFhLRXNVUUdEa1RMRkF2Y1pwLWRLVUxVclM5OWhHZ09QRFREcWpGbnpRRzEwR0VUVU8taUljYnFJQW1ENi1ER1pqYlRIWDN5N0dQem52X1F2Z0lYZWdnZGNtZnl4Yl9qR2RtQWItVHdjU0FLOWoxOTM1aXBhZm8wSzhoLXJ6d3NsWXJuVzg2LWVObm5kR0dfQ1pTQmEyWlNZMWtCT2J4ajdpLUpZRVhYeW1hcWNRVmVDdzRTSkpod9IB3wFBVV95cUxOZjlKai02UURMb1RjTzkxMmVVRWJoZ1VhdHl6ZFZIeEJIbWRYU05VVkdtQW9jcGNaRmxPWHE2NUJaWGl2bU5LUVRZUEFnOUFnRHZ4TFBjUTZZSjMwMFJiR0lNZi1EZFdmOXQ4YnpWTWozR3VwSTMwa3d1VXV2VUhId3BsbVd3UnJxOTlPaFVvWlFlX21xZXJnWnVsSTNqTTZfQjlkVzhic3RMeGRWb2tURThEVkw0WnBsdS1uOVdaY3pWdWxoRmU1d0Nlc0xLdmFoZFU4YWNCRldOQ3NzS3gw?oc=5",
+     "time": "2026-12-07T12:11:25+00:00"
+    },
+    {
+     "title": "An Extra Week Complicates the Growth Picture for Jim Cramer\u2019s Applied Materials Pick",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORWU1SDQyQUw2TjBTelhROHpVMnpQMlV6UzdpRmxTVDgzdExOZHdZRWNWa0JtRzZzVlIyWUNKY1RTdUFHeU1CbkhtU1UzM2dSdWZlOFp6T3VsV0hNemktQ28ydEc0ZFhzZEx5YWVmUzBkWXZteUFfZHNfcHhYYUlNYjhtcDhOci1FTDZ6d3dnRlhpMGl4WDZiTEpDX0hXQy1CUS05Uw?oc=5",
+     "time": "2026-12-06T15:56:16+00:00"
+    },
+    {
+     "title": "Nomura VIP Balanced Series's Applied Materials Inc(AMAT) Holding History",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV3pjNDVZYXJDdDVNbjRQZE9RVUJ6UEJnT0JFQ1FkT3lHWGpKUER2bnVHU0VUQ3ZMb3lPaTAxa29ldXg4Sm5zaU92NXdwczdCRndYbjZQcGNZVmRlMTFVYmZCX2RpOGR2T1ZHNEd1dlo3SC1FdkJ4WHMtdFMtSTBCOHhTa1g?oc=5",
+     "time": "2026-12-06T11:22:14+00:00"
+    },
+    {
+     "title": "Applied Materials (AMAT) Dropped, So What Is Driving Attention Now?",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSjg4YkNGOFR6X2Z3MGY5WVdfQzRoZm1FWFk2RW93dnBOTU13R2w4RHhZd1FaYTJFQTJSLWRJMEx1ZTRRS2dxeVUzX1diZ2pWWVNHQ1JiMmIzQlktV3pWcXBVNjA3dm1LVjk0Z2JOZWVBb0pIMlA5YWlyQi1xc2FxNVR4cHRUcm5EN0d6YVJVT04tR2U2MFptUHBuZENBalBpMVd5UE9RZjVZOG9rQVotdkpMeGtTbGcwTG1IVXllbVZFNmJlZUk4Y1Q0eDhYemZjNWZ2ekxzcE_SAd4BQVVfeXFMTnk3Z0p5ZFVLRjNBYWlxRHRraEg2X05FclRaUW1xV1hZcFNCREpQVTBKcEpDSWdSVnhEZC1ZcnJtallLejBScDBZMW1VWE9vZ25CMGFCd3ZSLXJ3eV9KUXZQOTh5WkJ0a3NXUzNZVU01V1dMNm5OTDUyeUVWZC1MVjRxREtkOHJ6bzZCRUk3V3J4Y1VXTUFqVHRja1NSTnc4WkdBcEtfSjQwZWxiOGxVWEwzejlrMktpNXhzVkJ1RkxlcnRrMHdUU1d1bzRkZVhoQ3JBWlJrMkZiRlBfa19R?oc=5",
+     "time": "2026-12-06T08:11:03+00:00"
+    }
+   ],
+   "brief": "2026-12-07-AMAT"
   }
  ]
 }
