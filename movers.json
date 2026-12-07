@@ -1,22 +1,22 @@
 {
  "date": "2026-12-07",
  "threshold": 3.0,
- "updated": "2026-12-07T18:48:22+00:00",
+ "updated": "2026-12-07T18:53:22+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 720.76,
-   "change_pct": -1.01
+   "price": 720.3,
+   "change_pct": -1.07
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 643.76,
-   "change_pct": -1.63
+   "price": 643.16,
+   "change_pct": -1.72
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.49,
-   "change_pct": -0.03
+   "price": 80.5,
+   "change_pct": -0.01
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 247.42,
+   "price": 246.62,
    "prev_close": 267.31,
-   "change_pct": -7.4,
+   "change_pct": -7.7,
    "trigger_change": -4.9,
    "peak_change": -8.3,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.87,
-    "change_pct": -2.03
+    "price": 98.72,
+    "change_pct": -2.17
    },
    "chart": {
-    "ema8": 0.9,
-    "ema21": 4.1,
-    "sma50": 1.3,
-    "sma200": 35.4,
+    "ema8": 0.7,
+    "ema21": 3.7,
+    "sma50": 0.9,
+    "sma200": 35.0,
     "momentum": true
    },
    "headlines": [
@@ -96,10 +96,85 @@
    "brief": "2026-12-07-CRWD"
   },
   {
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "list": "portfolio",
+   "price": 95.04,
+   "prev_close": 101.65,
+   "change_pct": -6.5,
+   "trigger_change": -5.6,
+   "peak_change": -8.0,
+   "first_seen": "2026-12-07T14:56:30+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 98.72,
+    "change_pct": -2.17
+   },
+   "chart": {
+    "ema8": -5.4,
+    "ema21": -15.0,
+    "sma50": -39.0,
+    "sma200": -47.2,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "'Eye-Wateringly High,' Says Elon Musk of Offers to Rent SpaceX's GPU Clusters. The Stock Is Down 2% Anyway. Here's What It Means for a 65-Year-Old With $150,000 in SpaceX",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPWDBqbVlYODhBUkNzU1F6WnFZMkJVUHhGaEpQa01OMlJNTDNrMVFqLU1sNjVzUlpwS2JubkhJMUFWSnNzVU1xQWhJOGJjVGxCRHFRV1N6Z1dvNngweVpYZHRBVEoyUDdTUUgyTVBNRXpNLVdKREZtVEp6cHJRMlRZRmdZRWszbXJBM1M4RWFtakR0MnZXT09hck1FSzViR0lQazVfdnloMnljOERaYkN5dXlITTh1enNvenpiQmtrVGNzamF0UjIwUkFPUU9rd3RPTWZjc2gzaEo2VTlGY2ZLM1A3ZkVSNGVRUTdEd1lTUF9BU1hBYnlJcC1QVmNuNlRKWHhpaHdabmFtYktON0p1cmtfc3JIZmxKNXZPMUNFVHh0ekVJZWtlYmpjdFI?oc=5",
+     "time": "2026-12-07T17:02:00+00:00"
+    },
+    {
+     "title": "$1000 Invested In Nebius Group 10 Years Ago Would Be Worth This Much Today",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjBrakRaUnNUYjB0bGVKVmNISmxpejRUUnlMTEQzQlFxaGoxTnlxNGJuYnU1WE1EeW9zQ3VCMlZzOWlMZnhmaXdYZjVRTU5VNWV0Q2xnam53ekRqNDFPUVAwTG5VZE5lZEVqcG0tYldpaFluZVlJam83QUdYSWUzLWFWRFZvSzBPTmgxY0NzZDVPUUkzdWlFZ1NZYm1IdHZLbzBLZDV5M1V6MUF0UDhN?oc=5",
+     "time": "2026-12-07T16:00:46+00:00"
+    },
+    {
+     "title": "CoreWeave CFO Nitin Agrawal Says \u2018We\u2019ve Spent Years Developing and Proving This Model.\u2019 The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXpWeHJmVXVOMld4MVFGemVtbldVZ0NBRTU5cXVPTzlEc1lRZXVVVUZJeTB1OTVGTUpRMXdvTGRVRExaYlFvOHpYcGZhY2hDbEtrQVctUG9jd2ZkSkJuc2JueExKck9XYmgtWHBoNmR1VmYwUTFFVVRzN3RvUGNLZzIzd2Q2Q0hVeVNRbG8zRDZHWndMb1Z0YldjN21Udw?oc=5",
+     "time": "2026-12-07T15:58:23+00:00"
+    },
+    {
+     "title": "CoreWeave CFO Nitin Agrawal Says 'We've Spent Years Developing and Proving This Model.' The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPWW1ONzRTR0l6SEhXUzhJNWtEdTFFVnkzZEpuUkNrQ0xDNFpVM3YzU2RpaDN1NXktLVV6LUs1VnhsM2tEOHAwQVlLUHhZMFVOV096eHVqNWtWRUV1OEZnamZQeXh5dWRvWFZNcWJxVTNmeWtENXhVSGZWbjMzUUQ0NzEtMHVNTHNvdFVBOTJZUTJYUXd1UnpQbTQtQ3hZbXI0ekFVdmc4dV9jQlFZVm00dVkwUmlVS0JzMHB4MXc1QUo2aUlKNFFTQkVQV1U1RnA1aHNMNGJ4TjdzWHFUcUYxY2VPa3VnTjJnb1djMUVjcEd5WW44Z2I2Q3E2WmdZYnpwVmNIbk02MFdwdWJSYjAyMXlNVTJBZjdCcUtsOUo0Y3Nzc0d5SjNObXZYUGY5N0VvVjNXejlfNHJwTXRhNDVvTUhjVXVaYmxwRlJYS3VMbTEtNEY5NGJoQjdwbw?oc=5",
+     "time": "2026-12-07T15:58:00+00:00"
+    },
+    {
+     "title": "Nebius Group Stock Tumbles on Data Center Delays and Funding Concerns\u2014What\u2019s Next?",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWUp6MjRKbThUQ3ZuREVJUWM4U0dpcDUzVUxvTGFQYkE1OUppSFdkN3o0RGhjcTk1T1dNN2phOENKcG5VQkxnNktVWEVJTVpsd0d4Skdkd3BGM2Z3SWxhdkVtdTlEMGVXOV9ibjQtUm5EWDhHUndrYThsX25jMTNiWjFtOHJfQ3FrZ0Y0cC1sYnZUVWY4eDlxN21nMl9KQV9TREd0ZVptbjlNMHJxNjYzdWFRM0U0U3BtZW9NRldTd1lLamFrb09UZ1ZaQzNmdw?oc=5",
+     "time": "2026-12-07T15:52:59+00:00"
+    },
+    {
+     "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONmt0QzhUVDI1blJaaU14Mm1URlY0MENweV82QTBGdk9sdU5jOGpyNVpxRzFzbHFWekpZV1lYLXEzb2JOM2hMYmJyREhubUY1clR1SWdGNmZ6S2JkT2lpX3lUMW5abnhUYWZGaEhiN0xLVTdsYlpEUm44NXZudXNobDVaZUE5SEY1akdCWVFxeUNyTXVpakdCSU04T1A3ZVZwc2lsUkU2aF9tQmQyZlVMODlZeWJ6Z0I2WGpOSlUwUGszekhDNkZLOWt0WW1rNEFRWjY0?oc=5",
+     "time": "2026-12-07T15:50:17+00:00"
+    },
+    {
+     "title": "Nebius Sinks 5% as Neocloud Spending Forecast Is Cut 40%: \u201cNearly Every Enabling Condition Has Since Weakened\u201d",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSlNSSV9lNUxGMnBYak5tM3FSMzJwZ1Z2b2Z6UzBoczVrVUdDY0FEaFZNcVFFSlpIMVMyWGs0ZXhRV1ZNOVA1NXdJYzRNb1ZwbG5lVEppaG1qS2VZanRKZlA4YmdtNWh4SXpzVTFKT3FYeWQwanpZRFNPbV9JblhhQzlQeHdTekpKb1JLRnhlUlNORmpPSTlJTWJ3NFZQdTJBd0MzMG4wS2RYNkNVekJhUTVRbG9RNnI2amotdWY1YzRfemVOa0hiX200UGxCdERnWDZDbG1XcnJsVkt6NE85d09ET05vR2NsN1RhLWhadFJyLWRiOE5LRUlvX2xqaW1mWnc?oc=5",
+     "time": "2026-12-07T15:41:16+00:00"
+    },
+    {
+     "title": "Why Is Nebius (NBIS) Stock Down in Premarket Trading Today? AI Growth Doubts Hit Peers",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQXlCWmFQa3ZmUGZRczF6T3NnTWRQbWlVeFVDSk50VE9EMXFJdVMxbks0ckgzcHVsa2F6VGFMVXpNQ18zUXc0QmJVemREenVaU0xuMncxakViTjVZUjlXeHI4d0l4dlZqMnp0TzNlS2lPUFdjb19nMzNtT3g3ZFVFQTBRVWxQa0tvWW5lcHcyWkMwcmljbGRzSTB5X0xfcG9xOTRoUWNNN1JYNDRVamEtV3dEZi1FcXo0OTRNVzIzdw?oc=5",
+     "time": "2026-12-07T13:55:07+00:00"
+    }
+   ],
+   "brief": "2026-12-07-NBIS"
+  },
+  {
    "symbol": "NVDA",
    "name": "Nvidia",
    "list": "portfolio",
-   "price": 129.93,
+   "price": 129.88,
    "prev_close": 138.81,
    "change_pct": -6.4,
    "trigger_change": -7.1,
@@ -108,8 +183,8 @@
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 423.22,
-    "change_pct": -3.99
+    "price": 423.47,
+    "change_pct": -3.93
    },
    "chart": {
     "ema8": -10.6,
@@ -171,101 +246,26 @@
    "brief": "2026-12-07-NVDA"
   },
   {
-   "symbol": "NBIS",
-   "name": "Nebius",
-   "list": "portfolio",
-   "price": 95.35,
-   "prev_close": 101.65,
-   "change_pct": -6.2,
-   "trigger_change": -5.6,
-   "peak_change": -8.0,
-   "first_seen": "2026-12-07T14:56:30+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 98.87,
-    "change_pct": -2.03
-   },
-   "chart": {
-    "ema8": -5.2,
-    "ema21": -14.7,
-    "sma50": -38.8,
-    "sma200": -47.0,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "'Eye-Wateringly High,' Says Elon Musk of Offers to Rent SpaceX's GPU Clusters. The Stock Is Down 2% Anyway. Here's What It Means for a 65-Year-Old With $150,000 in SpaceX",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPWDBqbVlYODhBUkNzU1F6WnFZMkJVUHhGaEpQa01OMlJNTDNrMVFqLU1sNjVzUlpwS2JubkhJMUFWSnNzVU1xQWhJOGJjVGxCRHFRV1N6Z1dvNngweVpYZHRBVEoyUDdTUUgyTVBNRXpNLVdKREZtVEp6cHJRMlRZRmdZRWszbXJBM1M4RWFtakR0MnZXT09hck1FSzViR0lQazVfdnloMnljOERaYkN5dXlITTh1enNvenpiQmtrVGNzamF0UjIwUkFPUU9rd3RPTWZjc2gzaEo2VTlGY2ZLM1A3ZkVSNGVRUTdEd1lTUF9BU1hBYnlJcC1QVmNuNlRKWHhpaHdabmFtYktON0p1cmtfc3JIZmxKNXZPMUNFVHh0ekVJZWtlYmpjdFI?oc=5",
-     "time": "2026-12-07T17:02:00+00:00"
-    },
-    {
-     "title": "$1000 Invested In Nebius Group 10 Years Ago Would Be Worth This Much Today",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjBrakRaUnNUYjB0bGVKVmNISmxpejRUUnlMTEQzQlFxaGoxTnlxNGJuYnU1WE1EeW9zQ3VCMlZzOWlMZnhmaXdYZjVRTU5VNWV0Q2xnam53ekRqNDFPUVAwTG5VZE5lZEVqcG0tYldpaFluZVlJam83QUdYSWUzLWFWRFZvSzBPTmgxY0NzZDVPUUkzdWlFZ1NZYm1IdHZLbzBLZDV5M1V6MUF0UDhN?oc=5",
-     "time": "2026-12-07T16:00:46+00:00"
-    },
-    {
-     "title": "CoreWeave CFO Nitin Agrawal Says \u2018We\u2019ve Spent Years Developing and Proving This Model.\u2019 The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXpWeHJmVXVOMld4MVFGemVtbldVZ0NBRTU5cXVPTzlEc1lRZXVVVUZJeTB1OTVGTUpRMXdvTGRVRExaYlFvOHpYcGZhY2hDbEtrQVctUG9jd2ZkSkJuc2JueExKck9XYmgtWHBoNmR1VmYwUTFFVVRzN3RvUGNLZzIzd2Q2Q0hVeVNRbG8zRDZHWndMb1Z0YldjN21Udw?oc=5",
-     "time": "2026-12-07T15:58:23+00:00"
-    },
-    {
-     "title": "CoreWeave CFO Nitin Agrawal Says 'We've Spent Years Developing and Proving This Model.' The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPWW1ONzRTR0l6SEhXUzhJNWtEdTFFVnkzZEpuUkNrQ0xDNFpVM3YzU2RpaDN1NXktLVV6LUs1VnhsM2tEOHAwQVlLUHhZMFVOV096eHVqNWtWRUV1OEZnamZQeXh5dWRvWFZNcWJxVTNmeWtENXhVSGZWbjMzUUQ0NzEtMHVNTHNvdFVBOTJZUTJYUXd1UnpQbTQtQ3hZbXI0ekFVdmc4dV9jQlFZVm00dVkwUmlVS0JzMHB4MXc1QUo2aUlKNFFTQkVQV1U1RnA1aHNMNGJ4TjdzWHFUcUYxY2VPa3VnTjJnb1djMUVjcEd5WW44Z2I2Q3E2WmdZYnpwVmNIbk02MFdwdWJSYjAyMXlNVTJBZjdCcUtsOUo0Y3Nzc0d5SjNObXZYUGY5N0VvVjNXejlfNHJwTXRhNDVvTUhjVXVaYmxwRlJYS3VMbTEtNEY5NGJoQjdwbw?oc=5",
-     "time": "2026-12-07T15:58:00+00:00"
-    },
-    {
-     "title": "Nebius Group Stock Tumbles on Data Center Delays and Funding Concerns\u2014What\u2019s Next?",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWUp6MjRKbThUQ3ZuREVJUWM4U0dpcDUzVUxvTGFQYkE1OUppSFdkN3o0RGhjcTk1T1dNN2phOENKcG5VQkxnNktVWEVJTVpsd0d4Skdkd3BGM2Z3SWxhdkVtdTlEMGVXOV9ibjQtUm5EWDhHUndrYThsX25jMTNiWjFtOHJfQ3FrZ0Y0cC1sYnZUVWY4eDlxN21nMl9KQV9TREd0ZVptbjlNMHJxNjYzdWFRM0U0U3BtZW9NRldTd1lLamFrb09UZ1ZaQzNmdw?oc=5",
-     "time": "2026-12-07T15:52:59+00:00"
-    },
-    {
-     "title": "CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONmt0QzhUVDI1blJaaU14Mm1URlY0MENweV82QTBGdk9sdU5jOGpyNVpxRzFzbHFWekpZV1lYLXEzb2JOM2hMYmJyREhubUY1clR1SWdGNmZ6S2JkT2lpX3lUMW5abnhUYWZGaEhiN0xLVTdsYlpEUm44NXZudXNobDVaZUE5SEY1akdCWVFxeUNyTXVpakdCSU04T1A3ZVZwc2lsUkU2aF9tQmQyZlVMODlZeWJ6Z0I2WGpOSlUwUGszekhDNkZLOWt0WW1rNEFRWjY0?oc=5",
-     "time": "2026-12-07T15:50:17+00:00"
-    },
-    {
-     "title": "Nebius Sinks 5% as Neocloud Spending Forecast Is Cut 40%: \u201cNearly Every Enabling Condition Has Since Weakened\u201d",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSlNSSV9lNUxGMnBYak5tM3FSMzJwZ1Z2b2Z6UzBoczVrVUdDY0FEaFZNcVFFSlpIMVMyWGs0ZXhRV1ZNOVA1NXdJYzRNb1ZwbG5lVEppaG1qS2VZanRKZlA4YmdtNWh4SXpzVTFKT3FYeWQwanpZRFNPbV9JblhhQzlQeHdTekpKb1JLRnhlUlNORmpPSTlJTWJ3NFZQdTJBd0MzMG4wS2RYNkNVekJhUTVRbG9RNnI2amotdWY1YzRfemVOa0hiX200UGxCdERnWDZDbG1XcnJsVkt6NE85d09ET05vR2NsN1RhLWhadFJyLWRiOE5LRUlvX2xqaW1mWnc?oc=5",
-     "time": "2026-12-07T15:41:16+00:00"
-    },
-    {
-     "title": "Why Is Nebius (NBIS) Stock Down in Premarket Trading Today? AI Growth Doubts Hit Peers",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQXlCWmFQa3ZmUGZRczF6T3NnTWRQbWlVeFVDSk50VE9EMXFJdVMxbks0ckgzcHVsa2F6VGFMVXpNQ18zUXc0QmJVemREenVaU0xuMncxakViTjVZUjlXeHI4d0l4dlZqMnp0TzNlS2lPUFdjb19nMzNtT3g3ZFVFQTBRVWxQa0tvWW5lcHcyWkMwcmljbGRzSTB5X0xfcG9xOTRoUWNNN1JYNDRVamEtV3dEZi1FcXo0OTRNVzIzdw?oc=5",
-     "time": "2026-12-07T13:55:07+00:00"
-    }
-   ],
-   "brief": "2026-12-07-NBIS"
-  },
-  {
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 652.82,
+   "price": 650.78,
    "prev_close": 625.7,
-   "change_pct": 4.3,
+   "change_pct": 4.0,
    "trigger_change": 3.8,
    "peak_change": 5.0,
    "first_seen": "2026-12-07T15:01:31+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 110.38,
-    "change_pct": 2.18
+    "price": 110.2,
+    "change_pct": 2.01
    },
    "chart": {
-    "ema8": 3.2,
-    "ema21": 3.8,
-    "sma50": -1.0,
-    "sma200": 4.1,
+    "ema8": 2.9,
+    "ema21": 3.5,
+    "sma50": -1.3,
+    "sma200": 3.8,
     "momentum": true
    },
    "headlines": [
@@ -324,23 +324,23 @@
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 379.22,
+   "price": 378.16,
    "prev_close": 367.14,
-   "change_pct": 3.3,
+   "change_pct": 3.0,
    "trigger_change": 4.3,
    "peak_change": 4.6,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 167.0,
-    "change_pct": -2.14
+    "price": 166.97,
+    "change_pct": -2.16
    },
    "chart": {
-    "ema8": 6.0,
-    "ema21": 7.9,
-    "sma50": 0.3,
-    "sma200": -17.3,
+    "ema8": 5.8,
+    "ema21": 7.6,
+    "sma50": 0.1,
+    "sma200": -17.6,
     "momentum": true
    },
    "headlines": [
@@ -399,18 +399,18 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 47768.6,
+   "price": 47664.5,
    "prev_close": 46385.8,
-   "change_pct": 3.0,
+   "change_pct": 2.8,
    "trigger_change": 3.0,
    "peak_change": 3.8,
    "first_seen": "2026-12-07T16:06:53+00:00",
    "sector": null,
    "chart": {
-    "ema8": -5.4,
-    "ema21": -16.0,
-    "sma50": -30.2,
-    "sma200": -32.3,
+    "ema8": -5.6,
+    "ema21": -16.2,
+    "sma50": -30.4,
+    "sma200": -32.4,
     "momentum": false
    },
    "headlines": [
@@ -469,23 +469,23 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 314.0,
+   "price": 313.39,
    "prev_close": 321.6,
-   "change_pct": -2.4,
+   "change_pct": -2.6,
    "trigger_change": -4.8,
    "peak_change": -4.8,
    "first_seen": "2026-12-07T14:56:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 423.22,
-    "change_pct": -3.99
+    "price": 423.47,
+    "change_pct": -3.93
    },
    "chart": {
-    "ema8": -4.5,
-    "ema21": -9.0,
-    "sma50": -21.8,
-    "sma200": -29.6,
+    "ema8": -4.6,
+    "ema21": -9.1,
+    "sma50": -22.0,
+    "sma200": -29.8,
     "momentum": false
    },
    "headlines": [
@@ -544,7 +544,7 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 309.97,
+   "price": 310.02,
    "prev_close": 317.18,
    "change_pct": -2.3,
    "trigger_change": -3.5,
@@ -553,14 +553,14 @@
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 423.22,
-    "change_pct": -3.99
+    "price": 423.47,
+    "change_pct": -3.93
    },
    "chart": {
     "ema8": -4.3,
-    "ema21": -5.3,
+    "ema21": -5.2,
     "sma50": -7.9,
-    "sma200": -15.6,
+    "sma200": -15.5,
     "momentum": false
    },
    "headlines": [
@@ -619,23 +619,23 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 393.07,
+   "price": 388.04,
    "prev_close": 387.49,
-   "change_pct": 1.4,
+   "change_pct": 0.1,
    "trigger_change": 4.6,
    "peak_change": 6.4,
    "first_seen": "2026-12-07T15:01:31+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.87,
-    "change_pct": -2.03
+    "price": 98.72,
+    "change_pct": -2.17
    },
    "chart": {
-    "ema8": -1.2,
-    "ema21": 3.5,
-    "sma50": 21.2,
-    "sma200": -2.6,
+    "ema8": -2.2,
+    "ema21": 2.3,
+    "sma50": 19.7,
+    "sma200": -3.8,
     "momentum": true
    },
    "headlines": [
