@@ -1,7 +1,249 @@
 {
  "date": "2026-12-08",
  "threshold": 3.0,
- "updated": "2026-12-08T14:50:56+00:00",
- "market": {},
- "movers": []
+ "updated": "2026-12-08T14:55:58+00:00",
+ "market": {
+  "SPY": {
+   "name": "S&P 500",
+   "price": 724.33,
+   "change_pct": 0.44
+  },
+  "QQQ": {
+   "name": "Nasdaq 100",
+   "price": 649.36,
+   "change_pct": 0.81
+  },
+  "TLT": {
+   "name": "Long Treasuries",
+   "price": 80.83,
+   "change_pct": 0.24
+  }
+ },
+ "movers": [
+  {
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "list": "portfolio",
+   "price": 260.81,
+   "prev_close": 245.47,
+   "change_pct": 6.3,
+   "trigger_change": 6.3,
+   "peak_change": 6.3,
+   "first_seen": "2026-12-08T14:55:58+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 102.33,
+    "change_pct": 3.61
+   },
+   "chart": {
+    "ema8": 5.1,
+    "ema21": 8.8,
+    "sma50": 6.8,
+    "sma200": 42.1,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "CrowdStrike Holdings Inc Stock (CRWD) Opened Up by 5.60% on Dec 8: Drivers Behind the Movement",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUg0TWdwd3AyMUlhX1J5VDhpRWc4VnFZODB4R2VBN1BaV3luSDU1ZnZWS2xCcVpsbTJFSjh0djRrckdSNXpsWkhGMUtuVVItblR3bzUtWG5Pa0JXNkQ0R1VpOUllOElkbnVkaGhOUG0zYzhmNncycXdBbDlobmhkNEFjQmRTcUFJaDE0?oc=5",
+     "time": "2026-12-08T14:47:19+00:00"
+    },
+    {
+     "title": "Jim Cramer\u2019s Club Just Took Profits on CrowdStrike Stock for a 186% Gain",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHMxQ3dQM0dZLTR1UnFaUThsTm5DMzFhcjlrMTdXRjVzc010WTd5SXRIazJ6NmNoc2dqTVVBT3l3eGNnMDlPQTdQZWZUdEp4Qmo0YkNuTmNqQzJ4SldyMDdBWGt3dlhKb3NhUDk0cG1WUnVyT0Y2VXZvZWo1ZlBIalpQc1ctUDZzS0swQklSdFRpRFlQ?oc=5",
+     "time": "2026-12-08T13:53:30+00:00"
+    },
+    {
+     "title": "Tech Futures Rise; Market Nears Bearish Signal",
+     "publisher": "Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLUhjR21JcWJVYmR1SW9hQy1EaTdDelROVWxGcTh1WnBzUDJNdmJyc2pEY2Y2eTJiMDQxUDQ3WUZ3TTBDMEdZdXlYbncxeGphV2liQ1lhd1pud2VMNm1qVzhrdXlpZjMtbWF3MHhKYUtDejRhN3RLSVR1YlhfR1RpcE55WmNMR2hndlZRbG1NbWE4Z3RsREtzaFBORl9wLXBLbTc1TzcxQ0NFcy1QYk5JWmh5Mmd0QWlIWnlxTkdoUVNVQXEwRUVsaWo3WWJha2QwcGo5MzNYcGFia09P?oc=5",
+     "time": "2026-12-08T13:02:00+00:00"
+    },
+    {
+     "title": "CrowdStrike falls into correction territory, with its 50-day average at $244.28 as the key test",
+     "publisher": "JournalArta",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcTlQTlJLVVZxUllFRmV2aDhGSXFoX2RsS0V3V2NSNUZ6TFUxeC1IeTBTWGlkYy1TN0xSRFZpSkxhY3NUMmM0b3htZXJJS1pXcV9vMDg5cHJYM3duQlNTR2owMmt1R3RKaDlvVDIwQlRUV0pOb29GcXRUNlF6R09lR1hVNnZJamZCUm5tSVFiUGR6VEY3QWxLdGVCNzJ5TFRhd2swaG1FamlzcnpOMVJWaTducUU3S09yOV9teHZReWxpaGJkemNObmNWWko?oc=5",
+     "time": "2026-12-08T09:20:12+00:00"
+    },
+    {
+     "title": "The Zacks Analyst Blog Highlights CrowdStrike, Similarweb, Cellebrite, monday.com and MongoDB",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPODV3SHViWHA0NllrZTcyWFRtT21NZ1EyOEtWR1J6SDZKUnVIU053d0tBcktGdDByTHM2U1hVaGM1ejhOdDBXRzFWZGdGWDlZUTJwaGZucXlnWGpTbXU3UzBsLWtvX0ZSalVTNnc4eDl4c0ZRRlJpRVpKZE9EMVQxWEY1VHdTNjVPbXZZSkhvQnZLOTJWYWRydmZkUHlXMkxjbmg2VUF0TkpOQQ?oc=5",
+     "time": "2026-12-08T07:13:00+00:00"
+    },
+    {
+     "title": "CrowdStrike Stock (CRWD) Looks Too Expensive After Climbing More Than 500%",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORncwRDZnREo1U1RIUHhKS2VEekx5N2xFYXJndjZpM0pPdUp1dnpVeW9Uakc3dVZIZVZIZmhQb04za055dmJ4RlZLZ2hhMU1Mc19FTmt3RDROZG9ESUlTd21mMzJXZXNndEdJRV96WFpBNTF4dUladzBIenZvZUwyUGM4T2ctTGYyem8wMURNaEdoQnk1alc0R1MzV3ZCUQ?oc=5",
+     "time": "2026-12-07T23:07:01+00:00"
+    },
+    {
+     "title": "CrowdStrike Holdings (CRWD) Stock Valuation: Why the 66% Premium May Signal Overvaluation",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVWZNVDVuWE1HbUx3cE5Qenl6RUlVTjFsNFJYVHRmbmVNSkVKblhyczB3MHNVdUdvT0VQXzJWQVZmbW1UTXk1anB4MFR5ZGNCRzhKZkpwWlNRY2lfNWhaQ2lPVWlhZjN1TmxfSGl6WWhBUjM4TXIydEkyc2c4clQ4aVJPalpSM2pkLWg5SWkzT0xLV0Z1b1BHVXFISmdqTjhlTS00UjV4UXJVYVVlQWJVMWZ5c0QyajB4WkNveVhfLUpjQQ?oc=5",
+     "time": "2026-12-07T23:05:05+00:00"
+    },
+    {
+     "title": "A Look at CrowdStrike Holdings Inc (CRWD) After 8.2% Decline -- GF Value $147.78 vs Price $245.47",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYjI2MGZUSHpMeDhuTV83ak10dXBtRU1Bd016Q0VFOWRZdlBpRkc5d2JESEhGUG45MWxZVlFQaC1EUVQzYTdMTnFjRHVWNE9qUEZkVGhNN0w4c2xRT2pPdEpWTElxVUNmV0F6dFROeFlFNjhjQ0F1cDU1MFVYVzZmZnhVQ0tlWE5UQ1RuTF9rTlpIeXQzVFpvMEVKTTdtdjRBdjNGeUp3cnMtNTVvTlltNVgxVW9hS3ltMFBiVHVnM09ZQU0?oc=5",
+     "time": "2026-12-07T22:32:30+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "AXON",
+   "name": "Axon",
+   "list": "watchlist",
+   "price": 395.54,
+   "prev_close": 380.47,
+   "change_pct": 4.0,
+   "trigger_change": 4.0,
+   "peak_change": 4.0,
+   "first_seen": "2026-12-08T14:55:58+00:00",
+   "sector": {
+    "etf": "XLI",
+    "name": "Industrials",
+    "price": 165.81,
+    "change_pct": -0.66
+   },
+   "chart": {
+    "ema8": 8.0,
+    "ema21": 11.2,
+    "sma50": 4.8,
+    "sma200": -13.7,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Motorola Solutions downgraded by Northcoast",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazI1TVZHSXo4UEhUUC1xTFpFLTJFeHBSUU5oTEQzOVpGVVBVeEJzOURYVXJ3T0dZcGhYbERCbDRfM1FDckM2dU02Z0xjZE9tSFNNRERVU2tIT3puUFNPSDR1dHk4QkpYanBLX3F0U2MyQ1RKelE3T3RrQUg2OXpXaXNKaTVkc19pMnJaUWdfYw?oc=5",
+     "time": "2026-12-08T12:44:41+00:00"
+    },
+    {
+     "title": "DETX: Liberty Defense appoints Jeff Geygan to board of directors",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZFFsWVVWYi02bXFyU2JhbExPT0VUWU14cFJMZlc0bHF0MTB5T0x4QnI4Z3VZVnBKRzRQaU4xT0hHbkNTdkthTU92d2xyVDlOM1VRNHNUU3E2d0FJbzBId2Y5Vk5scllBeDJOSUoxRlNCMDVwdzdqZWJNdFRibzlwSkJaZk91UlpVVElyRjBNN3ZKU3pWcENjSQ?oc=5",
+     "time": "2026-12-08T12:29:41+00:00"
+    },
+    {
+     "title": "AppLovin (NasdaqGS:APP) Stock Forecast & Analyst Predictions",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qTVl4Y3VBb2FESUhscDlCdjFZN2tmcTZBRlVGTEJtMGpMOUhyY2RmbzVBeGg3NEN0X2txUmY4dURHN2hpY1hKQ005ZEJ6TWZNemhhMERodmJ6TUZmQ1RfTWxhQXpKV1hJd2Zuck9VQjl0UQ?oc=5",
+     "time": "2026-12-08T11:27:39+00:00"
+    },
+    {
+     "title": "AXON Dec 2026 297.500 put (AXON261211P00297500) stock price, news, quote and history",
+     "publisher": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OaHFYTXJwNDFESDlCWTVhNTVKSG5SbEVEN212UmxXRUdJd0FqZkpNcVU3XzJXb0VZOTdFT1c4d2RZX19PZFZ6enBqNkpGY1Q3OF9RSzFNLVVPbXhfNW9lZEhrY0REdw?oc=5",
+     "time": "2026-12-08T09:43:01+00:00"
+    },
+    {
+     "title": "Analysts Offer Insights on Industrial Goods Companies: York Space Systems, Inc. (YSS) and Axon Enterprise (AXON)",
+     "publisher": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOWE1CWnpYakFkT0dNWkdnQUlmVzZxblY2a3NldUV5SkoyZEdsb0ZhSnNINkVncXJCaFozU2FDZ19tR0UtUjgzNTZueFFlWjBfQkx5d0FzbmEwOUt4NEJYV291Y2lKaktGc3dwZFNzZGx0UkRPRF80anRXalVEMlA3OGR4Yi1lS0F4akp4VUlfQnFYREhWM3B1dWkzcFkxWDJXa0dTU0taSlVxNzlGYVAzdnZxSDZvdWZtbjFSZDE5VmtaMjV3NUE2a1ZldEtFbUgtYnp5Sm05U1UyYUMxZ2ZDaVVCTjM0NkhEUGRQUFFzd1dhbXlWaEN6TktXdFE0NHowb0xCeVZ5U0NoNmVYel82ck9SeE8?oc=5",
+     "time": "2026-12-08T03:35:58+00:00"
+    },
+    {
+     "title": "Axon Enterprise, Inc. (AXON) stock price, news, quote and history",
+     "publisher": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjSkdPUWhwOUlZSXhuc2pzWDJuXzFCam54MVhvY1hMQzFkcGhPVE1xRjNHbmRscTY5RVNybk5pdDZjYmdsWWZlRV9iOFB3UEpkRkE?oc=5",
+     "time": "2026-12-08T03:05:55+00:00"
+    },
+    {
+     "title": "Axon Enterprise, Inc. (AXON) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FaFY2blB3Sm1pMS1PY0ZEYlVlaENiTHZ3UXB2YnZPUGhaQm40SHdVdFVzVEtPeXp0cTRGcVZMYTJrY2pvd0N1MWVYS3d0RDdnYnc?oc=5",
+     "time": "2026-12-08T03:04:16+00:00"
+    },
+    {
+     "title": "Does Software Growth Change The Bull Case For Axon (AXON)?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb3RGZURNai0xTjhDUWRoM0NwTVlYUUxhekxkNnFSYVJTY0FQNW9XR0ZFNnROWlMzTkRTSFVUYkNJTlVESGVrMlZGekR6blkxVVY2QVN6YW9mME4xM3hTRGs2bW1zejlhazQtcU9wSWktM1RkZ3BfWnhNNzNUcTBWZlRWUXJhbVdkM2l0NXl4VUgwV3ZHazh1eEhQVVZBUQ?oc=5",
+     "time": "2026-12-08T01:10:00+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "NOW",
+   "name": "ServiceNow",
+   "list": "portfolio",
+   "price": 86.57,
+   "prev_close": 83.49,
+   "change_pct": 3.7,
+   "trigger_change": 3.7,
+   "peak_change": 3.7,
+   "first_seen": "2026-12-08T14:55:58+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 102.33,
+    "change_pct": 3.61
+   },
+   "chart": {
+    "ema8": -1.3,
+    "ema21": -9.0,
+    "sma50": -26.1,
+    "sma200": -23.0,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "ServiceNow (NOW) Lands New Workflow Win On An Undervalued Or Pricey Stock Debate",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTThQWm9Jb2ZYRnBFZ2dBQlVaV1hkbFowTGlWYkQtUS03TV8xZ25rajlLMFBHY0hFMjVCbWQwd3hUUUZYS2tjVlVkejhrUmI3TzdTSHBrN2NmbFRaM2s2RUVOcHR0Y19PbllENnRYbTY3S0NoVkZaSV9uQlBXRGdfNVRmUFIwd280bTQ2UXBDejdWb1JtdnJMWmQ3LXIydjFTWjZJeUZJcmhmc1JJcHlHSGdIMTRpaC1GRDZfMkwxUTNWc2M30gHKAUFVX3lxTE1UV2ZUWjF2RWdCcXFJb2NES2FHWmVka3Zkcm9YdDlKODJodjB2R3pBNTIyXzdySEhCTlkzdUF2TTBjX0gyYmtWa2pKNTRMQ1BfSmVjTjFUTXNZZ2pQMzNHWjZNZ1ppYXpwbVI3c0FpSUstYU9JSl8yZ1Z1YnAyZFA3SHVWOG9IaFdCNDAwdHlXaHRhczBnVDMxQTctS01ySXdfZ0szd2E5SWxxUE1NLUtBMUUyMi1hN1AwOVl4UWpKYmR0ZUVZYjZiVkE?oc=5",
+     "time": "2026-12-08T12:13:16+00:00"
+    },
+    {
+     "title": "ServiceNow vs Workday: Subscription Costs Up 58% vs 14%",
+     "publisher": "FourWeekMBA",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT3Fjb0RiNjlqTzI1aDhoa2hQTjVJMGM3VmhPVVR0eFJCWWQ2QWc0cDhvb04zRUJmWjdaS2I2VUJVR0thbWZDUGN4YWRxbXBHLVVyVUh5N2wwdDQwaGhtamVtQVY1Y0ZfUkpWNUNKWVQzNTNTWkhMd2ozMDdZUTNJd3pyMS1CS28?oc=5",
+     "time": "2026-12-08T10:28:10+00:00"
+    },
+    {
+     "title": "ServiceNow, Inc. (NOW) stock price, news, quote and history",
+     "publisher": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMa1NranhjRW9EMjBkbnJrS28xN1A2WFZIejVjSUc3SDIybHM0aHNmcm9RdmhBbGVkaVI4Rnc4R25UVWxBdndiWWs4R01kVlUz?oc=5",
+     "time": "2026-12-08T10:10:10+00:00"
+    },
+    {
+     "title": "6 Red Days In A Row: ServiceNow Stock Is Down 10%",
+     "publisher": "Trefis",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQnZLOHpDNWhoUFRUdl8xTzZINjBsbFg4b08zTm5nRC04d2UwaHoyUlotVE5ndkY4Y1E1OE1nSEJaZGhDWld5NlJaR1lxX2ZoUjlrOGlCcFoxZkVoV0M1M1RSbUFIVFRnZzR6Vm9BSjUxYnlGc1dXUWJZV2hYdkREdjYyME42Tm5pYUpXZ1A5TXJ4VUpiYVY0M29MekZGZXJiVVYxZTE3QmV3V28?oc=5",
+     "time": "2026-12-08T09:07:12+00:00"
+    },
+    {
+     "title": "US markets now trade 23 hours a day. What now for Japan?",
+     "publisher": "Asia News Network",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHRwOVY2LUotUVNhMEh3dUNOOHhxV1ZZQ3JIZEhwRm1lYmNKalJBVHhlaHRieWsxMXViVVJUR1l6OVVEVXZySUttVmRBNVZuYldhTUZiakxsdjVPTWlXZks4SS1PNzlsNjRYU3VITURLdjNNQ0RjUUR2MS0xTVhIVVVsQ3BjSEU?oc=5",
+     "time": "2026-12-08T03:48:18+00:00"
+    },
+    {
+     "title": "Infosys Limited (INFY.BO) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDY0tycENTWVJqLUZXSDVOUEhrd2JrcVNTVHh6YUliMm94QlJBNjByRTJTNHRmeG5MOWlWSUliRHphZVNvQzdxWXN0TF9pc2hoUDJNWEJR?oc=5",
+     "time": "2026-12-08T02:54:36+00:00"
+    },
+    {
+     "title": "ServiceNow, Inc. (NOWS.TO) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhUmR5UlRtS29yWHNBamMyWjU1cWVqd19zc3M3bC14ODZNOEk5Q29Mc3lzREc3dG5MaFVqX3JoZEtTMWM0Rm1RbzlLUVgtbGotekxaWTN3?oc=5",
+     "time": "2026-12-08T01:12:35+00:00"
+    },
+    {
+     "title": "ServiceNow, Inc. (NOW) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qNDh3Z2F5VzhIS28tOHlnR1NpY2E5RzdGbzI4RXU3aEtZS3ExRngwQ1dnZW1Kd2NyeWxNSmRVTVZFbFY3ZTZUVHMzV3pDUzVG?oc=5",
+     "time": "2026-12-08T00:34:35+00:00"
+    }
+   ],
+   "brief": null
+  }
+ ]
 }
