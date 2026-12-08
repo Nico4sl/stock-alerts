@@ -1,22 +1,22 @@
 {
  "date": "2026-12-08",
  "threshold": 3.0,
- "updated": "2026-12-08T17:07:18+00:00",
+ "updated": "2026-12-08T17:17:19+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 722.23,
-   "change_pct": 0.15
+   "price": 721.96,
+   "change_pct": 0.11
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 646.79,
-   "change_pct": 0.41
+   "price": 646.5,
+   "change_pct": 0.36
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.86,
-   "change_pct": 0.29
+   "price": 80.94,
+   "change_pct": 0.38
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 262.45,
+   "price": 260.85,
    "prev_close": 245.47,
-   "change_pct": 6.9,
+   "change_pct": 6.3,
    "trigger_change": 6.3,
    "peak_change": 7.3,
    "first_seen": "2026-12-08T14:55:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.93,
-    "change_pct": 3.21
+    "price": 101.83,
+    "change_pct": 3.11
    },
    "chart": {
-    "ema8": 5.6,
-    "ema21": 9.4,
-    "sma50": 7.4,
-    "sma200": 42.9,
+    "ema8": 5.1,
+    "ema21": 8.8,
+    "sma50": 6.8,
+    "sma200": 42.1,
     "momentum": true
    },
    "headlines": [
@@ -96,101 +96,26 @@
    "brief": "2026-12-08-CRWD"
   },
   {
-   "symbol": "NBIS",
-   "name": "Nebius",
-   "list": "portfolio",
-   "price": 90.48,
-   "prev_close": 93.71,
-   "change_pct": -3.4,
-   "trigger_change": -4.3,
-   "peak_change": -4.3,
-   "first_seen": "2026-12-08T15:41:24+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 101.93,
-    "change_pct": 3.21
-   },
-   "chart": {
-    "ema8": -7.7,
-    "ema21": -17.5,
-    "sma50": -40.8,
-    "sma200": -49.7,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Neocloud Projects \u201cHave Slipped.\u201d Microsoft Has a $17.4 Billion Nebius Contract Riding on Them",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZWNQYmR0X3VLN05DYlZGeFFlSU43M1VYMGpFQTdTc3Q4Nlo2RUpiLVNjcTJ6Q0tTMUQ3VFhQX0o1cG5wRW9rbFk5SXFHR3pHQW1Ld1hFcmN0TGIyNEk5SGNmcFdUTnZQMjZJY09WM2hCS1lKZnByVTRvSTkwSDA5T2gxUUVrZTVfR2x6YkItRDlXRVgtVTVMTTdVaVVIMU1uVkdFUA?oc=5",
-     "time": "2026-12-08T15:35:40+00:00"
-    },
-    {
-     "title": "Nebius Stock Dips 61% in the Past 3 Months: Buy, Hold or Offload?",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWl90UkRTMjQyZE9fTjhvakhUU0hsZFl5WUlyUTBCRDV0VjNUMDNtUmUxNGlZN2NXQ2VJUGlxMFY2dDhuN1lxeDZibTZrVmdZTWdIVlNsLWhLX2FCREFiS1hQOGI4WVJxSEdIMVo3Q0JDeFp1dWRxOS1qME51UHk0a3cwVENKZ1JwSXJTRjNaRDhaT1dFZ1dTRmZnZTdLZlVhVlAwQ3FKQzNlNHRodm00eTFrMkNWNmY2?oc=5",
-     "time": "2026-12-08T14:17:00+00:00"
-    },
-    {
-     "title": "D.A. Davidson's Gil Luria Cut His Nebius Target in Half. Down 33% in a Month, Can Nebius Get Back to $150?",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd05kUnZ3Q2NZQkdCRE9rWXYzN0I1RU5oQUwzazVETWhELXF1ODRJcWRFTG9ha2wtYklkbnFyMW1DQlVwQ0s3aW1BVmZlT1Z5S1cwR1FVX0pWbXNFMG51aDRaWGlPbDk4UzRuaUdBdFpUTFdIMTQ4NC0tb0ZkOVNRRFVCUy04MEJwNk9PSGpqRndHUUVFalE4MFZ1ZGJvbjNNbk14eWZDV3pyaG9WRFl0TWwwcGZjcjFYX1NMRXJxVGtrLTFTYnRYQ3BVZjNLMlJDYjduQnpJbHg3RkE?oc=5",
-     "time": "2026-12-08T14:02:00+00:00"
-    },
-    {
-     "title": "Can CoreWeave's $9.5B Financing Push Ease Its Funding Concerns?",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRUlpOVptNEw2Z2pKaGZ6dzJocHBqSzh6UTdaeUZUM3Z3RnlYTGNPMlJFcVFRUy1yX0trMFlVdVdKWTgtMUJWc3hmNGtsWmtobE50LWxmSDFBeWttSFFjOWlnN0hMZUVTbi1Ja0tpaHNPbDdsaWpVOWtVZGlRYjJ0TmNseTRweTNOdWM2emd4Ync0M2FESVZCZlluYV8wODkyc0ZDeGFzWWVLTEF5U19MdHpaeFNFTHZF?oc=5",
-     "time": "2026-12-08T13:31:00+00:00"
-    },
-    {
-     "title": "Nebius: 0.7x Backlog Is Ridiculous (NASDAQ:NBIS)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HZlVxaG82YWcxZVRRZnN2WGQwVmgzMGE4WVlCVnU3RjdSMGRpWl92VV9Lc2lJTlByRERHV041eDZMOHdRYndjcXV2RUJ5QS1RZ0gzNjBiM002N0NadHZyZ2Y5TmhEcUI2eWE0TEtnQWoyWmp0MDNGYUtKbTdKRXM?oc=5",
-     "time": "2026-12-08T13:18:42+00:00"
-    },
-    {
-     "title": "Nebius Stock Faces AI Spending Cut And Financing Pressure",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa00zWHhPRTBqU25MTmhjTDNxdmVUUDk5WTBXc0ljT0FyVFF4dzdna01VclpDejRnSHFpNFdLcWFTamVXZUM2TjIwUVhmN3pWQkJTdFZJRmhBemxDeHFtSTY2bXF4amZpTjdhblBjYjgxTVhCZW9velNzY21VUnc3YjBnOUVWVjZocTZnbXI2Y0Zvc0czMEtReEh1ZDQtajQzbldaVEw0OGdOV3FaaGNlanFrNG1mTE5qcGZhVWo4NGtaamFjWFc40gHMAUFVX3lxTE8yWGRrUy1IQXM4bXpqcmxpTmF5dHh3cVNaT3I4TXFkMXgtc3p2d3B3QTdFSkc2UkVfaThHV252UTUwRG44bUNNZTJYbThFdmdWaElwWm42V0k1U1IzcnNBX1YxRHROVGRuSnpEU3lKWDV5NjROemFGOHZmUHBIQ0R3V2JQSFdfYnc4RTZSQmQwMlhQeENkZlF2djJYQm9vUUpDSE5IRTJodXdiNlBqX0J5UHdHSTZUQ1lzRjdzLVFXYUNWSENPOGEySU9mVQ?oc=5",
-     "time": "2026-12-08T13:13:07+00:00"
-    },
-    {
-     "title": "CRWV, NBIS, IREN: Why Neocloud Stocks Are Rising in Premarket Today",
-     "publisher": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNURDZXg0ZXdYOGRUT1dtc2VQRzBweXJyanB3R3FjdllJVmFzOV96LVFQeXNRZG84Z2hqeWVLSFZ4d1NNRDAwTkE3MDlSVTM1SFpUOUlncS1Mc3VLdGtNQTE5eTJSLWFvUl9KQi0ycHlDc1BpQ0pwdG1nYk9OTlJBenFVNEdxTEp1dkJTZUItTFpxU0FKMUF3SGdR?oc=5",
-     "time": "2026-12-08T12:37:00+00:00"
-    },
-    {
-     "title": "Nebius Second-Quarter Revenue Exceeds Estimates Amid Robust AI Cloud Gains",
-     "publisher": "marketscreener.com",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON2swVGRPTUYyX0pzVmNCMFY3U1Z3SzlGTWhzTDRRM2hiMWEyYTRfQUVkRTNqZUV3RUpwSlZJM0JvVGR5ZXZxWmhra1BGRERCNHRpVWxIaWxiYXRkZU5EUWpTUHpjUHhmQWdTSkJRTXN3MzJnTDRRZWVRU2l2aGs3dkN6UjJUa291bkFzelVyaVZObFItVS1xZTNRSDl3S0tBN054R2xUb0ZGUS02R1ZYSm1sb2ZOX0lEMU41c252NUdPMjV1VkE?oc=5",
-     "time": "2026-12-08T11:29:54+00:00"
-    }
-   ],
-   "brief": "2026-12-08-NBIS"
-  },
-  {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 401.73,
+   "price": 403.74,
    "prev_close": 389.04,
-   "change_pct": 3.3,
+   "change_pct": 3.8,
    "trigger_change": 3.5,
    "peak_change": 5.5,
    "first_seen": "2026-12-08T15:31:15+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.93,
-    "change_pct": 3.21
+    "price": 101.83,
+    "change_pct": 3.11
    },
    "chart": {
-    "ema8": 1.0,
-    "ema21": 5.3,
-    "sma50": 23.2,
-    "sma200": -0.5,
+    "ema8": 1.3,
+    "ema21": 5.8,
+    "sma50": 23.8,
+    "sma200": 0.0,
     "momentum": true
    },
    "headlines": [
@@ -246,101 +171,101 @@
    "brief": "2026-12-08-APP"
   },
   {
-   "symbol": "AXON",
-   "name": "Axon",
-   "list": "watchlist",
-   "price": 383.62,
-   "prev_close": 380.47,
-   "change_pct": 0.8,
-   "trigger_change": 4.0,
-   "peak_change": 4.0,
-   "first_seen": "2026-12-08T14:55:58+00:00",
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "list": "portfolio",
+   "price": 90.57,
+   "prev_close": 93.71,
+   "change_pct": -3.4,
+   "trigger_change": -4.3,
+   "peak_change": -4.3,
+   "first_seen": "2026-12-08T15:41:24+00:00",
    "sector": {
-    "etf": "XLI",
-    "name": "Industrials",
-    "price": 165.79,
-    "change_pct": -0.67
+    "etf": "IGV",
+    "name": "Software",
+    "price": 101.83,
+    "change_pct": 3.11
    },
    "chart": {
-    "ema8": 5.5,
-    "ema21": 8.2,
-    "sma50": 1.7,
-    "sma200": -16.3,
-    "momentum": true
+    "ema8": -7.6,
+    "ema21": -17.4,
+    "sma50": -40.8,
+    "sma200": -49.6,
+    "momentum": false
    },
    "headlines": [
     {
-     "title": "Motorola Solutions downgraded by Northcoast",
-     "publisher": "Quantisnow",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazI1TVZHSXo4UEhUUC1xTFpFLTJFeHBSUU5oTEQzOVpGVVBVeEJzOURYVXJ3T0dZcGhYbERCbDRfM1FDckM2dU02Z0xjZE9tSFNNRERVU2tIT3puUFNPSDR1dHk4QkpYanBLX3F0U2MyQ1RKelE3T3RrQUg2OXpXaXNKaTVkc19pMnJaUWdfYw?oc=5",
-     "time": "2026-12-08T12:44:41+00:00"
+     "title": "Neocloud Projects \u201cHave Slipped.\u201d Microsoft Has a $17.4 Billion Nebius Contract Riding on Them",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZWNQYmR0X3VLN05DYlZGeFFlSU43M1VYMGpFQTdTc3Q4Nlo2RUpiLVNjcTJ6Q0tTMUQ3VFhQX0o1cG5wRW9rbFk5SXFHR3pHQW1Ld1hFcmN0TGIyNEk5SGNmcFdUTnZQMjZJY09WM2hCS1lKZnByVTRvSTkwSDA5T2gxUUVrZTVfR2x6YkItRDlXRVgtVTVMTTdVaVVIMU1uVkdFUA?oc=5",
+     "time": "2026-12-08T15:35:40+00:00"
     },
     {
-     "title": "DETX: Liberty Defense appoints Jeff Geygan to board of directors",
-     "publisher": "Quantisnow",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZFFsWVVWYi02bXFyU2JhbExPT0VUWU14cFJMZlc0bHF0MTB5T0x4QnI4Z3VZVnBKRzRQaU4xT0hHbkNTdkthTU92d2xyVDlOM1VRNHNUU3E2d0FJbzBId2Y5Vk5scllBeDJOSUoxRlNCMDVwdzdqZWJNdFRibzlwSkJaZk91UlpVVElyRjBNN3ZKU3pWcENjSQ?oc=5",
-     "time": "2026-12-08T12:29:41+00:00"
+     "title": "Nebius Stock Dips 61% in the Past 3 Months: Buy, Hold or Offload?",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWl90UkRTMjQyZE9fTjhvakhUU0hsZFl5WUlyUTBCRDV0VjNUMDNtUmUxNGlZN2NXQ2VJUGlxMFY2dDhuN1lxeDZibTZrVmdZTWdIVlNsLWhLX2FCREFiS1hQOGI4WVJxSEdIMVo3Q0JDeFp1dWRxOS1qME51UHk0a3cwVENKZ1JwSXJTRjNaRDhaT1dFZ1dTRmZnZTdLZlVhVlAwQ3FKQzNlNHRodm00eTFrMkNWNmY2?oc=5",
+     "time": "2026-12-08T14:17:00+00:00"
     },
     {
-     "title": "AppLovin (NasdaqGS:APP) Stock Forecast & Analyst Predictions",
+     "title": "D.A. Davidson's Gil Luria Cut His Nebius Target in Half. Down 33% in a Month, Can Nebius Get Back to $150?",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd05kUnZ3Q2NZQkdCRE9rWXYzN0I1RU5oQUwzazVETWhELXF1ODRJcWRFTG9ha2wtYklkbnFyMW1DQlVwQ0s3aW1BVmZlT1Z5S1cwR1FVX0pWbXNFMG51aDRaWGlPbDk4UzRuaUdBdFpUTFdIMTQ4NC0tb0ZkOVNRRFVCUy04MEJwNk9PSGpqRndHUUVFalE4MFZ1ZGJvbjNNbk14eWZDV3pyaG9WRFl0TWwwcGZjcjFYX1NMRXJxVGtrLTFTYnRYQ3BVZjNLMlJDYjduQnpJbHg3RkE?oc=5",
+     "time": "2026-12-08T14:02:00+00:00"
+    },
+    {
+     "title": "Can CoreWeave's $9.5B Financing Push Ease Its Funding Concerns?",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRUlpOVptNEw2Z2pKaGZ6dzJocHBqSzh6UTdaeUZUM3Z3RnlYTGNPMlJFcVFRUy1yX0trMFlVdVdKWTgtMUJWc3hmNGtsWmtobE50LWxmSDFBeWttSFFjOWlnN0hMZUVTbi1Ja0tpaHNPbDdsaWpVOWtVZGlRYjJ0TmNseTRweTNOdWM2emd4Ync0M2FESVZCZlluYV8wODkyc0ZDeGFzWWVLTEF5U19MdHpaeFNFTHZF?oc=5",
+     "time": "2026-12-08T13:31:00+00:00"
+    },
+    {
+     "title": "Nebius: 0.7x Backlog Is Ridiculous (NASDAQ:NBIS)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HZlVxaG82YWcxZVRRZnN2WGQwVmgzMGE4WVlCVnU3RjdSMGRpWl92VV9Lc2lJTlByRERHV041eDZMOHdRYndjcXV2RUJ5QS1RZ0gzNjBiM002N0NadHZyZ2Y5TmhEcUI2eWE0TEtnQWoyWmp0MDNGYUtKbTdKRXM?oc=5",
+     "time": "2026-12-08T13:18:42+00:00"
+    },
+    {
+     "title": "Nebius Stock Faces AI Spending Cut And Financing Pressure",
      "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qTVl4Y3VBb2FESUhscDlCdjFZN2tmcTZBRlVGTEJtMGpMOUhyY2RmbzVBeGg3NEN0X2txUmY4dURHN2hpY1hKQ005ZEJ6TWZNemhhMERodmJ6TUZmQ1RfTWxhQXpKV1hJd2Zuck9VQjl0UQ?oc=5",
-     "time": "2026-12-08T11:27:39+00:00"
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa00zWHhPRTBqU25MTmhjTDNxdmVUUDk5WTBXc0ljT0FyVFF4dzdna01VclpDejRnSHFpNFdLcWFTamVXZUM2TjIwUVhmN3pWQkJTdFZJRmhBemxDeHFtSTY2bXF4amZpTjdhblBjYjgxTVhCZW9velNzY21VUnc3YjBnOUVWVjZocTZnbXI2Y0Zvc0czMEtReEh1ZDQtajQzbldaVEw0OGdOV3FaaGNlanFrNG1mTE5qcGZhVWo4NGtaamFjWFc40gHMAUFVX3lxTE8yWGRrUy1IQXM4bXpqcmxpTmF5dHh3cVNaT3I4TXFkMXgtc3p2d3B3QTdFSkc2UkVfaThHV252UTUwRG44bUNNZTJYbThFdmdWaElwWm42V0k1U1IzcnNBX1YxRHROVGRuSnpEU3lKWDV5NjROemFGOHZmUHBIQ0R3V2JQSFdfYnc4RTZSQmQwMlhQeENkZlF2djJYQm9vUUpDSE5IRTJodXdiNlBqX0J5UHdHSTZUQ1lzRjdzLVFXYUNWSENPOGEySU9mVQ?oc=5",
+     "time": "2026-12-08T13:13:07+00:00"
     },
     {
-     "title": "AXON261211P00275000 Interactive Stock Chart | AXON Dec 2026 275.000 put Stock",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzQkxRNUV2bUk1MDBFVXJCUUFCMnQ5VWppWVh2enAyclJmN2ZnanJKTnVZdFNLeG1GQk9xV05tcF82MjVJMU15Nzh3bjhVdFdhN2JMNnhUMmZuN0JVNGNmcA?oc=5",
-     "time": "2026-12-08T09:44:50+00:00"
+     "title": "CRWV, NBIS, IREN: Why Neocloud Stocks Are Rising in Premarket Today",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNURDZXg0ZXdYOGRUT1dtc2VQRzBweXJyanB3R3FjdllJVmFzOV96LVFQeXNRZG84Z2hqeWVLSFZ4d1NNRDAwTkE3MDlSVTM1SFpUOUlncS1Mc3VLdGtNQTE5eTJSLWFvUl9KQi0ycHlDc1BpQ0pwdG1nYk9OTlJBenFVNEdxTEp1dkJTZUItTFpxU0FKMUF3SGdR?oc=5",
+     "time": "2026-12-08T12:37:00+00:00"
     },
     {
-     "title": "Analysts Offer Insights on Industrial Goods Companies: York Space Systems, Inc. (YSS) and Axon Enterprise (AXON)",
-     "publisher": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOWE1CWnpYakFkT0dNWkdnQUlmVzZxblY2a3NldUV5SkoyZEdsb0ZhSnNINkVncXJCaFozU2FDZ19tR0UtUjgzNTZueFFlWjBfQkx5d0FzbmEwOUt4NEJYV291Y2lKaktGc3dwZFNzZGx0UkRPRF80anRXalVEMlA3OGR4Yi1lS0F4akp4VUlfQnFYREhWM3B1dWkzcFkxWDJXa0dTU0taSlVxNzlGYVAzdnZxSDZvdWZtbjFSZDE5VmtaMjV3NUE2a1ZldEtFbUgtYnp5Sm05U1UyYUMxZ2ZDaVVCTjM0NkhEUGRQUFFzd1dhbXlWaEN6TktXdFE0NHowb0xCeVZ5U0NoNmVYel82ck9SeE8?oc=5",
-     "time": "2026-12-08T03:35:58+00:00"
-    },
-    {
-     "title": "Axon Enterprise, Inc. (AXON) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FaFY2blB3Sm1pMS1PY0ZEYlVlaENiTHZ3UXB2YnZPUGhaQm40SHdVdFVzVEtPeXp0cTRGcVZMYTJrY2pvd0N1MWVYS3d0RDdnYnc?oc=5",
-     "time": "2026-12-08T03:04:16+00:00"
-    },
-    {
-     "title": "Axon Enterprise, Inc. (AXON) stock price, news, quote and history",
-     "publisher": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjSkdPUWhwOUlZSXhuc2pzWDJuXzFCam54MVhvY1hMQzFkcGhPVE1xRjNHbmRscTY5RVNybk5pdDZjYmdsWWZlRV9iOFB3UEpkRkE?oc=5",
-     "time": "2026-12-08T02:20:01+00:00"
-    },
-    {
-     "title": "Does Software Growth Change The Bull Case For Axon (AXON)?",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb3RGZURNai0xTjhDUWRoM0NwTVlYUUxhekxkNnFSYVJTY0FQNW9XR0ZFNnROWlMzTkRTSFVUYkNJTlVESGVrMlZGekR6blkxVVY2QVN6YW9mME4xM3hTRGs2bW1zejlhazQtcU9wSWktM1RkZ3BfWnhNNzNUcTBWZlRWUXJhbVdkM2l0NXl4VUgwV3ZHazh1eEhQVVZBUQ?oc=5",
-     "time": "2026-12-08T01:10:00+00:00"
+     "title": "Nebius Second-Quarter Revenue Exceeds Estimates Amid Robust AI Cloud Gains",
+     "publisher": "marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON2swVGRPTUYyX0pzVmNCMFY3U1Z3SzlGTWhzTDRRM2hiMWEyYTRfQUVkRTNqZUV3RUpwSlZJM0JvVGR5ZXZxWmhra1BGRERCNHRpVWxIaWxiYXRkZU5EUWpTUHpjUHhmQWdTSkJRTXN3MzJnTDRRZWVRU2l2aGs3dkN6UjJUa291bkFzelVyaVZObFItVS1xZTNRSDl3S0tBN054R2xUb0ZGUS02R1ZYSm1sb2ZOX0lEMU41c252NUdPMjV1VkE?oc=5",
+     "time": "2026-12-08T11:29:54+00:00"
     }
    ],
-   "brief": "2026-12-08-AXON"
+   "brief": "2026-12-08-NBIS"
   },
   {
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 84.05,
+   "price": 84.22,
    "prev_close": 83.49,
-   "change_pct": 0.7,
+   "change_pct": 0.9,
    "trigger_change": 3.7,
    "peak_change": 4.2,
    "first_seen": "2026-12-08T14:55:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.93,
-    "change_pct": 3.21
+    "price": 101.83,
+    "change_pct": 3.11
    },
    "chart": {
-    "ema8": -3.6,
-    "ema21": -11.4,
-    "sma50": -28.2,
-    "sma200": -25.2,
+    "ema8": -3.4,
+    "ema21": -11.2,
+    "sma50": -28.1,
+    "sma200": -25.1,
     "momentum": false
    },
    "headlines": [
@@ -394,6 +319,81 @@
     }
    ],
    "brief": "2026-12-08-NOW"
+  },
+  {
+   "symbol": "AXON",
+   "name": "Axon",
+   "list": "watchlist",
+   "price": 382.85,
+   "prev_close": 380.47,
+   "change_pct": 0.6,
+   "trigger_change": 4.0,
+   "peak_change": 4.0,
+   "first_seen": "2026-12-08T14:55:58+00:00",
+   "sector": {
+    "etf": "XLI",
+    "name": "Industrials",
+    "price": 165.78,
+    "change_pct": -0.67
+   },
+   "chart": {
+    "ema8": 5.3,
+    "ema21": 8.0,
+    "sma50": 1.5,
+    "sma200": -16.5,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Motorola Solutions downgraded by Northcoast",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazI1TVZHSXo4UEhUUC1xTFpFLTJFeHBSUU5oTEQzOVpGVVBVeEJzOURYVXJ3T0dZcGhYbERCbDRfM1FDckM2dU02Z0xjZE9tSFNNRERVU2tIT3puUFNPSDR1dHk4QkpYanBLX3F0U2MyQ1RKelE3T3RrQUg2OXpXaXNKaTVkc19pMnJaUWdfYw?oc=5",
+     "time": "2026-12-08T12:44:41+00:00"
+    },
+    {
+     "title": "DETX: Liberty Defense appoints Jeff Geygan to board of directors",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZFFsWVVWYi02bXFyU2JhbExPT0VUWU14cFJMZlc0bHF0MTB5T0x4QnI4Z3VZVnBKRzRQaU4xT0hHbkNTdkthTU92d2xyVDlOM1VRNHNUU3E2d0FJbzBId2Y5Vk5scllBeDJOSUoxRlNCMDVwdzdqZWJNdFRibzlwSkJaZk91UlpVVElyRjBNN3ZKU3pWcENjSQ?oc=5",
+     "time": "2026-12-08T12:29:41+00:00"
+    },
+    {
+     "title": "AppLovin (NasdaqGS:APP) Stock Forecast & Analyst Predictions",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qTVl4Y3VBb2FESUhscDlCdjFZN2tmcTZBRlVGTEJtMGpMOUhyY2RmbzVBeGg3NEN0X2txUmY4dURHN2hpY1hKQ005ZEJ6TWZNemhhMERodmJ6TUZmQ1RfTWxhQXpKV1hJd2Zuck9VQjl0UQ?oc=5",
+     "time": "2026-12-08T11:27:39+00:00"
+    },
+    {
+     "title": "AXON261211P00275000 Interactive Stock Chart | AXON Dec 2026 275.000 put Stock",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzQkxRNUV2bUk1MDBFVXJCUUFCMnQ5VWppWVh2enAyclJmN2ZnanJKTnVZdFNLeG1GQk9xV05tcF82MjVJMU15Nzh3bjhVdFdhN2JMNnhUMmZuN0JVNGNmcA?oc=5",
+     "time": "2026-12-08T09:44:50+00:00"
+    },
+    {
+     "title": "Analysts Offer Insights on Industrial Goods Companies: York Space Systems, Inc. (YSS) and Axon Enterprise (AXON)",
+     "publisher": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOWE1CWnpYakFkT0dNWkdnQUlmVzZxblY2a3NldUV5SkoyZEdsb0ZhSnNINkVncXJCaFozU2FDZ19tR0UtUjgzNTZueFFlWjBfQkx5d0FzbmEwOUt4NEJYV291Y2lKaktGc3dwZFNzZGx0UkRPRF80anRXalVEMlA3OGR4Yi1lS0F4akp4VUlfQnFYREhWM3B1dWkzcFkxWDJXa0dTU0taSlVxNzlGYVAzdnZxSDZvdWZtbjFSZDE5VmtaMjV3NUE2a1ZldEtFbUgtYnp5Sm05U1UyYUMxZ2ZDaVVCTjM0NkhEUGRQUFFzd1dhbXlWaEN6TktXdFE0NHowb0xCeVZ5U0NoNmVYel82ck9SeE8?oc=5",
+     "time": "2026-12-08T03:35:58+00:00"
+    },
+    {
+     "title": "Axon Enterprise, Inc. (AXON) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FaFY2blB3Sm1pMS1PY0ZEYlVlaENiTHZ3UXB2YnZPUGhaQm40SHdVdFVzVEtPeXp0cTRGcVZMYTJrY2pvd0N1MWVYS3d0RDdnYnc?oc=5",
+     "time": "2026-12-08T03:04:16+00:00"
+    },
+    {
+     "title": "Axon Enterprise, Inc. (AXON) stock price, news, quote and history",
+     "publisher": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjSkdPUWhwOUlZSXhuc2pzWDJuXzFCam54MVhvY1hMQzFkcGhPVE1xRjNHbmRscTY5RVNybk5pdDZjYmdsWWZlRV9iOFB3UEpkRkE?oc=5",
+     "time": "2026-12-08T02:20:01+00:00"
+    },
+    {
+     "title": "Does Software Growth Change The Bull Case For Axon (AXON)?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb3RGZURNai0xTjhDUWRoM0NwTVlYUUxhekxkNnFSYVJTY0FQNW9XR0ZFNnROWlMzTkRTSFVUYkNJTlVESGVrMlZGekR6blkxVVY2QVN6YW9mME4xM3hTRGs2bW1zejlhazQtcU9wSWktM1RkZ3BfWnhNNzNUcTBWZlRWUXJhbVdkM2l0NXl4VUgwV3ZHazh1eEhQVVZBUQ?oc=5",
+     "time": "2026-12-08T01:10:00+00:00"
+    }
+   ],
+   "brief": "2026-12-08-AXON"
   }
  ]
 }
