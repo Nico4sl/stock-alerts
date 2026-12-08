@@ -1,22 +1,22 @@
 {
  "date": "2026-12-08",
  "threshold": 3.0,
- "updated": "2026-12-08T16:21:58+00:00",
+ "updated": "2026-12-08T16:27:01+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 720.4,
-   "change_pct": -0.1
+   "price": 720.31,
+   "change_pct": -0.12
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 645.09,
-   "change_pct": 0.14
+   "price": 645.18,
+   "change_pct": 0.16
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.95,
-   "change_pct": 0.4
+   "price": 80.92,
+   "change_pct": 0.37
   }
  },
  "movers": [
@@ -24,7 +24,7 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 261.64,
+   "price": 261.62,
    "prev_close": 245.47,
    "change_pct": 6.6,
    "trigger_change": 6.3,
@@ -33,8 +33,8 @@
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.75,
-    "change_pct": 3.03
+    "price": 101.71,
+    "change_pct": 2.99
    },
    "chart": {
     "ema8": 5.3,
@@ -99,23 +99,23 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 410.26,
+   "price": 405.19,
    "prev_close": 389.04,
-   "change_pct": 5.5,
+   "change_pct": 4.2,
    "trigger_change": 3.5,
    "peak_change": 5.5,
    "first_seen": "2026-12-08T15:31:15+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.75,
-    "change_pct": 3.03
+    "price": 101.71,
+    "change_pct": 2.99
    },
    "chart": {
-    "ema8": 2.6,
-    "ema21": 7.3,
-    "sma50": 25.7,
-    "sma200": 1.6,
+    "ema8": 1.6,
+    "ema21": 6.1,
+    "sma50": 24.2,
+    "sma200": 0.4,
     "momentum": true
    },
    "headlines": [
@@ -174,23 +174,23 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 89.77,
+   "price": 90.26,
    "prev_close": 93.71,
-   "change_pct": -4.2,
+   "change_pct": -3.7,
    "trigger_change": -4.3,
    "peak_change": -4.3,
    "first_seen": "2026-12-08T15:41:24+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.75,
-    "change_pct": 3.03
+    "price": 101.71,
+    "change_pct": 2.99
    },
    "chart": {
-    "ema8": -8.3,
-    "ema21": -18.1,
-    "sma50": -41.3,
-    "sma200": -50.1,
+    "ema8": -7.9,
+    "ema21": -17.7,
+    "sma50": -41.0,
+    "sma200": -49.8,
     "momentum": false
    },
    "headlines": [
@@ -246,101 +246,26 @@
    "brief": "2026-12-08-NBIS"
   },
   {
-   "symbol": "AXON",
-   "name": "Axon",
-   "list": "watchlist",
-   "price": 385.48,
-   "prev_close": 380.47,
-   "change_pct": 1.3,
-   "trigger_change": 4.0,
-   "peak_change": 4.0,
-   "first_seen": "2026-12-08T14:55:58+00:00",
-   "sector": {
-    "etf": "XLI",
-    "name": "Industrials",
-    "price": 165.3,
-    "change_pct": -0.96
-   },
-   "chart": {
-    "ema8": 5.9,
-    "ema21": 8.7,
-    "sma50": 2.2,
-    "sma200": -15.9,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "Motorola Solutions downgraded by Northcoast",
-     "publisher": "Quantisnow",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazI1TVZHSXo4UEhUUC1xTFpFLTJFeHBSUU5oTEQzOVpGVVBVeEJzOURYVXJ3T0dZcGhYbERCbDRfM1FDckM2dU02Z0xjZE9tSFNNRERVU2tIT3puUFNPSDR1dHk4QkpYanBLX3F0U2MyQ1RKelE3T3RrQUg2OXpXaXNKaTVkc19pMnJaUWdfYw?oc=5",
-     "time": "2026-12-08T12:44:41+00:00"
-    },
-    {
-     "title": "AppLovin (NasdaqGS:APP) Stock Forecast & Analyst Predictions",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qTVl4Y3VBb2FESUhscDlCdjFZN2tmcTZBRlVGTEJtMGpMOUhyY2RmbzVBeGg3NEN0X2txUmY4dURHN2hpY1hKQ005ZEJ6TWZNemhhMERodmJ6TUZmQ1RfTWxhQXpKV1hJd2Zuck9VQjl0UQ?oc=5",
-     "time": "2026-12-08T11:27:39+00:00"
-    },
-    {
-     "title": "AXON Dec 2027 320.000 put (AXON271217P00320000) stock price, news, quote and history",
-     "publisher": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yVXJfbUZNUlJhRE9iX01IUVpoVW0tYlRXMTlBTEhuRDFGQXBkWUxhbUxFT3hhTGdVaVA4UFFoSzR3WkNaaFVHUGR5Y0QzNEt5MHVILWR3MnREY2ZUOWJrX3BBdWk2QQ?oc=5",
-     "time": "2026-12-08T10:53:46+00:00"
-    },
-    {
-     "title": "Analysts Offer Insights on Industrial Goods Companies: York Space Systems, Inc. (YSS) and Axon Enterprise (AXON)",
-     "publisher": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOWE1CWnpYakFkT0dNWkdnQUlmVzZxblY2a3NldUV5SkoyZEdsb0ZhSnNINkVncXJCaFozU2FDZ19tR0UtUjgzNTZueFFlWjBfQkx5d0FzbmEwOUt4NEJYV291Y2lKaktGc3dwZFNzZGx0UkRPRF80anRXalVEMlA3OGR4Yi1lS0F4akp4VUlfQnFYREhWM3B1dWkzcFkxWDJXa0dTU0taSlVxNzlGYVAzdnZxSDZvdWZtbjFSZDE5VmtaMjV3NUE2a1ZldEtFbUgtYnp5Sm05U1UyYUMxZ2ZDaVVCTjM0NkhEUGRQUFFzd1dhbXlWaEN6TktXdFE0NHowb0xCeVZ5U0NoNmVYel82ck9SeE8?oc=5",
-     "time": "2026-12-08T03:35:58+00:00"
-    },
-    {
-     "title": "Axon Enterprise, Inc. (AXON) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FaFY2blB3Sm1pMS1PY0ZEYlVlaENiTHZ3UXB2YnZPUGhaQm40SHdVdFVzVEtPeXp0cTRGcVZMYTJrY2pvd0N1MWVYS3d0RDdnYnc?oc=5",
-     "time": "2026-12-08T03:04:16+00:00"
-    },
-    {
-     "title": "Axon Enterprise, Inc. (AXON) stock price, news, quote and history",
-     "publisher": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjSkdPUWhwOUlZSXhuc2pzWDJuXzFCam54MVhvY1hMQzFkcGhPVE1xRjNHbmRscTY5RVNybk5pdDZjYmdsWWZlRV9iOFB3UEpkRkE?oc=5",
-     "time": "2026-12-08T02:20:01+00:00"
-    },
-    {
-     "title": "Does Software Growth Change The Bull Case For Axon (AXON)?",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb3RGZURNai0xTjhDUWRoM0NwTVlYUUxhekxkNnFSYVJTY0FQNW9XR0ZFNnROWlMzTkRTSFVUYkNJTlVESGVrMlZGekR6blkxVVY2QVN6YW9mME4xM3hTRGs2bW1zejlhazQtcU9wSWktM1RkZ3BfWnhNNzNUcTBWZlRWUXJhbVdkM2l0NXl4VUgwV3ZHazh1eEhQVVZBUQ?oc=5",
-     "time": "2026-12-08T01:10:00+00:00"
-    },
-    {
-     "title": "AXON261211P00340000 Interactive Stock Chart | AXON Dec 2026 340.000 put Stock",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TTXc2OWpDUlpxYTRaQ2ZuM3hYbkdmdHAyZ3Y1MUhBcE5FTmxOS2dTLWtfYzFSQUJiWlpIWHR6dDRBTFFSX1JoMUltSGJObS1feWhxM1FIZ2JGNkZ1N3ladA?oc=5",
-     "time": "2026-12-07T23:38:46+00:00"
-    }
-   ],
-   "brief": "2026-12-08-AXON"
-  },
-  {
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 84.57,
+   "price": 84.33,
    "prev_close": 83.49,
-   "change_pct": 1.3,
+   "change_pct": 1.0,
    "trigger_change": 3.7,
    "peak_change": 4.2,
    "first_seen": "2026-12-08T14:55:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.75,
-    "change_pct": 3.03
+    "price": 101.71,
+    "change_pct": 2.99
    },
    "chart": {
-    "ema8": -3.1,
-    "ema21": -10.9,
-    "sma50": -27.8,
-    "sma200": -24.8,
+    "ema8": -3.3,
+    "ema21": -11.1,
+    "sma50": -28.0,
+    "sma200": -25.0,
     "momentum": false
    },
    "headlines": [
@@ -394,6 +319,81 @@
     }
    ],
    "brief": "2026-12-08-NOW"
+  },
+  {
+   "symbol": "AXON",
+   "name": "Axon",
+   "list": "watchlist",
+   "price": 383.0,
+   "prev_close": 380.47,
+   "change_pct": 0.7,
+   "trigger_change": 4.0,
+   "peak_change": 4.0,
+   "first_seen": "2026-12-08T14:55:58+00:00",
+   "sector": {
+    "etf": "XLI",
+    "name": "Industrials",
+    "price": 165.31,
+    "change_pct": -0.96
+   },
+   "chart": {
+    "ema8": 5.3,
+    "ema21": 8.0,
+    "sma50": 1.6,
+    "sma200": -16.5,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Motorola Solutions downgraded by Northcoast",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazI1TVZHSXo4UEhUUC1xTFpFLTJFeHBSUU5oTEQzOVpGVVBVeEJzOURYVXJ3T0dZcGhYbERCbDRfM1FDckM2dU02Z0xjZE9tSFNNRERVU2tIT3puUFNPSDR1dHk4QkpYanBLX3F0U2MyQ1RKelE3T3RrQUg2OXpXaXNKaTVkc19pMnJaUWdfYw?oc=5",
+     "time": "2026-12-08T12:44:41+00:00"
+    },
+    {
+     "title": "AppLovin (NasdaqGS:APP) Stock Forecast & Analyst Predictions",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qTVl4Y3VBb2FESUhscDlCdjFZN2tmcTZBRlVGTEJtMGpMOUhyY2RmbzVBeGg3NEN0X2txUmY4dURHN2hpY1hKQ005ZEJ6TWZNemhhMERodmJ6TUZmQ1RfTWxhQXpKV1hJd2Zuck9VQjl0UQ?oc=5",
+     "time": "2026-12-08T11:27:39+00:00"
+    },
+    {
+     "title": "AXON Dec 2027 320.000 put (AXON271217P00320000) stock price, news, quote and history",
+     "publisher": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yVXJfbUZNUlJhRE9iX01IUVpoVW0tYlRXMTlBTEhuRDFGQXBkWUxhbUxFT3hhTGdVaVA4UFFoSzR3WkNaaFVHUGR5Y0QzNEt5MHVILWR3MnREY2ZUOWJrX3BBdWk2QQ?oc=5",
+     "time": "2026-12-08T10:53:46+00:00"
+    },
+    {
+     "title": "Analysts Offer Insights on Industrial Goods Companies: York Space Systems, Inc. (YSS) and Axon Enterprise (AXON)",
+     "publisher": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOWE1CWnpYakFkT0dNWkdnQUlmVzZxblY2a3NldUV5SkoyZEdsb0ZhSnNINkVncXJCaFozU2FDZ19tR0UtUjgzNTZueFFlWjBfQkx5d0FzbmEwOUt4NEJYV291Y2lKaktGc3dwZFNzZGx0UkRPRF80anRXalVEMlA3OGR4Yi1lS0F4akp4VUlfQnFYREhWM3B1dWkzcFkxWDJXa0dTU0taSlVxNzlGYVAzdnZxSDZvdWZtbjFSZDE5VmtaMjV3NUE2a1ZldEtFbUgtYnp5Sm05U1UyYUMxZ2ZDaVVCTjM0NkhEUGRQUFFzd1dhbXlWaEN6TktXdFE0NHowb0xCeVZ5U0NoNmVYel82ck9SeE8?oc=5",
+     "time": "2026-12-08T03:35:58+00:00"
+    },
+    {
+     "title": "Axon Enterprise, Inc. (AXON) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FaFY2blB3Sm1pMS1PY0ZEYlVlaENiTHZ3UXB2YnZPUGhaQm40SHdVdFVzVEtPeXp0cTRGcVZMYTJrY2pvd0N1MWVYS3d0RDdnYnc?oc=5",
+     "time": "2026-12-08T03:04:16+00:00"
+    },
+    {
+     "title": "Axon Enterprise, Inc. (AXON) stock price, news, quote and history",
+     "publisher": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjSkdPUWhwOUlZSXhuc2pzWDJuXzFCam54MVhvY1hMQzFkcGhPVE1xRjNHbmRscTY5RVNybk5pdDZjYmdsWWZlRV9iOFB3UEpkRkE?oc=5",
+     "time": "2026-12-08T02:20:01+00:00"
+    },
+    {
+     "title": "Does Software Growth Change The Bull Case For Axon (AXON)?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb3RGZURNai0xTjhDUWRoM0NwTVlYUUxhekxkNnFSYVJTY0FQNW9XR0ZFNnROWlMzTkRTSFVUYkNJTlVESGVrMlZGekR6blkxVVY2QVN6YW9mME4xM3hTRGs2bW1zejlhazQtcU9wSWktM1RkZ3BfWnhNNzNUcTBWZlRWUXJhbVdkM2l0NXl4VUgwV3ZHazh1eEhQVVZBUQ?oc=5",
+     "time": "2026-12-08T01:10:00+00:00"
+    },
+    {
+     "title": "AXON261211P00340000 Interactive Stock Chart | AXON Dec 2026 340.000 put Stock",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TTXc2OWpDUlpxYTRaQ2ZuM3hYbkdmdHAyZ3Y1MUhBcE5FTmxOS2dTLWtfYzFSQUJiWlpIWHR6dDRBTFFSX1JoMUltSGJObS1feWhxM1FIZ2JGNkZ1N3ladA?oc=5",
+     "time": "2026-12-07T23:38:46+00:00"
+    }
+   ],
+   "brief": "2026-12-08-AXON"
   }
  ]
 }
