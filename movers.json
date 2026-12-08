@@ -1,22 +1,22 @@
 {
  "date": "2026-12-08",
  "threshold": 3.0,
- "updated": "2026-12-08T15:00:59+00:00",
+ "updated": "2026-12-08T15:31:15+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 722.66,
-   "change_pct": 0.21
+   "price": 722.5,
+   "change_pct": 0.19
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 647.96,
-   "change_pct": 0.59
+   "price": 647.28,
+   "change_pct": 0.48
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.94,
-   "change_pct": 0.38
+   "price": 80.73,
+   "change_pct": 0.13
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 259.37,
+   "price": 259.99,
    "prev_close": 245.47,
-   "change_pct": 5.7,
+   "change_pct": 5.9,
    "trigger_change": 6.3,
-   "peak_change": 6.3,
+   "peak_change": 6.5,
    "first_seen": "2026-12-08T14:55:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.75,
-    "change_pct": 3.03
+    "price": 101.64,
+    "change_pct": 2.92
    },
    "chart": {
-    "ema8": 4.6,
-    "ema21": 8.3,
-    "sma50": 6.2,
-    "sma200": 41.3,
+    "ema8": 4.8,
+    "ema21": 8.5,
+    "sma50": 6.4,
+    "sma200": 41.6,
     "momentum": true
    },
    "headlines": [
@@ -96,26 +96,101 @@
    "brief": null
   },
   {
+   "symbol": "APP",
+   "name": "AppLovin",
+   "list": "portfolio",
+   "price": 402.49,
+   "prev_close": 389.04,
+   "change_pct": 3.5,
+   "trigger_change": 3.5,
+   "peak_change": 3.5,
+   "first_seen": "2026-12-08T15:31:15+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 101.64,
+    "change_pct": 2.92
+   },
+   "chart": {
+    "ema8": 1.1,
+    "ema21": 5.5,
+    "sma50": 23.4,
+    "sma200": -0.3,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "AppLovin stock: Management sets 2027 model priority",
+     "publisher": "ad-hoc-news.de",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYXRkOWVUVi16T2hRMlczSkstT3l3RWdHQmdLd0xHcEwwY2Rtb2lqcEJMYWt1dDFCTGt3cjZXY2owcWdycGFnRm5ROUpNS0gtemRVLU01aXVGYUJLMHpQY0psNC03UWliUnh5N2kwUDdhVWlDLVFiSkJWanN3Nk8yel9Ec3psVXZ0NG1MOVRjVGsxSUNNRmZxWnlyMDZFdzFPUTF5dEplRndlckdEWUN1OW1DZw?oc=5",
+     "time": "2026-12-08T14:46:11+00:00"
+    },
+    {
+     "title": "Meta Rules Social Ads, Yet AppLovin Beats It on Last-Click ROAS Becoming The Compelling Choice",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdzV6TG13WmxkY2paR2t3MDZzbjRWY004WTV5ajhKVjhpZ0Y2c3ROUHNHZktKVkZyWWRLejNEYUw0ZzRNYkRTOFQ1LTNjMzRGYkR1TmNxaGdwbGlKNkZoUkx2UVNQNkpIUlR2OUJ5bWVSZlRvbFpManJGMjVIZnNSNG5Yc3JNUlJOdTVCeGlJOGpKeXhZejlINUxXR1NJXzZ4ellaT01lNnVHeWIxQThfcXlIZGJTeTI4X1ROQ0RXeXJvWmQxS0MySkZrQ2NrZkNDS2hN?oc=5",
+     "time": "2026-12-08T13:45:00+00:00"
+    },
+    {
+     "title": "AppLovin (NasdaqGS:APP) Stock Forecast & Analyst Predictions",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qTVl4Y3VBb2FESUhscDlCdjFZN2tmcTZBRlVGTEJtMGpMOUhyY2RmbzVBeGg3NEN0X2txUmY4dURHN2hpY1hKQ005ZEJ6TWZNemhhMERodmJ6TUZmQ1RfTWxhQXpKV1hJd2Zuck9VQjl0UQ?oc=5",
+     "time": "2026-12-08T11:27:39+00:00"
+    },
+    {
+     "title": "APP: 2027 priorities: scale the model transition, consumer growth and new ad supply",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMFF3N1oxMnBUeEdWOE5ieUxzNlJiYlNxM3ZMLTUxZ2RDN0dKUFN0Z0d2OWQ3N1hkV1R0bEhCbFJyM0Zad2dmTGFmM0ZoVEd6Q01pMnBweDFqckY2dnJHeldFMWdTTWstT0xyM0xhcXJ3WDF6THZCdVBCRDZqWXNuaEFGcFlTN3F3V3FrNmpuak1EcUxndS1aMVRKM2F5TEhkZS1tWmh2NV8xNDJ6ZlVZZWtPank5S2xpY29pQlZ3SjJ1OUUzamhsVl9CXzZtRS1Mald4QTduRl9KSk5WSmhYTTVLYlFJT2dyam1TemVKMFBWZlB5MEdXOUYxbw?oc=5",
+     "time": "2026-12-08T09:59:48+00:00"
+    },
+    {
+     "title": "Transcript : AppLovin Corporation Presents at 55th Annual Nasdaq Investor Conference, Dec-08-2026 08",
+     "publisher": "www.marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRl92OHBMN3FNLTNXNzRHSVJISlJCWFIwQmI2Yk83U2xFY1kxN2Rla29NX1dkd2ZLZjA3ZnAxM1gyRHdOaWlQalJkdFgtaDZ4Zjg3RGxXeGlncy1hYXQzYUpCLVdUU3ZnNHpXb3BlaEF3MjJIR2dwVi1VWkdPaXkxZ1k5NlR3QW5YcGtqbnA4NTgyaEF0VDZCM0ZpMGhzOTFBdDVKRVlwRVJBbnFMZTMtcEFUaTA1dVFScUlGaXhuNUlJRGpaTmVGZVE4eGgxejlBRDdtRGFJVjEyajBJNWN3S01Hb3Y?oc=5",
+     "time": "2026-12-08T09:35:15+00:00"
+    },
+    {
+     "title": "AppLovin at Nasdaq London conference: growth, new model push By Investing.com",
+     "publisher": "Investing.com India",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSXMwMm9BYlFZdGtmWWdlakhydWVSTlNoSDVuVnFMcFkwSldYaGVsWWJYM3otQ0x3NEpUZlRVSkhqLVVTRFV4TWIxcGsybnZVaEJ3bXluWEFodnhRRnRkeWk5TmtuX3ZRdklEa2RXUllDcm1qQ0VTbDQxWlotUUJZZXJ0MEdRM3duMXdNaXpVUTNJUWM5TW9GUXVxWldxZVE3UDFGOUc5bGJLclVWV0FubFBfZXYyaXJ4RVUw?oc=5",
+     "time": "2026-12-08T09:20:16+00:00"
+    },
+    {
+     "title": "AppLovin (APP) Stock Looks Undervalued Even With Big Cash Flow Expectations",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHVQVHFPZ3AybnlUWjFQemZ3NjNFaklyem05OFRHN3VuRHEzWWJFaUMtRFUzd2hQNGRKT3VaY2R6ZkRMeEZqbW54S3JRRVdQRDFzZ2xlTWtfREw0cEROUmEyUWRjcTVTUFI3a0JXbHZXcW5qLU52ay0xY2JrTGlRNjZKRGhkWE52OFBjY3RNRkF3UWlQQzlUUG9sOGdOUXdRcmRj?oc=5",
+     "time": "2026-12-08T04:29:00+00:00"
+    },
+    {
+     "title": "AppLovin initiated with a Buy at Stifel",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa3JiTHJkOHZaXzFCU21ySDNubm83SkhEbURTdV9ucVN3dzNiWDRHVDc5LThuZDNjaFQybm5qcElvb05VWnRZcWxfLVJDUHR4Rkl6dHZUeWtpMnVhajhrWlEySjBsUVg5MXFBSFM4c3lSOThON3RFVEFPY2JWSlZjeE5kdW54S0Q2UWxCWFJFUTZzMzQ?oc=5",
+     "time": "2026-12-07T21:31:32+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 86.99,
+   "price": 85.87,
    "prev_close": 83.49,
-   "change_pct": 4.2,
+   "change_pct": 2.9,
    "trigger_change": 3.7,
    "peak_change": 4.2,
    "first_seen": "2026-12-08T14:55:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.75,
-    "change_pct": 3.03
+    "price": 101.64,
+    "change_pct": 2.92
    },
    "chart": {
-    "ema8": -1.0,
-    "ema21": -8.6,
-    "sma50": -25.8,
-    "sma200": -22.6,
+    "ema8": -2.0,
+    "ema21": -9.7,
+    "sma50": -26.7,
+    "sma200": -23.6,
     "momentum": false
    },
    "headlines": [
@@ -174,23 +249,23 @@
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 390.99,
+   "price": 388.8,
    "prev_close": 380.47,
-   "change_pct": 2.8,
+   "change_pct": 2.2,
    "trigger_change": 4.0,
    "peak_change": 4.0,
    "first_seen": "2026-12-08T14:55:58+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 165.35,
-    "change_pct": -0.93
+    "price": 165.54,
+    "change_pct": -0.82
    },
    "chart": {
-    "ema8": 7.0,
-    "ema21": 10.1,
-    "sma50": 3.6,
-    "sma200": -14.7,
+    "ema8": 6.6,
+    "ema21": 9.5,
+    "sma50": 3.1,
+    "sma200": -15.2,
     "momentum": true
    },
    "headlines": [
