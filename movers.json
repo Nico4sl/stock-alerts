@@ -1,22 +1,22 @@
 {
  "date": "2026-12-08",
  "threshold": 3.0,
- "updated": "2026-12-08T15:31:15+00:00",
+ "updated": "2026-12-08T15:41:24+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 722.5,
-   "change_pct": 0.19
+   "price": 720.15,
+   "change_pct": -0.14
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 647.28,
-   "change_pct": 0.48
+   "price": 644.46,
+   "change_pct": 0.05
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.73,
-   "change_pct": 0.13
+   "price": 80.93,
+   "change_pct": 0.37
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 259.99,
+   "price": 259.04,
    "prev_close": 245.47,
-   "change_pct": 5.9,
+   "change_pct": 5.5,
    "trigger_change": 6.3,
    "peak_change": 6.5,
    "first_seen": "2026-12-08T14:55:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.64,
-    "change_pct": 2.92
+    "price": 101.56,
+    "change_pct": 2.83
    },
    "chart": {
-    "ema8": 4.8,
-    "ema21": 8.5,
-    "sma50": 6.4,
-    "sma200": 41.6,
+    "ema8": 4.5,
+    "ema21": 8.1,
+    "sma50": 6.0,
+    "sma200": 41.1,
     "momentum": true
    },
    "headlines": [
@@ -96,26 +96,101 @@
    "brief": null
   },
   {
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "list": "portfolio",
+   "price": 89.67,
+   "prev_close": 93.71,
+   "change_pct": -4.3,
+   "trigger_change": -4.3,
+   "peak_change": -4.3,
+   "first_seen": "2026-12-08T15:41:24+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 101.56,
+    "change_pct": 2.83
+   },
+   "chart": {
+    "ema8": -8.4,
+    "ema21": -18.2,
+    "sma50": -41.4,
+    "sma200": -50.1,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Cloudflare and Nebius plan integrated security and traffic services for AI applications",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUVpjUHZDWjV6cjBMNEFVRlJJNExPMVlQOFdJM3RmUEtzY1VpNGRZOHdMTGZBNlNVTU1PMkloNUx6OS1CUG1BZ1dmaFp2aE5oTGc4b0EyYm9kT2V4QVJHMndkcWhFMklDVUhwU3R6QTdnNEtfaW9Sb1h0VnlmVlczekwxX0FZaGxPVlJvdkJ3R1JtVlBpR054NEhZRFJ2aVpza1BYbVNfaTNjRXA1VVp1U0VmcVFIYUtHbW1YWnoyVmptLW9mUXBPZmZmSlp0bGJ2Mk5qS0d3cFZDbWZndGx3ZDZGbFI?oc=5",
+     "time": "2026-12-08T14:19:42+00:00"
+    },
+    {
+     "title": "Nebius Stock Dips 61% in the Past 3 Months: Buy, Hold or Offload?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPenA5SWNkU3V1b0tLUG9JclNwSXhGQ2xxaE9kSXQ4cXlmMTJIWVI4Wmh4eVFQZUlNM1E5NlpuaXlSbkNXOVQ3aFl1djljOVVrUzVVRGdRQ0hoNTVqenBCYURLZnNnOHlvV1IxUm12UElTX2hoYUw0MXppdHFISG1ZQzZQcmxkMTkyUldWRVVmZGhSeW12?oc=5",
+     "time": "2026-12-08T14:17:00+00:00"
+    },
+    {
+     "title": "D.A. Davidson's Gil Luria Cut His Nebius Target in Half. Down 33% in a Month, Can Nebius Get Back to $150?",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPd05kUnZ3Q2NZQkdCRE9rWXYzN0I1RU5oQUwzazVETWhELXF1ODRJcWRFTG9ha2wtYklkbnFyMW1DQlVwQ0s3aW1BVmZlT1Z5S1cwR1FVX0pWbXNFMG51aDRaWGlPbDk4UzRuaUdBdFpUTFdIMTQ4NC0tb0ZkOVNRRFVCUy04MEJwNk9PSGpqRndHUUVFalE4MFZ1ZGJvbjNNbk14eWZDV3pyaG9WRFl0TWwwcGZjcjFYX1NMRXJxVGtrLTFTYnRYQ3BVZjNLMlJDYjduQnpJbHg3RkE?oc=5",
+     "time": "2026-12-08T14:02:00+00:00"
+    },
+    {
+     "title": "Nebius: 0.7x Backlog Is Ridiculous (NASDAQ:NBIS)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HZlVxaG82YWcxZVRRZnN2WGQwVmgzMGE4WVlCVnU3RjdSMGRpWl92VV9Lc2lJTlByRERHV041eDZMOHdRYndjcXV2RUJ5QS1RZ0gzNjBiM002N0NadHZyZ2Y5TmhEcUI2eWE0TEtnQWoyWmp0MDNGYUtKbTdKRXM?oc=5",
+     "time": "2026-12-08T13:18:42+00:00"
+    },
+    {
+     "title": "Nebius Stock Faces AI Spending Cut And Financing Pressure",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa00zWHhPRTBqU25MTmhjTDNxdmVUUDk5WTBXc0ljT0FyVFF4dzdna01VclpDejRnSHFpNFdLcWFTamVXZUM2TjIwUVhmN3pWQkJTdFZJRmhBemxDeHFtSTY2bXF4amZpTjdhblBjYjgxTVhCZW9velNzY21VUnc3YjBnOUVWVjZocTZnbXI2Y0Zvc0czMEtReEh1ZDQtajQzbldaVEw0OGdOV3FaaGNlanFrNG1mTE5qcGZhVWo4NGtaamFjWFc40gHMAUFVX3lxTE8yWGRrUy1IQXM4bXpqcmxpTmF5dHh3cVNaT3I4TXFkMXgtc3p2d3B3QTdFSkc2UkVfaThHV252UTUwRG44bUNNZTJYbThFdmdWaElwWm42V0k1U1IzcnNBX1YxRHROVGRuSnpEU3lKWDV5NjROemFGOHZmUHBIQ0R3V2JQSFdfYnc4RTZSQmQwMlhQeENkZlF2djJYQm9vUUpDSE5IRTJodXdiNlBqX0J5UHdHSTZUQ1lzRjdzLVFXYUNWSENPOGEySU9mVQ?oc=5",
+     "time": "2026-12-08T13:13:07+00:00"
+    },
+    {
+     "title": "CRWV, NBIS, IREN: Why Neocloud Stocks Are Rising in Premarket Today",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNURDZXg0ZXdYOGRUT1dtc2VQRzBweXJyanB3R3FjdllJVmFzOV96LVFQeXNRZG84Z2hqeWVLSFZ4d1NNRDAwTkE3MDlSVTM1SFpUOUlncS1Mc3VLdGtNQTE5eTJSLWFvUl9KQi0ycHlDc1BpQ0pwdG1nYk9OTlJBenFVNEdxTEp1dkJTZUItTFpxU0FKMUF3SGdR?oc=5",
+     "time": "2026-12-08T12:37:00+00:00"
+    },
+    {
+     "title": "Nebius Second-Quarter Revenue Exceeds Estimates Amid Robust AI Cloud Gains",
+     "publisher": "marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON2swVGRPTUYyX0pzVmNCMFY3U1Z3SzlGTWhzTDRRM2hiMWEyYTRfQUVkRTNqZUV3RUpwSlZJM0JvVGR5ZXZxWmhra1BGRERCNHRpVWxIaWxiYXRkZU5EUWpTUHpjUHhmQWdTSkJRTXN3MzJnTDRRZWVRU2l2aGs3dkN6UjJUa291bkFzelVyaVZObFItVS1xZTNRSDl3S0tBN054R2xUb0ZGUS02R1ZYSm1sb2ZOX0lEMU41c252NUdPMjV1VkE?oc=5",
+     "time": "2026-12-08T11:29:54+00:00"
+    },
+    {
+     "title": "CoreWeave Launches 3 Billion Dollar Share Offering",
+     "publisher": "bsinews.id",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyY0pGMGt6czBjUmhwNldHUl9tazdQWFFNU2RpbjIyOXlYYkNaZ0twXzJWSzE1VGl6c0g4a3FEWng4WWJzUEsybTFZS215aW9JazF3Q2d2MGFETjJESGlwUGlPVlZ0WXc?oc=5",
+     "time": "2026-12-08T09:43:53+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 402.49,
+   "price": 403.08,
    "prev_close": 389.04,
-   "change_pct": 3.5,
+   "change_pct": 3.6,
    "trigger_change": 3.5,
-   "peak_change": 3.5,
+   "peak_change": 3.6,
    "first_seen": "2026-12-08T15:31:15+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 101.64,
-    "change_pct": 2.92
+    "price": 101.56,
+    "change_pct": 2.83
    },
    "chart": {
-    "ema8": 1.1,
-    "ema21": 5.5,
-    "sma50": 23.4,
-    "sma200": -0.3,
+    "ema8": 1.2,
+    "ema21": 5.6,
+    "sma50": 23.6,
+    "sma200": -0.2,
     "momentum": true
    },
    "headlines": [
@@ -171,101 +246,26 @@
    "brief": null
   },
   {
-   "symbol": "NOW",
-   "name": "ServiceNow",
-   "list": "portfolio",
-   "price": 85.87,
-   "prev_close": 83.49,
-   "change_pct": 2.9,
-   "trigger_change": 3.7,
-   "peak_change": 4.2,
-   "first_seen": "2026-12-08T14:55:58+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 101.64,
-    "change_pct": 2.92
-   },
-   "chart": {
-    "ema8": -2.0,
-    "ema21": -9.7,
-    "sma50": -26.7,
-    "sma200": -23.6,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "ServiceNow (NOW) Lands New Workflow Win On An Undervalued Or Pricey Stock Debate",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTThQWm9Jb2ZYRnBFZ2dBQlVaV1hkbFowTGlWYkQtUS03TV8xZ25rajlLMFBHY0hFMjVCbWQwd3hUUUZYS2tjVlVkejhrUmI3TzdTSHBrN2NmbFRaM2s2RUVOcHR0Y19PbllENnRYbTY3S0NoVkZaSV9uQlBXRGdfNVRmUFIwd280bTQ2UXBDejdWb1JtdnJMWmQ3LXIydjFTWjZJeUZJcmhmc1JJcHlHSGdIMTRpaC1GRDZfMkwxUTNWc2M30gHKAUFVX3lxTE1UV2ZUWjF2RWdCcXFJb2NES2FHWmVka3Zkcm9YdDlKODJodjB2R3pBNTIyXzdySEhCTlkzdUF2TTBjX0gyYmtWa2pKNTRMQ1BfSmVjTjFUTXNZZ2pQMzNHWjZNZ1ppYXpwbVI3c0FpSUstYU9JSl8yZ1Z1YnAyZFA3SHVWOG9IaFdCNDAwdHlXaHRhczBnVDMxQTctS01ySXdfZ0szd2E5SWxxUE1NLUtBMUUyMi1hN1AwOVl4UWpKYmR0ZUVZYjZiVkE?oc=5",
-     "time": "2026-12-08T12:13:16+00:00"
-    },
-    {
-     "title": "ServiceNow vs Workday: Subscription Costs Up 58% vs 14%",
-     "publisher": "FourWeekMBA",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT3Fjb0RiNjlqTzI1aDhoa2hQTjVJMGM3VmhPVVR0eFJCWWQ2QWc0cDhvb04zRUJmWjdaS2I2VUJVR0thbWZDUGN4YWRxbXBHLVVyVUh5N2wwdDQwaGhtamVtQVY1Y0ZfUkpWNUNKWVQzNTNTWkhMd2ozMDdZUTNJd3pyMS1CS28?oc=5",
-     "time": "2026-12-08T10:28:10+00:00"
-    },
-    {
-     "title": "6 Red Days In A Row: ServiceNow Stock Is Down 10%",
-     "publisher": "Trefis",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQnZLOHpDNWhoUFRUdl8xTzZINjBsbFg4b08zTm5nRC04d2UwaHoyUlotVE5ndkY4Y1E1OE1nSEJaZGhDWld5NlJaR1lxX2ZoUjlrOGlCcFoxZkVoV0M1M1RSbUFIVFRnZzR6Vm9BSjUxYnlGc1dXUWJZV2hYdkREdjYyME42Tm5pYUpXZ1A5TXJ4VUpiYVY0M29MekZGZXJiVVYxZTE3QmV3V28?oc=5",
-     "time": "2026-12-08T09:07:12+00:00"
-    },
-    {
-     "title": "ServiceNow, Inc. (NOW) stock price, news, quote and history",
-     "publisher": "Yahoo Finance Australia",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGS1FrSV9GY2hSdUhKQks5bHV5UlNnSFBDZmc4Nm8yR0NSaDFIZ1c0VlctWGxNck1hNnFDd2VMR3NoWUdQMThVbHZtUlh6VnR5?oc=5",
-     "time": "2026-12-08T07:06:12+00:00"
-    },
-    {
-     "title": "US markets now trade 23 hours a day. What now for Japan?",
-     "publisher": "Asia News Network",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHRwOVY2LUotUVNhMEh3dUNOOHhxV1ZZQ3JIZEhwRm1lYmNKalJBVHhlaHRieWsxMXViVVJUR1l6OVVEVXZySUttVmRBNVZuYldhTUZiakxsdjVPTWlXZks4SS1PNzlsNjRYU3VITURLdjNNQ0RjUUR2MS0xTVhIVVVsQ3BjSEU?oc=5",
-     "time": "2026-12-08T03:48:18+00:00"
-    },
-    {
-     "title": "Infosys Limited (INFY.BO) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDY0tycENTWVJqLUZXSDVOUEhrd2JrcVNTVHh6YUliMm94QlJBNjByRTJTNHRmeG5MOWlWSUliRHphZVNvQzdxWXN0TF9pc2hoUDJNWEJR?oc=5",
-     "time": "2026-12-08T02:54:36+00:00"
-    },
-    {
-     "title": "ServiceNow, Inc. (NOWS.TO) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhUmR5UlRtS29yWHNBamMyWjU1cWVqd19zc3M3bC14ODZNOEk5Q29Mc3lzREc3dG5MaFVqX3JoZEtTMWM0Rm1RbzlLUVgtbGotekxaWTN3?oc=5",
-     "time": "2026-12-08T01:12:35+00:00"
-    },
-    {
-     "title": "ServiceNow (NOW) Stock Sees Modest Fair Value Cut After Mixed Analyst Revisions",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR0t4WDMzUjNqdnBDazhDTmI1Vnl0dk4wbkdiMEYxTk1DQzllSnhMNGkxMTVoek81TlBjZ29EaXdUUUYyWUtaTlMtUGU3N2FQM29TZTlsYzRPeEkzNno4SVJHVU5keDFVMHN1eC1iZzYyck9YSjdPeGs3eENnY213RmZ4WVJpc2lGdHhZWU1zZmROSmRRTTJCV0NpNGtwQQ?oc=5",
-     "time": "2026-12-08T00:13:00+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 388.8,
+   "price": 390.32,
    "prev_close": 380.47,
-   "change_pct": 2.2,
+   "change_pct": 2.6,
    "trigger_change": 4.0,
    "peak_change": 4.0,
    "first_seen": "2026-12-08T14:55:58+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 165.54,
-    "change_pct": -0.82
+    "price": 165.31,
+    "change_pct": -0.96
    },
    "chart": {
-    "ema8": 6.6,
-    "ema21": 9.5,
-    "sma50": 3.1,
-    "sma200": -15.2,
+    "ema8": 6.9,
+    "ema21": 9.9,
+    "sma50": 3.5,
+    "sma200": -14.9,
     "momentum": true
    },
    "headlines": [
@@ -316,6 +316,81 @@
      "publisher": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TTXc2OWpDUlpxYTRaQ2ZuM3hYbkdmdHAyZ3Y1MUhBcE5FTmxOS2dTLWtfYzFSQUJiWlpIWHR6dDRBTFFSX1JoMUltSGJObS1feWhxM1FIZ2JGNkZ1N3ladA?oc=5",
      "time": "2026-12-07T23:38:46+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "NOW",
+   "name": "ServiceNow",
+   "list": "portfolio",
+   "price": 85.45,
+   "prev_close": 83.49,
+   "change_pct": 2.4,
+   "trigger_change": 3.7,
+   "peak_change": 4.2,
+   "first_seen": "2026-12-08T14:55:58+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 101.56,
+    "change_pct": 2.83
+   },
+   "chart": {
+    "ema8": -2.3,
+    "ema21": -10.1,
+    "sma50": -27.0,
+    "sma200": -24.0,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "ServiceNow (NOW) Lands New Workflow Win On An Undervalued Or Pricey Stock Debate",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTThQWm9Jb2ZYRnBFZ2dBQlVaV1hkbFowTGlWYkQtUS03TV8xZ25rajlLMFBHY0hFMjVCbWQwd3hUUUZYS2tjVlVkejhrUmI3TzdTSHBrN2NmbFRaM2s2RUVOcHR0Y19PbllENnRYbTY3S0NoVkZaSV9uQlBXRGdfNVRmUFIwd280bTQ2UXBDejdWb1JtdnJMWmQ3LXIydjFTWjZJeUZJcmhmc1JJcHlHSGdIMTRpaC1GRDZfMkwxUTNWc2M30gHKAUFVX3lxTE1UV2ZUWjF2RWdCcXFJb2NES2FHWmVka3Zkcm9YdDlKODJodjB2R3pBNTIyXzdySEhCTlkzdUF2TTBjX0gyYmtWa2pKNTRMQ1BfSmVjTjFUTXNZZ2pQMzNHWjZNZ1ppYXpwbVI3c0FpSUstYU9JSl8yZ1Z1YnAyZFA3SHVWOG9IaFdCNDAwdHlXaHRhczBnVDMxQTctS01ySXdfZ0szd2E5SWxxUE1NLUtBMUUyMi1hN1AwOVl4UWpKYmR0ZUVZYjZiVkE?oc=5",
+     "time": "2026-12-08T12:13:16+00:00"
+    },
+    {
+     "title": "ServiceNow vs Workday: Subscription Costs Up 58% vs 14%",
+     "publisher": "FourWeekMBA",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT3Fjb0RiNjlqTzI1aDhoa2hQTjVJMGM3VmhPVVR0eFJCWWQ2QWc0cDhvb04zRUJmWjdaS2I2VUJVR0thbWZDUGN4YWRxbXBHLVVyVUh5N2wwdDQwaGhtamVtQVY1Y0ZfUkpWNUNKWVQzNTNTWkhMd2ozMDdZUTNJd3pyMS1CS28?oc=5",
+     "time": "2026-12-08T10:28:10+00:00"
+    },
+    {
+     "title": "6 Red Days In A Row: ServiceNow Stock Is Down 10%",
+     "publisher": "Trefis",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQnZLOHpDNWhoUFRUdl8xTzZINjBsbFg4b08zTm5nRC04d2UwaHoyUlotVE5ndkY4Y1E1OE1nSEJaZGhDWld5NlJaR1lxX2ZoUjlrOGlCcFoxZkVoV0M1M1RSbUFIVFRnZzR6Vm9BSjUxYnlGc1dXUWJZV2hYdkREdjYyME42Tm5pYUpXZ1A5TXJ4VUpiYVY0M29MekZGZXJiVVYxZTE3QmV3V28?oc=5",
+     "time": "2026-12-08T09:07:12+00:00"
+    },
+    {
+     "title": "ServiceNow, Inc. (NOW) stock price, news, quote and history",
+     "publisher": "Yahoo Finance Australia",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGS1FrSV9GY2hSdUhKQks5bHV5UlNnSFBDZmc4Nm8yR0NSaDFIZ1c0VlctWGxNck1hNnFDd2VMR3NoWUdQMThVbHZtUlh6VnR5?oc=5",
+     "time": "2026-12-08T07:06:12+00:00"
+    },
+    {
+     "title": "US markets now trade 23 hours a day. What now for Japan?",
+     "publisher": "Asia News Network",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHRwOVY2LUotUVNhMEh3dUNOOHhxV1ZZQ3JIZEhwRm1lYmNKalJBVHhlaHRieWsxMXViVVJUR1l6OVVEVXZySUttVmRBNVZuYldhTUZiakxsdjVPTWlXZks4SS1PNzlsNjRYU3VITURLdjNNQ0RjUUR2MS0xTVhIVVVsQ3BjSEU?oc=5",
+     "time": "2026-12-08T03:48:18+00:00"
+    },
+    {
+     "title": "Infosys Limited (INFY.BO) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDY0tycENTWVJqLUZXSDVOUEhrd2JrcVNTVHh6YUliMm94QlJBNjByRTJTNHRmeG5MOWlWSUliRHphZVNvQzdxWXN0TF9pc2hoUDJNWEJR?oc=5",
+     "time": "2026-12-08T02:54:36+00:00"
+    },
+    {
+     "title": "ServiceNow, Inc. (NOWS.TO) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhUmR5UlRtS29yWHNBamMyWjU1cWVqd19zc3M3bC14ODZNOEk5Q29Mc3lzREc3dG5MaFVqX3JoZEtTMWM0Rm1RbzlLUVgtbGotekxaWTN3?oc=5",
+     "time": "2026-12-08T01:12:35+00:00"
+    },
+    {
+     "title": "ServiceNow (NOW) Stock Sees Modest Fair Value Cut After Mixed Analyst Revisions",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR0t4WDMzUjNqdnBDazhDTmI1Vnl0dk4wbkdiMEYxTk1DQzllSnhMNGkxMTVoek81TlBjZ29EaXdUUUYyWUtaTlMtUGU3N2FQM29TZTlsYzRPeEkzNno4SVJHVU5keDFVMHN1eC1iZzYyck9YSjdPeGs3eENnY213RmZ4WVJpc2lGdHhZWU1zZmROSmRRTTJCV0NpNGtwQQ?oc=5",
+     "time": "2026-12-08T00:13:00+00:00"
     }
    ],
    "brief": null
