@@ -1,22 +1,22 @@
 {
  "date": "2026-12-09",
  "threshold": 3.0,
- "updated": "2026-12-09T14:56:03+00:00",
+ "updated": "2026-12-09T15:01:10+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 726.64,
-   "change_pct": 0.32
+   "price": 726.83,
+   "change_pct": 0.34
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 653.17,
-   "change_pct": 0.53
+   "price": 653.71,
+   "change_pct": 0.61
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.81,
-   "change_pct": 0.53
+   "price": 80.86,
+   "change_pct": 0.6
   }
  },
  "movers": [
@@ -24,21 +24,33 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 50524.3,
+   "price": 50469.3,
    "prev_close": 47285.0,
-   "change_pct": 6.9,
+   "change_pct": 6.7,
    "trigger_change": 6.9,
    "peak_change": 6.9,
    "first_seen": "2026-12-09T14:56:03+00:00",
    "sector": null,
    "chart": {
-    "ema8": 1.3,
-    "ema21": -9.0,
-    "sma50": -24.7,
-    "sma200": -28.1,
+    "ema8": 1.2,
+    "ema21": -9.1,
+    "sma50": -24.8,
+    "sma200": -28.2,
     "momentum": false
    },
    "headlines": [
+    {
+     "title": "Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024",
+     "publisher": "Advisor Perspectives",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUprT3I5WWxpV0lEN21NNnVKR0p0QXFnc0ttTDVWUS15Qkd0WWVBTWUxZFlsMGVBdWtVWVBjc2ZTNl90VE9hdlU0Q0I4Qi02QWFiRllkT21BY0ZxbTVDbFJvMHlRLUhPdVh1Sl9zYU1LR1R1SFRmMjlvM1lBT0VXWW1vWjZzckFSanhkNm9tYTdOVkRCNndicTVKUjd1NTlYS2lFdWNVb1pRWEc2aXltMldCd0VsY3dqVllaUlp3UWh5U2x1WjlF?oc=5",
+     "time": "2026-12-09T14:59:32+00:00"
+    },
+    {
+     "title": "Bitcoin Price Prediction: Can BTC Recover to $55,000 Before Christmas?",
+     "publisher": "Coinpaper",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcmM0eUh5bEwzNEZ6dWJaS19MdEhDQVpxdU5BTVZueERhYkpWRVhPNEt1M1BnTWJQWjJjdFpQemZVUzJ5QTVUeWYzRGxGalg4N2kxYm1SN2VmTy1KU1dFVW1UaVJVdUJxbkppa0N4UkZfU3lkMnlqZGxpbHlkMUcxUk05UVdjX1VSM3JDTVByVTlGT29uTUs5d210VQ?oc=5",
+     "time": "2026-12-09T14:48:36+00:00"
+    },
     {
      "title": "'Big Short' Michael Burry says bitcoin's price is still 'laughable' after quantum leap downward",
      "publisher": "Business Insider",
@@ -74,18 +86,81 @@
      "publisher": "Briefs Finance",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbnRVV1N6S2dhTTBQdWJ1eXVfLVp2UzR2MG9oUzJKMnBTZE05WUpHRnRZVGd3OFE4V095SnB1UGg1RnlaWGFwQWJPbm56dDVKNVlja3hJN1ZJVWV3RGVHb25ERGw4QXJWSW1tT21SOE5MTWZHNlFIUzR3Zk5ENzJ1VEI0bUx3T3hKOXFKeVVoOW9BQQ?oc=5",
      "time": "2026-12-09T14:20:21+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "list": "portfolio",
+   "price": 96.17,
+   "prev_close": 92.53,
+   "change_pct": 3.9,
+   "trigger_change": 3.9,
+   "peak_change": 3.9,
+   "first_seen": "2026-12-09T15:01:10+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 102.52,
+    "change_pct": -0.13
+   },
+   "chart": {
+    "ema8": -1.9,
+    "ema21": -11.5,
+    "sma50": -36.0,
+    "sma200": -46.5,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Nebius Group (NASDAQ:NBIS) Stock Rated Buy in New Coverage at Canaccord Genuity Group",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYXdIWWlyU0phUGJaVlBWMC1WRnl2R3Q4OWZKRnpKUEZoT0hJVWdwdS1YNjlLUm45SWhyckRtUWZMT29jZ0xLcnFhVjd5a1BRTlJjSlc0dlgtRjNtYlhac2huZXhwTUFkLWJ1V0o1S2tTbHpRSkdDY05xWWxDY0FyNGkwX08xcXl2WEEwbWFQVTFhQnFfa3Nzd1hCZ0pBWmV0WXJNcXFIenJxUGVsOGxiX1d5OHdrQ2cxNEVRb2FwTjQ4TndmWENJOGtLX2dQcUhoZUo3RGZyT0laOTRHb3c?oc=5",
+     "time": "2026-12-09T13:37:56+00:00"
     },
     {
-     "title": "Bitcoin Price Flirts With $50,000 Ahead Of Fed Decision",
-     "publisher": "Bitcoin Magazine",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53d3N0T09TS0lwQVlMY1ZNelh6dDJMV2tYNXJBeWRzdnB0TnBkTVJmN2cyQm4yb2FWMXNDQXkzdjhLc001WXRtOFlDbVJoQ1plazJlaHA1OWI4WEhjbFVYLXdOeFhhdjNjeElhaW5OSEF2cy1oU0E?oc=5",
-     "time": "2026-12-09T14:19:31+00:00"
+     "title": "Nebius: A Conveyor Belt Of Bad News (NASDAQ:NBIS)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY1J0NTNHMVRFZ0FIaVF4eEhIVVExRVZ0ZEZtWnp0TmVkcWdXbDdUaFZ2eTRUX2RfRjBZUEJqWmdmM28xTXdZUWd3YWQ0TFN1aXZVSURiQU84a0JLRUlKaURyamRCZFZkWTYyNkVsRl9kcjF6RS13VGtxTXJ4N20zTQ?oc=5",
+     "time": "2026-12-09T11:54:24+00:00"
     },
     {
-     "title": "Quantum Computing Study Cuts Bitcoin Key-Recovery Estimate to 21 Seconds",
-     "publisher": "The Quantum Insider",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT1RTNGhETUplTVBOc0pJUHAwYTZwUnR1TG5FWWdEZWx6NXhhQzF1VGxRZ2xUbC1lel9Cb2lqUy1HREJCRTl3RzBLdTJTbWkzS1J6c2twd29ENExBdVZpcWw2WWdQYW9YT1lyMTJRNDNkY1dYSDhFQzVnYUxmbWhsbG1qNUJWeVViSHhNLVdieEZkcFBjQ3VCWndsdnZnMlBOR05lQ1JyejR4WlNsbjZTalRieXc?oc=5",
-     "time": "2026-12-09T14:19:10+00:00"
+     "title": "Nebius Group N.V. (NASDAQ:NBIS) Stock Now Rated \"Moderate Buy\" by Sell-Side Brokerages",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORU1IUEgxVlNlWC01MFNHbk1vX0hqWHNXelZqRXZaVVRQSUwyVHFSaWRKMXMwY0VDQTVoakV1NGxiWGs0emhmb09sU1Y4YUFMSXktQjZleWt0RHBTSWYwUDRHSkk2alNMSi1DRF9POTRfY1lVbGU5dkJRQlZkZ0FVSG9GZmR3bG1uU2tteG55RllfR3RWWS16N0dCNVB6dTAyZVZfSnRFLWpvTGRlWnhrbXc1cFlRcE9TWllKcGw3MUNYQ0Q5YUFpWV9MTWZfbHNkTEZGT3k0WmlHRXl3?oc=5",
+     "time": "2026-12-09T07:26:19+00:00"
+    },
+    {
+     "title": "Nebius Group (NASDAQ: NBIS) Posts 571% Revenue Surge While BigBear.ai (NYSE: BBAI) Wrestles With Government Budget Exposure",
+     "publisher": "Foreign Policy Journal",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQXFnZC1kdFp6Ri1lVXBqeW84MEhnZTljRV9UUm11cG5KYm9jc3dib3A5eEwtRlFfaEROanI1WHRSMTRqcnJRaGFybGwxdkM3WlVrM0I3NHV0MEd4SndUMGxKOXpqNFpZcGI0ZDR3dVJhV2JIU1U5QzRHYmItcktTbk4ySlozZkZUUHlTSXUzNEQ4V01kYzZlcnY3R21rWmFVMjFEMFdwUDBCUGVsSW5oY1lIZFZBRWpIeDFNaGxkUUJ6MGwwWGJucHdyeGtVd2h3WkxnbEtJcFY0b29FOWpYaUdVMnlaSWJxTWh1dzFwdjhtY2RxMUFuTw?oc=5",
+     "time": "2026-12-09T07:10:08+00:00"
+    },
+    {
+     "title": "NBIS, CRWV Stocks Pull Back After Post-Earnings Rally: Analysts Stay Firmly Optimistic About Cloud Opportunity",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTk1TWExkR2NyWmJ5Z0RrNHBGdWVHWVhhQ0hCOVJrcE5JYUtzdnVwdFBaaUpuWVhpQ2xuUVRSdmE5MlNDWW9xYTRweGVoemZPdGE0N0EyWlFENTQ5M1JMeHhCaUk3ZlhQQjZzRndzdG9iMk1HWkVsWWgzUXloUnB3U3RpcVM3bDVPYkRRQ2JFNE9hcEUzM1hPT1U4RnNSZzRQR3YxYWRuOVRodVNPYVVzdXdXSjF4V1poQXpUWUVBNHhkWEhjQlNOSlR3UXpVbHV6eUpLUU9rYUt6cTc5RkhCTHVDQnJKSGVoRHdSQU5uemlHUVQ3cTVhcUQ1YU5lMnVkbkE?oc=5",
+     "time": "2026-12-09T01:17:58+00:00"
+    },
+    {
+     "title": "What is moving the Nebius stock price, the growth or the spending?",
+     "publisher": "finchannel",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcmZzWnJsQ19rQ05uMWhSZWpTT212UWZPQzVRVDUwSnRqaFhJc3JhV1BVVWI5b2JueGhtV3BoNDNSbndueV9UTmdCLUxjMzFNeWM4MmxkdWdDZkc4ZVI3dG53RlRPNGR6UmtkM0JKTUJ6dDdBdGFDUFREYVd2bjZPNVlqN1VaUk5USVFseXlHMXFFWHBWWEJROHhCM2pCNmthWlNzRnhkRlh2REdHTXh3WUtUODFxa2tlcEpIb0xLalhPbUlCcF9tRW1IV2xLR3ZuOXBxcjU0WTlBZHBQ?oc=5",
+     "time": "2026-12-09T00:09:13+00:00"
+    },
+    {
+     "title": "Nebius Group (NASDAQ:NBIS) Stock Price Down 1.2% - Here's What Happened",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSG5pVlNSalpvRDRJdG8xNzdCcXFiTUJoXy1xTGZiUlg4NmtfQ2hKNmNUazRZQzFzNlg5RmRrU09jeFJ1a1NBMGdJY25QaDd2dEJQeHN6YmZzUXhjOUl0bGN6RkNhRG5pUEVlT28xTG1UWDBULTFxN2pKdUg4RGhBWWhCWUNvcWNCeF9OeTlBczAtR2c5b0dPR1FvOHNNYkY3d3Z2QTRGZEtLT3NQa3o4VFZlQXZ5QlZrQ2VsWE1VZ3htUQ?oc=5",
+     "time": "2026-12-08T22:31:39+00:00"
+    },
+    {
+     "title": "US stocks closed mixed. The Dow is lower. NASDAQ indices lead the upside charge",
+     "publisher": "investingLive",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMUFqN3JPUHhETzRCbzM0VEtjR19VUHFPZEp6U1A2cnpvQU05OEpGZUlKR2QwZUNZWEJ4SDAxaHg3anUtQ0pmWTZDb1VmcW9oUFdQMjNQTkhCVjg0QVNiN1BaTm9iU0tRVy12YWhocEVKbVRPZHBibFVEc0tzY2hIc25ZZ2lycHFUU1Vsc09tRnVmdTZNVnhQbWgxaVNVQk1BT0wwMno2ejdRVVVDUFRiVA?oc=5",
+     "time": "2026-12-08T20:15:00+00:00"
     }
    ],
    "brief": null
