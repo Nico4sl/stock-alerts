@@ -1,116 +1,46 @@
 {
  "date": "2026-12-09",
  "threshold": 3.0,
- "updated": "2026-12-09T20:23:58+00:00",
+ "updated": "2026-12-09T20:59:15+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 716.92,
-   "change_pct": -1.03
+   "price": 724.78,
+   "change_pct": 0.06
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 644.32,
-   "change_pct": -0.83
+   "price": 655.15,
+   "change_pct": 0.83
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.38,
-   "change_pct": 1.24
+   "price": 81.03,
+   "change_pct": 0.81
   }
  },
  "movers": [
   {
-   "symbol": "BTC-USD",
-   "name": "Bitcoin",
-   "list": "watchlist",
-   "price": 49660.0,
-   "prev_close": 47285.0,
-   "change_pct": 5.0,
-   "trigger_change": 6.9,
-   "peak_change": 7.7,
-   "first_seen": "2026-12-09T14:56:03+00:00",
-   "sector": null,
-   "chart": {
-    "ema8": -0.1,
-    "ema21": -10.4,
-    "sma50": -26.0,
-    "sma200": -29.3,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "The 401(k) Crypto Rule Is Now Final. When Could Bitcoin Appear in Your Retirement Plan?",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRGRtRTRTU2VFZWQtc1ZSNEtOdU5DQ19zdncybDNBQlRPSkM0M3I1QmVNZWpPU285dl9rZVRFNzEwNmc0MmVESkJueHlxc1dpb3hHSVRFSVNFeWZhWXcxT19LekxZcXpCdE5XY3RmdWFrYnd1VkFhd2NpOE5USHBYeFNUcEtpN0NEOEFlRFlpV3JXYUd5RFpVaE1QeFVLNFJXTTFWSDdLYUZQMGtZQXo3YlREbVZlN1FLRm5aZVZpUGxqTkFrRWJzb3ZVTjRfUzlYTUZvOUtrSm9zZw?oc=5",
-     "time": "2026-12-09T19:49:00+00:00"
-    },
-    {
-     "title": "Bitcoin Bear Benjamin Cowen Turns Buyer: 'Hard to Be Overly Bearish'",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTUzcXlvcm1TaXdFMHJCQzRhNWRiazNldVhYZ0x6T196elh1REVybGdoUHppRU12RDBVM1M1VnZXSzAxcUF1aDB1b3hqTWFDNVJ0ZGQtb2YzZDNUNWtHUGZZME5KV2EzOGhZX0Q0SWtJSlVZTEpKQlY4VWRnTzVyUW11VXBHZ2QzSVNwNDVoQVlwWl94Uk5PMGgxUlh0VVp6NDROWGxEYmJUT2diUzBhd19KMF9aVnBzVVFXVTJjV202Vjl0cGc?oc=5",
-     "time": "2026-12-09T19:45:06+00:00"
-    },
-    {
-     "title": "CryptoQuant says bitcoin's price outlook depends on progress toward quantum resistance",
-     "publisher": "The Block",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNlRrZE5TakNOOW5mWVJrUnlIdGxqYmNNMG05MjZ6OWlYSzgtRmpSQ3liSzFYVUJJU3I1ODZ6RFdOVThvVGoxZXBfZThocEk0UXpaN0dRTWN0ejFJUW9uWE1JZU5ybkhyajREeWJDLTRtcVV4aVQ2dUhwV2xYTy0tc0FTMzN5WFBETGRiVFVoUXR1ZW56Rl9aLUxHMHVEeVpqcnAxWWpqdm5samZ4OXRIRm9RMkdDa2N2ZTRfdHp3aHdtVXFiVndyYWRKaw?oc=5",
-     "time": "2026-12-09T19:41:00+00:00"
-    },
-    {
-     "title": "Bitcoin Regains Ground While Corporate Sales Weigh on Crypto",
-     "publisher": "Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRUw1cUd3RUZuV2R4bjNNRmRFLVhfTmRiXzZQd3VXUWF0Q2NUS19ndE56ak1fbXp6QmNqZEpaaXdMWXRTeU1HU2Fla3hhdHJVaUlhTEU4RW5qeldRUFZjZE1mblNGRUtnVi1pRXVPX2ZJSV96WlVfdXpVUGxQRlM2T1FlRllBVVZwSS1PVXowOFBkd1N0TGJETk9nSkJDWVJJY1VXaERyMlZyMTc5dEwweEZ1RUdiZw?oc=5",
-     "time": "2026-12-09T19:37:11+00:00"
-    },
-    {
-     "title": "Why Is Bitcoin Going Up? BTC Tops $50K Ahead of Fed",
-     "publisher": "Bitcoin Foundation",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRmtmdl9Ia055YXgyZFE3LVUwaHVGWXJxUTBhako0Zlp2ZWxiQ0RCblczb183VGg1akd4NlQ3RmRXSzk2ZHJpUXBsVFc1ZW9yQ2xpWDBDd3p0NlExdWE1Y0VyZ3gzMlk5OHRkREhSR0pmTm9qY1RzazlYSUE5dHl1SGFxQzZUam5JWjItRzJZY3ZLdXZiRzU2Q1BwTVA2Rnc?oc=5",
-     "time": "2026-12-09T19:37:08+00:00"
-    },
-    {
-     "title": "Donald Trump\u2019s Bitcoin Problem",
-     "publisher": "Mother Jones",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcmtGSk5tSktlNHcwLVRLSFpUOGI3Qk1iM0VqdmRWVmFIQzNhWlJyRGRqQkM3X1ltRGRYdzluSFkxREc4eXprbVpMNWpLS2FmeFppTkxJbnJtdWhaRFBrMHdKRTNoZmdYems5YzQtcTBqWUYwMDFWajQ1NjM0WHh0ZQ?oc=5",
-     "time": "2026-12-09T19:33:07+00:00"
-    },
-    {
-     "title": "GameStop dumps all of its Bitcoin at 20% loss as crypto slumps on fears of AI-powered hacks",
-     "publisher": "New York Post",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV01GNjlURmhhczQxM0E4am8xNjlWTFdjS1F2TDhqTmR5ZU1xcWpoVDc3a01qNWQ1RXNHX0RsYjBSMHJfc2h4Nlo1MFlibGFXNDdmRlNIWlNWdEZwZkhFNGZsLUpLcW42T0poMEplWEdTNTZJRmt6Z3ZBVW9oRkc3RmlicFR6T19SQXN2ZFBfVkdvbkNEY3VqS0JSSEQyQUpZMnpCUE1OcXREYlFFMEhRNkdXS1hGRFoxbHpIbTc4cFE?oc=5",
-     "time": "2026-12-09T19:28:00+00:00"
-    },
-    {
-     "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply",
-     "publisher": "Durango Herald",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbjROSnNkaC1iN294dFVaVlB1bU9GQ1FrcWpkVTZQZV9ZUVpmNDN0YWpqZlQyemVzT3I2M3REQnFrYVhsZFRVRjRSTzdCNUN6N2VLLWtGWmQxQXpCdVkxeU1XS0VSR25WMGRGbjB4RExwYnZhQUZmTjNLM1VkS01HdHF0WEszQ2ZaNXhDbHBGd1llMTE4b0k2eVJLOTNUYU5QRjhLMklsUDBheVI0S05NM2JXQTJqTS0wR0VsXzVmNEF4bms?oc=5",
-     "time": "2026-12-09T19:16:26+00:00"
-    }
-   ],
-   "brief": "2026-12-09-BTC-USD"
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 96.3,
+   "price": 100.0,
    "prev_close": 92.53,
-   "change_pct": 4.1,
+   "change_pct": 8.1,
    "trigger_change": 3.9,
-   "peak_change": 6.9,
+   "peak_change": 8.1,
    "first_seen": "2026-12-09T15:01:10+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 100.47,
-    "change_pct": -2.12
+    "price": 101.23,
+    "change_pct": -1.38
    },
    "chart": {
-    "ema8": -1.8,
-    "ema21": -11.4,
-    "sma50": -35.9,
-    "sma200": -46.4,
+    "ema8": 1.2,
+    "ema21": -8.2,
+    "sma50": -33.4,
+    "sma200": -44.4,
     "momentum": false
    },
    "headlines": [
@@ -166,26 +96,96 @@
    "brief": "2026-12-09-NBIS"
   },
   {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "list": "watchlist",
+   "price": 50240.6,
+   "prev_close": 47285.0,
+   "change_pct": 6.3,
+   "trigger_change": 6.9,
+   "peak_change": 7.7,
+   "first_seen": "2026-12-09T14:56:03+00:00",
+   "sector": null,
+   "chart": {
+    "ema8": 0.8,
+    "ema21": -9.4,
+    "sma50": -25.1,
+    "sma200": -28.5,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "The 401(k) Crypto Rule Is Now Final. When Could Bitcoin Appear in Your Retirement Plan?",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRGRtRTRTU2VFZWQtc1ZSNEtOdU5DQ19zdncybDNBQlRPSkM0M3I1QmVNZWpPU285dl9rZVRFNzEwNmc0MmVESkJueHlxc1dpb3hHSVRFSVNFeWZhWXcxT19LekxZcXpCdE5XY3RmdWFrYnd1VkFhd2NpOE5USHBYeFNUcEtpN0NEOEFlRFlpV3JXYUd5RFpVaE1QeFVLNFJXTTFWSDdLYUZQMGtZQXo3YlREbVZlN1FLRm5aZVZpUGxqTkFrRWJzb3ZVTjRfUzlYTUZvOUtrSm9zZw?oc=5",
+     "time": "2026-12-09T19:49:00+00:00"
+    },
+    {
+     "title": "Bitcoin Bear Benjamin Cowen Turns Buyer: 'Hard to Be Overly Bearish'",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTUzcXlvcm1TaXdFMHJCQzRhNWRiazNldVhYZ0x6T196elh1REVybGdoUHppRU12RDBVM1M1VnZXSzAxcUF1aDB1b3hqTWFDNVJ0ZGQtb2YzZDNUNWtHUGZZME5KV2EzOGhZX0Q0SWtJSlVZTEpKQlY4VWRnTzVyUW11VXBHZ2QzSVNwNDVoQVlwWl94Uk5PMGgxUlh0VVp6NDROWGxEYmJUT2diUzBhd19KMF9aVnBzVVFXVTJjV202Vjl0cGc?oc=5",
+     "time": "2026-12-09T19:45:06+00:00"
+    },
+    {
+     "title": "CryptoQuant says bitcoin's price outlook depends on progress toward quantum resistance",
+     "publisher": "The Block",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNlRrZE5TakNOOW5mWVJrUnlIdGxqYmNNMG05MjZ6OWlYSzgtRmpSQ3liSzFYVUJJU3I1ODZ6RFdOVThvVGoxZXBfZThocEk0UXpaN0dRTWN0ejFJUW9uWE1JZU5ybkhyajREeWJDLTRtcVV4aVQ2dUhwV2xYTy0tc0FTMzN5WFBETGRiVFVoUXR1ZW56Rl9aLUxHMHVEeVpqcnAxWWpqdm5samZ4OXRIRm9RMkdDa2N2ZTRfdHp3aHdtVXFiVndyYWRKaw?oc=5",
+     "time": "2026-12-09T19:41:00+00:00"
+    },
+    {
+     "title": "Bitcoin Regains Ground While Corporate Sales Weigh on Crypto",
+     "publisher": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRUw1cUd3RUZuV2R4bjNNRmRFLVhfTmRiXzZQd3VXUWF0Q2NUS19ndE56ak1fbXp6QmNqZEpaaXdMWXRTeU1HU2Fla3hhdHJVaUlhTEU4RW5qeldRUFZjZE1mblNGRUtnVi1pRXVPX2ZJSV96WlVfdXpVUGxQRlM2T1FlRllBVVZwSS1PVXowOFBkd1N0TGJETk9nSkJDWVJJY1VXaERyMlZyMTc5dEwweEZ1RUdiZw?oc=5",
+     "time": "2026-12-09T19:37:11+00:00"
+    },
+    {
+     "title": "Why Is Bitcoin Going Up? BTC Tops $50K Ahead of Fed",
+     "publisher": "Bitcoin Foundation",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRmtmdl9Ia055YXgyZFE3LVUwaHVGWXJxUTBhako0Zlp2ZWxiQ0RCblczb183VGg1akd4NlQ3RmRXSzk2ZHJpUXBsVFc1ZW9yQ2xpWDBDd3p0NlExdWE1Y0VyZ3gzMlk5OHRkREhSR0pmTm9qY1RzazlYSUE5dHl1SGFxQzZUam5JWjItRzJZY3ZLdXZiRzU2Q1BwTVA2Rnc?oc=5",
+     "time": "2026-12-09T19:37:08+00:00"
+    },
+    {
+     "title": "Donald Trump\u2019s Bitcoin Problem",
+     "publisher": "Mother Jones",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcmtGSk5tSktlNHcwLVRLSFpUOGI3Qk1iM0VqdmRWVmFIQzNhWlJyRGRqQkM3X1ltRGRYdzluSFkxREc4eXprbVpMNWpLS2FmeFppTkxJbnJtdWhaRFBrMHdKRTNoZmdYems5YzQtcTBqWUYwMDFWajQ1NjM0WHh0ZQ?oc=5",
+     "time": "2026-12-09T19:33:07+00:00"
+    },
+    {
+     "title": "GameStop dumps all of its Bitcoin at 20% loss as crypto slumps on fears of AI-powered hacks",
+     "publisher": "New York Post",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV01GNjlURmhhczQxM0E4am8xNjlWTFdjS1F2TDhqTmR5ZU1xcWpoVDc3a01qNWQ1RXNHX0RsYjBSMHJfc2h4Nlo1MFlibGFXNDdmRlNIWlNWdEZwZkhFNGZsLUpLcW42T0poMEplWEdTNTZJRmt6Z3ZBVW9oRkc3RmlicFR6T19SQXN2ZFBfVkdvbkNEY3VqS0JSSEQyQUpZMnpCUE1OcXREYlFFMEhRNkdXS1hGRFoxbHpIbTc4cFE?oc=5",
+     "time": "2026-12-09T19:28:00+00:00"
+    },
+    {
+     "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply",
+     "publisher": "Durango Herald",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbjROSnNkaC1iN294dFVaVlB1bU9GQ1FrcWpkVTZQZV9ZUVpmNDN0YWpqZlQyemVzT3I2M3REQnFrYVhsZFRVRjRSTzdCNUN6N2VLLWtGWmQxQXpCdVkxeU1XS0VSR25WMGRGbjB4RExwYnZhQUZmTjNLM1VkS01HdHF0WEszQ2ZaNXhDbHBGd1llMTE4b0k2eVJLOTNUYU5QRjhLMklsUDBheVI0S05NM2JXQTJqTS0wR0VsXzVmNEF4bms?oc=5",
+     "time": "2026-12-09T19:16:26+00:00"
+    }
+   ],
+   "brief": "2026-12-09-BTC-USD"
+  },
+  {
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 246.67,
+   "price": 246.34,
    "prev_close": 257.23,
-   "change_pct": -4.1,
+   "change_pct": -4.2,
    "trigger_change": -4.2,
-   "peak_change": -4.2,
+   "peak_change": -4.4,
    "first_seen": "2026-12-09T15:31:27+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 100.47,
-    "change_pct": -2.12
+    "price": 101.23,
+    "change_pct": -1.38
    },
    "chart": {
-    "ema8": -0.3,
-    "ema21": 2.8,
-    "sma50": 1.1,
-    "sma200": 33.8,
+    "ema8": -0.4,
+    "ema21": 2.6,
+    "sma50": 1.0,
+    "sma200": 33.6,
     "momentum": true
    },
    "headlines": [
@@ -241,26 +241,101 @@
    "brief": "2026-12-09-CRWD"
   },
   {
+   "symbol": "AXON",
+   "name": "Axon",
+   "list": "watchlist",
+   "price": 409.91,
+   "prev_close": 397.42,
+   "change_pct": 3.1,
+   "trigger_change": 3.1,
+   "peak_change": 3.1,
+   "first_seen": "2026-12-09T20:59:15+00:00",
+   "sector": {
+    "etf": "XLI",
+    "name": "Industrials",
+    "price": 168.58,
+    "change_pct": 1.09
+   },
+   "chart": {
+    "ema8": 8.9,
+    "ema21": 13.6,
+    "sma50": 8.7,
+    "sma200": -10.6,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Axon Enterprise (NASDAQ:AXON) Turns AI Into A Record-Breaking Growth Engine",
+     "publisher": "Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMVJEZjBldjJMbTZmMEhvS2YzV19ZU3dSZEc4UG1ON1RZeHBUenFubnBZLTBacDdRei03UHZCTWhoTm92MGREdDh5OGtDQmZwSUhLSEQ3Z0JCMzFnbF9zUDVfOFk1WmJDQzBhVUVzY3pqZnd6SzR2eHNWbUZOMnpNdmdRNGM0Qk1iZkZ0bHA0TDRZR2U4X1lkOFZudkd1c3ozeHZSYXpNWDg4ekZnY3FlamNNSy1mMnpKeVE?oc=5",
+     "time": "2026-12-09T19:38:00+00:00"
+    },
+    {
+     "title": "Chart of the Day: A Slow Rise in Axon Puts It Near Resistance",
+     "publisher": "RealMoney Pro",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSGlYOUJaczhvak1hOFRhcmlRUENHZW9iNlFVWTB2NkZpeUJJd3Z6czhSWTRqcHVqelZDX0s1WUdGNkl0Z3Y0N284OHpDVml0ME5Ea1hLMlZRY0RMZFlPeEdOOHExbi02YTZhNlUwc3VTLXdRVzB2OWZ6d0pzMDZobXpYV25LdGcxVC1pRzJ4dmo5NUFtLW5mWjJqZW0?oc=5",
+     "time": "2026-12-09T18:55:00+00:00"
+    },
+    {
+     "title": "AppLovin Stock Jumps 11% to $433 Despite Culper\u2019s 14,062-Storefront Allegations",
+     "publisher": "FinanceFeeds",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUDdyeUZleVA2V2JoRFZEWjlNb2lRTzJmMkIwcThWMnZCem5BUXJPbGFlOVgxM09QbjM5TWw1aU9aaGlVS2VNQUhsY1RjRXhhUUpON0lWcUVNUV8waWlDMHVUakZja1dpWk9BTlN1dEpKNjRKT2xqajJtbGFieG9zMXQ3cXhaMzNYRlhoMEpqR216dXBZT1pjSmJ0RTB5SXV4bXNF?oc=5",
+     "time": "2026-12-09T18:00:48+00:00"
+    },
+    {
+     "title": "Axon Enterprise vs. Snowflake: Which Stock Is a Better Buy for 2027?",
+     "publisher": "Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeURKZ1R0cnhXTkFvSUJuMFZaMVNEeWhCU0tOczVwaU1NSWs0WEdUTEVKcEZKMWQ4UlVQZk1FTGp4NUZ5SkxzTEl1Q3ZPUWRvZ2txdzZLdkJTSURKdEV4V2pGeXBqQ1BVMzgtSFdvRVQ5WnI2MUZObXppbjlRMG1TZWZUVU5zWnpJRlNZMDJyWml3dw?oc=5",
+     "time": "2026-12-09T16:35:00+00:00"
+    },
+    {
+     "title": "Axon at 55th annual Nasdaq London investor conference: software leads By Investing.com",
+     "publisher": "Investing.com India",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbTAyOHZ3VE5QX0QxRXpnQ0FvZ0R6bHhER05iZEFVdExSQXJSWWJCaW1ocVp0UHp6LXNwN3F6RTBlQ3VxRk9UQ0FzdU1PdFlidTAtblU3NWdRU2huMm9GT0RHZDh5Slczd1d1SzN4QzJGbUthZFZNb044LWtTSVNCSkd6RU02ODFlRnQxZDlkVnAwRlN1RkZweGxEY1dEZFpFRUczSkVjNFNfVFhodW5IdXZHdnpFa1BPdFpKZXgxdkFyLWlZVnZpbA?oc=5",
+     "time": "2026-12-09T16:09:51+00:00"
+    },
+    {
+     "title": "Transcript : Axon Enterprise, Inc. Presents at 55th Annual Nasdaq Investor Conference, Dec-09-2026 02",
+     "publisher": "www.marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWENEU1F2V29mM0xEWGdTZXhDWjI1VndEWUtlal8wT2NRSmJqVlVVVzZJb1pUY21VS2xhWXQtMk1KVDdGQy1KUnExU1Y3bmpIT01rUGNKUXA5bFJCbldWaUZjV19kWXVvazBka0U0THRiM3RydjBtazlTTUVEV3J2V01iYTFFQ25vLUJuVVpDZk9oOXYwOTFsOVpqazlPanJQN25XdVBwSmVxNW42UlRvbWNkeWIwcWQ4cHN5M1FMa3hIQ2h4NFA5a21wN2pQMVNEbXpnVTAzN2hQSllKemhXWW5B?oc=5",
+     "time": "2026-12-09T15:50:18+00:00"
+    },
+    {
+     "title": "Wall Street Shrugs Off Short Seller Report on AppLovin as Stock Surges 11%",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOHpScmcwMWdjMTNwM3pXUHYyUFhTTUFQcTFsZDhTZEhtd0dvOTFfekhyWmhJRkg1LVlfbEVpMGdUUFByZnp4VlVQZFlxTU5yYlEyNERJcjVYRmdMOEJKLThyM1lZWUtEUHNMQ05BV0dkZDNDdU1KUjdCeDVaQVB6NmUyOEktemw5UlkwR2xHV1VpN3dhYlBKZUhCVTV3clMxVEg0RFE0QVkzY3hIQjNfY2hEbi03QTg2?oc=5",
+     "time": "2026-12-09T14:52:00+00:00"
+    },
+    {
+     "title": "AppLovin stock: Why the analyst who warned on Nvidia and Jensen Huang is now short",
+     "publisher": "Invezz",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNXzQ1TERjMWZ1N2xYTmc5WUtBc0lTcExxZkpZS0w1WDk1V1hEMTRfbGNLZkNDVXVWeHVEcFlwV2c4LW5hQ1hoTXlPbVZicTRhVkF6WktGZWVwakIyNDJXdFlfRzViclpHQVM4WEtRLTAteC1HTGNvck1LU2ZfWHFtY0NfSzhKdGh6YUQwR19QTUFtdDQ0RXlXNFJxTmVid3NTTVJYUGVnazhETWp4alVpbmlMYkZZbGNUV1lzdg?oc=5",
+     "time": "2026-12-09T06:37:23+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 83.29,
+   "price": 83.98,
    "prev_close": 86.17,
-   "change_pct": -3.3,
+   "change_pct": -2.5,
    "trigger_change": -3.3,
-   "peak_change": -3.3,
+   "peak_change": -3.5,
    "first_seen": "2026-12-09T20:23:58+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 100.47,
-    "change_pct": -2.12
+    "price": 101.23,
+    "change_pct": -1.38
    },
    "chart": {
-    "ema8": -3.9,
-    "ema21": -11.4,
-    "sma50": -28.3,
-    "sma200": -25.8,
+    "ema8": -3.3,
+    "ema21": -10.7,
+    "sma50": -27.7,
+    "sma200": -25.2,
     "momentum": false
    },
    "headlines": [
@@ -313,7 +388,7 @@
      "time": "2026-12-09T14:14:00+00:00"
     }
    ],
-   "brief": null
+   "brief": "2026-12-09-NOW"
   }
  ]
 }
