@@ -1,7 +1,94 @@
 {
  "date": "2026-12-09",
  "threshold": 3.0,
- "updated": "2026-12-09T14:51:00+00:00",
- "market": {},
- "movers": []
+ "updated": "2026-12-09T14:56:03+00:00",
+ "market": {
+  "SPY": {
+   "name": "S&P 500",
+   "price": 726.64,
+   "change_pct": 0.32
+  },
+  "QQQ": {
+   "name": "Nasdaq 100",
+   "price": 653.17,
+   "change_pct": 0.53
+  },
+  "TLT": {
+   "name": "Long Treasuries",
+   "price": 80.81,
+   "change_pct": 0.53
+  }
+ },
+ "movers": [
+  {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "list": "watchlist",
+   "price": 50524.3,
+   "prev_close": 47285.0,
+   "change_pct": 6.9,
+   "trigger_change": 6.9,
+   "peak_change": 6.9,
+   "first_seen": "2026-12-09T14:56:03+00:00",
+   "sector": null,
+   "chart": {
+    "ema8": 1.3,
+    "ema21": -9.0,
+    "sma50": -24.7,
+    "sma200": -28.1,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "'Big Short' Michael Burry says bitcoin's price is still 'laughable' after quantum leap downward",
+     "publisher": "Business Insider",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNDhnZmsxTGlLNWtycGY5VVVXclowaE0yRldyZ2h3UEhiTkZfdE1fd0psQ1BJTmVmMUZIeS0wUUZpUG9HYjZGRm83bE1JN2NNdldHUnlYTDZUbTZyQXZJSEw1bzVkd2YxTW5DbDgzMm5xU1dkd2VjRFJUbHNHQnNWdWFDY0ZQc3Y0TFoweUF2YXJ3WnVpaVdDQWxXVjlVdUhpcTVFVlFvbVJQOVN0T2VNR3J3?oc=5",
+     "time": "2026-12-09T14:47:00+00:00"
+    },
+    {
+     "title": "Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM0pVZ2JfeHNhMzBxUVhaNVBnUWNkYlY2TUI1TThEdjBBOW1nUXh6QVBSLWh5UUthbnEzRWpEdm54ZDNBOFhfT3F2MUptOW1ubUg3UGtabmpYanM2R2RYS2pRYWlhREZHOVZjNHB3R0ZCRjI2cGVnaU9BcVV3MGtDdU03RHJVNmFoQ3RPRWdGaGFNVm5ieEl5NTV5U2JqV1pqdHZKZmhJaTVzWmhfZmJReHB5OGRDekRQNG9xd2tUVFZINFFDS25HV3o4ZUd4blJOOXRwc194NDVFVjVLWk9GcU1aenM?oc=5",
+     "time": "2026-12-09T14:42:29+00:00"
+    },
+    {
+     "title": "Bitcoin ETFs erase total gains since inception amid crypto turbulence",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaFRHZkVJd3hQbFZBSGpfWm9kODR2ZFhxdG9iS1g4ZWRZR0FJUEIzWHlnNS1mUzRHWnkwbFVEQWF0ZGJ3eGNNcUlIX2dycWlXdXZ4Skp3NUxZS3p6SmlzekVuQnNYcjQweUJZbFVXYnRSRUo1amRmMFNzYkN2a294U01Ed3pVUF9hMWw2MEViMnVOZXcxYnhyeUV3N0Q0MDQ2SjBzcEctT01CRHUwcnJXUldYb0UtSU0?oc=5",
+     "time": "2026-12-09T14:36:53+00:00"
+    },
+    {
+     "title": "Institutional Money Starts Returning to Bitcoin ETFs -- Market Talk",
+     "publisher": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTGNqN09CM3dOYVhUV0FkNkRacUtDN1UtUXhsVG5Ca0Ftb2pUbEgzbXVEekk2UHlUMzVlNFNmaUlnREZVVS02aXQyanpMMWhRdHpnZGNGOEZZaFlBNTJ0UE5mX2g3aVdBUHVrWEpBMmxzbU0yWjFnX0h1Z2tfbGJlZ2psWFJBRlRjeDFMbTBDT0JWN29jOHI1S25lNmxJc09sOFc5Z0YxckVjLU53?oc=5",
+     "time": "2026-12-09T14:30:38+00:00"
+    },
+    {
+     "title": "92-year-old burger chain gives away free fries to Bitcoin users",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN3ZaR1ExelIxMENIOER6YkZQQzFSU1VZM2JFWldPVFlEV1VfcDdwak5hQ19EWEZiQVdYbzEyMkpkX0MwUjBGT0pyZjFRSlZXLUhkNWpPYThZNlAxeFhPWldJVE8zRk52c2d4RFZ6eHUzSFYxTnZiNnViT3lIQ3VwSWZvTVB3UzJtTFFFcWMtWHMtYmZ5?oc=5",
+     "time": "2026-12-09T14:30:00+00:00"
+    },
+    {
+     "title": "Bitcoin Falls Below 200-Week EMA",
+     "publisher": "Briefs Finance",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbnRVV1N6S2dhTTBQdWJ1eXVfLVp2UzR2MG9oUzJKMnBTZE05WUpHRnRZVGd3OFE4V095SnB1UGg1RnlaWGFwQWJPbm56dDVKNVlja3hJN1ZJVWV3RGVHb25ERGw4QXJWSW1tT21SOE5MTWZHNlFIUzR3Zk5ENzJ1VEI0bUx3T3hKOXFKeVVoOW9BQQ?oc=5",
+     "time": "2026-12-09T14:20:21+00:00"
+    },
+    {
+     "title": "Bitcoin Price Flirts With $50,000 Ahead Of Fed Decision",
+     "publisher": "Bitcoin Magazine",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53d3N0T09TS0lwQVlMY1ZNelh6dDJMV2tYNXJBeWRzdnB0TnBkTVJmN2cyQm4yb2FWMXNDQXkzdjhLc001WXRtOFlDbVJoQ1plazJlaHA1OWI4WEhjbFVYLXdOeFhhdjNjeElhaW5OSEF2cy1oU0E?oc=5",
+     "time": "2026-12-09T14:19:31+00:00"
+    },
+    {
+     "title": "Quantum Computing Study Cuts Bitcoin Key-Recovery Estimate to 21 Seconds",
+     "publisher": "The Quantum Insider",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT1RTNGhETUplTVBOc0pJUHAwYTZwUnR1TG5FWWdEZWx6NXhhQzF1VGxRZ2xUbC1lel9Cb2lqUy1HREJCRTl3RzBLdTJTbWkzS1J6c2twd29ENExBdVZpcWw2WWdQYW9YT1lyMTJRNDNkY1dYSDhFQzVnYUxmbWhsbG1qNUJWeVViSHhNLVdieEZkcFBjQ3VCWndsdnZnMlBOR05lQ1JyejR4WlNsbjZTalRieXc?oc=5",
+     "time": "2026-12-09T14:19:10+00:00"
+    }
+   ],
+   "brief": null
+  }
+ ]
 }
