@@ -1,22 +1,22 @@
 {
  "date": "2026-12-09",
  "threshold": 3.0,
- "updated": "2026-12-09T15:01:10+00:00",
+ "updated": "2026-12-09T15:31:27+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 726.83,
-   "change_pct": 0.34
+   "price": 724.12,
+   "change_pct": -0.03
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 653.71,
-   "change_pct": 0.61
+   "price": 651.3,
+   "change_pct": 0.24
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 80.86,
-   "change_pct": 0.6
+   "price": 80.97,
+   "change_pct": 0.73
   }
  },
  "movers": [
@@ -24,18 +24,18 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 50469.3,
+   "price": 50724.7,
    "prev_close": 47285.0,
-   "change_pct": 6.7,
+   "change_pct": 7.3,
    "trigger_change": 6.9,
-   "peak_change": 6.9,
+   "peak_change": 7.4,
    "first_seen": "2026-12-09T14:56:03+00:00",
    "sector": null,
    "chart": {
-    "ema8": 1.2,
-    "ema21": -9.1,
-    "sma50": -24.8,
-    "sma200": -28.2,
+    "ema8": 1.6,
+    "ema21": -8.6,
+    "sma50": -24.4,
+    "sma200": -27.8,
     "momentum": false
    },
    "headlines": [
@@ -94,23 +94,23 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 96.17,
+   "price": 96.52,
    "prev_close": 92.53,
-   "change_pct": 3.9,
+   "change_pct": 4.3,
    "trigger_change": 3.9,
-   "peak_change": 3.9,
+   "peak_change": 5.2,
    "first_seen": "2026-12-09T15:01:10+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 102.52,
-    "change_pct": -0.13
+    "price": 101.2,
+    "change_pct": -1.41
    },
    "chart": {
-    "ema8": -1.9,
-    "ema21": -11.5,
-    "sma50": -36.0,
-    "sma200": -46.5,
+    "ema8": -1.6,
+    "ema21": -11.2,
+    "sma50": -35.7,
+    "sma200": -46.3,
     "momentum": false
    },
    "headlines": [
@@ -161,6 +161,81 @@
      "publisher": "investingLive",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMUFqN3JPUHhETzRCbzM0VEtjR19VUHFPZEp6U1A2cnpvQU05OEpGZUlKR2QwZUNZWEJ4SDAxaHg3anUtQ0pmWTZDb1VmcW9oUFdQMjNQTkhCVjg0QVNiN1BaTm9iU0tRVy12YWhocEVKbVRPZHBibFVEc0tzY2hIc25ZZ2lycHFUU1Vsc09tRnVmdTZNVnhQbWgxaVNVQk1BT0wwMno2ejdRVVVDUFRiVA?oc=5",
      "time": "2026-12-08T20:15:00+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "list": "portfolio",
+   "price": 246.47,
+   "prev_close": 257.23,
+   "change_pct": -4.2,
+   "trigger_change": -4.2,
+   "peak_change": -4.2,
+   "first_seen": "2026-12-09T15:31:27+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 101.2,
+    "change_pct": -1.41
+   },
+   "chart": {
+    "ema8": -0.3,
+    "ema21": 2.7,
+    "sma50": 1.0,
+    "sma200": 33.7,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Michael Burry Revealed a CrowdStrike Short on Tuesday. A 60-Year-Old Who Bought 1,000 Shares at $129 Just Watched It Fall 3%. Here's What's Left of His $122,000 Gain",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPdVhlTHNMdW9lOXFtVkgzaWh5NHNtaS04YllYbHRGZG5IUXJDSXlSdVhCamhzVnlhS3puaWswd1AwNEhtUFB4YmFYdUhxNFV3cjBEODNlWV9pWWtOdFpZSDF2c1NCdW1nZjNHWnNMM0N3cUJCdFVZYWVxRWJ5eWI4NTl2SFFTSDFyRW9BdmdKTHN6R0EyM1R3UjNBYkQ5aDNSTVVzaWRadW8wQWxkX0Jrem1FYjRjUktRUXBGWXVxb2piNXU5RDB1azU1N0ZxSmhnYlFENF9va21KZXlPdE1ZMWZwUWJQbHNCRzE0WUltQlVTaXFhSkNSWGgyd0d3MWs3OTY1ODhWX0FuTVo3dU9EM3RBemFWSF9zWmZ2T1g0UTF3UFVRWHYw?oc=5",
+     "time": "2026-12-09T14:56:00+00:00"
+    },
+    {
+     "title": "Why Is CrowdStrike Stock Falling Wednesday?",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONGM0MTJac1hxVmo1VG9Rdzl4bVZFLWRpTjJLTkQyZmdoTFJTR2VsVExFaldhazY4eHI0MVA3M2Y1b2UxcHFqNWZ3c21TLVBKdlItNmh4ZnRpTjVSVFhRTUpFbXFGd2R0US12T2QtbURXeDdLdFpDbF9jLWFJckZwck9Ic1BmcDAydm5YTmVDNmtyVHBvZDBGSW1yRUJEZjF0NWxwWVR5NnU?oc=5",
+     "time": "2026-12-09T13:39:54+00:00"
+    },
+    {
+     "title": "CrowdStrike Named a Market Shaper in the Inaugural Gartner\u00ae...",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGEwblZCbFI5X0Y3VnZiSTQzdmV1QjdrMVZHZ0QxNWtBUFc2a0tBelMwdHRHd2kyNzdTNVNRYlZiZ1ZmWEpQR05RRGMzbUdPVzhlaDVvSGFYdGZEd09ZV1VxNmhBbVppektRMHhqTE1nVXBQX2tTdXl5LXZ2akFUSWRXZUtkY0VYc2xrN0NqZFk5N1pZUkQ0emZDUnROc01BM055Q08wVWEycE1DNzlV?oc=5",
+     "time": "2026-12-09T13:15:21+00:00"
+    },
+    {
+     "title": "Was CrowdStrike Stock\u2019s Rise The Company Or Its Industry?",
+     "publisher": "Trefis",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXgxbFgwdW5FUEdrQjJOS3I5UWMwODRjR256TmM3UHQ5b0RXNG9sRGNocVNzczVjREZfRjlQYV9Fa3QtQW9lVHluZVoyWXB6dmtaS2Z0SXVqZ19vRl9YVVF4TWUwdUJaSDBLMkRsdWNGNTBBRDV0cDRQQjlDU3VGNjVXTUx6aFRZN1llLTVCcllfZzd1TEtUb1Nick95WmttdFB6TGlmWENoMS1RMDVKNHVsejdoLUlo?oc=5",
+     "time": "2026-12-09T12:33:11+00:00"
+    },
+    {
+     "title": "CrowdStrike Stock Rebounds 4.8%: Can CRWD Hold $243.73 Into the Fed?",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZkxpaEhpcmZpS0pkNVl2Nnc0UkdNRjJYWnJ4SC1XQk5xRHJZSEJhVmZPX2lRdWQ4VkdBVFNiTHIyeDBxbWREZVNhaDZvckhYZ2U1VnVHUjNNalZjWTFGWjdMZ2ZpaTVWMUJmNFBYRXZrQVV4LVVUM1ItOWxEb0txUU44NHRCVW8tMDFLaEFtajdEUVllNzU0QWxkT2Jjek5NOTgzTlFJUUJ2THZZSkY0TldMLWFUNWhZeHY1SHZCQVJlZEpJTExPeVlTSW1FWWxrdWtCblZzWTJtNGVFYkE?oc=5",
+     "time": "2026-12-09T12:33:07+00:00"
+    },
+    {
+     "title": "Why is Burry shorting Palo Alto, CrowdStrike stocks despite the cybersecurity rally?",
+     "publisher": "Invezz",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTFgxRkZ0RnpkZi14Q01iR2dmcXVCX0ZSbnQzemZ0TjFnMEIwMzFvd2o0TkZlbmwxY3ZyTEotYkl6bVZpLXJJQ0kyc2pqelF3U2pQdDA3UkE5OWNtMndwZlV2R19ia0NlQjdON0N5ZFpnMzVLTDN3cFVyeWVBa3k2dnVXc3lGQktzWHo1VXM0c2tPSTU5YWtWVEV0V3ZJdFZHYnktNUgwU3RpeXViSU52ZWYzblZkbFdCb0VON2R3?oc=5",
+     "time": "2026-12-09T12:15:27+00:00"
+    },
+    {
+     "title": "CrowdStrike Stock News: Price Target Hikes Lift CRWD as Fed Decision Nears",
+     "publisher": "FXLeaders",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjJ5MHlsZWtuY2UyQ0pzc25NN0MxTnNfQ0NmNnZhUmFINlNfLXlMejYyU2FjaTktZG1wMHRPbXd0aEp4c1FVWDRYWlloSjd5QjhyMlJJWXdjTFk4SXFISDMzWUZuN2JmX1V0dlpUU0lMSEVyNjVGTWFfUm9CdWNtNHQ4R3lEX19KWXJIeng1TFg3S0stUDBV?oc=5",
+     "time": "2026-12-09T07:01:00+00:00"
+    },
+    {
+     "title": "Why NVDA, AMD, CRWD Stocks Surged To 52-Week Highs Today",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdlE3eGxxR1I0YUg3R3JsdmdTNjRDR01RSDk1TGJ4UnBfc1NYQi0xMkE0NGpQTmkxS1hfWmlOSVhIMjJ0OXRzdnFrcEdyY2NHakRvMkhmdDBCZ0JFTWR5aTdSZ09wRC0yU2xyRFNnakN2TGNjNDZoSDNfQXhJZVZLcm50cU9ManprZWR2dm9VR2NYY1dTQnJ2WVE4NldDQ2p4N2xPSTU0YmdtMjVkZlRzejNuUXgxYWYyd3c?oc=5",
+     "time": "2026-12-09T00:47:37+00:00"
     }
    ],
    "brief": null
