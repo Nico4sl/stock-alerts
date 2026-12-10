@@ -1,22 +1,22 @@
 {
  "date": "2026-12-10",
  "threshold": 3.0,
- "updated": "2026-12-10T18:35:11+00:00",
+ "updated": "2026-12-10T18:40:20+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 705.62,
-   "change_pct": -2.64
+   "price": 705.46,
+   "change_pct": -2.66
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 634.78,
-   "change_pct": -2.89
+   "price": 634.6,
+   "change_pct": -2.92
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.48,
-   "change_pct": 0.51
+   "price": 81.5,
+   "change_pct": 0.53
   }
  },
  "movers": [
@@ -24,21 +24,21 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 89.87,
+   "price": 89.8,
    "prev_close": 100.11,
-   "change_pct": -10.2,
+   "change_pct": -10.3,
    "trigger_change": -4.7,
-   "peak_change": -10.2,
+   "peak_change": -10.3,
    "first_seen": "2026-12-10T15:11:15+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.14,
-    "change_pct": -3.05
+    "price": 98.02,
+    "change_pct": -3.17
    },
    "chart": {
-    "ema8": -7.2,
-    "ema21": -16.2,
+    "ema8": -7.3,
+    "ema21": -16.3,
     "sma50": -39.0,
     "sma200": -50.0,
     "momentum": false
@@ -99,22 +99,22 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 300.7,
+   "price": 300.31,
    "prev_close": 325.98,
-   "change_pct": -7.8,
+   "change_pct": -7.9,
    "trigger_change": -4.6,
-   "peak_change": -7.8,
+   "peak_change": -7.9,
    "first_seen": "2026-12-10T15:11:15+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 416.58,
-    "change_pct": -4.4
+    "price": 416.32,
+    "change_pct": -4.46
    },
    "chart": {
-    "ema8": -6.1,
-    "ema21": -10.8,
-    "sma50": -22.9,
+    "ema8": -6.2,
+    "ema21": -10.9,
+    "sma50": -23.0,
     "sma200": -32.5,
     "momentum": false
    },
@@ -174,18 +174,18 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 47445.3,
+   "price": 47374.1,
    "prev_close": 50430.0,
-   "change_pct": -5.9,
+   "change_pct": -6.1,
    "trigger_change": -4.4,
    "peak_change": -6.3,
    "first_seen": "2026-12-10T14:56:09+00:00",
    "sector": null,
    "chart": {
-    "ema8": -3.8,
-    "ema21": -13.4,
-    "sma50": -28.5,
-    "sma200": -32.3,
+    "ema8": -3.9,
+    "ema21": -13.5,
+    "sma50": -28.6,
+    "sma200": -32.4,
     "momentum": false
    },
    "headlines": [
@@ -244,23 +244,23 @@
    "symbol": "NVDA",
    "name": "Nvidia",
    "list": "portfolio",
-   "price": 125.74,
+   "price": 125.54,
    "prev_close": 132.82,
-   "change_pct": -5.3,
+   "change_pct": -5.5,
    "trigger_change": -3.3,
-   "peak_change": -5.3,
+   "peak_change": -5.5,
    "first_seen": "2026-12-10T15:16:15+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 416.58,
-    "change_pct": -4.4
+    "price": 416.32,
+    "change_pct": -4.46
    },
    "chart": {
-    "ema8": -8.1,
-    "ema21": -17.0,
-    "sma50": -32.7,
-    "sma200": -37.3,
+    "ema8": -8.2,
+    "ema21": -17.1,
+    "sma50": -32.8,
+    "sma200": -37.4,
     "momentum": false
    },
    "headlines": [
@@ -319,23 +319,23 @@
    "symbol": "SOFI",
    "name": "SoFi",
    "list": "portfolio",
-   "price": 12.64,
+   "price": 12.62,
    "prev_close": 13.33,
-   "change_pct": -5.2,
+   "change_pct": -5.3,
    "trigger_change": -3.2,
    "peak_change": -5.3,
    "first_seen": "2026-12-10T15:37:00+00:00",
    "sector": {
     "etf": "XLF",
     "name": "Financials",
-    "price": 54.89,
-    "change_pct": -2.33
+    "price": 54.91,
+    "change_pct": -2.3
    },
    "chart": {
-    "ema8": -3.7,
-    "ema21": -8.1,
-    "sma50": -15.1,
-    "sma200": -24.4,
+    "ema8": -3.8,
+    "ema21": -8.2,
+    "sma50": -15.2,
+    "sma200": -24.5,
     "momentum": false
    },
    "headlines": [
@@ -391,101 +391,26 @@
    "brief": "2026-12-10-SOFI"
   },
   {
-   "symbol": "CRWD",
-   "name": "CrowdStrike",
-   "list": "portfolio",
-   "price": 234.9,
-   "prev_close": 246.37,
-   "change_pct": -4.7,
-   "trigger_change": -3.2,
-   "peak_change": -4.7,
-   "first_seen": "2026-12-10T17:02:54+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 98.14,
-    "change_pct": -3.05
-   },
-   "chart": {
-    "ema8": -3.9,
-    "ema21": -1.9,
-    "sma50": -3.5,
-    "sma200": 26.9,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "CrowdStrike To Rally Around 14%? Here Are 10 Top Analyst Forecasts For Thursday",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOanlNMHJsR09aME9WR3RoaHh4Qkhoc2NGdzZUMUVhMkljeXZqWENianRjcjJRNHhzZVZMdU11cWMtZ1hrNGZYNUdMa2VmLVNCeVNCVlN5aWtFNVB6MHBBZ0xLbE9yandCcGNBQjZwN2ZjeDM1cFhGOUVJbkE0MVVBaTFTOUI5NWx1d3hra1NWNnBjUks3ekZremE1eUo4aDg0bEVQa0haWjZLa0NDbWhKbkFjbUJDN3RVV09UNU5sUHo3SnRfLTh5Ry1EODctV1pSTEtCQ2diMVMtcmZPZ2RGOXo5T1hTZmM?oc=5",
-     "time": "2026-12-10T13:37:07+00:00"
-    },
-    {
-     "title": "Why Is CrowdStrike (NASDAQ:CRWD) Retreating After Cybersecurity Gains Faded, With the Zscaler Transaction in the Background?",
-     "publisher": "kalkine.ca",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRU03NDBlTi1Fb0pWeDNZdnlvR196LV9VRGktUkhHN012eVliT04yNHJKRjI4Q3BnQ0hjYzBDNkc3aW1wQlFiODVCaWJRdHBLSEp1cEQzZWtleEFINFNtNmdEUG50VHo5U3VFR3QxYUhUSUluano2M1NNZnBxNWYtV1NUMU5fYU13UTZsLUlTX1hJZHdaYjZ3RUxfVkEwc2ZzeVp1VTRZdnVqdU1pMmluMU5xbkhLSG94RzhtOEpiZjRGX1VBcFB1VUhGRDFqOGJnQnRpS0JZSndZYmtVVkZXLWFNMGdDS0VuSkE?oc=5",
-     "time": "2026-12-10T12:55:00+00:00"
-    },
-    {
-     "title": "Which of the Top 5 Deals and Corporate Actions Pays Holders Soonest: Comcast (NASDAQ:CMCSA), Modexus Solutions (NYSE:MOD), CrowdStrike (NASDAQ:CRWD), Nu Skin (NYSE:NUS) or Brookfield Renewable (NYSE:BEP)?",
-     "publisher": "Kalkine",
-     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOMW9zdTlDZnF2aGt2c294X3N4eFVIajM1YTVySmJaSEcwNXAzbDNwcW9wQUpFS2t4clpRS1BVWmJvcXRhcHZBZ2J1QWZjY1RFWUtCR283aFRqT0VXLWpwNTU4QjJUU2h5YVpzOHJneXlycU04S09DTkI2SmFEMEZyUzNTdURtV0dGT3MyYVRZRHlzTWpYQ3FvdGlkRXJkUVc5ZEdBTUM3b2tCbHdMck9iQXp0WUd4NW5zY29FTUoyRmpJREFLMHk0SG9LdmlvUHpIY0JEQTQyX2hfUHRXQkx4UUxZckdzRnZOYjdQYmlSdG9OaWJFTlVrQlNQTWJKMHBxQ05XQnpiOXpqTVI0UF9BV2owOWU1bG0yX0NfcXliMnlJYVdiZm4xVU9LUzMxRFhWV0JuSnBlWmVlWGhsZXN3YnA1dDA5Vzhq?oc=5",
-     "time": "2026-12-10T12:55:00+00:00"
-    },
-    {
-     "title": "Does the Pending Zscaler Tie-Up Change the Outlook for CrowdStrike (NASDAQ:CRWD) After Its Recent Decline?",
-     "publisher": "Kalkine",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQkdFRzBSVVE3dEZnVW9QWHh3ZlRwZGZuQTJKMWVrMDdTVFljZmFpbUI0dko1Mnk1ZDVDTkdnM19nekdja3UyYmc5by1rSnFsamJlR04wcUtyRUpiUEVXaV9XZnhxV0Yzb2MtN3FHSTR1ckZObkd3VEVpRzdpRFlwdVplNi1Fb0dDZzBqd3BSOEpmQTJDczFGaXpjS1FLalJjTndCUW9teEdFRDR4aEZpVExsYnVOcHdsay1EZXVkWURPdEcyQnpLUk1OeTNKclU3ZERtdVVjWUE?oc=5",
-     "time": "2026-12-10T12:46:00+00:00"
-    },
-    {
-     "title": "Analysts Conflicted on These Technology Names: Navan, Inc. Class A (NAVN), Globant SA (GLOB) and CrowdStrike Holdings (CRWD)",
-     "publisher": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNMFdSbGVZbEJ0UUx3LWdFRXJQUzlxNDdaWUJuQUFzdXpjSWRMOWtDZVFIdUhDRmVmQktmU1pCeU5yVExFbGNiTmV1cjdsQTdMbm15TzhwMVhJWGdsSmE4Z1BuWTB4SHNWbFotcnJ3VXF1cnIxM0U1MlBzVFowNEFGWEE3OThSc1AzWmE2Zk9ZZEFDeGZUNjlVNDZIdTZzTDd2MmFoeHotWXVTUmxiaVRSLWsyYXVhSXdfSV9SajBLMDgwUkRzUHN2VWNqWkZldTJ6RHU0WTVTSHZHWHhBNC1QT3N0RmRLVVRVOHBxeWJkenlnR21UZmR4LWpXMEtFWGZ3QkJvakdyV1BkbHE2QVYtckZwVWZUUGJMbkhickVlMmlJQVBqVUE?oc=5",
-     "time": "2026-12-10T10:40:52+00:00"
-    },
-    {
-     "title": "Michael Burry Shorts Palo Alto and CrowdStrike, Adds Adobe Stock",
-     "publisher": "Blockonomi",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUtQYnlRb1BpQ0NVNzhWTkxTSlBxM0pRM2tzT2ZodkpKUktwMTd2R2NWSy15YVQ3dmxudGNHSFF5RVdjckp0SHRFdEEydkIyNWhjTG9BSDQwUndGb0x6R0ZBSk41VFRKUm5aZ2I5Wk9pOEd5SEpmZVBJWjRxcWZBZjltVTROWm9ZendYSy13eDQ?oc=5",
-     "time": "2026-12-09T19:06:41+00:00"
-    },
-    {
-     "title": "CrowdStrike Holdings Inc Stock (CRWD) Moved Down by 3.51% on Dec 9: What Signal Does It Send?",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeWhHeFZWdEVyS0RnRHFzdTVwRGFHcWV4d2w4VllnZGtRNThscTFrQlJHZ1VwSEJmYmRJdXpPUEZ3d0dtbGlYOWd4VFBkeHBXcVZGT2RIUnhRbTRCQjVnTC1yU2pKR2xqRDV3RTJqS0dUSVR5UmllQXVvRWYzVEtvTVhwdTZJYk9UdF9N?oc=5",
-     "time": "2026-12-09T18:15:21+00:00"
-    },
-    {
-     "title": "CrowdStrike CEO George Kurtz Sells About $2.5 Million of Stock in 15 Trades, Filings Show",
-     "publisher": "JournalArta",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONV9kOWpwcUFIZWNOa2R5YnhHSEhkSGhnQW5aZk9pVDZJMkVST0NfYTByVXUxd3FCbGZvSktORVFCUHZmVjkzc2ZMYmZNOGU1eFJNLWFKTHFtSDAycVpWVFRJMGxGNlVEQmlmT3g0MmEwNWVWSXFaMlpOdklja3BUYk91MUFBcFRjUmlEUzNId0NKYnlsRXZydXA2XzAwU09kTWx4eElwbzI0bmVTUW1zZ0txS2JwRkZsSnYxTUFBejFSRlhs?oc=5",
-     "time": "2026-12-09T15:35:44+00:00"
-    }
-   ],
-   "brief": "2026-12-10-CRWD"
-  },
-  {
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 80.24,
+   "price": 80.03,
    "prev_close": 83.98,
-   "change_pct": -4.5,
+   "change_pct": -4.7,
    "trigger_change": -3.6,
-   "peak_change": -4.5,
+   "peak_change": -4.7,
    "first_seen": "2026-12-10T15:31:52+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.14,
-    "change_pct": -3.05
+    "price": 98.02,
+    "change_pct": -3.17
    },
    "chart": {
-    "ema8": -6.0,
-    "ema21": -13.5,
-    "sma50": -30.3,
-    "sma200": -28.5,
+    "ema8": -6.2,
+    "ema21": -13.7,
+    "sma50": -30.5,
+    "sma200": -28.7,
     "momentum": false
    },
    "headlines": [
@@ -541,26 +466,101 @@
    "brief": "2026-12-10-NOW"
   },
   {
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "list": "portfolio",
+   "price": 235.29,
+   "prev_close": 246.37,
+   "change_pct": -4.5,
+   "trigger_change": -3.2,
+   "peak_change": -4.7,
+   "first_seen": "2026-12-10T17:02:54+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 98.02,
+    "change_pct": -3.17
+   },
+   "chart": {
+    "ema8": -3.8,
+    "ema21": -1.8,
+    "sma50": -3.3,
+    "sma200": 27.1,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "CrowdStrike To Rally Around 14%? Here Are 10 Top Analyst Forecasts For Thursday",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOanlNMHJsR09aME9WR3RoaHh4Qkhoc2NGdzZUMUVhMkljeXZqWENianRjcjJRNHhzZVZMdU11cWMtZ1hrNGZYNUdMa2VmLVNCeVNCVlN5aWtFNVB6MHBBZ0xLbE9yandCcGNBQjZwN2ZjeDM1cFhGOUVJbkE0MVVBaTFTOUI5NWx1d3hra1NWNnBjUks3ekZremE1eUo4aDg0bEVQa0haWjZLa0NDbWhKbkFjbUJDN3RVV09UNU5sUHo3SnRfLTh5Ry1EODctV1pSTEtCQ2diMVMtcmZPZ2RGOXo5T1hTZmM?oc=5",
+     "time": "2026-12-10T13:37:07+00:00"
+    },
+    {
+     "title": "Why Is CrowdStrike (NASDAQ:CRWD) Retreating After Cybersecurity Gains Faded, With the Zscaler Transaction in the Background?",
+     "publisher": "kalkine.ca",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRU03NDBlTi1Fb0pWeDNZdnlvR196LV9VRGktUkhHN012eVliT04yNHJKRjI4Q3BnQ0hjYzBDNkc3aW1wQlFiODVCaWJRdHBLSEp1cEQzZWtleEFINFNtNmdEUG50VHo5U3VFR3QxYUhUSUluano2M1NNZnBxNWYtV1NUMU5fYU13UTZsLUlTX1hJZHdaYjZ3RUxfVkEwc2ZzeVp1VTRZdnVqdU1pMmluMU5xbkhLSG94RzhtOEpiZjRGX1VBcFB1VUhGRDFqOGJnQnRpS0JZSndZYmtVVkZXLWFNMGdDS0VuSkE?oc=5",
+     "time": "2026-12-10T12:55:00+00:00"
+    },
+    {
+     "title": "Which of the Top 5 Deals and Corporate Actions Pays Holders Soonest: Comcast (NASDAQ:CMCSA), Modexus Solutions (NYSE:MOD), CrowdStrike (NASDAQ:CRWD), Nu Skin (NYSE:NUS) or Brookfield Renewable (NYSE:BEP)?",
+     "publisher": "Kalkine",
+     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOMW9zdTlDZnF2aGt2c294X3N4eFVIajM1YTVySmJaSEcwNXAzbDNwcW9wQUpFS2t4clpRS1BVWmJvcXRhcHZBZ2J1QWZjY1RFWUtCR283aFRqT0VXLWpwNTU4QjJUU2h5YVpzOHJneXlycU04S09DTkI2SmFEMEZyUzNTdURtV0dGT3MyYVRZRHlzTWpYQ3FvdGlkRXJkUVc5ZEdBTUM3b2tCbHdMck9iQXp0WUd4NW5zY29FTUoyRmpJREFLMHk0SG9LdmlvUHpIY0JEQTQyX2hfUHRXQkx4UUxZckdzRnZOYjdQYmlSdG9OaWJFTlVrQlNQTWJKMHBxQ05XQnpiOXpqTVI0UF9BV2owOWU1bG0yX0NfcXliMnlJYVdiZm4xVU9LUzMxRFhWV0JuSnBlWmVlWGhsZXN3YnA1dDA5Vzhq?oc=5",
+     "time": "2026-12-10T12:55:00+00:00"
+    },
+    {
+     "title": "Does the Pending Zscaler Tie-Up Change the Outlook for CrowdStrike (NASDAQ:CRWD) After Its Recent Decline?",
+     "publisher": "Kalkine",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQkdFRzBSVVE3dEZnVW9QWHh3ZlRwZGZuQTJKMWVrMDdTVFljZmFpbUI0dko1Mnk1ZDVDTkdnM19nekdja3UyYmc5by1rSnFsamJlR04wcUtyRUpiUEVXaV9XZnhxV0Yzb2MtN3FHSTR1ckZObkd3VEVpRzdpRFlwdVplNi1Fb0dDZzBqd3BSOEpmQTJDczFGaXpjS1FLalJjTndCUW9teEdFRDR4aEZpVExsYnVOcHdsay1EZXVkWURPdEcyQnpLUk1OeTNKclU3ZERtdVVjWUE?oc=5",
+     "time": "2026-12-10T12:46:00+00:00"
+    },
+    {
+     "title": "Analysts Conflicted on These Technology Names: Navan, Inc. Class A (NAVN), Globant SA (GLOB) and CrowdStrike Holdings (CRWD)",
+     "publisher": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNMFdSbGVZbEJ0UUx3LWdFRXJQUzlxNDdaWUJuQUFzdXpjSWRMOWtDZVFIdUhDRmVmQktmU1pCeU5yVExFbGNiTmV1cjdsQTdMbm15TzhwMVhJWGdsSmE4Z1BuWTB4SHNWbFotcnJ3VXF1cnIxM0U1MlBzVFowNEFGWEE3OThSc1AzWmE2Zk9ZZEFDeGZUNjlVNDZIdTZzTDd2MmFoeHotWXVTUmxiaVRSLWsyYXVhSXdfSV9SajBLMDgwUkRzUHN2VWNqWkZldTJ6RHU0WTVTSHZHWHhBNC1QT3N0RmRLVVRVOHBxeWJkenlnR21UZmR4LWpXMEtFWGZ3QkJvakdyV1BkbHE2QVYtckZwVWZUUGJMbkhickVlMmlJQVBqVUE?oc=5",
+     "time": "2026-12-10T10:40:52+00:00"
+    },
+    {
+     "title": "Michael Burry Shorts Palo Alto and CrowdStrike, Adds Adobe Stock",
+     "publisher": "Blockonomi",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUtQYnlRb1BpQ0NVNzhWTkxTSlBxM0pRM2tzT2ZodkpKUktwMTd2R2NWSy15YVQ3dmxudGNHSFF5RVdjckp0SHRFdEEydkIyNWhjTG9BSDQwUndGb0x6R0ZBSk41VFRKUm5aZ2I5Wk9pOEd5SEpmZVBJWjRxcWZBZjltVTROWm9ZendYSy13eDQ?oc=5",
+     "time": "2026-12-09T19:06:41+00:00"
+    },
+    {
+     "title": "CrowdStrike Holdings Inc Stock (CRWD) Moved Down by 3.51% on Dec 9: What Signal Does It Send?",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeWhHeFZWdEVyS0RnRHFzdTVwRGFHcWV4d2w4VllnZGtRNThscTFrQlJHZ1VwSEJmYmRJdXpPUEZ3d0dtbGlYOWd4VFBkeHBXcVZGT2RIUnhRbTRCQjVnTC1yU2pKR2xqRDV3RTJqS0dUSVR5UmllQXVvRWYzVEtvTVhwdTZJYk9UdF9N?oc=5",
+     "time": "2026-12-09T18:15:21+00:00"
+    },
+    {
+     "title": "CrowdStrike CEO George Kurtz Sells About $2.5 Million of Stock in 15 Trades, Filings Show",
+     "publisher": "JournalArta",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONV9kOWpwcUFIZWNOa2R5YnhHSEhkSGhnQW5aZk9pVDZJMkVST0NfYTByVXUxd3FCbGZvSktORVFCUHZmVjkzc2ZMYmZNOGU1eFJNLWFKTHFtSDAycVpWVFRJMGxGNlVEQmlmT3g0MmEwNWVWSXFaMlpOdklja3BUYk91MUFBcFRjUmlEUzNId0NKYnlsRXZydXA2XzAwU09kTWx4eElwbzI0bmVTUW1zZ0txS2JwRkZsSnYxTUFBejFSRlhs?oc=5",
+     "time": "2026-12-09T15:35:44+00:00"
+    }
+   ],
+   "brief": "2026-12-10-CRWD"
+  },
+  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 392.51,
+   "price": 394.35,
    "prev_close": 409.9,
-   "change_pct": -4.2,
+   "change_pct": -3.8,
    "trigger_change": -3.1,
    "peak_change": -4.2,
    "first_seen": "2026-12-10T15:01:11+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 163.12,
-    "change_pct": -3.24
+    "price": 163.25,
+    "change_pct": -3.16
    },
    "chart": {
-    "ema8": 3.3,
-    "ema21": 7.9,
-    "sma50": 4.2,
-    "sma200": -14.3,
+    "ema8": 3.7,
+    "ema21": 8.4,
+    "sma50": 4.7,
+    "sma200": -13.9,
     "momentum": true
    },
    "headlines": [
@@ -619,23 +619,23 @@
    "symbol": "GOOG",
    "name": "Alphabet",
    "list": "portfolio",
-   "price": 268.26,
+   "price": 267.99,
    "prev_close": 278.59,
-   "change_pct": -3.7,
+   "change_pct": -3.8,
    "trigger_change": -3.0,
-   "peak_change": -3.7,
+   "peak_change": -3.8,
    "first_seen": "2026-12-10T17:24:17+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 109.45,
-    "change_pct": -1.69
+    "price": 109.36,
+    "change_pct": -1.78
    },
    "chart": {
-    "ema8": -3.9,
+    "ema8": -4.0,
     "ema21": -5.5,
-    "sma50": -11.6,
-    "sma200": -19.4,
+    "sma50": -11.7,
+    "sma200": -19.5,
     "momentum": false
    },
    "headlines": [
@@ -694,23 +694,23 @@
    "symbol": "AMZN",
    "name": "Amazon",
    "list": "portfolio",
-   "price": 249.81,
+   "price": 249.63,
    "prev_close": 257.55,
-   "change_pct": -3.0,
+   "change_pct": -3.1,
    "trigger_change": -3.0,
-   "peak_change": -3.0,
+   "peak_change": -3.1,
    "first_seen": "2026-12-10T18:35:11+00:00",
    "sector": {
     "etf": "XLY",
     "name": "Consumer discr.",
-    "price": 114.21,
-    "change_pct": -2.14
+    "price": 114.27,
+    "change_pct": -2.09
    },
    "chart": {
-    "ema8": -2.3,
+    "ema8": -2.4,
     "ema21": -2.7,
     "sma50": -2.6,
-    "sma200": 0.6,
+    "sma200": 0.5,
     "momentum": false
    },
    "headlines": [
@@ -766,26 +766,95 @@
    "brief": null
   },
   {
+   "symbol": "MELI",
+   "name": "MercadoLibre",
+   "list": "watchlist",
+   "price": 1416.37,
+   "prev_close": 1462.01,
+   "change_pct": -3.1,
+   "trigger_change": -3.1,
+   "peak_change": -3.1,
+   "first_seen": "2026-12-10T18:40:20+00:00",
+   "sector": {
+    "etf": "XLY",
+    "name": "Consumer discr.",
+    "price": 114.27,
+    "change_pct": -2.09
+   },
+   "chart": {
+    "ema8": -3.5,
+    "ema21": -5.5,
+    "sma50": -13.1,
+    "sma200": -18.4,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "How Investors May Respond To MercadoLibre (MELI) Brazil Revenue Tax Risk",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNDJSUjFUaDRTUFJUbDVUSHZVUGd6b25zQ05vdWVla19aTkV0dmsyRkNFNmM4V05Sa3dkMkVhRFQ4UEtiZU02NzIxM2tQUzBaSDN3TUwyc1FISGJlZEJJQWQ5YnN6M3ZkNUQxc0wxSWtsaU92bjZIMHVWQ01oS1VWOXh1VG9uaGZHZHoxd0s0SWRBYWZMc04yTUQ5QThUVEpmYlphMkotWVI4NHBiUTJZMjhuckJpWGRyT0Jya1oxaVpyOXRqcUJUTWtDTjRWQdIBzgFBVV95cUxPNDJSUjFUaDRTUFJUbDVUSHZVUGd6b25zQ05vdWVla19aTkV0dmsyRkNFNmM4V05Sa3dkMkVhRFQ4UEtiZU02NzIxM2tQUzBaSDN3TUwyc1FISGJlZEJJQWQ5YnN6M3ZkNUQxc0wxSWtsaU92bjZIMHVWQ01oS1VWOXh1VG9uaGZHZHoxd0s0SWRBYWZMc04yTUQ5QThUVEpmYlphMkotWVI4NHBiUTJZMjhuckJpWGRyT0Jya1oxaVpyOXRqcUJUTWtDTjRWQQ?oc=5",
+     "time": "2026-12-10T11:10:37+00:00"
+    },
+    {
+     "title": "MercadoLibre Trades at 33x Forward Earnings. Is It a Buy Before 2027?",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRWo1QXo1T0x3ZENwSm5zSFlpamhHeFRVMEFVREVWUW1uTzBDYTFkX0RwaTlreXotb2hsckczcTRHWHdpc2NRVXE0R05VLWQ4dmVtYlR0U05GbUZjZWhLSldiRUVzUWhEUFNIdS1OdWdwYnVTNm0wc3RvZUVNdUplV0lsYU1nVm1QZ3dmNXJiZ1l5ZDVEeDBibA?oc=5",
+     "time": "2026-12-09T20:52:56+00:00"
+    },
+    {
+     "title": "MercadoLibre stock: Mercado Pago rolls out Global Card in Brazil",
+     "publisher": "ad-hoc-news.de",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3BCUHNwQzJrSGxCNTZsSUZqYmFGYmc1Y3pFS0dFMnlGQ1A5X3dPMWRDX0xIdDFRVmswbldiaUZITXVia1B4aWFpbjlfTmRGeWJLVUR6Q25tRFhBZDRHZ2VIREp1MnNDUElEMUk1VENkcEpEOG55ZUNZRWJOLW1NRDZlTEpyUm16X2hsQ24wY1I1b0Z6Ty00Q0ZIQ0dfZjlvOG5Fd3Y4NFVUSWk3VUJFRnk1VnlFT0VqVzZ0SjBzTW5HY3Ey?oc=5",
+     "time": "2026-12-09T16:20:16+00:00"
+    },
+    {
+     "title": "How Brazil Digital Tax Could Impact MercadoLibre Stock Investors",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc3VZOE1aTTFCd0tNN2h5OVZIQnpWMHhoWFhzdkp6QzVvZl93NWJWTU9NVGFjQk1aazZvRkE0SG5SdkNfSzNHVmdMajBJbG93SjJjYVNKem8xVXpNZjVRUmZsalZPTWIyTWtSdmJzSnctdDV4SE9lTzVjeWJpemI1eU96YldoMUpqTG5QTDJHSGRodFlEb3U0RTJKaVI?oc=5",
+     "time": "2026-12-09T16:10:19+00:00"
+    },
+    {
+     "title": "MercadoLibre may review Brazil investment and hiring over proposed tax",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU0tEcHZCck02Vk14dDVrRktYdklMVEl1QkFQNklmcS1zd19EWkdrbW5saVFxdElDczNWWHpJWHhFcEo2Uk90QXV1MWpUU0J3ZE9YSFJBLW1xeGFPemxHc19vUXNfeFRGWjEzQzBQNllkOW9uNk53N2pRZnEyS1h1OWxXOGMzT0txTENDYTFPYVQ?oc=5",
+     "time": "2026-12-09T13:43:34+00:00"
+    },
+    {
+     "title": "MercadoLibre stock faces Brazil tax risk to 2028 earnings",
+     "publisher": "ad-hoc-news.de",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdnZfM1BoSENZdnVkclRtb1dfbDkzVVVUNVo5TDU4ck1LNXd2QnNnS1VHN0JpemVONnMzZzdwblFiYWxZWTJRUEFPaFVHdWJHSGEyeU5pekhUSWxpLVhPeXA2NHFtNFlOTzRoTWpQV29GLURLS3lGYl9HUkhrN1FFLVU4Z29XamNZSE5HSmZWX1lnSkwta3VXY0NhWXFONTZCTTBDWDVwS29sN2tEbWhsVFdBZkFGRDVuYVJneQ?oc=5",
+     "time": "2026-12-09T12:31:05+00:00"
+    },
+    {
+     "title": "Global X MSCI Argentina ETF (ARGT) stock price, news, quote and history",
+     "publisher": "Yahoo Finance Singapore",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PelVydnFVTGpBaTFlQnFWN3d1UnNETU9YS2VHSGU3TWY2YURjeDUyN2ZPeGZUNFA2Vml3cU93R01tSzJzN2Z1V2RSdnpOcUxWX2c?oc=5",
+     "time": "2026-12-09T04:37:54+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 323.65,
+   "price": 324.02,
    "prev_close": 316.37,
-   "change_pct": 2.3,
+   "change_pct": 2.4,
    "trigger_change": 8.5,
    "peak_change": 8.5,
    "first_seen": "2026-12-10T14:56:09+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 416.58,
-    "change_pct": -4.4
+    "price": 416.32,
+    "change_pct": -4.46
    },
    "chart": {
-    "ema8": 0.8,
-    "ema21": -0.4,
-    "sma50": -3.2,
-    "sma200": -11.8,
+    "ema8": 0.9,
+    "ema21": -0.3,
+    "sma50": -3.1,
+    "sma200": -11.7,
     "momentum": false
    },
    "headlines": [
@@ -844,23 +913,23 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 439.65,
+   "price": 438.21,
    "prev_close": 437.0,
-   "change_pct": 0.6,
+   "change_pct": 0.3,
    "trigger_change": 3.2,
    "peak_change": 3.3,
    "first_seen": "2026-12-10T15:01:11+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.14,
-    "change_pct": -3.05
+    "price": 98.02,
+    "change_pct": -3.17
    },
    "chart": {
-    "ema8": 5.1,
-    "ema21": 11.7,
-    "sma50": 32.3,
-    "sma200": 8.8,
+    "ema8": 4.9,
+    "ema21": 11.3,
+    "sma50": 31.9,
+    "sma200": 8.4,
     "momentum": true
    },
    "headlines": [
