@@ -1,22 +1,22 @@
 {
  "date": "2026-12-10",
  "threshold": 3.0,
- "updated": "2026-12-10T15:01:11+00:00",
+ "updated": "2026-12-10T15:06:12+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 719.57,
-   "change_pct": -0.71
+   "price": 717.92,
+   "change_pct": -0.94
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 652.4,
-   "change_pct": -0.2
+   "price": 649.99,
+   "change_pct": -0.57
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.09,
-   "change_pct": 0.03
+   "price": 81.19,
+   "change_pct": 0.15
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 340.68,
+   "price": 337.37,
    "prev_close": 316.37,
-   "change_pct": 7.7,
+   "change_pct": 6.6,
    "trigger_change": 8.5,
    "peak_change": 8.5,
    "first_seen": "2026-12-10T14:56:09+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 432.84,
-    "change_pct": -0.67
+    "price": 428.53,
+    "change_pct": -1.66
    },
    "chart": {
-    "ema8": 4.9,
-    "ema21": 4.4,
-    "sma50": 1.8,
-    "sma200": -7.2,
+    "ema8": 4.1,
+    "ema21": 3.5,
+    "sma50": 0.8,
+    "sma200": -8.1,
     "momentum": false
    },
    "headlines": [
@@ -99,18 +99,18 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 47651.5,
+   "price": 47338.5,
    "prev_close": 50430.0,
-   "change_pct": -5.5,
+   "change_pct": -6.1,
    "trigger_change": -4.4,
-   "peak_change": -5.5,
+   "peak_change": -6.1,
    "first_seen": "2026-12-10T14:56:09+00:00",
    "sector": null,
    "chart": {
-    "ema8": -3.5,
-    "ema21": -13.0,
-    "sma50": -28.2,
-    "sma200": -32.1,
+    "ema8": -4.0,
+    "ema21": -13.5,
+    "sma50": -28.7,
+    "sma200": -32.5,
     "momentum": false
    },
    "headlines": [
@@ -166,85 +166,10 @@
    "brief": null
   },
   {
-   "symbol": "APP",
-   "name": "AppLovin",
-   "list": "portfolio",
-   "price": 450.79,
-   "prev_close": 437.0,
-   "change_pct": 3.2,
-   "trigger_change": 3.2,
-   "peak_change": 3.2,
-   "first_seen": "2026-12-10T15:01:11+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 100.95,
-    "change_pct": -0.28
-   },
-   "chart": {
-    "ema8": 7.2,
-    "ema21": 14.2,
-    "sma50": 35.5,
-    "sma200": 11.5,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "Wedbush Adds AppLovin (APP) to Best Ideas List With $600 Target",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ3d5eUZ3OWVHeTlJSkktLTdtdGpPWGhtRjJyLUtuVXp0WW8yX2N6ZGpEQlJGck40NlhQZW9GZlZTR2ZMOTJId3QxWWh2WVYtQ2lBejZKSUw2YjdnTDRSeGhjUkNxODZTMVZ4ZC1kS0FLRmI0LVFYajRleU10NEUxOFNiak5RLXhxOWxLdG9qa2NtMkVsT3BqQTZHNXEwajQ4?oc=5",
-     "time": "2026-12-10T14:11:35+00:00"
-    },
-    {
-     "title": "Wedbush Adds AppLovin (APP) to Best Ideas List, Keeps $600 Target",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbDNVZGNsLXA5WW4yVmUtd2s2bTJqSVE1azhiUjcxTXd1SXRvN1RDSXl2djdEemdWNHBrb3ZTS0NsbDl3ZGpxZFQ2MFpJTnhBSThYVUtvWUx0R0VWN1d6ODNYM1dYQWlTYm1VVDdzVU1HaW44ZFpVaWl0Q0lzeUVJcXlaVGwyazNfejg3RWM3ZWRreEVrQS03RmhXZG56dnhmMXc?oc=5",
-     "time": "2026-12-10T13:35:24+00:00"
-    },
-    {
-     "title": "Wedbush adds AppLovin to best ideas list, maintains $600 PT (APP:NASDAQ)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUzV2MVpxd2hxVTdnXzVVWUlvZFAwZ1pFODZXZkNub0xLR2FSSmRROTRxUzVJRVRVMnRtUGoxa3FNOTVvSDZXM1JFQS02TXN6U2NXeWozUFU1eVlMbU9YS1k1Tjcta0d2RkhRNFEtb3FqSGdIdXkxTWowa0pnV1ZnWU43cUJGSm1tZUxkb1E2dTBybkx2eUxjaGF6RQ?oc=5",
-     "time": "2026-12-10T13:10:35+00:00"
-    },
-    {
-     "title": "Billionaire Ray Dalio Trimmed Nvidia During the Sell-Off. Here's the AI Stock His Firm Bought Instead.",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX2lBdnF4RU1BVUlIVUh6cFEtaTFYaDZOMzc5VlBGaTJmUVJ6enlRWUFrTk9fRTlPVnpQN0ZSTF9ab1MwenlIRVJLX1BoZkpIMmsxbUljZWJQa2dfdW94SktxZFNfazh2MGRfQXo2TGZSUUlNTXFrSHVxUGFvRWltZ3Z3bWk2MFVEX1U5ZnNsd0Fma0JmY2trbnlIZkNjS3BqcWpfeXdmZzk1Q3EwdXZyaWd3bENvampSbm5sSVF0MmI4Q1hMOGI5YTI0Yy1LQXJQS3FEbTVqbldhd2s?oc=5",
-     "time": "2026-12-10T05:00:01+00:00"
-    },
-    {
-     "title": "AppLovin Stock Up 11% Despite Culper's 14,062-Site Claim",
-     "publisher": "FinanceFeeds",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUDdyeUZleVA2V2JoRFZEWjlNb2lRTzJmMkIwcThWMnZCem5BUXJPbGFlOVgxM09QbjM5TWw1aU9aaGlVS2VNQUhsY1RjRXhhUUpON0lWcUVNUV8waWlDMHVUakZja1dpWk9BTlN1dEpKNjRKT2xqajJtbGFieG9zMXQ3cXhaMzNYRlhoMEpqR216dXBZT1pjSmJ0RTB5SXV4bXNF?oc=5",
-     "time": "2026-12-09T18:00:48+00:00"
-    },
-    {
-     "title": "AppLovin (NASDAQ:APP) Posts Record Revenue With Stunning Margins And Firm Goals",
-     "publisher": "Kalkine Media",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRDdjOElDRlZvRDdxLTFqbjJZQlctTEoyajlCQ1FiQVlxUWt1WGxwcTM4Zmt1NUdjN1BxaDlTMWhoS2VxMVVlT1BOV3dIYVZNTTBVcDNIM0QyR1EzcVFQSWFUb2NGSndEQW9mYm5kMzVxWXNucnpCeENPZlZleWFtSlhuNmJKTXJ5ZWlxSEVlTEo4aEJWYjlsRllWZlJNZXZ6eXJfOTNEQ3VUMzBvOGgxcHhHQ0wzVnYwTG9aRDNrZ3lKSzQ?oc=5",
-     "time": "2026-12-09T17:30:00+00:00"
-    },
-    {
-     "title": "AppLovin Jumped 11% Despite Culper\u2019s Short Report. Is It Time to Sell, or Load Up?",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeEpBTzNON0EzQW9yUHE2NkVYZ0FIaEVqNm9hRS1ZR0dPeERReThBRXpUS1JBYnQtT0VuOTJHbkc1VGh4S05WclF6Q2d1RjBTbDM4RldxQkNXTDFsNE5SSTR6dlF4eE41eld4NWNSQ2IyQ3J6a1RpMlV4eG1JOUl6eUhBZ244TDJIQU1Cdy02NVM4WEZrS25PNG5MbmhqU0ZWeGNhM0cxVQ?oc=5",
-     "time": "2026-12-09T15:48:29+00:00"
-    },
-    {
-     "title": "Wall Street Shrugs Off Short Seller Report on AppLovin as Stock Surges 11%",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOHpScmcwMWdjMTNwM3pXUHYyUFhTTUFQcTFsZDhTZEhtd0dvOTFfekhyWmhJRkg1LVlfbEVpMGdUUFByZnp4VlVQZFlxTU5yYlEyNERJcjVYRmdMOEJKLThyM1lZWUtEUHNMQ05BV0dkZDNDdU1KUjdCeDVaQVB6NmUyOEktemw5UlkwR2xHV1VpN3dhYlBKZUhCVTV3clMxVEg0RFE0QVkzY3hIQjNfY2hEbi03QTg2?oc=5",
-     "time": "2026-12-09T14:52:00+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 397.26,
+   "price": 397.38,
    "prev_close": 409.9,
    "change_pct": -3.1,
    "trigger_change": -3.1,
@@ -253,13 +178,13 @@
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 165.24,
-    "change_pct": -1.98
+    "price": 164.87,
+    "change_pct": -2.2
    },
    "chart": {
     "ema8": 4.3,
     "ema21": 9.1,
-    "sma50": 5.4,
+    "sma50": 5.5,
     "sma200": -13.2,
     "momentum": true
    },
@@ -311,6 +236,81 @@
      "publisher": "Trefis",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeVc4VWZQdDFNdk9RLW9maEFaTHI0Zml0OWFzNUFOQXQxY1g3cHVpdlE1MHJ5ZzZucFQ3Vko3ZUVXbmkyQUlOVVltcFlpYkk1LVgxQUNTMUFpbV9ra3Rad1NWT0FPaW5wNzJUQjE0dDMtQmhQdUxudzRsV0FUOHdDUDZQRF9Gdl9RTzhmRU1iSmZJb0pILWUxeFJMcFJHNHFsM3FLdFBzWlhmZTBRWWZ2ZU56ZmJnTGFlaFhwQlZ5N013dw?oc=5",
      "time": "2026-12-10T09:45:31+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "APP",
+   "name": "AppLovin",
+   "list": "portfolio",
+   "price": 448.14,
+   "prev_close": 437.0,
+   "change_pct": 2.5,
+   "trigger_change": 3.2,
+   "peak_change": 3.2,
+   "first_seen": "2026-12-10T15:01:11+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 100.81,
+    "change_pct": -0.41
+   },
+   "chart": {
+    "ema8": 6.7,
+    "ema21": 13.6,
+    "sma50": 34.8,
+    "sma200": 10.9,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Wedbush Adds AppLovin (APP) to Best Ideas List With $600 Target",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ3d5eUZ3OWVHeTlJSkktLTdtdGpPWGhtRjJyLUtuVXp0WW8yX2N6ZGpEQlJGck40NlhQZW9GZlZTR2ZMOTJId3QxWWh2WVYtQ2lBejZKSUw2YjdnTDRSeGhjUkNxODZTMVZ4ZC1kS0FLRmI0LVFYajRleU10NEUxOFNiak5RLXhxOWxLdG9qa2NtMkVsT3BqQTZHNXEwajQ4?oc=5",
+     "time": "2026-12-10T14:11:35+00:00"
+    },
+    {
+     "title": "Wedbush Adds AppLovin (APP) to Best Ideas List, Keeps $600 Target",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbDNVZGNsLXA5WW4yVmUtd2s2bTJqSVE1azhiUjcxTXd1SXRvN1RDSXl2djdEemdWNHBrb3ZTS0NsbDl3ZGpxZFQ2MFpJTnhBSThYVUtvWUx0R0VWN1d6ODNYM1dYQWlTYm1VVDdzVU1HaW44ZFpVaWl0Q0lzeUVJcXlaVGwyazNfejg3RWM3ZWRreEVrQS03RmhXZG56dnhmMXc?oc=5",
+     "time": "2026-12-10T13:35:24+00:00"
+    },
+    {
+     "title": "Wedbush adds AppLovin to best ideas list, maintains $600 PT (APP:NASDAQ)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUzV2MVpxd2hxVTdnXzVVWUlvZFAwZ1pFODZXZkNub0xLR2FSSmRROTRxUzVJRVRVMnRtUGoxa3FNOTVvSDZXM1JFQS02TXN6U2NXeWozUFU1eVlMbU9YS1k1Tjcta0d2RkhRNFEtb3FqSGdIdXkxTWowa0pnV1ZnWU43cUJGSm1tZUxkb1E2dTBybkx2eUxjaGF6RQ?oc=5",
+     "time": "2026-12-10T13:10:35+00:00"
+    },
+    {
+     "title": "Billionaire Ray Dalio Trimmed Nvidia During the Sell-Off. Here's the AI Stock His Firm Bought Instead.",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX2lBdnF4RU1BVUlIVUh6cFEtaTFYaDZOMzc5VlBGaTJmUVJ6enlRWUFrTk9fRTlPVnpQN0ZSTF9ab1MwenlIRVJLX1BoZkpIMmsxbUljZWJQa2dfdW94SktxZFNfazh2MGRfQXo2TGZSUUlNTXFrSHVxUGFvRWltZ3Z3bWk2MFVEX1U5ZnNsd0Fma0JmY2trbnlIZkNjS3BqcWpfeXdmZzk1Q3EwdXZyaWd3bENvampSbm5sSVF0MmI4Q1hMOGI5YTI0Yy1LQXJQS3FEbTVqbldhd2s?oc=5",
+     "time": "2026-12-10T05:00:01+00:00"
+    },
+    {
+     "title": "AppLovin Stock Up 11% Despite Culper's 14,062-Site Claim",
+     "publisher": "FinanceFeeds",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUDdyeUZleVA2V2JoRFZEWjlNb2lRTzJmMkIwcThWMnZCem5BUXJPbGFlOVgxM09QbjM5TWw1aU9aaGlVS2VNQUhsY1RjRXhhUUpON0lWcUVNUV8waWlDMHVUakZja1dpWk9BTlN1dEpKNjRKT2xqajJtbGFieG9zMXQ3cXhaMzNYRlhoMEpqR216dXBZT1pjSmJ0RTB5SXV4bXNF?oc=5",
+     "time": "2026-12-09T18:00:48+00:00"
+    },
+    {
+     "title": "AppLovin (NASDAQ:APP) Posts Record Revenue With Stunning Margins And Firm Goals",
+     "publisher": "Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRDdjOElDRlZvRDdxLTFqbjJZQlctTEoyajlCQ1FiQVlxUWt1WGxwcTM4Zmt1NUdjN1BxaDlTMWhoS2VxMVVlT1BOV3dIYVZNTTBVcDNIM0QyR1EzcVFQSWFUb2NGSndEQW9mYm5kMzVxWXNucnpCeENPZlZleWFtSlhuNmJKTXJ5ZWlxSEVlTEo4aEJWYjlsRllWZlJNZXZ6eXJfOTNEQ3VUMzBvOGgxcHhHQ0wzVnYwTG9aRDNrZ3lKSzQ?oc=5",
+     "time": "2026-12-09T17:30:00+00:00"
+    },
+    {
+     "title": "AppLovin Jumped 11% Despite Culper\u2019s Short Report. Is It Time to Sell, or Load Up?",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeEpBTzNON0EzQW9yUHE2NkVYZ0FIaEVqNm9hRS1ZR0dPeERReThBRXpUS1JBYnQtT0VuOTJHbkc1VGh4S05WclF6Q2d1RjBTbDM4RldxQkNXTDFsNE5SSTR6dlF4eE41eld4NWNSQ2IyQ3J6a1RpMlV4eG1JOUl6eUhBZ244TDJIQU1Cdy02NVM4WEZrS25PNG5MbmhqU0ZWeGNhM0cxVQ?oc=5",
+     "time": "2026-12-09T15:48:29+00:00"
+    },
+    {
+     "title": "Wall Street Shrugs Off Short Seller Report on AppLovin as Stock Surges 11%",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOHpScmcwMWdjMTNwM3pXUHYyUFhTTUFQcTFsZDhTZEhtd0dvOTFfekhyWmhJRkg1LVlfbEVpMGdUUFByZnp4VlVQZFlxTU5yYlEyNERJcjVYRmdMOEJKLThyM1lZWUtEUHNMQ05BV0dkZDNDdU1KUjdCeDVaQVB6NmUyOEktemw5UlkwR2xHV1VpN3dhYlBKZUhCVTV3clMxVEg0RFE0QVkzY3hIQjNfY2hEbi03QTg2?oc=5",
+     "time": "2026-12-09T14:52:00+00:00"
     }
    ],
    "brief": null
