@@ -1,22 +1,22 @@
 {
  "date": "2026-12-10",
  "threshold": 3.0,
- "updated": "2026-12-10T17:02:54+00:00",
+ "updated": "2026-12-10T17:24:17+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 711.72,
-   "change_pct": -1.8
+   "price": 709.85,
+   "change_pct": -2.06
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 641.52,
-   "change_pct": -1.86
+   "price": 639.33,
+   "change_pct": -2.2
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.54,
-   "change_pct": 0.58
+   "price": 81.59,
+   "change_pct": 0.65
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 94.03,
+   "price": 93.49,
    "prev_close": 100.11,
-   "change_pct": -6.1,
+   "change_pct": -6.6,
    "trigger_change": -4.7,
    "peak_change": -7.4,
    "first_seen": "2026-12-10T15:11:15+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.28,
-    "change_pct": -1.92
+    "price": 99.05,
+    "change_pct": -2.15
    },
    "chart": {
-    "ema8": -3.8,
-    "ema21": -12.6,
-    "sma50": -36.2,
-    "sma200": -47.7,
+    "ema8": -4.3,
+    "ema21": -13.1,
+    "sma50": -36.6,
+    "sma200": -48.0,
     "momentum": false
    },
    "headlines": [
@@ -99,23 +99,23 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 306.89,
+   "price": 306.03,
    "prev_close": 325.98,
-   "change_pct": -5.9,
+   "change_pct": -6.1,
    "trigger_change": -4.6,
    "peak_change": -6.6,
    "first_seen": "2026-12-10T15:11:15+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 422.3,
-    "change_pct": -3.09
+    "price": 421.46,
+    "change_pct": -3.28
    },
    "chart": {
-    "ema8": -4.5,
-    "ema21": -9.1,
-    "sma50": -21.4,
-    "sma200": -31.1,
+    "ema8": -4.8,
+    "ema21": -9.3,
+    "sma50": -21.6,
+    "sma200": -31.3,
     "momentum": false
    },
    "headlines": [
@@ -174,7 +174,7 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 47641.3,
+   "price": 47659.5,
    "prev_close": 50430.0,
    "change_pct": -5.5,
    "trigger_change": -4.4,
@@ -185,7 +185,7 @@
     "ema8": -3.5,
     "ema21": -13.0,
     "sma50": -28.2,
-    "sma200": -32.1,
+    "sma200": -32.0,
     "momentum": false
    },
    "headlines": [
@@ -244,23 +244,23 @@
    "symbol": "NVDA",
    "name": "Nvidia",
    "list": "portfolio",
-   "price": 127.18,
+   "price": 127.01,
    "prev_close": 132.82,
-   "change_pct": -4.2,
+   "change_pct": -4.4,
    "trigger_change": -3.3,
    "peak_change": -4.5,
    "first_seen": "2026-12-10T15:16:15+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 422.3,
-    "change_pct": -3.09
+    "price": 421.46,
+    "change_pct": -3.28
    },
    "chart": {
-    "ema8": -7.3,
-    "ema21": -16.1,
-    "sma50": -32.0,
-    "sma200": -36.6,
+    "ema8": -7.4,
+    "ema21": -16.2,
+    "sma50": -32.1,
+    "sma200": -36.7,
     "momentum": false
    },
    "headlines": [
@@ -316,176 +316,26 @@
    "brief": "2026-12-10-NVDA"
   },
   {
-   "symbol": "AVGO",
-   "name": "Broadcom",
-   "list": "portfolio",
-   "price": 326.94,
-   "prev_close": 316.37,
-   "change_pct": 3.3,
-   "trigger_change": 8.5,
-   "peak_change": 8.5,
-   "first_seen": "2026-12-10T14:56:09+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 422.3,
-    "change_pct": -3.09
-   },
-   "chart": {
-    "ema8": 1.6,
-    "ema21": 0.5,
-    "sma50": -2.3,
-    "sma200": -10.9,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Broadcom built its AI chip business through big deals and custom chips",
-     "publisher": "qz.com",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOazNvUUMtY2RueWxEVGlKMDlUTVJHQkd3Y2FWWUdFdnk1NTVUYW5vbUhKcFBOM1p3cm4xVDJMT045dWROcU9qaHg2bXNPRDVSX2NSTFowaDFoMEdGRW9iSjFyMXdxVUZqSWFPQ2pqR3M5aElqOWtPLS1lUGF5M0VYZmcyb2w0MFJMeGtyV013NFVwdGtMc3JoeWx6QQ?oc=5",
-     "time": "2026-12-10T17:01:54+00:00"
-    },
-    {
-     "title": "Broadcom Just Hiked Its Dividend 11% and Authorized a $20 Billion Buyback. Here Is What 100 Shares Pay Before December 18.",
-     "publisher": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQOUl2QlV1M2pKVVlhdDlaYUZwWmV0ak9pRnFmcEtlWkF4NlRHbDVVWmkydzB1VDFEa055b2NjQ2Y1RHRpLVc3THh2d05qNjdTVzF6VGNjY1p6T0cxS1NwWjlLTkFxblpGNGZtSDRPVjZNem5XdkFZdHk4YTNSLXI4T3hRTFk5VUoxb3RYVUZyZ0RrdXlWaERSUGE5akc5bFRRaDg1ekVvOW5kbFJSVXhNdXowb1h2aW9yMjRTaTN4Q3h5MW9CaXppRXZIZ3Vqd3k5Q0h1WU5lZG1oNUZObGpoaldBWkVCV3ppM0NSTGxUWGdLelhHQnpjRUo1a1F5V0RyQUh2NEw1c1g5R09GQWk5UG9TWFRBNVVGTXZiVmEyanFuR3RGU0lPRTFWYw?oc=5",
-     "time": "2026-12-10T16:54:54+00:00"
-    },
-    {
-     "title": "Broadcom: My Top Pick For 2027 (NASDAQ:AVGO)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5valRMcmJaUHNtZ1RYbU84WGVFaTVGU0Vta2kyX1dQOGhJamNNYXNRTFhwOFJKZHhVWGxiNWFkbGpzcGtNazFEUUp0U0xIY2tNRkRNX1dvbHlSQUxIMVljaDNLSy1OSDdDSDhCUW95UlRjSDR2NmJjaDVn?oc=5",
-     "time": "2026-12-10T16:50:24+00:00"
-    },
-    {
-     "title": "Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY29rbVJwLWIwOGFueUtEUXpPUUgzU0duQVpyOGNuOVhuT1Q5d1JiVy1HZW5uZUtvaklHc1kzZlkxeTExMGRGVTBHNUFXNEtFTFZaUWRiZ1pKVzFibDN2UEN1YlhHajRCaW1PWWtZcVpyNS1Fam50TkVOczV3ODdqZEhGUl9veFIwQS10dFVidnVvRExJQngzLW1HYi1YdFdkZUhoM0wtOUw2cXBIWDNxSFZDUVhTcTlkUFAxRDVYWHA2a0ZGX1djVVY4VTR1V2FXN3hFS1J0T0JQcG1wdzVjT3dSVHZFdw?oc=5",
-     "time": "2026-12-10T16:49:58+00:00"
-    },
-    {
-     "title": "Broadcom, Texas Instruments among 'top pick' semis heading into 2027: Citi",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQclNxZnpneUkwSDdzN2xqNGJWQXZlRVcyeGJreWN6My1TcGlJaUJiN3luRkRCWnFhcEFVYUFKeGEtVmRLczlaU2V2NFZPWmRkNjBGenBJY3JPSXFnS3hRZENmZmVtLWxENFJ6N3dEeU92eHZtU2RyQnJpeDVnTm9lN0llQmVmemdQbXo2Nm5LQVNkNFdvZzFjc2NZOXFVZDRSMm8zbElwakdpSHls?oc=5",
-     "time": "2026-12-10T16:39:45+00:00"
-    },
-    {
-     "title": "Broadcom Raises AI Bar Again as Custom Chip Demand Outruns Supply",
-     "publisher": "RealMoney Pro",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUFBcFRnbnN3RmFmdmxROG1pY0tRRFFLX0M3cktSYnVzZkJGWm5qc1kwWnRnTHN4djhTTEQ5RXc3QU9wZ0IzdTQyUWNISmlINmV3c3dQV2FHR0xPaE5IRFl0amUybHo5YTFFV21UV0dOc2VLRWlBdEVla1h4VDl6cTVoczZOQ2lFWUhqT2NQejFqbUpJTkgzRkw0eUtzYjFLTlNXNEVMTGV3Tkk?oc=5",
-     "time": "2026-12-10T16:35:00+00:00"
-    },
-    {
-     "title": "Broadcom Posts Strong Q4, Projects AI Revenues To Grow Over 200% In Q1",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcm90UXNqXzM0VUFqeDdKZTA3WWlpRzJPTV9LLWx5aUxHbVJyVmpLZGxQOVQwdHlSTFhxVU92TWVqZUJHaUpmb2xiOVBfTDN6d3QtVVg2Y2cwMjM3WGJzY0xFRTV5akFMNmNYN2YzQ3dENlZ6VHRpTjNTMG13eC1DNy03emI5MmFrM2RORU5uR0MzLXlGd0dFWnJEVDI0eXFqQVZxVXNza29aN2JwRFVNSDR3djg3RDljMjR1amVlc3dEb0Rkb2xaS2ZqM0JOZzlZZVAyQWJldDBtVE0?oc=5",
-     "time": "2026-12-10T16:31:14+00:00"
-    },
-    {
-     "title": "How Broadcom Overtook Nvidia As Top Semiconductor Pick (Rating Upgrade) (NASDAQ:AVGO)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSWRkSEt6a0d0SGwySDI5RnNnbE9xT0x3QTZWSUFFWTVWdGhtMjM0QV9TQTRmZ2NoUENBc0E5ZXlHYlFudGhOT1VxTm5NcTJtUFJER1VqSVJJV0xUc2k1YlI3TU9tUFFoZUdkQXNVc3ItQlc0cXZUeWdRcFVQWEU4ejNOX3FPZHFiNjNQLU1LOTE3dlBkTGJZbk5hRzlaandVS0dWb2xDVHVrdHBBaWhN?oc=5",
-     "time": "2026-12-10T16:25:08+00:00"
-    }
-   ],
-   "brief": "2026-12-10-AVGO"
-  },
-  {
-   "symbol": "NOW",
-   "name": "ServiceNow",
-   "list": "portfolio",
-   "price": 81.22,
-   "prev_close": 83.98,
-   "change_pct": -3.3,
-   "trigger_change": -3.6,
-   "peak_change": -4.2,
-   "first_seen": "2026-12-10T15:31:52+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 99.28,
-    "change_pct": -1.92
-   },
-   "chart": {
-    "ema8": -5.1,
-    "ema21": -12.6,
-    "sma50": -29.5,
-    "sma200": -27.6,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "ServiceNow Is Sitting on a Growth Opportunity Most Software Companies Would Envy",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUWxBczdTQUZVNUhLelZ2WHZVR2JlYXpPVmdZTzVQSVZoU1pudXVGandiN0NhdW9NbW9vN05kb2o0M2JyQ19YRFhfUWl0TkZIbElwcThCNHQ0OUI0OUF2bjktN1lULTBfZ1ZoMk4xNmQ4cXFxVVR1OUJVQzdwcTBNcG9HYi1wUVJLMnhsMU9ZRVVQdjNMVDluc1A2MUdFSG1XbHZTZVc1czZzWkJCdWF0WGp2YWQ1UjdiT2xMZG1LRW9iZw?oc=5",
-     "time": "2026-12-10T16:47:00+00:00"
-    },
-    {
-     "title": "ServiceNow stock hits 52-week low at 81.23 USD By Investing.com",
-     "publisher": "Investing.com Canada",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObmVYSjdGSGN5b3JkcElzME5VdERDRUlabWJraEhoMXBpdWZVZ1VMbzFYaDd6Qko1d2lkTnlhSTJqMm5sNGQzNXNrZ0FzMWpUaWFjMnIxQ204Vk1DbEZ1T2g5akR1R0JNdUhuVHF6Z3JDY3NaWmM0cTZMUnhuR1Vpb3VSQS1HNDViTVVOTlNZV2RpRWlKVFI0SGN3ejFqeDFWUlc4bFVESE0?oc=5",
-     "time": "2026-12-10T15:26:55+00:00"
-    },
-    {
-     "title": "Why ServiceNow Stock Could Be 1 of the Best Ways to Play AI Agents in 2027",
-     "publisher": "Barchart.com",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUVhzVVl0QUpWLTVGdGVjejNvOUNNMTJEX3ZadmN4WGY2bVJEMFVzeVhwU0tEakVEUXNjNnRlb01xWjBYY1ZOeDU4Z1RjWVdRUVprZU51QVhuLW5RQkR3RU0ycy1qYzdhSU1YdWJZMGVNSTZ4YUNMRmE0bzJ4QmpveWV1VUlsLUo2RmFmTm9HamhtQTF2VFFYMnREY0RENGNZSVY4MjF1Y1d4UVhvU1l0bEw4RUhDR2YzRWc?oc=5",
-     "time": "2026-12-10T14:15:01+00:00"
-    },
-    {
-     "title": "ViaSat's In-Flight Connectivity Service Now Available Across Starlux Fleet",
-     "publisher": "marketscreener.com",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXh0aTlUWUFQdXVETF9RcWpZY3BJb2VaQ2lma3owRV9Xc285TWdlU0dmWEJpWkRRRUh0UGRpSlJWa0d5bEZPZHFscF9SQWU3ZThFQTZJQmJoa0xrZEVFOGw4bXNMczUxMnhHNmUtaXRJSlhIYmlVRTNWRnEyNWQxLWEwRFhUTFNldW8tQ3M2MS1NYnU2UjliYmFTNzFCZ2ktMDR1LWhnS1hfVHFfZkdZZXNCbGdkQUE2a29iS3ZiVTJYNW1oNFE?oc=5",
-     "time": "2026-12-10T13:44:22+00:00"
-    },
-    {
-     "title": "United Parcel Service (NYSE:UPS) Stock Gets Downgrade from JPMorgan Chase & Co.",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1FucEJKRU94Zk1GM0VsQjhrSUlkdjBWZ0RXM2ZibFBURExfVjd1c1dwQmdTeWY4dTZWaklMNF9TUGtKZ0NiM3NnUVlQSG9tS0RtRWVlblhtSlpOYkxfQjlxX1ROeXpGZFVHWXc5LWlHX0I2RzVyXzlSaDF3RERKeUJ0N2Nub29Ydl9LelRFc0NQcnkxQmJpSkZDY3N6NF8ydl9FY0p3ZHYzSmctTmNpZW9JN1l1akI0NFFIcWFmV09DMEs5MUlEZFZWbXZSclRHaWc?oc=5",
-     "time": "2026-12-10T12:12:25+00:00"
-    },
-    {
-     "title": "Top 3 Tech Stocks That Could Lead To Your Biggest Gains In Q4",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZlV6S3BXcmV0NTZOczlSUWlwaWdVQVRORU9oc2ZQZllZU2R5RzZSZndaSEc5MFNTaUg5QVRLYUlmajVXbnQ1TVUzU1VkcWNsYld3TFExRE53VEZUdnRCcGtPOVBsWmJpUTRXdWdoSm8wT0s5YVc0Tlk0a3FWLUQtRk5qc3FGbTNBZUhkalJTUFB0bzVQNTRYQnlrRGVIVXFEVHRJVkxXSU15NWdJTmxFZ0ZaanNMVGdIY1psWVBPT2plZXc?oc=5",
-     "time": "2026-12-10T11:10:05+00:00"
-    },
-    {
-     "title": "Is Salesforce's Sell-Off a Buying Opportunity Ahead of an Agentic AI Boom?",
-     "publisher": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaTl0aWFkODdCdVdDOHFaZllWc3VISktrd2hCbkxfR3dDWDVoODVsWUMwOTVmeUtkMXpDWC1nWkNZTGJuay10YXNlcm1qWUtURk9Sa2NBaEhvYzhfaFVKcHUxSkZKSlFCbEM3eFI4UXlNZUtnUmFPOUFNN2hEMnhWSXZHYnFDVkVYS0pjZzlnbWRrZHRpTzZ3UlFaaTNsNG01Q0J6ZEt1Y2N5M2VFVW85MUVYV0xvbi13TGlmdXlTMGlITTdkT0NqaWZkSFBneEkwSDdnVjl1X3pHOHZFME1GZjNNeGlKNGc?oc=5",
-     "time": "2026-12-10T11:08:41+00:00"
-    },
-    {
-     "title": "ServiceNow Is Priced Below Salesforce On 2029 Numbers - Breaking The Pair (NYSE:NOW)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjNMZmw2eUJKUUY5TS1IbHVfckp0Nlhrcm1OOUVhdWJ0T2s4YXo1UzhCdWNZNVl0cWpQemVJdEtlZUNoeHZlVVZNSlVPUWtRYXFUVWNYeTFiclJkem8tZDZuMTNtTG05ZnpDSjB6dWtCZlducER1bUlwTWZWYkUySnVfOXhYSHU2QWRiVGIyTkwyUGFBc1p4d3R4cTJITEozajFlNVNsZDBWVkJNcGJ5eG5R?oc=5",
-     "time": "2026-12-10T10:52:40+00:00"
-    }
-   ],
-   "brief": "2026-12-10-NOW"
-  },
-  {
    "symbol": "SOFI",
    "name": "SoFi",
    "list": "portfolio",
-   "price": 12.91,
+   "price": 12.84,
    "prev_close": 13.33,
-   "change_pct": -3.2,
+   "change_pct": -3.7,
    "trigger_change": -3.2,
    "peak_change": -4.0,
    "first_seen": "2026-12-10T15:37:00+00:00",
    "sector": {
     "etf": "XLF",
     "name": "Financials",
-    "price": 55.24,
-    "change_pct": -1.71
+    "price": 55.07,
+    "change_pct": -2.01
    },
    "chart": {
-    "ema8": -2.1,
-    "ema21": -6.3,
-    "sma50": -13.3,
-    "sma200": -22.8,
+    "ema8": -2.5,
+    "ema21": -6.8,
+    "sma50": -13.8,
+    "sma200": -23.2,
     "momentum": false
    },
    "headlines": [
@@ -541,101 +391,101 @@
    "brief": "2026-12-10-SOFI"
   },
   {
-   "symbol": "CRWD",
-   "name": "CrowdStrike",
+   "symbol": "NOW",
+   "name": "ServiceNow",
    "list": "portfolio",
-   "price": 238.38,
-   "prev_close": 246.37,
-   "change_pct": -3.2,
-   "trigger_change": -3.2,
-   "peak_change": -3.2,
-   "first_seen": "2026-12-10T17:02:54+00:00",
+   "price": 81.02,
+   "prev_close": 83.98,
+   "change_pct": -3.5,
+   "trigger_change": -3.6,
+   "peak_change": -4.2,
+   "first_seen": "2026-12-10T15:31:52+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.28,
-    "change_pct": -1.92
+    "price": 99.05,
+    "change_pct": -2.15
    },
    "chart": {
-    "ema8": -2.8,
-    "ema21": -0.6,
-    "sma50": -2.1,
-    "sma200": 28.8,
-    "momentum": true
+    "ema8": -5.3,
+    "ema21": -12.8,
+    "sma50": -29.6,
+    "sma200": -27.8,
+    "momentum": false
    },
    "headlines": [
     {
-     "title": "Why Is CrowdStrike (NASDAQ:CRWD) Retreating After Cybersecurity Gains Faded, With the Zscaler Transaction in the Background?",
-     "publisher": "kalkine.ca",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRU03NDBlTi1Fb0pWeDNZdnlvR196LV9VRGktUkhHN012eVliT04yNHJKRjI4Q3BnQ0hjYzBDNkc3aW1wQlFiODVCaWJRdHBLSEp1cEQzZWtleEFINFNtNmdEUG50VHo5U3VFR3QxYUhUSUluano2M1NNZnBxNWYtV1NUMU5fYU13UTZsLUlTX1hJZHdaYjZ3RUxfVkEwc2ZzeVp1VTRZdnVqdU1pMmluMU5xbkhLSG94RzhtOEpiZjRGX1VBcFB1VUhGRDFqOGJnQnRpS0JZSndZYmtVVkZXLWFNMGdDS0VuSkE?oc=5",
-     "time": "2026-12-10T12:55:00+00:00"
+     "title": "ServiceNow Is Sitting on a Growth Opportunity Most Software Companies Would Envy",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUWxBczdTQUZVNUhLelZ2WHZVR2JlYXpPVmdZTzVQSVZoU1pudXVGandiN0NhdW9NbW9vN05kb2o0M2JyQ19YRFhfUWl0TkZIbElwcThCNHQ0OUI0OUF2bjktN1lULTBfZ1ZoMk4xNmQ4cXFxVVR1OUJVQzdwcTBNcG9HYi1wUVJLMnhsMU9ZRVVQdjNMVDluc1A2MUdFSG1XbHZTZVc1czZzWkJCdWF0WGp2YWQ1UjdiT2xMZG1LRW9iZw?oc=5",
+     "time": "2026-12-10T16:47:00+00:00"
     },
     {
-     "title": "Which of the Top 5 Deals and Corporate Actions Pays Holders Soonest: Comcast (NASDAQ:CMCSA), Modexus Solutions (NYSE:MOD), CrowdStrike (NASDAQ:CRWD), Nu Skin (NYSE:NUS) or Brookfield Renewable (NYSE:BEP)?",
-     "publisher": "Kalkine",
-     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOMW9zdTlDZnF2aGt2c294X3N4eFVIajM1YTVySmJaSEcwNXAzbDNwcW9wQUpFS2t4clpRS1BVWmJvcXRhcHZBZ2J1QWZjY1RFWUtCR283aFRqT0VXLWpwNTU4QjJUU2h5YVpzOHJneXlycU04S09DTkI2SmFEMEZyUzNTdURtV0dGT3MyYVRZRHlzTWpYQ3FvdGlkRXJkUVc5ZEdBTUM3b2tCbHdMck9iQXp0WUd4NW5zY29FTUoyRmpJREFLMHk0SG9LdmlvUHpIY0JEQTQyX2hfUHRXQkx4UUxZckdzRnZOYjdQYmlSdG9OaWJFTlVrQlNQTWJKMHBxQ05XQnpiOXpqTVI0UF9BV2owOWU1bG0yX0NfcXliMnlJYVdiZm4xVU9LUzMxRFhWV0JuSnBlWmVlWGhsZXN3YnA1dDA5Vzhq?oc=5",
-     "time": "2026-12-10T12:55:00+00:00"
+     "title": "ServiceNow stock hits 52-week low at 81.23 USD By Investing.com",
+     "publisher": "Investing.com Canada",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObmVYSjdGSGN5b3JkcElzME5VdERDRUlabWJraEhoMXBpdWZVZ1VMbzFYaDd6Qko1d2lkTnlhSTJqMm5sNGQzNXNrZ0FzMWpUaWFjMnIxQ204Vk1DbEZ1T2g5akR1R0JNdUhuVHF6Z3JDY3NaWmM0cTZMUnhuR1Vpb3VSQS1HNDViTVVOTlNZV2RpRWlKVFI0SGN3ejFqeDFWUlc4bFVESE0?oc=5",
+     "time": "2026-12-10T15:26:55+00:00"
     },
     {
-     "title": "Does the Pending Zscaler Tie-Up Change the Outlook for CrowdStrike (NASDAQ:CRWD) After Its Recent Decline?",
-     "publisher": "Kalkine",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQkdFRzBSVVE3dEZnVW9QWHh3ZlRwZGZuQTJKMWVrMDdTVFljZmFpbUI0dko1Mnk1ZDVDTkdnM19nekdja3UyYmc5by1rSnFsamJlR04wcUtyRUpiUEVXaV9XZnhxV0Yzb2MtN3FHSTR1ckZObkd3VEVpRzdpRFlwdVplNi1Fb0dDZzBqd3BSOEpmQTJDczFGaXpjS1FLalJjTndCUW9teEdFRDR4aEZpVExsYnVOcHdsay1EZXVkWURPdEcyQnpLUk1OeTNKclU3ZERtdVVjWUE?oc=5",
-     "time": "2026-12-10T12:46:00+00:00"
+     "title": "Why ServiceNow Stock Could Be 1 of the Best Ways to Play AI Agents in 2027",
+     "publisher": "Barchart.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUVhzVVl0QUpWLTVGdGVjejNvOUNNMTJEX3ZadmN4WGY2bVJEMFVzeVhwU0tEakVEUXNjNnRlb01xWjBYY1ZOeDU4Z1RjWVdRUVprZU51QVhuLW5RQkR3RU0ycy1qYzdhSU1YdWJZMGVNSTZ4YUNMRmE0bzJ4QmpveWV1VUlsLUo2RmFmTm9HamhtQTF2VFFYMnREY0RENGNZSVY4MjF1Y1d4UVhvU1l0bEw4RUhDR2YzRWc?oc=5",
+     "time": "2026-12-10T14:15:01+00:00"
     },
     {
-     "title": "Analysts Conflicted on These Technology Names: Navan, Inc. Class A (NAVN), Globant SA (GLOB) and CrowdStrike Holdings (CRWD)",
+     "title": "ViaSat's In-Flight Connectivity Service Now Available Across Starlux Fleet",
+     "publisher": "marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXh0aTlUWUFQdXVETF9RcWpZY3BJb2VaQ2lma3owRV9Xc285TWdlU0dmWEJpWkRRRUh0UGRpSlJWa0d5bEZPZHFscF9SQWU3ZThFQTZJQmJoa0xrZEVFOGw4bXNMczUxMnhHNmUtaXRJSlhIYmlVRTNWRnEyNWQxLWEwRFhUTFNldW8tQ3M2MS1NYnU2UjliYmFTNzFCZ2ktMDR1LWhnS1hfVHFfZkdZZXNCbGdkQUE2a29iS3ZiVTJYNW1oNFE?oc=5",
+     "time": "2026-12-10T13:44:22+00:00"
+    },
+    {
+     "title": "United Parcel Service (NYSE:UPS) Stock Gets Downgrade from JPMorgan Chase & Co.",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1FucEJKRU94Zk1GM0VsQjhrSUlkdjBWZ0RXM2ZibFBURExfVjd1c1dwQmdTeWY4dTZWaklMNF9TUGtKZ0NiM3NnUVlQSG9tS0RtRWVlblhtSlpOYkxfQjlxX1ROeXpGZFVHWXc5LWlHX0I2RzVyXzlSaDF3RERKeUJ0N2Nub29Ydl9LelRFc0NQcnkxQmJpSkZDY3N6NF8ydl9FY0p3ZHYzSmctTmNpZW9JN1l1akI0NFFIcWFmV09DMEs5MUlEZFZWbXZSclRHaWc?oc=5",
+     "time": "2026-12-10T12:12:25+00:00"
+    },
+    {
+     "title": "Top 3 Tech Stocks That Could Lead To Your Biggest Gains In Q4",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZlV6S3BXcmV0NTZOczlSUWlwaWdVQVRORU9oc2ZQZllZU2R5RzZSZndaSEc5MFNTaUg5QVRLYUlmajVXbnQ1TVUzU1VkcWNsYld3TFExRE53VEZUdnRCcGtPOVBsWmJpUTRXdWdoSm8wT0s5YVc0Tlk0a3FWLUQtRk5qc3FGbTNBZUhkalJTUFB0bzVQNTRYQnlrRGVIVXFEVHRJVkxXSU15NWdJTmxFZ0ZaanNMVGdIY1psWVBPT2plZXc?oc=5",
+     "time": "2026-12-10T11:10:05+00:00"
+    },
+    {
+     "title": "Is Salesforce's Sell-Off a Buying Opportunity Ahead of an Agentic AI Boom?",
      "publisher": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNMFdSbGVZbEJ0UUx3LWdFRXJQUzlxNDdaWUJuQUFzdXpjSWRMOWtDZVFIdUhDRmVmQktmU1pCeU5yVExFbGNiTmV1cjdsQTdMbm15TzhwMVhJWGdsSmE4Z1BuWTB4SHNWbFotcnJ3VXF1cnIxM0U1MlBzVFowNEFGWEE3OThSc1AzWmE2Zk9ZZEFDeGZUNjlVNDZIdTZzTDd2MmFoeHotWXVTUmxiaVRSLWsyYXVhSXdfSV9SajBLMDgwUkRzUHN2VWNqWkZldTJ6RHU0WTVTSHZHWHhBNC1QT3N0RmRLVVRVOHBxeWJkenlnR21UZmR4LWpXMEtFWGZ3QkJvakdyV1BkbHE2QVYtckZwVWZUUGJMbkhickVlMmlJQVBqVUE?oc=5",
-     "time": "2026-12-10T10:40:52+00:00"
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaTl0aWFkODdCdVdDOHFaZllWc3VISktrd2hCbkxfR3dDWDVoODVsWUMwOTVmeUtkMXpDWC1nWkNZTGJuay10YXNlcm1qWUtURk9Sa2NBaEhvYzhfaFVKcHUxSkZKSlFCbEM3eFI4UXlNZUtnUmFPOUFNN2hEMnhWSXZHYnFDVkVYS0pjZzlnbWRrZHRpTzZ3UlFaaTNsNG01Q0J6ZEt1Y2N5M2VFVW85MUVYV0xvbi13TGlmdXlTMGlITTdkT0NqaWZkSFBneEkwSDdnVjl1X3pHOHZFME1GZjNNeGlKNGc?oc=5",
+     "time": "2026-12-10T11:08:41+00:00"
     },
     {
-     "title": "Michael Burry Shorts Palo Alto and CrowdStrike, Adds Adobe Stock",
-     "publisher": "Blockonomi",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUtQYnlRb1BpQ0NVNzhWTkxTSlBxM0pRM2tzT2ZodkpKUktwMTd2R2NWSy15YVQ3dmxudGNHSFF5RVdjckp0SHRFdEEydkIyNWhjTG9BSDQwUndGb0x6R0ZBSk41VFRKUm5aZ2I5Wk9pOEd5SEpmZVBJWjRxcWZBZjltVTROWm9ZendYSy13eDQ?oc=5",
-     "time": "2026-12-09T19:06:41+00:00"
-    },
-    {
-     "title": "CrowdStrike Holdings, Inc. (CRWD) stock price, news, quote and history",
-     "publisher": "Yahoo Finance Australia",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qQk5Xa3JKZ1FYZlZET1VGXzRMT1N6LTk2ZFJwaXZPWDFMYVplWjNiVUxuYVBGS0NYWTduNEN1cDhOR3FnMnpjVGEwUG8ybnU5cVBOem9Cd0dGdm5PYmM4Y1N3?oc=5",
-     "time": "2026-12-09T18:15:43+00:00"
-    },
-    {
-     "title": "CrowdStrike Holdings Inc Stock (CRWD) Moved Down by 3.51% on Dec 9: What Signal Does It Send?",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeWhHeFZWdEVyS0RnRHFzdTVwRGFHcWV4d2w4VllnZGtRNThscTFrQlJHZ1VwSEJmYmRJdXpPUEZ3d0dtbGlYOWd4VFBkeHBXcVZGT2RIUnhRbTRCQjVnTC1yU2pKR2xqRDV3RTJqS0dUSVR5UmllQXVvRWYzVEtvTVhwdTZJYk9UdF9N?oc=5",
-     "time": "2026-12-09T18:15:21+00:00"
-    },
-    {
-     "title": "CrowdStrike CEO George Kurtz Sells About $2.5 Million of Stock in 15 Trades, Filings Show",
-     "publisher": "JournalArta",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONV9kOWpwcUFIZWNOa2R5YnhHSEhkSGhnQW5aZk9pVDZJMkVST0NfYTByVXUxd3FCbGZvSktORVFCUHZmVjkzc2ZMYmZNOGU1eFJNLWFKTHFtSDAycVpWVFRJMGxGNlVEQmlmT3g0MmEwNWVWSXFaMlpOdklja3BUYk91MUFBcFRjUmlEUzNId0NKYnlsRXZydXA2XzAwU09kTWx4eElwbzI0bmVTUW1zZ0txS2JwRkZsSnYxTUFBejFSRlhs?oc=5",
-     "time": "2026-12-09T15:35:44+00:00"
+     "title": "ServiceNow Is Priced Below Salesforce On 2029 Numbers - Breaking The Pair (NYSE:NOW)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjNMZmw2eUJKUUY5TS1IbHVfckp0Nlhrcm1OOUVhdWJ0T2s4YXo1UzhCdWNZNVl0cWpQemVJdEtlZUNoeHZlVVZNSlVPUWtRYXFUVWNYeTFiclJkem8tZDZuMTNtTG05ZnpDSjB6dWtCZlducER1bUlwTWZWYkUySnVfOXhYSHU2QWRiVGIyTkwyUGFBc1p4d3R4cTJITEozajFlNVNsZDBWVkJNcGJ5eG5R?oc=5",
+     "time": "2026-12-10T10:52:40+00:00"
     }
    ],
-   "brief": null
+   "brief": "2026-12-10-NOW"
   },
   {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 398.49,
+   "price": 396.09,
    "prev_close": 409.9,
-   "change_pct": -2.8,
+   "change_pct": -3.4,
    "trigger_change": -3.1,
-   "peak_change": -3.3,
+   "peak_change": -3.5,
    "first_seen": "2026-12-10T15:01:11+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 164.53,
-    "change_pct": -2.4
+    "price": 164.19,
+    "change_pct": -2.6
    },
    "chart": {
-    "ema8": 4.5,
-    "ema21": 9.4,
-    "sma50": 5.8,
-    "sma200": -13.0,
+    "ema8": 4.0,
+    "ema21": 8.8,
+    "sma50": 5.1,
+    "sma200": -13.5,
     "momentum": true
    },
    "headlines": [
@@ -691,26 +541,251 @@
    "brief": "2026-12-10-AXON"
   },
   {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "list": "portfolio",
+   "price": 326.12,
+   "prev_close": 316.37,
+   "change_pct": 3.1,
+   "trigger_change": 8.5,
+   "peak_change": 8.5,
+   "first_seen": "2026-12-10T14:56:09+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 421.46,
+    "change_pct": -3.28
+   },
+   "chart": {
+    "ema8": 1.4,
+    "ema21": 0.3,
+    "sma50": -2.5,
+    "sma200": -11.1,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Broadcom built its AI chip business through big deals and custom chips",
+     "publisher": "qz.com",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOazNvUUMtY2RueWxEVGlKMDlUTVJHQkd3Y2FWWUdFdnk1NTVUYW5vbUhKcFBOM1p3cm4xVDJMT045dWROcU9qaHg2bXNPRDVSX2NSTFowaDFoMEdGRW9iSjFyMXdxVUZqSWFPQ2pqR3M5aElqOWtPLS1lUGF5M0VYZmcyb2w0MFJMeGtyV013NFVwdGtMc3JoeWx6QQ?oc=5",
+     "time": "2026-12-10T17:01:54+00:00"
+    },
+    {
+     "title": "Broadcom Just Hiked Its Dividend 11% and Authorized a $20 Billion Buyback. Here Is What 100 Shares Pay Before December 18.",
+     "publisher": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQOUl2QlV1M2pKVVlhdDlaYUZwWmV0ak9pRnFmcEtlWkF4NlRHbDVVWmkydzB1VDFEa055b2NjQ2Y1RHRpLVc3THh2d05qNjdTVzF6VGNjY1p6T0cxS1NwWjlLTkFxblpGNGZtSDRPVjZNem5XdkFZdHk4YTNSLXI4T3hRTFk5VUoxb3RYVUZyZ0RrdXlWaERSUGE5akc5bFRRaDg1ekVvOW5kbFJSVXhNdXowb1h2aW9yMjRTaTN4Q3h5MW9CaXppRXZIZ3Vqd3k5Q0h1WU5lZG1oNUZObGpoaldBWkVCV3ppM0NSTGxUWGdLelhHQnpjRUo1a1F5V0RyQUh2NEw1c1g5R09GQWk5UG9TWFRBNVVGTXZiVmEyanFuR3RGU0lPRTFWYw?oc=5",
+     "time": "2026-12-10T16:54:54+00:00"
+    },
+    {
+     "title": "Broadcom: My Top Pick For 2027 (NASDAQ:AVGO)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5valRMcmJaUHNtZ1RYbU84WGVFaTVGU0Vta2kyX1dQOGhJamNNYXNRTFhwOFJKZHhVWGxiNWFkbGpzcGtNazFEUUp0U0xIY2tNRkRNX1dvbHlSQUxIMVljaDNLSy1OSDdDSDhCUW95UlRjSDR2NmJjaDVn?oc=5",
+     "time": "2026-12-10T16:50:24+00:00"
+    },
+    {
+     "title": "Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY29rbVJwLWIwOGFueUtEUXpPUUgzU0duQVpyOGNuOVhuT1Q5d1JiVy1HZW5uZUtvaklHc1kzZlkxeTExMGRGVTBHNUFXNEtFTFZaUWRiZ1pKVzFibDN2UEN1YlhHajRCaW1PWWtZcVpyNS1Fam50TkVOczV3ODdqZEhGUl9veFIwQS10dFVidnVvRExJQngzLW1HYi1YdFdkZUhoM0wtOUw2cXBIWDNxSFZDUVhTcTlkUFAxRDVYWHA2a0ZGX1djVVY4VTR1V2FXN3hFS1J0T0JQcG1wdzVjT3dSVHZFdw?oc=5",
+     "time": "2026-12-10T16:49:58+00:00"
+    },
+    {
+     "title": "Broadcom, Texas Instruments among 'top pick' semis heading into 2027: Citi",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQclNxZnpneUkwSDdzN2xqNGJWQXZlRVcyeGJreWN6My1TcGlJaUJiN3luRkRCWnFhcEFVYUFKeGEtVmRLczlaU2V2NFZPWmRkNjBGenBJY3JPSXFnS3hRZENmZmVtLWxENFJ6N3dEeU92eHZtU2RyQnJpeDVnTm9lN0llQmVmemdQbXo2Nm5LQVNkNFdvZzFjc2NZOXFVZDRSMm8zbElwakdpSHls?oc=5",
+     "time": "2026-12-10T16:39:45+00:00"
+    },
+    {
+     "title": "Broadcom Raises AI Bar Again as Custom Chip Demand Outruns Supply",
+     "publisher": "RealMoney Pro",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUFBcFRnbnN3RmFmdmxROG1pY0tRRFFLX0M3cktSYnVzZkJGWm5qc1kwWnRnTHN4djhTTEQ5RXc3QU9wZ0IzdTQyUWNISmlINmV3c3dQV2FHR0xPaE5IRFl0amUybHo5YTFFV21UV0dOc2VLRWlBdEVla1h4VDl6cTVoczZOQ2lFWUhqT2NQejFqbUpJTkgzRkw0eUtzYjFLTlNXNEVMTGV3Tkk?oc=5",
+     "time": "2026-12-10T16:35:00+00:00"
+    },
+    {
+     "title": "Broadcom Posts Strong Q4, Projects AI Revenues To Grow Over 200% In Q1",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcm90UXNqXzM0VUFqeDdKZTA3WWlpRzJPTV9LLWx5aUxHbVJyVmpLZGxQOVQwdHlSTFhxVU92TWVqZUJHaUpmb2xiOVBfTDN6d3QtVVg2Y2cwMjM3WGJzY0xFRTV5akFMNmNYN2YzQ3dENlZ6VHRpTjNTMG13eC1DNy03emI5MmFrM2RORU5uR0MzLXlGd0dFWnJEVDI0eXFqQVZxVXNza29aN2JwRFVNSDR3djg3RDljMjR1amVlc3dEb0Rkb2xaS2ZqM0JOZzlZZVAyQWJldDBtVE0?oc=5",
+     "time": "2026-12-10T16:31:14+00:00"
+    },
+    {
+     "title": "How Broadcom Overtook Nvidia As Top Semiconductor Pick (Rating Upgrade) (NASDAQ:AVGO)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSWRkSEt6a0d0SGwySDI5RnNnbE9xT0x3QTZWSUFFWTVWdGhtMjM0QV9TQTRmZ2NoUENBc0E5ZXlHYlFudGhOT1VxTm5NcTJtUFJER1VqSVJJV0xUc2k1YlI3TU9tUFFoZUdkQXNVc3ItQlc0cXZUeWdRcFVQWEU4ejNOX3FPZHFiNjNQLU1LOTE3dlBkTGJZbk5hRzlaandVS0dWb2xDVHVrdHBBaWhN?oc=5",
+     "time": "2026-12-10T16:25:08+00:00"
+    }
+   ],
+   "brief": "2026-12-10-AVGO"
+  },
+  {
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "list": "portfolio",
+   "price": 238.78,
+   "prev_close": 246.37,
+   "change_pct": -3.1,
+   "trigger_change": -3.2,
+   "peak_change": -3.2,
+   "first_seen": "2026-12-10T17:02:54+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 99.05,
+    "change_pct": -2.15
+   },
+   "chart": {
+    "ema8": -2.7,
+    "ema21": -0.5,
+    "sma50": -1.9,
+    "sma200": 29.0,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Why Is CrowdStrike (NASDAQ:CRWD) Retreating After Cybersecurity Gains Faded, With the Zscaler Transaction in the Background?",
+     "publisher": "kalkine.ca",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRU03NDBlTi1Fb0pWeDNZdnlvR196LV9VRGktUkhHN012eVliT04yNHJKRjI4Q3BnQ0hjYzBDNkc3aW1wQlFiODVCaWJRdHBLSEp1cEQzZWtleEFINFNtNmdEUG50VHo5U3VFR3QxYUhUSUluano2M1NNZnBxNWYtV1NUMU5fYU13UTZsLUlTX1hJZHdaYjZ3RUxfVkEwc2ZzeVp1VTRZdnVqdU1pMmluMU5xbkhLSG94RzhtOEpiZjRGX1VBcFB1VUhGRDFqOGJnQnRpS0JZSndZYmtVVkZXLWFNMGdDS0VuSkE?oc=5",
+     "time": "2026-12-10T12:55:00+00:00"
+    },
+    {
+     "title": "Which of the Top 5 Deals and Corporate Actions Pays Holders Soonest: Comcast (NASDAQ:CMCSA), Modexus Solutions (NYSE:MOD), CrowdStrike (NASDAQ:CRWD), Nu Skin (NYSE:NUS) or Brookfield Renewable (NYSE:BEP)?",
+     "publisher": "Kalkine",
+     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOMW9zdTlDZnF2aGt2c294X3N4eFVIajM1YTVySmJaSEcwNXAzbDNwcW9wQUpFS2t4clpRS1BVWmJvcXRhcHZBZ2J1QWZjY1RFWUtCR283aFRqT0VXLWpwNTU4QjJUU2h5YVpzOHJneXlycU04S09DTkI2SmFEMEZyUzNTdURtV0dGT3MyYVRZRHlzTWpYQ3FvdGlkRXJkUVc5ZEdBTUM3b2tCbHdMck9iQXp0WUd4NW5zY29FTUoyRmpJREFLMHk0SG9LdmlvUHpIY0JEQTQyX2hfUHRXQkx4UUxZckdzRnZOYjdQYmlSdG9OaWJFTlVrQlNQTWJKMHBxQ05XQnpiOXpqTVI0UF9BV2owOWU1bG0yX0NfcXliMnlJYVdiZm4xVU9LUzMxRFhWV0JuSnBlWmVlWGhsZXN3YnA1dDA5Vzhq?oc=5",
+     "time": "2026-12-10T12:55:00+00:00"
+    },
+    {
+     "title": "Does the Pending Zscaler Tie-Up Change the Outlook for CrowdStrike (NASDAQ:CRWD) After Its Recent Decline?",
+     "publisher": "Kalkine",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQkdFRzBSVVE3dEZnVW9QWHh3ZlRwZGZuQTJKMWVrMDdTVFljZmFpbUI0dko1Mnk1ZDVDTkdnM19nekdja3UyYmc5by1rSnFsamJlR04wcUtyRUpiUEVXaV9XZnhxV0Yzb2MtN3FHSTR1ckZObkd3VEVpRzdpRFlwdVplNi1Fb0dDZzBqd3BSOEpmQTJDczFGaXpjS1FLalJjTndCUW9teEdFRDR4aEZpVExsYnVOcHdsay1EZXVkWURPdEcyQnpLUk1OeTNKclU3ZERtdVVjWUE?oc=5",
+     "time": "2026-12-10T12:46:00+00:00"
+    },
+    {
+     "title": "Analysts Conflicted on These Technology Names: Navan, Inc. Class A (NAVN), Globant SA (GLOB) and CrowdStrike Holdings (CRWD)",
+     "publisher": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNMFdSbGVZbEJ0UUx3LWdFRXJQUzlxNDdaWUJuQUFzdXpjSWRMOWtDZVFIdUhDRmVmQktmU1pCeU5yVExFbGNiTmV1cjdsQTdMbm15TzhwMVhJWGdsSmE4Z1BuWTB4SHNWbFotcnJ3VXF1cnIxM0U1MlBzVFowNEFGWEE3OThSc1AzWmE2Zk9ZZEFDeGZUNjlVNDZIdTZzTDd2MmFoeHotWXVTUmxiaVRSLWsyYXVhSXdfSV9SajBLMDgwUkRzUHN2VWNqWkZldTJ6RHU0WTVTSHZHWHhBNC1QT3N0RmRLVVRVOHBxeWJkenlnR21UZmR4LWpXMEtFWGZ3QkJvakdyV1BkbHE2QVYtckZwVWZUUGJMbkhickVlMmlJQVBqVUE?oc=5",
+     "time": "2026-12-10T10:40:52+00:00"
+    },
+    {
+     "title": "Michael Burry Shorts Palo Alto and CrowdStrike, Adds Adobe Stock",
+     "publisher": "Blockonomi",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUtQYnlRb1BpQ0NVNzhWTkxTSlBxM0pRM2tzT2ZodkpKUktwMTd2R2NWSy15YVQ3dmxudGNHSFF5RVdjckp0SHRFdEEydkIyNWhjTG9BSDQwUndGb0x6R0ZBSk41VFRKUm5aZ2I5Wk9pOEd5SEpmZVBJWjRxcWZBZjltVTROWm9ZendYSy13eDQ?oc=5",
+     "time": "2026-12-09T19:06:41+00:00"
+    },
+    {
+     "title": "CrowdStrike Holdings, Inc. (CRWD) stock price, news, quote and history",
+     "publisher": "Yahoo Finance Australia",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qQk5Xa3JKZ1FYZlZET1VGXzRMT1N6LTk2ZFJwaXZPWDFMYVplWjNiVUxuYVBGS0NYWTduNEN1cDhOR3FnMnpjVGEwUG8ybnU5cVBOem9Cd0dGdm5PYmM4Y1N3?oc=5",
+     "time": "2026-12-09T18:15:43+00:00"
+    },
+    {
+     "title": "CrowdStrike Holdings Inc Stock (CRWD) Moved Down by 3.51% on Dec 9: What Signal Does It Send?",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeWhHeFZWdEVyS0RnRHFzdTVwRGFHcWV4d2w4VllnZGtRNThscTFrQlJHZ1VwSEJmYmRJdXpPUEZ3d0dtbGlYOWd4VFBkeHBXcVZGT2RIUnhRbTRCQjVnTC1yU2pKR2xqRDV3RTJqS0dUSVR5UmllQXVvRWYzVEtvTVhwdTZJYk9UdF9N?oc=5",
+     "time": "2026-12-09T18:15:21+00:00"
+    },
+    {
+     "title": "CrowdStrike CEO George Kurtz Sells About $2.5 Million of Stock in 15 Trades, Filings Show",
+     "publisher": "JournalArta",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONV9kOWpwcUFIZWNOa2R5YnhHSEhkSGhnQW5aZk9pVDZJMkVST0NfYTByVXUxd3FCbGZvSktORVFCUHZmVjkzc2ZMYmZNOGU1eFJNLWFKTHFtSDAycVpWVFRJMGxGNlVEQmlmT3g0MmEwNWVWSXFaMlpOdklja3BUYk91MUFBcFRjUmlEUzNId0NKYnlsRXZydXA2XzAwU09kTWx4eElwbzI0bmVTUW1zZ0txS2JwRkZsSnYxTUFBejFSRlhs?oc=5",
+     "time": "2026-12-09T15:35:44+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "GOOG",
+   "name": "Alphabet",
+   "list": "portfolio",
+   "price": 270.1,
+   "prev_close": 278.59,
+   "change_pct": -3.0,
+   "trigger_change": -3.0,
+   "peak_change": -3.0,
+   "first_seen": "2026-12-10T17:24:17+00:00",
+   "sector": {
+    "etf": "XLC",
+    "name": "Communication",
+    "price": 109.55,
+    "change_pct": -1.61
+   },
+   "chart": {
+    "ema8": -3.4,
+    "ema21": -4.9,
+    "sma50": -11.0,
+    "sma200": -18.9,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "$10,000 in Apple Stock vs. $10,000 in Alphabet: Which Could Be Worth More by 2030?",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHhFUHIzWFR4dnlUbzRzeGQtU2dRUndzV1FCa1FoT0dKcmZ6SkRORmZyc0tRdDRFb0lIUEV1amhPTWJZOGZuRkRvZ0Y2SXdDdC11R0JWUmZEbUhWSHhPTUlzbVpid3Z4OTRRNHpzUEpjclI0SmE0bWdBbDBlWGgxX1JUeEw2c1hVRkRhQ0RDNXg2Y3A3c1BtWEhqWHVETEhfTEZISUJPUG9rNWtDRXRsUERZVzVSRHA0bTJr?oc=5",
+     "time": "2026-12-10T17:17:00+00:00"
+    },
+    {
+     "title": "Alphabet Inc Stock (GOOG) Moved Down by 3.11% on Dec 10: What Signal Does It Send?",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPejBFWGYwVjVuWlVaVmI4VFU5NmZzZFB1c3FXNUJSMTQzTnpxcHRhX0JvMDNTY3NYVXFQVDdjYk1jcmM2dUk5ZnpOdC1RdGVESHJOelZXcEg4Y25IT1lQdTN6d3pLRHhDVzZlblJiYnBDNmhXZUNVZGFFUktfbTE4TW5LUXpyRVpQWUNV?oc=5",
+     "time": "2026-12-10T17:15:35+00:00"
+    },
+    {
+     "title": "Alphabet stock: Google signs quantum deal with MIT",
+     "publisher": "ad-hoc-news.de",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVVl4YWdlMWl6c0pwN2xvRVRXMEVMNk5PR0RxeHB2OUJkSXdtWEl3bm9TX2IyZ3BUOEZMYWFIOTJkMGg5WWhjRUFyR0tOZElYb3JDX29ZU3JGU3FEY2MwNl9MUTAzdDBEZHo3TldlMHhHeUVERHpMbXJBdUtBUmcwZ2xwVXlheWZNRXByM2lSRGtoUkthTlNINHZDNHByQ2owWmQxVmhhS3VJMElzZ3NiejhR?oc=5",
+     "time": "2026-12-10T15:24:14+00:00"
+    },
+    {
+     "title": "Alphabet (GOOG) Launches Gemini Smart Glasses With Samsung and Eyewear Partners",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb1VpV2VSQTM1NnNJVUgxNWNiQ1NXLV94Nzl1eFkyUV9lbGd0VHZvS1Y1QVI4MGVZVmZhUnhMeVNFcktuY3djVlg4aFlvYkctMHhLWVhyNWJ6SFloRVJRSGRwRWJTR0I2WnM4RVhGU0dKSGJXRVo3RW52NElIWi03NEVTOWtHOGxnRTlvRzJxR0cxb05TdHc2VnQzU19wRXNWRy1VM2RDNERsRUZWaVcyWVNtVlFQSWM?oc=5",
+     "time": "2026-12-10T15:09:52+00:00"
+    },
+    {
+     "title": "Google's AI-powered smart glasses go on sale through Gentle Monster, Warby Parker (GOOG:NASDAQ)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2dveUx1NnRfWHdSWHVXZWhqN2hLQWFkbjQwV1pfcHpxVTNCYm9RZkdhV09GR1JuY3YxRURqMWxkQXBOMUtkN0pwZF90WWZRTzdld18tOHlpRmpJQ1kzV192QVo3emRaSmc0bE9QTGk3c3NqTW5hcm50cGt5MmJVcmtFVERKS19RNW80bGVCdG0zeWdZTVJ3WHVZbkZDNVJlWEFRVGs1ZnZZa2ljMnNlaUUxenQtQXZJ?oc=5",
+     "time": "2026-12-10T14:23:58+00:00"
+    },
+    {
+     "title": "Alphabet May End in the Red This Year. Here's Why 2027 May Be Different.",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNajBGN0ZyOFJpWllWemwzUDNwMUhzOWptY1hnRlNIVC11Tm1aQ1V2UU1GTUtxSGp0VXA5QWlfckNUNm5WU0p6VEcxMTZscEZoWkpvM2hna1NvZ0xFOHhqejFkWXJEZ3NremJWck9tNjNuUkdEMllWR2g4amxBOHRmSkJYempvUEYwMzgxc1lBRlVDaVZlQUdOa2VKTHJBejhGNFNoRHB3?oc=5",
+     "time": "2026-12-10T13:30:02+00:00"
+    },
+    {
+     "title": "Google Stock (GOOGL) Falls 0.7% to $282.54 (Dec 9)",
+     "publisher": "Gotrade",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYkpHV2lfMV83Q1pFb29vYVp3N2hTejNOVHVwRWU3YzdZcVFueTJOWHg4RHktWUV5N3V6VUlHZGxqMklha2VuRUJZV05KWkRPNi1NdlUxT2hnS2lIeEZabTE4Z2tUS1IydzBaMmZZRy10NUxISDRuUlQ4cVRUUUt2OFh3?oc=5",
+     "time": "2026-12-10T03:45:00+00:00"
+    },
+    {
+     "title": "Alphabet\u2019s Google Cloud revenue rose 103% year over year in Q3; the author says the stock could reach $385 in 2027.",
+     "publisher": "Pluang",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85X3I4b1pLU0hQenhSclR3MWpaRGNrRmM5MkdkSE9QNTB4SFRaWEg2eTRIWjI4X3I0WF9MdlhqQUpnYUxGbm51R1I0MHlQcm1sdEI0cVRaZXVYOV9xMHJsd1JjZEozNm16ZDczbUtsb3hHUUgy?oc=5",
+     "time": "2026-12-09T19:57:02+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 442.27,
+   "price": 438.45,
    "prev_close": 437.0,
-   "change_pct": 1.2,
+   "change_pct": 0.3,
    "trigger_change": 3.2,
    "peak_change": 3.3,
    "first_seen": "2026-12-10T15:01:11+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.28,
-    "change_pct": -1.92
+    "price": 99.05,
+    "change_pct": -2.15
    },
    "chart": {
-    "ema8": 5.6,
-    "ema21": 12.3,
-    "sma50": 33.0,
-    "sma200": 9.4,
+    "ema8": 4.9,
+    "ema21": 11.4,
+    "sma50": 31.9,
+    "sma200": 8.5,
     "momentum": true
    },
    "headlines": [
