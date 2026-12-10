@@ -1,116 +1,46 @@
 {
  "date": "2026-12-10",
  "threshold": 3.0,
- "updated": "2026-12-10T15:31:52+00:00",
+ "updated": "2026-12-10T15:37:00+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 712.92,
-   "change_pct": -1.63
+   "price": 713.65,
+   "change_pct": -1.53
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 642.64,
-   "change_pct": -1.69
+   "price": 643.71,
+   "change_pct": -1.53
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.42,
-   "change_pct": 0.43
+   "price": 81.4,
+   "change_pct": 0.41
   }
  },
  "movers": [
   {
-   "symbol": "BTC-USD",
-   "name": "Bitcoin",
-   "list": "watchlist",
-   "price": 47296.9,
-   "prev_close": 50430.0,
-   "change_pct": -6.2,
-   "trigger_change": -4.4,
-   "peak_change": -6.2,
-   "first_seen": "2026-12-10T14:56:09+00:00",
-   "sector": null,
-   "chart": {
-    "ema8": -4.1,
-    "ema21": -13.6,
-    "sma50": -28.7,
-    "sma200": -32.6,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Most large cryptocurrencies fall as Bitcoin declines",
-     "publisher": "MarketWatch",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaXZ6VzZqdXVqeHhOYmV0RGRyeUdvdkxsQTNITEkzV1J3d0JhWTRSOHFhenB5N21LakFvd21GbXZ1Rm9TY2JOUGJab0FRMmNDUWZuc2RYb1R5WWVJU0VuYjJtdC1fRTc4Y3lZOXA5cHpKSkppZHdPNGI2SnJ3WlB6RjVoQ2t1cTVJc2I0bnVGYWFIdkxndVp0OWROVlpiRmNKaDc5MGgwUTRYYTdjSmtwTHhB?oc=5",
-     "time": "2026-12-10T15:00:00+00:00"
-    },
-    {
-     "title": "Can You Build Games on Bitcoin? What the Blockchain Actually Does",
-     "publisher": "shattered.io",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iYTlrXzdPcnhrM21oQmdQblhRZzhOMTNGNDhrQTBJYVEzSmdOSEhCVWxUVWN3bmwwTGo3Z1gyME8wZE5NYWROQlpHemJQeXNJS01MRUJIdmFsa2Q1N1IxSmo1MXZ2QQ?oc=5",
-     "time": "2026-12-10T14:50:23+00:00"
-    },
-    {
-     "title": "Bitcoin developer Matt Corallo warns of potential mass theft without cryptographic upgrade",
-     "publisher": "Crypto Briefing",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnQ3VEUTBDNThTTHpySGNsVkxpSGpQd0d3eDRKR1RnRXlpaVpaN0VHLXdCcjhfUzl3MDk1a0M3NTlnNjFPRWhDaW9ZRE5pV2RvbkowVUd2QnNXbWRzenBSMExpQWNhNkVsZlgtQ2lVN1cwMEVxZjNVbVVB?oc=5",
-     "time": "2026-12-10T14:48:50+00:00"
-    },
-    {
-     "title": "Bitcoin Stalls as Fed Tightens and Mideast Risk Mounts",
-     "publisher": "TradingPedia",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQakhiNXdOYUZxNFVqXzlWMlZpMGRkSlkwUGFzZ09WdGJCU05JUXpYczFwTWQxLXhnTXM4Qk11M0VSMlFnVXdyc2ZXWHdNU3RtcU9nWXhBSVdHWVdzcFo4TFoyUS0tQUx5VXpKcnQ2ZUxJMmxqaDZsWkY2SDBIcl85dllmWWw3QmVPaUp1c1JfNlhhTU5YbEdaY0d3NA?oc=5",
-     "time": "2026-12-10T14:43:29+00:00"
-    },
-    {
-     "title": "Coinbase Moves to Shield Clients\u2019 Bitcoin From Quantum Threat",
-     "publisher": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM1ZOcDQtMllTelgxb0FNcm5zZGlLZ0VWNktIdlJINDZ0WlNIX1pCT01YRVVmSVRvQVlDMnZZanRiaEJLODVWQWtfNlQ0YVVMLXBXOGtTbm9xeVVSeWc2NTNQYVYtamVjSThVUUl2V3VxSENwdlVGOFZoNXpzXzQ5TEFucHplb1g5SEVyWWcxeTZrNVkycW9sTnZQQkNCbEhfUS03SGt6ZlNjVjRjaGF6Mg?oc=5",
-     "time": "2026-12-10T14:37:48+00:00"
-    },
-    {
-     "title": "Coinbase expects 100% of bitcoin it stores to be quantum-ready by January 19 (COIN:NASDAQ)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTmJzT0tVNkozWDdva3RCdGNmQUNoOWZWUklSbmdiQVpvbFZjcXhLMWl3ak5OSWt3M09vZ29TOVZJYm9aLVE2c1Mtc3NrWmEwbW80bXFGNGJIejduLVlDVERJRWNBeWlEVGdtdDBKcWNoY2RnTGRFVzNlZzM0azB3ejJjQ2RYcGxpSkwwVWhfeVVCWE5WcnVmNmVVdmZqYmVIdHRsbjlpV3ZSMmNtaEtRUHdHTQ?oc=5",
-     "time": "2026-12-10T14:33:23+00:00"
-    },
-    {
-     "title": "Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000",
-     "publisher": "Bitcoin Magazine",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RWVAxY3dHSDEwcmJOQzN2czV5eUlVakxUUVBJZXg4VW4yVDhaWE9YSjk4NVhhN2xUSGI5a2VsM0ZHc0UxT3hySlFVMU1xN1pwSlIxT3I1M2hPMWk4NERUSDdIUmRPdE5yLW9fNVNuR242UQ?oc=5",
-     "time": "2026-12-10T14:31:16+00:00"
-    },
-    {
-     "title": "Coinbase Targets Jan. 19 to Make All Its Stored Bitcoin Quantum-Resistant as Exchanges Move Wallets",
-     "publisher": "Bitcoin Magazine",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJd0gwREJoQzVrZTVzckNqWmRZd2M3eS00VHU3ZllHMWxmSVV3d0w0OFNwMXY5TWFuUGtoczc0Qk5ITG5NcUdNbmxPQVdlY0NrTzVWUmJkaVBRWFBsNXZkLW5DYkNaVmoxM3dpcWdmVnFWN2hrZ1Rv?oc=5",
-     "time": "2026-12-10T14:26:03+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 93.87,
+   "price": 93.4,
    "prev_close": 100.11,
-   "change_pct": -6.2,
+   "change_pct": -6.7,
    "trigger_change": -4.7,
-   "peak_change": -6.2,
+   "peak_change": -6.7,
    "first_seen": "2026-12-10T15:11:15+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.38,
-    "change_pct": -1.83
+    "price": 99.44,
+    "change_pct": -1.77
    },
    "chart": {
-    "ema8": -4.0,
-    "ema21": -12.8,
-    "sma50": -36.3,
-    "sma200": -47.8,
+    "ema8": -4.4,
+    "ema21": -13.2,
+    "sma50": -36.6,
+    "sma200": -48.0,
     "momentum": false
    },
    "headlines": [
@@ -166,26 +96,96 @@
    "brief": null
   },
   {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "list": "watchlist",
+   "price": 47537.6,
+   "prev_close": 50430.0,
+   "change_pct": -5.7,
+   "trigger_change": -4.4,
+   "peak_change": -6.2,
+   "first_seen": "2026-12-10T14:56:09+00:00",
+   "sector": null,
+   "chart": {
+    "ema8": -3.7,
+    "ema21": -13.2,
+    "sma50": -28.4,
+    "sma200": -32.2,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Most large cryptocurrencies fall as Bitcoin declines",
+     "publisher": "MarketWatch",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaXZ6VzZqdXVqeHhOYmV0RGRyeUdvdkxsQTNITEkzV1J3d0JhWTRSOHFhenB5N21LakFvd21GbXZ1Rm9TY2JOUGJab0FRMmNDUWZuc2RYb1R5WWVJU0VuYjJtdC1fRTc4Y3lZOXA5cHpKSkppZHdPNGI2SnJ3WlB6RjVoQ2t1cTVJc2I0bnVGYWFIdkxndVp0OWROVlpiRmNKaDc5MGgwUTRYYTdjSmtwTHhB?oc=5",
+     "time": "2026-12-10T15:00:00+00:00"
+    },
+    {
+     "title": "Can You Build Games on Bitcoin? What the Blockchain Actually Does",
+     "publisher": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iYTlrXzdPcnhrM21oQmdQblhRZzhOMTNGNDhrQTBJYVEzSmdOSEhCVWxUVWN3bmwwTGo3Z1gyME8wZE5NYWROQlpHemJQeXNJS01MRUJIdmFsa2Q1N1IxSmo1MXZ2QQ?oc=5",
+     "time": "2026-12-10T14:50:23+00:00"
+    },
+    {
+     "title": "Bitcoin developer Matt Corallo warns of potential mass theft without cryptographic upgrade",
+     "publisher": "Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnQ3VEUTBDNThTTHpySGNsVkxpSGpQd0d3eDRKR1RnRXlpaVpaN0VHLXdCcjhfUzl3MDk1a0M3NTlnNjFPRWhDaW9ZRE5pV2RvbkowVUd2QnNXbWRzenBSMExpQWNhNkVsZlgtQ2lVN1cwMEVxZjNVbVVB?oc=5",
+     "time": "2026-12-10T14:48:50+00:00"
+    },
+    {
+     "title": "Bitcoin Stalls as Fed Tightens and Mideast Risk Mounts",
+     "publisher": "TradingPedia",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQakhiNXdOYUZxNFVqXzlWMlZpMGRkSlkwUGFzZ09WdGJCU05JUXpYczFwTWQxLXhnTXM4Qk11M0VSMlFnVXdyc2ZXWHdNU3RtcU9nWXhBSVdHWVdzcFo4TFoyUS0tQUx5VXpKcnQ2ZUxJMmxqaDZsWkY2SDBIcl85dllmWWw3QmVPaUp1c1JfNlhhTU5YbEdaY0d3NA?oc=5",
+     "time": "2026-12-10T14:43:29+00:00"
+    },
+    {
+     "title": "Coinbase Moves to Shield Clients\u2019 Bitcoin From Quantum Threat",
+     "publisher": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM1ZOcDQtMllTelgxb0FNcm5zZGlLZ0VWNktIdlJINDZ0WlNIX1pCT01YRVVmSVRvQVlDMnZZanRiaEJLODVWQWtfNlQ0YVVMLXBXOGtTbm9xeVVSeWc2NTNQYVYtamVjSThVUUl2V3VxSENwdlVGOFZoNXpzXzQ5TEFucHplb1g5SEVyWWcxeTZrNVkycW9sTnZQQkNCbEhfUS03SGt6ZlNjVjRjaGF6Mg?oc=5",
+     "time": "2026-12-10T14:37:48+00:00"
+    },
+    {
+     "title": "Coinbase expects 100% of bitcoin it stores to be quantum-ready by January 19 (COIN:NASDAQ)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTmJzT0tVNkozWDdva3RCdGNmQUNoOWZWUklSbmdiQVpvbFZjcXhLMWl3ak5OSWt3M09vZ29TOVZJYm9aLVE2c1Mtc3NrWmEwbW80bXFGNGJIejduLVlDVERJRWNBeWlEVGdtdDBKcWNoY2RnTGRFVzNlZzM0azB3ejJjQ2RYcGxpSkwwVWhfeVVCWE5WcnVmNmVVdmZqYmVIdHRsbjlpV3ZSMmNtaEtRUHdHTQ?oc=5",
+     "time": "2026-12-10T14:33:23+00:00"
+    },
+    {
+     "title": "Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000",
+     "publisher": "Bitcoin Magazine",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RWVAxY3dHSDEwcmJOQzN2czV5eUlVakxUUVBJZXg4VW4yVDhaWE9YSjk4NVhhN2xUSGI5a2VsM0ZHc0UxT3hySlFVMU1xN1pwSlIxT3I1M2hPMWk4NERUSDdIUmRPdE5yLW9fNVNuR242UQ?oc=5",
+     "time": "2026-12-10T14:31:16+00:00"
+    },
+    {
+     "title": "Coinbase Targets Jan. 19 to Make All Its Stored Bitcoin Quantum-Resistant as Exchanges Move Wallets",
+     "publisher": "Bitcoin Magazine",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJd0gwREJoQzVrZTVzckNqWmRZd2M3eS00VHU3ZllHMWxmSVV3d0w0OFNwMXY5TWFuUGtoczc0Qk5ITG5NcUdNbmxPQVdlY0NrTzVWUmJkaVBRWFBsNXZkLW5DYkNaVmoxM3dpcWdmVnFWN2hrZ1Rv?oc=5",
+     "time": "2026-12-10T14:26:03+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 307.09,
+   "price": 307.83,
    "prev_close": 325.98,
-   "change_pct": -5.8,
+   "change_pct": -5.6,
    "trigger_change": -4.6,
    "peak_change": -5.8,
    "first_seen": "2026-12-10T15:11:15+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 423.0,
-    "change_pct": -2.93
+    "price": 423.23,
+    "change_pct": -2.88
    },
    "chart": {
-    "ema8": -4.5,
-    "ema21": -9.1,
-    "sma50": -21.3,
-    "sma200": -31.0,
+    "ema8": -4.3,
+    "ema21": -8.9,
+    "sma50": -21.1,
+    "sma200": -30.9,
     "momentum": false
    },
    "headlines": [
@@ -241,10 +241,85 @@
    "brief": null
   },
   {
+   "symbol": "NOW",
+   "name": "ServiceNow",
+   "list": "portfolio",
+   "price": 80.53,
+   "prev_close": 83.98,
+   "change_pct": -4.1,
+   "trigger_change": -3.6,
+   "peak_change": -4.1,
+   "first_seen": "2026-12-10T15:31:52+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 99.44,
+    "change_pct": -1.77
+   },
+   "chart": {
+    "ema8": -5.7,
+    "ema21": -13.2,
+    "sma50": -30.1,
+    "sma200": -28.2,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "ServiceNow stock hits 52-week low at 81.23 USD",
+     "publisher": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2loS05zX28zeU9WZFdOdW43aXpXTVR4Vk1xUHkwc0drTzFjMTVWMVY3UXRIZHVYRDY0QV9tRGFlRmdGUlRJWGpYc1hYS3NfM0xkcW5XblhzNU5xLUdYMHZmTUE2VEJzcExpMFkzcVNWVEI2T1dhU1EtOHlnZ18xdlZYR0gzN0tLRmIzM1VMOXdHZ2hrY3Z5dk5za1Z6MU16ZVhB?oc=5",
+     "time": "2026-12-10T15:29:13+00:00"
+    },
+    {
+     "title": "Why ServiceNow Stock Could Be 1 of the Best Ways to Play AI Agents in 2027",
+     "publisher": "Barchart.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUVhzVVl0QUpWLTVGdGVjejNvOUNNMTJEX3ZadmN4WGY2bVJEMFVzeVhwU0tEakVEUXNjNnRlb01xWjBYY1ZOeDU4Z1RjWVdRUVprZU51QVhuLW5RQkR3RU0ycy1qYzdhSU1YdWJZMGVNSTZ4YUNMRmE0bzJ4QmpveWV1VUlsLUo2RmFmTm9HamhtQTF2VFFYMnREY0RENGNZSVY4MjF1Y1d4UVhvU1l0bEw4RUhDR2YzRWc?oc=5",
+     "time": "2026-12-10T14:15:01+00:00"
+    },
+    {
+     "title": "United Parcel Service (NYSE:UPS) Stock Gets Downgrade from JPMorgan Chase & Co.",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1FucEJKRU94Zk1GM0VsQjhrSUlkdjBWZ0RXM2ZibFBURExfVjd1c1dwQmdTeWY4dTZWaklMNF9TUGtKZ0NiM3NnUVlQSG9tS0RtRWVlblhtSlpOYkxfQjlxX1ROeXpGZFVHWXc5LWlHX0I2RzVyXzlSaDF3RERKeUJ0N2Nub29Ydl9LelRFc0NQcnkxQmJpSkZDY3N6NF8ydl9FY0p3ZHYzSmctTmNpZW9JN1l1akI0NFFIcWFmV09DMEs5MUlEZFZWbXZSclRHaWc?oc=5",
+     "time": "2026-12-10T12:12:25+00:00"
+    },
+    {
+     "title": "Top 3 Tech Stocks That Could Lead To Your Biggest Gains In Q4",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZlV6S3BXcmV0NTZOczlSUWlwaWdVQVRORU9oc2ZQZllZU2R5RzZSZndaSEc5MFNTaUg5QVRLYUlmajVXbnQ1TVUzU1VkcWNsYld3TFExRE53VEZUdnRCcGtPOVBsWmJpUTRXdWdoSm8wT0s5YVc0Tlk0a3FWLUQtRk5qc3FGbTNBZUhkalJTUFB0bzVQNTRYQnlrRGVIVXFEVHRJVkxXSU15NWdJTmxFZ0ZaanNMVGdIY1psWVBPT2plZXc?oc=5",
+     "time": "2026-12-10T11:10:05+00:00"
+    },
+    {
+     "title": "ServiceNow Is Priced Below Salesforce On 2029 Numbers - Breaking The Pair (NYSE:NOW)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjNMZmw2eUJKUUY5TS1IbHVfckp0Nlhrcm1OOUVhdWJ0T2s4YXo1UzhCdWNZNVl0cWpQemVJdEtlZUNoeHZlVVZNSlVPUWtRYXFUVWNYeTFiclJkem8tZDZuMTNtTG05ZnpDSjB6dWtCZlducER1bUlwTWZWYkUySnVfOXhYSHU2QWRiVGIyTkwyUGFBc1p4d3R4cTJITEozajFlNVNsZDBWVkJNcGJ5eG5R?oc=5",
+     "time": "2026-12-10T10:52:40+00:00"
+    },
+    {
+     "title": "Analysts Offer Insights on Technology Companies: ServiceNow (NOW), Synopsys (SNPS) and SailPoint, Inc. (SAIL)",
+     "publisher": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTlRneUdaSmxzN2lvZVdRMVpqNzJnZVpFMF94VHlwZm1iSWlRaGd3MzMxc1lTelRLM0txMnRIV3BLOGNCOVRFeDBabzNMRkxEQTVyOG9VS0d1aVJPUm9LMTFWVVNOeEtLQXBwREZELUc0bmZBbnlEMDRacXJLd1hXWld6Mnh6T0dsRVVscEN2NlVWem5GVXVmRWotbEsyRVBpYy1MWVNfV3hiUk11ZTBNOWRnWXMzQXk0cm1FTVFHZ0o4TWJscXRaT0R0dDhZekNSYW50NWZqV0pZVzdwZ0l0SVgzaUJZcExZQU1ESnd5UDFhUzh0N1VNY0w4ZWpvZG83bWpqM3o3V2g4eXJFc2xWX0J2UQ?oc=5",
+     "time": "2026-12-10T10:48:37+00:00"
+    },
+    {
+     "title": "Microsoft (MSFT) Stock Slides 3.98%: Down 14.1% in a Month",
+     "publisher": "JournalArta",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZG14bmloa3o4LXJuVTV2X0dNb3RLUklqVHlzcTRfcEM1SGVrU09aRDFKa01VNjZvaWhSS0Nsd0ZSYm9YVnExMlpMNnRCODQ3emhiVmxnTDJyUWctQmQwNWdYcnNrMlctZkhIMUNSYm5zc2hTNmt5RGEtN0Zab2FvV2dNREFVdw?oc=5",
+     "time": "2026-12-10T10:32:55+00:00"
+    },
+    {
+     "title": "ServiceNow: Down By Half, But Not Sure If We Are At The Bottom",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTJLbVZ0cW5DaGxHMkxkc2sxNVMyNzVDMm44RmEtWTFHVEtfTHpiVXdWSVlUSC01SDdBR3NyV3dDbnlkRkJjb1NvVmUxTDQyV3EweEt0N0EtNk03S01MYUw3N0ViR2ZBOE5iVGc3anl2ajhTWFpzbjQ5UnBhNFV3ZHJiQUtzNWZsOXNRcVVpZnNVMVRzYWZCdWJaWUpRQnc?oc=5",
+     "time": "2026-12-10T09:59:19+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 328.7,
+   "price": 328.58,
    "prev_close": 316.37,
    "change_pct": 3.9,
    "trigger_change": 8.5,
@@ -253,14 +328,14 @@
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 423.0,
-    "change_pct": -2.93
+    "price": 423.23,
+    "change_pct": -2.88
    },
    "chart": {
     "ema8": 2.0,
     "ema21": 1.0,
     "sma50": -1.8,
-    "sma200": -10.4,
+    "sma200": -10.5,
     "momentum": false
    },
    "headlines": [
@@ -319,7 +394,7 @@
    "symbol": "NVDA",
    "name": "Nvidia",
    "list": "portfolio",
-   "price": 127.78,
+   "price": 127.73,
    "prev_close": 132.82,
    "change_pct": -3.8,
    "trigger_change": -3.3,
@@ -328,13 +403,13 @@
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 423.0,
-    "change_pct": -2.93
+    "price": 423.23,
+    "change_pct": -2.88
    },
    "chart": {
     "ema8": -6.9,
-    "ema21": -15.7,
-    "sma50": -31.6,
+    "ema21": -15.8,
+    "sma50": -31.7,
     "sma200": -36.3,
     "momentum": false
    },
@@ -391,76 +466,76 @@
    "brief": null
   },
   {
-   "symbol": "NOW",
-   "name": "ServiceNow",
+   "symbol": "SOFI",
+   "name": "SoFi",
    "list": "portfolio",
-   "price": 80.96,
-   "prev_close": 83.98,
-   "change_pct": -3.6,
-   "trigger_change": -3.6,
-   "peak_change": -3.6,
-   "first_seen": "2026-12-10T15:31:52+00:00",
+   "price": 12.9,
+   "prev_close": 13.33,
+   "change_pct": -3.2,
+   "trigger_change": -3.2,
+   "peak_change": -3.2,
+   "first_seen": "2026-12-10T15:37:00+00:00",
    "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 99.38,
-    "change_pct": -1.83
+    "etf": "XLF",
+    "name": "Financials",
+    "price": 55.38,
+    "change_pct": -1.47
    },
    "chart": {
-    "ema8": -5.3,
-    "ema21": -12.8,
-    "sma50": -29.7,
-    "sma200": -27.8,
+    "ema8": -2.1,
+    "ema21": -6.3,
+    "sma50": -13.4,
+    "sma200": -22.8,
     "momentum": false
    },
    "headlines": [
     {
-     "title": "ServiceNow stock hits 52-week low at 81.23 USD",
-     "publisher": "Investing.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2loS05zX28zeU9WZFdOdW43aXpXTVR4Vk1xUHkwc0drTzFjMTVWMVY3UXRIZHVYRDY0QV9tRGFlRmdGUlRJWGpYc1hYS3NfM0xkcW5XblhzNU5xLUdYMHZmTUE2VEJzcExpMFkzcVNWVEI2T1dhU1EtOHlnZ18xdlZYR0gzN0tLRmIzM1VMOXdHZ2hrY3Z5dk5za1Z6MU16ZVhB?oc=5",
-     "time": "2026-12-10T15:29:13+00:00"
-    },
-    {
-     "title": "Why ServiceNow Stock Could Be 1 of the Best Ways to Play AI Agents in 2027",
-     "publisher": "Barchart.com",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUVhzVVl0QUpWLTVGdGVjejNvOUNNMTJEX3ZadmN4WGY2bVJEMFVzeVhwU0tEakVEUXNjNnRlb01xWjBYY1ZOeDU4Z1RjWVdRUVprZU51QVhuLW5RQkR3RU0ycy1qYzdhSU1YdWJZMGVNSTZ4YUNMRmE0bzJ4QmpveWV1VUlsLUo2RmFmTm9HamhtQTF2VFFYMnREY0RENGNZSVY4MjF1Y1d4UVhvU1l0bEw4RUhDR2YzRWc?oc=5",
-     "time": "2026-12-10T14:15:01+00:00"
-    },
-    {
-     "title": "United Parcel Service (NYSE:UPS) Stock Gets Downgrade from JPMorgan Chase & Co.",
+     "title": "SoFi Technologies (NASDAQ:SOFI) Raised to \"Neutral\" at Bank of America",
      "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1FucEJKRU94Zk1GM0VsQjhrSUlkdjBWZ0RXM2ZibFBURExfVjd1c1dwQmdTeWY4dTZWaklMNF9TUGtKZ0NiM3NnUVlQSG9tS0RtRWVlblhtSlpOYkxfQjlxX1ROeXpGZFVHWXc5LWlHX0I2RzVyXzlSaDF3RERKeUJ0N2Nub29Ydl9LelRFc0NQcnkxQmJpSkZDY3N6NF8ydl9FY0p3ZHYzSmctTmNpZW9JN1l1akI0NFFIcWFmV09DMEs5MUlEZFZWbXZSclRHaWc?oc=5",
-     "time": "2026-12-10T12:12:25+00:00"
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNU0yVUc3c3RkWHduUWppTDMtUjlILV8wNGswTWpROXdEQ1lHSi1jNzIxSWpSSDFkS2MxZzE3X0JzOEU0LXBta29WVTFSOTQzTWNBM0tqbXVCdFVOVFZCZDJIN3lzbFNXTzRSQzJRUHhGYXN5elhfWVNESTFkQVFqblFIUTkzQkRRTGlfSzBrNlZSQ2E1c2RkVXdDeXlVd1AwQlhaYndhekszd1o1S2NlNEl3WmpQQy1MVl80aUhFVjFPb2JfaDFZ?oc=5",
+     "time": "2026-12-10T13:10:40+00:00"
     },
     {
-     "title": "Top 3 Tech Stocks That Could Lead To Your Biggest Gains In Q4",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZlV6S3BXcmV0NTZOczlSUWlwaWdVQVRORU9oc2ZQZllZU2R5RzZSZndaSEc5MFNTaUg5QVRLYUlmajVXbnQ1TVUzU1VkcWNsYld3TFExRE53VEZUdnRCcGtPOVBsWmJpUTRXdWdoSm8wT0s5YVc0Tlk0a3FWLUQtRk5qc3FGbTNBZUhkalJTUFB0bzVQNTRYQnlrRGVIVXFEVHRJVkxXSU15NWdJTmxFZ0ZaanNMVGdIY1psWVBPT2plZXc?oc=5",
-     "time": "2026-12-10T11:10:05+00:00"
+     "title": "BofA Upgrades SoFi (SOFI) to Neutral After Selloff Trims Valuation",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR3R6amVSd0JjYl9VRmFsNW1UNHdVWHIzY29hWEpDZENnS1Vmc1BQZTVXblV1ZHhmUWsxNTMwN0VPT0pMSWF5am1SUmNhS1BmdXhodEN1emlwYm54TDBrM2pCVnlWc082RjlJamxvaUVYSjRzNkg0WmlJYTE5TlZPRTUyMmJ5djNGamdPMVUtdE9OcURtUkFIZWgtVDlsLUlPX0UyOTh3?oc=5",
+     "time": "2026-12-10T13:05:14+00:00"
     },
     {
-     "title": "ServiceNow Is Priced Below Salesforce On 2029 Numbers - Breaking The Pair (NYSE:NOW)",
+     "title": "SoFi Technologies upgraded by Morgan Stanley with a new price target",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzVVMjVGQUxMTkdHVlhtd0FLb0tJeDhMWV9tWkdTaWVzWFM5MXJ2N3hNaUZLMlVydDVhcFlnbkpxN1V4N1NPa3MzVFdldW9OTkUwalczdjZrY0hrWVo0VHZodHdncEpXSVBzY0FLZ2NrUThIWnRoUHlteVZUMm5rRXJNMml4ZDh2YWxYdEYxQmFfT19Fc0VzR2w0UThwT1VGN3YxVHdYWQ?oc=5",
+     "time": "2026-12-10T12:41:36+00:00"
+    },
+    {
+     "title": "SoFi raised to Neutral at BofA after selloff balances valuation (SOFI:NASDAQ)",
      "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjNMZmw2eUJKUUY5TS1IbHVfckp0Nlhrcm1OOUVhdWJ0T2s4YXo1UzhCdWNZNVl0cWpQemVJdEtlZUNoeHZlVVZNSlVPUWtRYXFUVWNYeTFiclJkem8tZDZuMTNtTG05ZnpDSjB6dWtCZlducER1bUlwTWZWYkUySnVfOXhYSHU2QWRiVGIyTkwyUGFBc1p4d3R4cTJITEozajFlNVNsZDBWVkJNcGJ5eG5R?oc=5",
-     "time": "2026-12-10T10:52:40+00:00"
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUEk4aFlHcDNCYnppUm12Tkdud056Y0lXMTh5UW9CdU9nVFNRLTNVZWdOZTh1S1NFMnpqeFp5T2FGMGQ1cGR1a2Vzd0QzS1d2d3FEWjJiQ0hOYWoyYVlyMzVnbnZyOXNPa0N1RE5QR0pUWG92U0c5XzFOVkNBRWZaQTluSkdIbTRQV0Z6ZU9mTEg0YkVOMi1VTWRuR2tfYzBMcDBj?oc=5",
+     "time": "2026-12-10T12:37:54+00:00"
     },
     {
-     "title": "Analysts Offer Insights on Technology Companies: ServiceNow (NOW), Synopsys (SNPS) and SailPoint, Inc. (SAIL)",
-     "publisher": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTlRneUdaSmxzN2lvZVdRMVpqNzJnZVpFMF94VHlwZm1iSWlRaGd3MzMxc1lTelRLM0txMnRIV3BLOGNCOVRFeDBabzNMRkxEQTVyOG9VS0d1aVJPUm9LMTFWVVNOeEtLQXBwREZELUc0bmZBbnlEMDRacXJLd1hXWld6Mnh6T0dsRVVscEN2NlVWem5GVXVmRWotbEsyRVBpYy1MWVNfV3hiUk11ZTBNOWRnWXMzQXk0cm1FTVFHZ0o4TWJscXRaT0R0dDhZekNSYW50NWZqV0pZVzdwZ0l0SVgzaUJZcExZQU1ESnd5UDFhUzh0N1VNY0w4ZWpvZG83bWpqM3o3V2g4eXJFc2xWX0J2UQ?oc=5",
-     "time": "2026-12-10T10:48:37+00:00"
+     "title": "SoFi (SOFI) Stock Looks Fairly Valued Based On Current Returns",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMUNObEwyUnN6VzVKZ25BUWFsTG1OS29sRzdDekYzRE5SSTlVVFhKWWVkRm95ZTBiWk8xdmo4ZmFkVUk4NzZRRV9UUHYyMEI0MXMtX2lETFRkVEpWTE02NXJVQmZwRzU2dEJOSHF0ejNMRWZoY3VWV1lXdlFBQTJNRzUzZDR6VmdScTJUY2xwNDVHNGxmamJfaUNtX2hXVTl0cUlKNVVSenZsX2RQOXMzV0ZXRHdoUnllaWw4MUhqbnFOYVhPb0o3TTFBSlNGRVlOeVptWHVwWEc2YjVlS0ZBbTBWdGTSAeoBQVVfeXFMTmdIY2lOZTlTSDdYMFItdmFEWGpkR3FyTjNFRDdsWXdIMDNYWDdRNE14WHU5a0NpeHc1MXRrRzRKZ3hXc0VUbWRrM2lpT3A0T25tOHZzMmw4LU9Ddk1tTGxFUDg3U1FZaVBqLUQwMG1odlE5U1pWdWNyOF8wNlJUbUlyT3Z5bjFudG1OMEdWT0FMdFRQVHFjSkp0SFRyOW1TOXFUemI5TjhCWlY0TnpCa2VCRFlRWHRuV2x3dDVkY2FiN08xazd6eTh5X0NyNGNleXF6Y1hHX2NCREtlU1hnUXhrdDcyTkg0ZEZB?oc=5",
+     "time": "2026-12-10T12:12:20+00:00"
     },
     {
-     "title": "Microsoft (MSFT) Stock Slides 3.98%: Down 14.1% in a Month",
+     "title": "Why is SoFi Technologies stock climbing today?",
+     "publisher": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdjlOaFRwV0M2SEpILVRRRUp1NzIzT3VTcEZFdUhlY0pzcDFpc0tMYXRDdlZCZGNfMy0xTGFfQjBaSng4cHBZU1V4Zy02Sjg4X2FwTlpQdUt2Z2dLRG8wbExqcXBhaEN4RDdWcWZDMFhoRVVnWk43TElTbEJHREM2S0lvakxySU1BVXlnQXc3NTUtcUJxeEl5MUp3WW1sSktBMkE2Vmc5TnlJQ1k?oc=5",
+     "time": "2026-12-10T11:33:54+00:00"
+    },
+    {
+     "title": "FLUT Stock News Today: Latest Updates & Live Price | MEXC",
+     "publisher": "MEXC",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pTzFtMmV3LS1nLWdXRnZvamRaRHVrMVc1N2w0cDVVQUNvRUhnQWtDeFk2WmlNOTJKTnRmMWZRYnlycGdSOFEyWm9yYU9VUQ?oc=5",
+     "time": "2026-12-10T08:01:24+00:00"
+    },
+    {
+     "title": "CME Group vs. SoFi Technologies: Weighing a 62% Margin Against 26% Projected 2027 Growth",
      "publisher": "JournalArta",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZG14bmloa3o4LXJuVTV2X0dNb3RLUklqVHlzcTRfcEM1SGVrU09aRDFKa01VNjZvaWhSS0Nsd0ZSYm9YVnExMlpMNnRCODQ3emhiVmxnTDJyUWctQmQwNWdYcnNrMlctZkhIMUNSYm5zc2hTNmt5RGEtN0Zab2FvV2dNREFVdw?oc=5",
-     "time": "2026-12-10T10:32:55+00:00"
-    },
-    {
-     "title": "ServiceNow: Down By Half, But Not Sure If We Are At The Bottom",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTJLbVZ0cW5DaGxHMkxkc2sxNVMyNzVDMm44RmEtWTFHVEtfTHpiVXdWSVlUSC01SDdBR3NyV3dDbnlkRkJjb1NvVmUxTDQyV3EweEt0N0EtNk03S01MYUw3N0ViR2ZBOE5iVGc3anl2ajhTWFpzbjQ5UnBhNFV3ZHJiQUtzNWZsOXNRcVVpZnNVMVRzYWZCdWJaWUpRQnc?oc=5",
-     "time": "2026-12-10T09:59:19+00:00"
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdGNrZk9jSUxMN0NRbm9kOXNkQi1XUDFxdl9MYmFTRFlKenlnZlR6eFM1SzM1Ni14NkFRaXp3em9qczBIMDE2LW5PZ0F2ek5xa2hScnk5d3VNcVl1Q2hacVJ5MXd1SjREXzY0dTA2NE4wX0RteGppb0tuRDB1YXk0ejZWb19pUTA1X3NyeG04OU9RUWtISXc1cDZla0pDOU9YdXNuNHRCcktYVUlWZDBiUnYwUHRVeXZoZkZwNE95bXk?oc=5",
+     "time": "2026-12-10T07:38:51+00:00"
     }
    ],
    "brief": null
@@ -469,7 +544,7 @@
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 398.19,
+   "price": 397.99,
    "prev_close": 409.9,
    "change_pct": -2.9,
    "trigger_change": -3.1,
@@ -478,14 +553,14 @@
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 164.27,
-    "change_pct": -2.56
+    "price": 164.54,
+    "change_pct": -2.4
    },
    "chart": {
-    "ema8": 4.5,
+    "ema8": 4.4,
     "ema21": 9.3,
-    "sma50": 5.7,
-    "sma200": -13.0,
+    "sma50": 5.6,
+    "sma200": -13.1,
     "momentum": true
    },
    "headlines": [
@@ -544,23 +619,23 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 440.29,
+   "price": 441.77,
    "prev_close": 437.0,
-   "change_pct": 0.8,
+   "change_pct": 1.1,
    "trigger_change": 3.2,
    "peak_change": 3.3,
    "first_seen": "2026-12-10T15:01:11+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 99.38,
-    "change_pct": -1.83
+    "price": 99.44,
+    "change_pct": -1.77
    },
    "chart": {
-    "ema8": 5.2,
-    "ema21": 11.8,
-    "sma50": 32.5,
-    "sma200": 8.9,
+    "ema8": 5.5,
+    "ema21": 12.1,
+    "sma50": 32.9,
+    "sma200": 9.3,
     "momentum": true
    },
    "headlines": [
