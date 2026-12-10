@@ -1,7 +1,169 @@
 {
  "date": "2026-12-10",
  "threshold": 3.0,
- "updated": "2026-12-10T14:51:04+00:00",
- "market": {},
- "movers": []
+ "updated": "2026-12-10T14:56:09+00:00",
+ "market": {
+  "SPY": {
+   "name": "S&P 500",
+   "price": 723.35,
+   "change_pct": -0.19
+  },
+  "QQQ": {
+   "name": "Nasdaq 100",
+   "price": 656.75,
+   "change_pct": 0.47
+  },
+  "TLT": {
+   "name": "Long Treasuries",
+   "price": 80.91,
+   "change_pct": -0.2
+  }
+ },
+ "movers": [
+  {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "list": "portfolio",
+   "price": 343.37,
+   "prev_close": 316.37,
+   "change_pct": 8.5,
+   "trigger_change": 8.5,
+   "peak_change": 8.5,
+   "first_seen": "2026-12-10T14:56:09+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 437.32,
+    "change_pct": 0.36
+   },
+   "chart": {
+    "ema8": 5.5,
+    "ema21": 5.1,
+    "sma50": 2.5,
+    "sma200": -6.4,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Broadcom stock rating reiterated by StoneX on AI outlook, FY28 visibility",
+     "publisher": "Investing.com Canada",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSEdQLXMtVEdTUUdFaVdFYUdqTGp1b1RxRmMyQk1MS21Gcmp5ZGxkUkJQWnhZWnpxMERrRFVnTTVLQm9qMncydDRLNG9yLWQxV2FVU1ZuUlNGeGpTaTdWT1RldGN3dnViWm04eGk5QVdsSE10OWxlb3lVSHJaQVFkbC1ERzZLUFZpZkpUN0FGRWxaTDJOUGFIMjZ5Z2REb1FRMS0xMXg5Q21pbmszSmN2bGpkWXBiRE5CRDc4bGMxMk56UUcyWFZNdWhuZWdiQQ?oc=5",
+     "time": "2026-12-10T14:48:04+00:00"
+    },
+    {
+     "title": "Rep. John McGuire Buys Broadcom Stock, Buying Up To $15,000 Of AVGO",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQck43eHFQeVRseFRZSkhJRVd1a2dPaGt6VXdpZ1VwR3I0SUVxVHdhQkRFWndyTGxrQkJLWWxlUGUxV3I1bUlSQ0hWUGpGZklFOU5UdUcxR1lfTzZJaUpkbzRseGR5M1I4WHNoUFg4eFowcjBXMjgtMGt6SEd4aWc1Zm9oWmVrWm9scGZXa0xpNnZVOFI5TVhHTUNEaVBGWGFaUV9RQWdkWUp0NVZ2Uk9MdEl4N3c0UFRC?oc=5",
+     "time": "2026-12-10T14:45:16+00:00"
+    },
+    {
+     "title": "Broadcom Q4 Earnings Beat on AI Chip and Software Strength",
+     "publisher": "Zacks Investment Research",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeERyUzFRY0VaQTNZY21ldC1peV84ckxhc2RhaXEyZnp1TnFYbWlGR2hyYmZBVFVsdHl3RGVRdlJ4bm13cGdTdHc1SjRPMFM3dk1sZmNqb1B1THdSb3NhaDNSeEpJQVY3MnRzaGtPMUFkMUlXX0wtWVp5MWt5T01Bb19nbFpuV2dlRV84cnpEWDlaLXcwNjNORnhKUDNYY0pr?oc=5",
+     "time": "2026-12-10T14:32:58+00:00"
+    },
+    {
+     "title": "Broadcom stock price target held at $460 by Piper Sandler on strong results",
+     "publisher": "Investing.com UK",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMllLSTF2NjZZaXhoQzRsWWI0YUdfMGV2SmFTMU1HdDRFdEFqRFd5cEVCeXIxY2FyTkJVNlMyZmZsa0lzczd6alZKbm9zTG1lMmlPeHlhX0ZEc0VEZ2NaUl9yX1JjOHJXSk5GeVhCNWZkZjcwVnRDdm9fd0RQRU1MckNTSHUxWGY1Z2tqeDdMVGVSTTRhcDdERENpLUtOSllCQUpmM2hMUFkwVHlKblpjYWxwcHZFLVYtYnZjQUYzMXpGTC1CZHBqd1JDRjhKUnJP?oc=5",
+     "time": "2026-12-10T14:26:00+00:00"
+    },
+    {
+     "title": "Broadcom Stock Rises After Earnings, Upbeat AI Outlook",
+     "publisher": "Schaeffer's Investment Research",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdDk4X2RJZzBYekFxcnlHMWUxaUw1M2x6clE3WEFKVUhFMGlfT1N0ZzhyeFFqSTFOUERoYk5qVC1lSDIwcUVEWllSYkZBdjhuUXZSU1VMcnR6SzFfNFhGR3FwU3Zrb0FoWi00V0E2bE1TVFRoWEhtcldlb3EzcE1CZVpHeGFjbnZoZTRKQ2NEYXNnZDgxX00yWEwtMHg2dkV1QmxWcnE3aElleWFFSVZ2czNB?oc=5",
+     "time": "2026-12-10T14:23:58+00:00"
+    },
+    {
+     "title": "Broadcom stock price target cut to $490 by KeyBanc on multiple contraction",
+     "publisher": "Investing.com UK",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY3lVNlVEVWNScmswNXBrdlZGTUNSVHUtX0pWaDZxSXJIQjRXamFkWVdUNmtCTlFETkpuZ2MyMmppUTJFeGRKTlJnaWF4TWl6UjJ2a0dUclNEWV9WSm9lWWo3YnNnT2p4bVFuamk4V1NzMWVJYUtCWXJ0b0lzT3ZKdDhXXzlYQzlhckdrdkRRblZGdHdrdzBWcnVUN3hiLWVoNXpTTGRzd19zcHVtTFRhYk1fd3hwbHRiTXowRkQtcFhOZ01YUXpEb1MycDJNNkU?oc=5",
+     "time": "2026-12-10T14:20:00+00:00"
+    },
+    {
+     "title": "Truist cuts Broadcom stock price target to $490 on power, dividend concerns",
+     "publisher": "Investing.com India",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONE80Z0NjeTVyY054akI0UUpsOHZpQXh3NVIxWjV0eUlZLXF2dUJjQ1RrbTFpeVV5UzAweDRfZWFreDRJX2huWHphbkdOdVo1T2JlTU14Z3lZMFN0bUtMVXRtaHpNZHc2NnpnQmhXOXVZSG8tbE5oU2g2cjdWV3RYTElvd01uYUs5SE5ubUdIeDFoTS1KYWlmWXBuZkRMa3FaYmtTbkpWdDExanRmQk5maW5BWVp3RDJybDhGTjNfTlp0cVdjTGF3cmFLM3FLd1U?oc=5",
+     "time": "2026-12-10T14:16:47+00:00"
+    },
+    {
+     "title": "A 60-Year-Old Who Bought 1,000 Broadcom Shares at $63 Just Watched Citi Name It Its Top Compute Chip Pick for 2027. Here's How Much His Gain Has Grown",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNbUtQbHlJSGwxMDBYYk5QWFBfdndNcDBHQ1lKb280Qm1JSmxReFhuTElFYmZYTWlnNGQ2S3ZNZHRrTEdFQ00yQ1Jxa3dqZHlRV0VaQW5mLXlKdVdMRW1BZVdPcVBTMTRPbTVSTExxNjl3T0x2eXVadzN1aThTVnlmaVh1OFJLcnV5bUZtdnRsRjEyN3NKYzFkN0dXblpTYXhveDVZWjRVQ1JzYm9FTF9LN0xjR3AwSWhmSWx2cTFDODQteklpYnlsQkZWUjk2QTdjWlNtelMySGdGYmJpYmxoVnF5WWFjYjBsUWptWGVCNk96Nk1raGYyeEREcHJKQTRYeU51aGV0WUtZT2VCUlV0eTFMcHVXV2pYTlE?oc=5",
+     "time": "2026-12-10T14:10:00+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "list": "watchlist",
+   "price": 48204.8,
+   "prev_close": 50430.0,
+   "change_pct": -4.4,
+   "trigger_change": -4.4,
+   "peak_change": -4.4,
+   "first_seen": "2026-12-10T14:56:09+00:00",
+   "sector": null,
+   "chart": {
+    "ema8": -2.6,
+    "ema21": -12.1,
+    "sma50": -27.4,
+    "sma200": -31.3,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Can You Build Games on Bitcoin? What the Blockchain Actually Does",
+     "publisher": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iYTlrXzdPcnhrM21oQmdQblhRZzhOMTNGNDhrQTBJYVEzSmdOSEhCVWxUVWN3bmwwTGo3Z1gyME8wZE5NYWROQlpHemJQeXNJS01MRUJIdmFsa2Q1N1IxSmo1MXZ2QQ?oc=5",
+     "time": "2026-12-10T14:50:23+00:00"
+    },
+    {
+     "title": "French Bank Societe Generale Inks Bitcoin Custody Deal With 21shares",
+     "publisher": "Bitcoin News",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWG5lMjJfa2tUNTE3WGtJVFVVSlFaZzBmT0RXbDNJYXk0a00yMl9GM19lSW10MHRpNVVnT3BLOTB3WG5UcGFCa3BLNk5zcm5CY0F3WDAycVo3LVFUSzloaGtwMVpkRjA4V0t6dFBXTi1zNTFqVi1QRHQtaWRXT0p3TENtd3J3OVZJZDFfVFNkTUowUDNJcXZRdzQ4MEk4bHBzYi1HOWxyNE8xdw?oc=5",
+     "time": "2026-12-10T14:44:37+00:00"
+    },
+    {
+     "title": "Bitcoin Stalls as Fed Tightens and Mideast Risk Mounts",
+     "publisher": "TradingPedia",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQakhiNXdOYUZxNFVqXzlWMlZpMGRkSlkwUGFzZ09WdGJCU05JUXpYczFwTWQxLXhnTXM4Qk11M0VSMlFnVXdyc2ZXWHdNU3RtcU9nWXhBSVdHWVdzcFo4TFoyUS0tQUx5VXpKcnQ2ZUxJMmxqaDZsWkY2SDBIcl85dllmWWw3QmVPaUp1c1JfNlhhTU5YbEdaY0d3NA?oc=5",
+     "time": "2026-12-10T14:43:29+00:00"
+    },
+    {
+     "title": "Coinbase Moves to Shield Clients\u2019 Bitcoin From Quantum Threat",
+     "publisher": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM1ZOcDQtMllTelgxb0FNcm5zZGlLZ0VWNktIdlJINDZ0WlNIX1pCT01YRVVmSVRvQVlDMnZZanRiaEJLODVWQWtfNlQ0YVVMLXBXOGtTbm9xeVVSeWc2NTNQYVYtamVjSThVUUl2V3VxSENwdlVGOFZoNXpzXzQ5TEFucHplb1g5SEVyWWcxeTZrNVkycW9sTnZQQkNCbEhfUS03SGt6ZlNjVjRjaGF6Mg?oc=5",
+     "time": "2026-12-10T14:37:48+00:00"
+    },
+    {
+     "title": "Coinbase expects 100% of bitcoin it stores to be quantum-ready by January 19 (COIN:NASDAQ)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTmJzT0tVNkozWDdva3RCdGNmQUNoOWZWUklSbmdiQVpvbFZjcXhLMWl3ak5OSWt3M09vZ29TOVZJYm9aLVE2c1Mtc3NrWmEwbW80bXFGNGJIejduLVlDVERJRWNBeWlEVGdtdDBKcWNoY2RnTGRFVzNlZzM0azB3ejJjQ2RYcGxpSkwwVWhfeVVCWE5WcnVmNmVVdmZqYmVIdHRsbjlpV3ZSMmNtaEtRUHdHTQ?oc=5",
+     "time": "2026-12-10T14:33:23+00:00"
+    },
+    {
+     "title": "Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000",
+     "publisher": "Bitcoin Magazine",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RWVAxY3dHSDEwcmJOQzN2czV5eUlVakxUUVBJZXg4VW4yVDhaWE9YSjk4NVhhN2xUSGI5a2VsM0ZHc0UxT3hySlFVMU1xN1pwSlIxT3I1M2hPMWk4NERUSDdIUmRPdE5yLW9fNVNuR242UQ?oc=5",
+     "time": "2026-12-10T14:31:16+00:00"
+    },
+    {
+     "title": "Coinbase Targets Jan. 19 to Make All Its Stored Bitcoin Quantum-Resistant as Exchanges Move Wallets",
+     "publisher": "Bitcoin Magazine",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJd0gwREJoQzVrZTVzckNqWmRZd2M3eS00VHU3ZllHMWxmSVV3d0w0OFNwMXY5TWFuUGtoczc0Qk5ITG5NcUdNbmxPQVdlY0NrTzVWUmJkaVBRWFBsNXZkLW5DYkNaVmoxM3dpcWdmVnFWN2hrZ1Rv?oc=5",
+     "time": "2026-12-10T14:26:03+00:00"
+    },
+    {
+     "title": "Has Bitcoin Bottomed? Research Identifies 3 Signals to Watch",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOUNDLU83TFdsdC1WNVIxZzFtaWtMODNWZEtBVTFoc2ROR0dQT2Y4SU5lenF4SG5FcTVxNzdneWp2REJDNklvN0FIckVSb0cxSlo5RnpNVlJyMVFENzhhR0NjMEd1R3EwSmZQc1VmTkRxWFhyX09xODJTV21ySkNxV05kUjR5aE40enVMUGVtaHZxaWZEOG9pTW5QVXpFNmlrcGEwX1FrcjB0UDZ3Tmp4VGF6R092ZmppUVMxRzdn?oc=5",
+     "time": "2026-12-10T14:22:54+00:00"
+    }
+   ],
+   "brief": null
+  }
+ ]
 }
