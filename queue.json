@@ -3,6 +3,14 @@
  "threshold": 3.0,
  "movers": [
   {
+   "id": "2026-12-10-BTC-USD",
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "list": "watchlist",
+   "trigger_change": -4.4,
+   "first_seen": "2026-12-10T14:56:09+00:00"
+  },
+  {
    "id": "2026-12-10-AVGO",
    "symbol": "AVGO",
    "name": "Broadcom",
@@ -11,12 +19,12 @@
    "first_seen": "2026-12-10T14:56:09+00:00"
   },
   {
-   "id": "2026-12-10-BTC-USD",
-   "symbol": "BTC-USD",
-   "name": "Bitcoin",
-   "list": "watchlist",
-   "trigger_change": -4.4,
-   "first_seen": "2026-12-10T14:56:09+00:00"
+   "id": "2026-12-10-APP",
+   "symbol": "APP",
+   "name": "AppLovin",
+   "list": "portfolio",
+   "trigger_change": 3.2,
+   "first_seen": "2026-12-10T15:01:11+00:00"
   },
   {
    "id": "2026-12-10-AXON",
@@ -27,12 +35,20 @@
    "first_seen": "2026-12-10T15:01:11+00:00"
   },
   {
-   "id": "2026-12-10-APP",
-   "symbol": "APP",
-   "name": "AppLovin",
+   "id": "2026-12-10-NBIS",
+   "symbol": "NBIS",
+   "name": "Nebius",
    "list": "portfolio",
-   "trigger_change": 3.2,
-   "first_seen": "2026-12-10T15:01:11+00:00"
+   "trigger_change": -4.7,
+   "first_seen": "2026-12-10T15:11:15+00:00"
+  },
+  {
+   "id": "2026-12-10-AMAT",
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "list": "portfolio",
+   "trigger_change": -4.6,
+   "first_seen": "2026-12-10T15:11:15+00:00"
   }
  ]
 }
