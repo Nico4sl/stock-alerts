@@ -1,22 +1,22 @@
 {
  "date": "2026-12-11",
  "threshold": 3.0,
- "updated": "2026-12-11T17:12:19+00:00",
+ "updated": "2026-12-11T17:17:20+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 709.91,
-   "change_pct": 0.91
+   "price": 709.61,
+   "change_pct": 0.87
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 643.36,
-   "change_pct": 1.7
+   "price": 642.74,
+   "change_pct": 1.6
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 82.02,
-   "change_pct": 0.57
+   "price": 81.97,
+   "change_pct": 0.52
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 346.27,
+   "price": 345.35,
    "prev_close": 322.66,
-   "change_pct": 7.3,
+   "change_pct": 7.0,
    "trigger_change": 3.9,
    "peak_change": 7.3,
    "first_seen": "2026-12-11T14:56:31+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 427.72,
-    "change_pct": 3.44
+    "price": 426.83,
+    "change_pct": 3.23
    },
    "chart": {
-    "ema8": 6.1,
-    "ema21": 6.0,
-    "sma50": 3.5,
-    "sma200": -5.7,
+    "ema8": 5.8,
+    "ema21": 5.7,
+    "sma50": 3.2,
+    "sma200": -5.9,
     "momentum": false
    },
    "headlines": [
@@ -96,101 +96,26 @@
    "brief": "2026-12-11-AVGO"
   },
   {
-   "symbol": "META",
-   "name": "Meta",
-   "list": "portfolio",
-   "price": 684.21,
-   "prev_close": 649.34,
-   "change_pct": 5.4,
-   "trigger_change": 3.5,
-   "peak_change": 5.5,
-   "first_seen": "2026-12-11T14:56:31+00:00",
-   "sector": {
-    "etf": "XLC",
-    "name": "Communication",
-    "price": 111.48,
-    "change_pct": 1.78
-   },
-   "chart": {
-    "ema8": 4.9,
-    "ema21": 7.0,
-    "sma50": 4.5,
-    "sma200": 9.1,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "Why Is Meta Stock Up Today? Shares Jump 5.43% to $684.60 as Tech Rebounds After Thursday's Sell-Off",
-     "publisher": "Around Prague",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUFVX19aMllLdVNGVVFKZWtuTEQ0TS1ZYWlsNnFKWFhzdEhSQzk3Q3pxV05neEJQcjNhTGJGZWx6dlhQOVc3S3poUVZlTVctME83a1ZXQl9jT3BKYWhGVTZHWnZGbS1rd2Q1dVZZZ216Y3hpSTVDZjlZNjUtOUVjeXA2RUdDZUZsSzBnMEs0ZmRnMXlhWkdmNFV2cFBZNTBCcXk3a1E5NGFXQThwY29jZg?oc=5",
-     "time": "2026-12-11T16:33:09+00:00"
-    },
-    {
-     "title": "Meta Share Price Jumps Nearly 5%: Why Is The 'Magnificent-Seven\u2019 Stock Rallying Today?",
-     "publisher": "NDTV Profit",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWkJ2Z284OWU3MWFWbVNMRmxyZHJ0am1ZdXd3dE5iRVMzdVNhdU1tSTF6clUtVTZ4WHpVdFlBMUhYOWR1ZjFMRmVSd05PUmZfaVV2N0ZwenROeXlzVW1yM2R3VC1xdGI3UE5sS3kxTUdweWFVMHNxay15SUlXamZLcnFPTW9lTGxmUkk2ektlS1Fnam9PcFl6M2x5Ui00OTA4c3czcUVhUFpXSnlQaS0zNnp4c3VYWXdHWE5aX05KQ202SHfSAcsBQVVfeXFMT1I0UTlZTGZkWkpHQ2h2VEJqUFhLY3JRRm8zM0JPQmRuNzNqQVdKdzJUTU5FczVKTEZrdzhMaXFzcjlnR0F3NEx4Snk1eTM2X1JwT3R2SHdPSUVVR053YXIxVFpCSS1Obkc5MC1SdkNSeGprVE9oX3I2TzZhMjhQdlI0eVZYTXhjdkRmeHA1TUVwVFFEaTBlQ1ZNNFl0Z0VlWGlISEo0SzQtdmRtMUJvdC1SVk94andtQ0VVNDZ5SFE4RzJWOUx0ZmgxMkk?oc=5",
-     "time": "2026-12-11T16:31:14+00:00"
-    },
-    {
-     "title": "VTI is up 0.6% today, on META stock price movement",
-     "publisher": "Quiver Quantitative",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRmF2N3JhTjJXQUc2OHI0Qk1EWENIZTZDRWVYNnhtNFdXZnZjOWUydHZVeWF2LUVscFV0cEw1TXRfQW9xbW00LU0xbHFrcUpjQWxIa1RncXdQWXV6U3JPWTV3dlpWQXFTbnFTa2FTOGpvWmI0dlFoaDJDWnpCWWVQVkVPaENET1Q4Tmlhc2o2VEw?oc=5",
-     "time": "2026-12-11T16:15:00+00:00"
-    },
-    {
-     "title": "Why Meta Platforms (META) Stock Is Up Today",
-     "publisher": "Quiver Quantitative",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYjFHc1JXM0JaekpuYVB0YmRudVdOeDVrTFdLbkNUdUNmTl93Ui1PQzVaUjNRZGdLenBicUxXTzBnUUFaejFScm9LRm9MWnBpbnN6RVJEZFd5LWhmR19JbU9SNkRpNkcxZS1vb092MGxOYjZZSWV6ZUFSYlRidkxscFRMcVhFcGc?oc=5",
-     "time": "2026-12-11T15:33:00+00:00"
-    },
-    {
-     "title": "Why is Meta Platforms stock rallying today?",
-     "publisher": "Investing.com",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd2NpRk5kRDJwbi0zNzhDRGRKN00yaEM3WVBUVDBCcXFUUmM3blNoaE5qYUdBVVlaNkpQRTliZkpnNTFsZjZmemtSempabVVLN3pwamtVbTdfOTh0OWZ4bVFvaFhxNWdoQ0xlaEtOeFRLQ3BGV2MzdG1BUjZuLUZVUjNqU0FVblRmcVJPeFNhbF9OODJqalFYaExiQXdsR0pSYXJjWDBLMA?oc=5",
-     "time": "2026-12-11T14:48:45+00:00"
-    },
-    {
-     "title": "Dan Ives Says Bears \u2018Will Rule\u2019 In Nvidia-Led \u2018Category 5 Hurricane\u2019 Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUVhuWVRGTmEwZEdtNEVMUTYtQVF6dExSSFFFSUlndDJYNmwwQ1hLMF9MQWtES0lNNHdVeWxhZDdaMnN2M0w2ZUlKdUtkY0o4a2ZYbm1tLTVSbEJ6Qzk0LUljdUxOWENEcXY1bGFuQjRqd002bWlCcXlIRmlFZjdReTlOdmxHbGZPVHZjVEFGYUxGWm1jcm5UUGRKclFqX2plczdhbjhNX2hCb0RLWE1FLTRKbUZWZi1QTmFfTmwwTGtBNlNmeE52dC1oaTNxekVOc2p2ZkhrTi1QNUpjbnFCWmdZbzFpMkVocnpLTzVSM2QtRFdZaUhJTFowX1h5UjRZOHJWOUcwN0JTdkU1UHc?oc=5",
-     "time": "2026-12-11T13:54:15+00:00"
-    },
-    {
-     "title": "Investors Heavily Search Meta Platforms, Inc. (META): Here is What You Need to Know",
-     "publisher": "Yahoo Finance Australia",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeFhxZzI5UnZsUWliRXpQZ1VmRjl2OEpHcjR5THVVNi1QM1hfcVFNNFJ4aEV4T0ZUWGRNZG10YTRxZzF2WUhTei02b2Q5QWk2bElhR0JCbzVDXzlnQ3dmUDdTZG5DY3ZrRHg0LWZOZ0d3Z3VCcDZpN2lhNFVsM3FuaUtLV2JuZllHTk1HMDZzQW9wZw?oc=5",
-     "time": "2026-12-11T13:00:05+00:00"
-    },
-    {
-     "title": "Can Meta Bring Back The Buzz In Muse AI? Zuckerberg Eyes Expansion",
-     "publisher": "Investor's Business Daily",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRmRLLU5kZTU2RlV3ek92cUVaeG16TGF3YmJnRnNOWnFFXzRWcklkTHMweHBiNkp1WU85MlZIWkRVb1pYZlVMd3JSb0xQVGlPNlM3dXgxN1NmZE1ONnlwQ212OUI4S285Q3JGMXZZbjdYMzB1SXdYSXBYbGJfa3R3ZTRjeWpweGxhczE1aGl5d1ZaUQ?oc=5",
-     "time": "2026-12-11T13:00:00+00:00"
-    }
-   ],
-   "brief": "2026-12-11-META"
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 85.42,
+   "price": 84.88,
    "prev_close": 90.23,
-   "change_pct": -5.3,
+   "change_pct": -5.9,
    "trigger_change": -6.1,
    "peak_change": -7.7,
    "first_seen": "2026-12-11T14:56:31+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.47,
-    "change_pct": 0.76
+    "price": 98.23,
+    "change_pct": 0.52
    },
    "chart": {
-    "ema8": -9.5,
-    "ema21": -18.9,
-    "sma50": -40.8,
-    "sma200": -52.4,
+    "ema8": -10.0,
+    "ema21": -19.4,
+    "sma50": -41.2,
+    "sma200": -52.7,
     "momentum": false
    },
    "headlines": [
@@ -246,26 +171,101 @@
    "brief": "2026-12-11-NBIS"
   },
   {
+   "symbol": "META",
+   "name": "Meta",
+   "list": "portfolio",
+   "price": 683.82,
+   "prev_close": 649.34,
+   "change_pct": 5.3,
+   "trigger_change": 3.5,
+   "peak_change": 5.5,
+   "first_seen": "2026-12-11T14:56:31+00:00",
+   "sector": {
+    "etf": "XLC",
+    "name": "Communication",
+    "price": 111.33,
+    "change_pct": 1.64
+   },
+   "chart": {
+    "ema8": 4.9,
+    "ema21": 6.9,
+    "sma50": 4.5,
+    "sma200": 9.0,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Why Is Meta Stock Up Today? Shares Jump 5.43% to $684.60 as Tech Rebounds After Thursday's Sell-Off",
+     "publisher": "Around Prague",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUFVX19aMllLdVNGVVFKZWtuTEQ0TS1ZYWlsNnFKWFhzdEhSQzk3Q3pxV05neEJQcjNhTGJGZWx6dlhQOVc3S3poUVZlTVctME83a1ZXQl9jT3BKYWhGVTZHWnZGbS1rd2Q1dVZZZ216Y3hpSTVDZjlZNjUtOUVjeXA2RUdDZUZsSzBnMEs0ZmRnMXlhWkdmNFV2cFBZNTBCcXk3a1E5NGFXQThwY29jZg?oc=5",
+     "time": "2026-12-11T16:33:09+00:00"
+    },
+    {
+     "title": "Meta Share Price Jumps Nearly 5%: Why Is The 'Magnificent-Seven\u2019 Stock Rallying Today?",
+     "publisher": "NDTV Profit",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWkJ2Z284OWU3MWFWbVNMRmxyZHJ0am1ZdXd3dE5iRVMzdVNhdU1tSTF6clUtVTZ4WHpVdFlBMUhYOWR1ZjFMRmVSd05PUmZfaVV2N0ZwenROeXlzVW1yM2R3VC1xdGI3UE5sS3kxTUdweWFVMHNxay15SUlXamZLcnFPTW9lTGxmUkk2ektlS1Fnam9PcFl6M2x5Ui00OTA4c3czcUVhUFpXSnlQaS0zNnp4c3VYWXdHWE5aX05KQ202SHfSAcsBQVVfeXFMT1I0UTlZTGZkWkpHQ2h2VEJqUFhLY3JRRm8zM0JPQmRuNzNqQVdKdzJUTU5FczVKTEZrdzhMaXFzcjlnR0F3NEx4Snk1eTM2X1JwT3R2SHdPSUVVR053YXIxVFpCSS1Obkc5MC1SdkNSeGprVE9oX3I2TzZhMjhQdlI0eVZYTXhjdkRmeHA1TUVwVFFEaTBlQ1ZNNFl0Z0VlWGlISEo0SzQtdmRtMUJvdC1SVk94andtQ0VVNDZ5SFE4RzJWOUx0ZmgxMkk?oc=5",
+     "time": "2026-12-11T16:31:14+00:00"
+    },
+    {
+     "title": "VTI is up 0.6% today, on META stock price movement",
+     "publisher": "Quiver Quantitative",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRmF2N3JhTjJXQUc2OHI0Qk1EWENIZTZDRWVYNnhtNFdXZnZjOWUydHZVeWF2LUVscFV0cEw1TXRfQW9xbW00LU0xbHFrcUpjQWxIa1RncXdQWXV6U3JPWTV3dlpWQXFTbnFTa2FTOGpvWmI0dlFoaDJDWnpCWWVQVkVPaENET1Q4Tmlhc2o2VEw?oc=5",
+     "time": "2026-12-11T16:15:00+00:00"
+    },
+    {
+     "title": "Why Meta Platforms (META) Stock Is Up Today",
+     "publisher": "Quiver Quantitative",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYjFHc1JXM0JaekpuYVB0YmRudVdOeDVrTFdLbkNUdUNmTl93Ui1PQzVaUjNRZGdLenBicUxXTzBnUUFaejFScm9LRm9MWnBpbnN6RVJEZFd5LWhmR19JbU9SNkRpNkcxZS1vb092MGxOYjZZSWV6ZUFSYlRidkxscFRMcVhFcGc?oc=5",
+     "time": "2026-12-11T15:33:00+00:00"
+    },
+    {
+     "title": "Why is Meta Platforms stock rallying today?",
+     "publisher": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd2NpRk5kRDJwbi0zNzhDRGRKN00yaEM3WVBUVDBCcXFUUmM3blNoaE5qYUdBVVlaNkpQRTliZkpnNTFsZjZmemtSempabVVLN3pwamtVbTdfOTh0OWZ4bVFvaFhxNWdoQ0xlaEtOeFRLQ3BGV2MzdG1BUjZuLUZVUjNqU0FVblRmcVJPeFNhbF9OODJqalFYaExiQXdsR0pSYXJjWDBLMA?oc=5",
+     "time": "2026-12-11T14:48:45+00:00"
+    },
+    {
+     "title": "Dan Ives Says Bears \u2018Will Rule\u2019 In Nvidia-Led \u2018Category 5 Hurricane\u2019 Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUVhuWVRGTmEwZEdtNEVMUTYtQVF6dExSSFFFSUlndDJYNmwwQ1hLMF9MQWtES0lNNHdVeWxhZDdaMnN2M0w2ZUlKdUtkY0o4a2ZYbm1tLTVSbEJ6Qzk0LUljdUxOWENEcXY1bGFuQjRqd002bWlCcXlIRmlFZjdReTlOdmxHbGZPVHZjVEFGYUxGWm1jcm5UUGRKclFqX2plczdhbjhNX2hCb0RLWE1FLTRKbUZWZi1QTmFfTmwwTGtBNlNmeE52dC1oaTNxekVOc2p2ZkhrTi1QNUpjbnFCWmdZbzFpMkVocnpLTzVSM2QtRFdZaUhJTFowX1h5UjRZOHJWOUcwN0JTdkU1UHc?oc=5",
+     "time": "2026-12-11T13:54:15+00:00"
+    },
+    {
+     "title": "Investors Heavily Search Meta Platforms, Inc. (META): Here is What You Need to Know",
+     "publisher": "Yahoo Finance Australia",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeFhxZzI5UnZsUWliRXpQZ1VmRjl2OEpHcjR5THVVNi1QM1hfcVFNNFJ4aEV4T0ZUWGRNZG10YTRxZzF2WUhTei02b2Q5QWk2bElhR0JCbzVDXzlnQ3dmUDdTZG5DY3ZrRHg0LWZOZ0d3Z3VCcDZpN2lhNFVsM3FuaUtLV2JuZllHTk1HMDZzQW9wZw?oc=5",
+     "time": "2026-12-11T13:00:05+00:00"
+    },
+    {
+     "title": "Can Meta Bring Back The Buzz In Muse AI? Zuckerberg Eyes Expansion",
+     "publisher": "Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRmRLLU5kZTU2RlV3ek92cUVaeG16TGF3YmJnRnNOWnFFXzRWcklkTHMweHBiNkp1WU85MlZIWkRVb1pYZlVMd3JSb0xQVGlPNlM3dXgxN1NmZE1ONnlwQ212OUI4S285Q3JGMXZZbjdYMzB1SXdYSXBYbGJfa3R3ZTRjeWpweGxhczE1aGl5d1ZaUQ?oc=5",
+     "time": "2026-12-11T13:00:00+00:00"
+    }
+   ],
+   "brief": "2026-12-11-META"
+  },
+  {
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 309.85,
+   "price": 309.32,
    "prev_close": 296.9,
-   "change_pct": 4.4,
+   "change_pct": 4.2,
    "trigger_change": 3.5,
    "peak_change": 5.0,
    "first_seen": "2026-12-11T16:17:02+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 427.72,
-    "change_pct": 3.44
+    "price": 426.83,
+    "change_pct": 3.23
    },
    "chart": {
-    "ema8": -2.3,
-    "ema21": -7.3,
-    "sma50": -19.7,
-    "sma200": -30.3,
+    "ema8": -2.4,
+    "ema21": -7.5,
+    "sma50": -19.8,
+    "sma200": -30.5,
     "momentum": false
    },
    "headlines": [
@@ -324,7 +324,7 @@
    "symbol": "MELI",
    "name": "MercadoLibre",
    "list": "watchlist",
-   "price": 1473.84,
+   "price": 1473.25,
    "prev_close": 1420.0,
    "change_pct": 3.8,
    "trigger_change": 3.4,
@@ -333,13 +333,13 @@
    "sector": {
     "etf": "XLY",
     "name": "Consumer discr.",
-    "price": 116.38,
-    "change_pct": 1.77
+    "price": 116.28,
+    "change_pct": 1.68
    },
    "chart": {
     "ema8": 0.3,
     "ema21": -1.5,
-    "sma50": -9.3,
+    "sma50": -9.4,
     "sma200": -15.0,
     "momentum": false
    },
@@ -399,7 +399,7 @@
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 398.86,
+   "price": 398.98,
    "prev_close": 385.31,
    "change_pct": 3.5,
    "trigger_change": 3.5,
@@ -408,8 +408,8 @@
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 164.88,
-    "change_pct": 1.49
+    "price": 164.8,
+    "change_pct": 1.44
    },
    "chart": {
     "ema8": 4.2,
@@ -474,23 +474,23 @@
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 77.34,
+   "price": 77.13,
    "prev_close": 79.95,
-   "change_pct": -3.3,
+   "change_pct": -3.5,
    "trigger_change": -3.2,
-   "peak_change": -3.4,
+   "peak_change": -3.5,
    "first_seen": "2026-12-11T15:21:37+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.47,
-    "change_pct": 0.76
+    "price": 98.23,
+    "change_pct": 0.52
    },
    "chart": {
-    "ema8": -7.4,
-    "ema21": -15.4,
-    "sma50": -32.1,
-    "sma200": -31.0,
+    "ema8": -7.6,
+    "ema21": -15.6,
+    "sma50": -32.3,
+    "sma200": -31.2,
     "momentum": false
    },
    "headlines": [
@@ -549,23 +549,23 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 448.15,
+   "price": 447.51,
    "prev_close": 438.37,
-   "change_pct": 2.2,
+   "change_pct": 2.1,
    "trigger_change": 3.2,
    "peak_change": 3.2,
    "first_seen": "2026-12-11T16:32:03+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.47,
-    "change_pct": 0.76
+    "price": 98.23,
+    "change_pct": 0.52
    },
    "chart": {
-    "ema8": 5.5,
-    "ema21": 12.4,
-    "sma50": 33.5,
-    "sma200": 10.9,
+    "ema8": 5.4,
+    "ema21": 12.3,
+    "sma50": 33.3,
+    "sma200": 10.7,
     "momentum": true
    },
    "headlines": [
