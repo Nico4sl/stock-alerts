@@ -1,121 +1,46 @@
 {
  "date": "2026-12-11",
  "threshold": 3.0,
- "updated": "2026-12-11T15:41:51+00:00",
+ "updated": "2026-12-11T15:51:56+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 706.81,
-   "change_pct": 0.47
+   "price": 707.29,
+   "change_pct": 0.54
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 638.26,
-   "change_pct": 0.89
+   "price": 639.49,
+   "change_pct": 1.09
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 82.08,
-   "change_pct": 0.64
+   "price": 81.99,
+   "change_pct": 0.54
   }
  },
  "movers": [
   {
-   "symbol": "NBIS",
-   "name": "Nebius",
-   "list": "portfolio",
-   "price": 85.26,
-   "prev_close": 90.23,
-   "change_pct": -5.5,
-   "trigger_change": -6.1,
-   "peak_change": -7.7,
-   "first_seen": "2026-12-11T14:56:31+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 97.81,
-    "change_pct": 0.09
-   },
-   "chart": {
-    "ema8": -9.6,
-    "ema21": -19.0,
-    "sma50": -41.0,
-    "sma200": -52.5,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "After a 70% Crash, Leopold Aschenbrenner\u2019s 5.6% Stake Makes Nebius a Buy Under $95",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaWlkNWtLN0hCdlFkRHdad0RWbXdWMkZPZ0VlYjY2LVhBZFZVNGg0eHNHSk13ZVY0UTZUa3dmdDBlcGxjSXVrODVLOEFfMURxNzhEWWhBRktHdUF5a3RIYUFkOVlWczV2WjBmSUdQVTc3WGhXM3RBZzY2S1R4YnNLRlg1RDhscVdfbGc2TWVWeEhJb3JzRnVyd01IcWZEZHFnSnlpLU55bkRwMF9BYjJYUEdONkdKYUlhdGgwSVd3?oc=5",
-     "time": "2026-12-11T13:45:00+00:00"
-    },
-    {
-     "title": "NBIS vs. CRWV: Which Neocloud Stock Offers More Upside After Thursday\u2019s AI Sell-Off?",
-     "publisher": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU1VwTk5oaVJrQTd0NjJuWjJBNHlJVjJoc0UwdUNnVnV4Q2Z0Q2JBX2g1VUxmd3oyWjdMeW5RUGxreDV4bW1Pci00dzZBNFVhYWc0RnhpZTMyRjZtOE05eGs1Z2xaZk9LOFRmMFdLMzl1MjBDcGtQX19TT1FrWnlFQzNOaEpyMUxhQ05lM211NHJMbkN0eG1zYm1lTnk4a3puTnJCUHUwbHFDU2didm9z?oc=5",
-     "time": "2026-12-11T12:01:57+00:00"
-    },
-    {
-     "title": "Jim Cramer: Neoclouds Are \u201cthe Most Endangered\u201d in AI. CoreWeave and Nebius Have Nowhere to Hide",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYlVEanpSem1VRzJyak9tOU5LMkRKTTN6ZVdCNTB2UnVYUl9CcjZGTGlDaFFiSklVekVpeXo3aFpMWnRtc0RoYnBOOGx6M0ExUU1Xcm5YNHhNdnZvT3BuMV9EUTA2SXcwajBWaEpBOXhqRWFzWU9OOGt5dTBrUkFMWjAwY2ExVnNTUldIRGpscUVzbDBOZlNrRXVhTF9OWjlpd1NnYlhqaGF4bjdPV2Vkbmw0bzRXRmo1SlE?oc=5",
-     "time": "2026-12-11T06:42:02+00:00"
-    },
-    {
-     "title": "Nebius Group (NASDAQ:NBIS) Shares Down 9.9% - Time to Sell?",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObjYySmk1NDlISjZPWW04VGJvREVILUxYUDRNd3VvdkptZy16Q0R1OVo2b051VUhHYmVUcE55WVFyYUFwMl9DSUdSSTBtV2E0YVVTOTY4SmozLXpucHZfRDhVaVhmTVVEYjVhd2RlUWRXN3ZaUUpkZWZWdEpIQmNjNWZNNHZRY2hBN042b2JPMmRSVXR5dXdoaEVwSUJfX09OaEE0cEcwUjlfVGZZZHJpZnp3?oc=5",
-     "time": "2026-12-10T22:22:50+00:00"
-    },
-    {
-     "title": "Nebius (NBIS) Shares Drop ~10% After Nvidia 10-Q Flags Data-Center Risks",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEdvRGFlOEN4QnVvajBGNDl3NExpMHdxQ3pOQURkTm5VTzYyYndCdExMT2Y2bko4NFZTZWlpdWkxNWJWNkNjOExHaENMbWllcEtaaHNuMHZ4LXBEYWFwSms0ZUU2S0NqemtrT25jXzYyakhKSmJZbmt3T2VqVXprb1RJSWdabV9JT2dvWmFCREFuOGswY1NKbzFTOUFrYlpUZzF5OXo1S3c?oc=5",
-     "time": "2026-12-10T22:09:49+00:00"
-    },
-    {
-     "title": "Why Are AI Stocks Falling Today? Nvidia, CRWV and NBIS Slide",
-     "publisher": "Stocks Down Under",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sQnE5WE5yY1JDV0hlZExvZHZSZENxZzNaRWpHSmNEWnVWcFFzNk1Teko1c19fN2xvSlhmUkxrUmpibG12aTRHamdYSFJ3b0M1UTJrUlFFVXh0WEVuQ1BrLVpya21Xd0kzNkFVcFZ0VTJRYnpIbXNCRnd5dw?oc=5",
-     "time": "2026-12-10T22:09:22+00:00"
-    },
-    {
-     "title": "Nebius Shares Drop Nearly 10% After Nvidia\u2019s Form 10-Q Flags Risks",
-     "publisher": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ENWd3ckhGUmpwRUcwV2ZmUE9GbWFlNDhKbmhGQjJvNXVEcWpPS2plcjljalJiaEN2aGN0WlJaRzZXUzI4WnFxTmM4WDFseFdTMkhhcDZsb2dVdw?oc=5",
-     "time": "2026-12-10T21:28:37+00:00"
-    },
-    {
-     "title": "Nebius fell 10% amid Nvidia filing risk disclosures (NBIS:NASDAQ)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVRoZ2tYV3ZwMHV1VEZKc3RYVDVyS3Z3Y3E3LVE0aF82RGs3dXN3emt0U01WeTM2TmozNnF2VG0yWHFkNnVsN1ZENmJXNjdjUGx0UFd4U1pXcHZHaUxSZWtDNkFGd2Ywb2ZXWFhFOUdFdGd5YVp1Y0t5X2JDRGhiWjhHVTFRSG9xSHp1bV83UTl3UQ?oc=5",
-     "time": "2026-12-10T21:19:23+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 337.29,
+   "price": 342.15,
    "prev_close": 322.66,
-   "change_pct": 4.5,
+   "change_pct": 6.0,
    "trigger_change": 3.9,
-   "peak_change": 4.6,
+   "peak_change": 6.0,
    "first_seen": "2026-12-11T14:56:31+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 420.19,
-    "change_pct": 1.62
+    "price": 421.09,
+    "change_pct": 1.84
    },
    "chart": {
-    "ema8": 4.0,
-    "ema21": 3.5,
-    "sma50": 0.9,
-    "sma200": -8.1,
+    "ema8": 5.1,
+    "ema21": 4.8,
+    "sma50": 2.3,
+    "sma200": -6.8,
     "momentum": false
    },
    "headlines": [
@@ -171,26 +96,101 @@
    "brief": null
   },
   {
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "list": "portfolio",
+   "price": 85.0,
+   "prev_close": 90.23,
+   "change_pct": -5.8,
+   "trigger_change": -6.1,
+   "peak_change": -7.7,
+   "first_seen": "2026-12-11T14:56:31+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 98.15,
+    "change_pct": 0.43
+   },
+   "chart": {
+    "ema8": -9.9,
+    "ema21": -19.3,
+    "sma50": -41.1,
+    "sma200": -52.7,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "After a 70% Crash, Leopold Aschenbrenner\u2019s 5.6% Stake Makes Nebius a Buy Under $95",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaWlkNWtLN0hCdlFkRHdad0RWbXdWMkZPZ0VlYjY2LVhBZFZVNGg0eHNHSk13ZVY0UTZUa3dmdDBlcGxjSXVrODVLOEFfMURxNzhEWWhBRktHdUF5a3RIYUFkOVlWczV2WjBmSUdQVTc3WGhXM3RBZzY2S1R4YnNLRlg1RDhscVdfbGc2TWVWeEhJb3JzRnVyd01IcWZEZHFnSnlpLU55bkRwMF9BYjJYUEdONkdKYUlhdGgwSVd3?oc=5",
+     "time": "2026-12-11T13:45:00+00:00"
+    },
+    {
+     "title": "NBIS vs. CRWV: Which Neocloud Stock Offers More Upside After Thursday\u2019s AI Sell-Off?",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU1VwTk5oaVJrQTd0NjJuWjJBNHlJVjJoc0UwdUNnVnV4Q2Z0Q2JBX2g1VUxmd3oyWjdMeW5RUGxreDV4bW1Pci00dzZBNFVhYWc0RnhpZTMyRjZtOE05eGs1Z2xaZk9LOFRmMFdLMzl1MjBDcGtQX19TT1FrWnlFQzNOaEpyMUxhQ05lM211NHJMbkN0eG1zYm1lTnk4a3puTnJCUHUwbHFDU2didm9z?oc=5",
+     "time": "2026-12-11T12:01:57+00:00"
+    },
+    {
+     "title": "Jim Cramer: Neoclouds Are \u201cthe Most Endangered\u201d in AI. CoreWeave and Nebius Have Nowhere to Hide",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYlVEanpSem1VRzJyak9tOU5LMkRKTTN6ZVdCNTB2UnVYUl9CcjZGTGlDaFFiSklVekVpeXo3aFpMWnRtc0RoYnBOOGx6M0ExUU1Xcm5YNHhNdnZvT3BuMV9EUTA2SXcwajBWaEpBOXhqRWFzWU9OOGt5dTBrUkFMWjAwY2ExVnNTUldIRGpscUVzbDBOZlNrRXVhTF9OWjlpd1NnYlhqaGF4bjdPV2Vkbmw0bzRXRmo1SlE?oc=5",
+     "time": "2026-12-11T06:42:02+00:00"
+    },
+    {
+     "title": "Nebius Group (NASDAQ:NBIS) Shares Down 9.9% - Time to Sell?",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObjYySmk1NDlISjZPWW04VGJvREVILUxYUDRNd3VvdkptZy16Q0R1OVo2b051VUhHYmVUcE55WVFyYUFwMl9DSUdSSTBtV2E0YVVTOTY4SmozLXpucHZfRDhVaVhmTVVEYjVhd2RlUWRXN3ZaUUpkZWZWdEpIQmNjNWZNNHZRY2hBN042b2JPMmRSVXR5dXdoaEVwSUJfX09OaEE0cEcwUjlfVGZZZHJpZnp3?oc=5",
+     "time": "2026-12-10T22:22:50+00:00"
+    },
+    {
+     "title": "Nebius (NBIS) Shares Drop ~10% After Nvidia 10-Q Flags Data-Center Risks",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEdvRGFlOEN4QnVvajBGNDl3NExpMHdxQ3pOQURkTm5VTzYyYndCdExMT2Y2bko4NFZTZWlpdWkxNWJWNkNjOExHaENMbWllcEtaaHNuMHZ4LXBEYWFwSms0ZUU2S0NqemtrT25jXzYyakhKSmJZbmt3T2VqVXprb1RJSWdabV9JT2dvWmFCREFuOGswY1NKbzFTOUFrYlpUZzF5OXo1S3c?oc=5",
+     "time": "2026-12-10T22:09:49+00:00"
+    },
+    {
+     "title": "Why Are AI Stocks Falling Today? Nvidia, CRWV and NBIS Slide",
+     "publisher": "Stocks Down Under",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sQnE5WE5yY1JDV0hlZExvZHZSZENxZzNaRWpHSmNEWnVWcFFzNk1Teko1c19fN2xvSlhmUkxrUmpibG12aTRHamdYSFJ3b0M1UTJrUlFFVXh0WEVuQ1BrLVpya21Xd0kzNkFVcFZ0VTJRYnpIbXNCRnd5dw?oc=5",
+     "time": "2026-12-10T22:09:22+00:00"
+    },
+    {
+     "title": "Nebius Shares Drop Nearly 10% After Nvidia\u2019s Form 10-Q Flags Risks",
+     "publisher": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ENWd3ckhGUmpwRUcwV2ZmUE9GbWFlNDhKbmhGQjJvNXVEcWpPS2plcjljalJiaEN2aGN0WlJaRzZXUzI4WnFxTmM4WDFseFdTMkhhcDZsb2dVdw?oc=5",
+     "time": "2026-12-10T21:28:37+00:00"
+    },
+    {
+     "title": "Nebius fell 10% amid Nvidia filing risk disclosures (NBIS:NASDAQ)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVRoZ2tYV3ZwMHV1VEZKc3RYVDVyS3Z3Y3E3LVE0aF82RGs3dXN3emt0U01WeTM2TmozNnF2VG0yWHFkNnVsN1ZENmJXNjdjUGx0UFd4U1pXcHZHaUxSZWtDNkFGd2Ywb2ZXWFhFOUdFdGd5YVp1Y0t5X2JDRGhiWjhHVTFRSG9xSHp1bV83UTl3UQ?oc=5",
+     "time": "2026-12-10T21:19:23+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 402.16,
+   "price": 404.0,
    "prev_close": 385.31,
-   "change_pct": 4.4,
+   "change_pct": 4.9,
    "trigger_change": 3.5,
-   "peak_change": 4.4,
+   "peak_change": 4.9,
    "first_seen": "2026-12-11T14:56:31+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 164.44,
-    "change_pct": 1.22
+    "price": 164.51,
+    "change_pct": 1.26
    },
    "chart": {
-    "ema8": 4.8,
-    "ema21": 9.7,
-    "sma50": 6.9,
-    "sma200": -12.0,
+    "ema8": 5.2,
+    "ema21": 10.2,
+    "sma50": 7.4,
+    "sma200": -11.6,
     "momentum": true
    },
    "headlines": [
@@ -249,22 +249,22 @@
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 676.68,
+   "price": 677.07,
    "prev_close": 649.34,
-   "change_pct": 4.2,
+   "change_pct": 4.3,
    "trigger_change": 3.5,
    "peak_change": 4.4,
    "first_seen": "2026-12-11T14:56:31+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 110.74,
-    "change_pct": 1.1
+    "price": 110.95,
+    "change_pct": 1.3
    },
    "chart": {
-    "ema8": 4.0,
-    "ema21": 5.9,
-    "sma50": 3.4,
+    "ema8": 4.1,
+    "ema21": 6.0,
+    "sma50": 3.5,
     "sma200": 7.9,
     "momentum": true
    },
@@ -324,23 +324,23 @@
    "symbol": "MELI",
    "name": "MercadoLibre",
    "list": "watchlist",
-   "price": 1469.73,
+   "price": 1471.97,
    "prev_close": 1420.0,
-   "change_pct": 3.5,
+   "change_pct": 3.7,
    "trigger_change": 3.4,
-   "peak_change": 3.5,
+   "peak_change": 3.7,
    "first_seen": "2026-12-11T15:36:49+00:00",
    "sector": {
     "etf": "XLY",
     "name": "Consumer discr.",
-    "price": 116.29,
-    "change_pct": 1.69
+    "price": 116.41,
+    "change_pct": 1.79
    },
    "chart": {
-    "ema8": 0.1,
-    "ema21": -1.8,
-    "sma50": -9.6,
-    "sma200": -15.2,
+    "ema8": 0.2,
+    "ema21": -1.6,
+    "sma50": -9.4,
+    "sma200": -15.1,
     "momentum": false
    },
    "headlines": [
@@ -408,8 +408,8 @@
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 97.81,
-    "change_pct": 0.09
+    "price": 98.15,
+    "change_pct": 0.43
    },
    "chart": {
     "ema8": -7.1,
