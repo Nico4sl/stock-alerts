@@ -1,22 +1,22 @@
 {
  "date": "2026-12-11",
  "threshold": 3.0,
- "updated": "2026-12-11T15:26:39+00:00",
+ "updated": "2026-12-11T15:36:49+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 705.76,
-   "change_pct": 0.32
+   "price": 705.87,
+   "change_pct": 0.34
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 637.41,
-   "change_pct": 0.76
+   "price": 637.6,
+   "change_pct": 0.79
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 82.08,
-   "change_pct": 0.64
+   "price": 82.11,
+   "change_pct": 0.69
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 85.12,
+   "price": 84.89,
    "prev_close": 90.23,
-   "change_pct": -5.7,
+   "change_pct": -5.9,
    "trigger_change": -6.1,
    "peak_change": -7.7,
    "first_seen": "2026-12-11T14:56:31+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 97.57,
+    "price": 97.58,
     "change_pct": -0.16
    },
    "chart": {
-    "ema8": -9.7,
-    "ema21": -19.1,
-    "sma50": -41.0,
-    "sma200": -52.6,
+    "ema8": -9.9,
+    "ema21": -19.3,
+    "sma50": -41.2,
+    "sma200": -52.7,
     "momentum": false
    },
    "headlines": [
@@ -99,17 +99,17 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 336.94,
+   "price": 337.0,
    "prev_close": 322.66,
    "change_pct": 4.4,
    "trigger_change": 3.9,
-   "peak_change": 4.4,
+   "peak_change": 4.6,
    "first_seen": "2026-12-11T14:56:31+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 419.67,
-    "change_pct": 1.49
+    "price": 419.83,
+    "change_pct": 1.53
    },
    "chart": {
     "ema8": 3.9,
@@ -171,10 +171,85 @@
    "brief": null
   },
   {
+   "symbol": "META",
+   "name": "Meta",
+   "list": "portfolio",
+   "price": 677.33,
+   "prev_close": 649.34,
+   "change_pct": 4.3,
+   "trigger_change": 3.5,
+   "peak_change": 4.4,
+   "first_seen": "2026-12-11T14:56:31+00:00",
+   "sector": {
+    "etf": "XLC",
+    "name": "Communication",
+    "price": 110.65,
+    "change_pct": 1.02
+   },
+   "chart": {
+    "ema8": 4.1,
+    "ema21": 6.0,
+    "sma50": 3.5,
+    "sma200": 8.0,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Why is Meta Platforms stock rallying today?",
+     "publisher": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd2NpRk5kRDJwbi0zNzhDRGRKN00yaEM3WVBUVDBCcXFUUmM3blNoaE5qYUdBVVlaNkpQRTliZkpnNTFsZjZmemtSempabVVLN3pwamtVbTdfOTh0OWZ4bVFvaFhxNWdoQ0xlaEtOeFRLQ3BGV2MzdG1BUjZuLUZVUjNqU0FVblRmcVJPeFNhbF9OODJqalFYaExiQXdsR0pSYXJjWDBLMA?oc=5",
+     "time": "2026-12-11T14:48:45+00:00"
+    },
+    {
+     "title": "Dan Ives Says Bears \u2018Will Rule\u2019 In Nvidia-Led \u2018Category 5 Hurricane\u2019 Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYXNyakNqTDQ2QzdVaHVWYnZTVmdqNzM3bWkwZXYtZDloNFZEWW1ZdWh5ZmlhOTFLVTdxVFZJUFNXYTZWQWk5OTFZbE1DRnhpRXkxMzhGeGJRMW1BeHh3SjFHblBBbTY3blQ3SnowR2R4Vkp5d2JyTWV0dGthbUxKd2RjTE1HTUpWdWtGWVZ5aWk4ME5VWTBTbzdVNzlLRy1VZUl3bW5VdXEtN1RaS0hwb0lrRjMyUVQ1VFBzYmRnbkd2a05ubHAwWVJaaUc0dUlHUERuaHdocjNpNzlWdXBUcHd0aGxrOXk1UlhfRVBfOHdpMjdJMlJhMlBJclF0WXVuNFMzRnprNlpvRW5heFQ0anBn?oc=5",
+     "time": "2026-12-11T13:56:42+00:00"
+    },
+    {
+     "title": "Investors Heavily Search Meta Platforms, Inc. (META): Here is What You Need to Know",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYTVwMWYyMnVRZHQxOXdTRFBiNy0zQ2ktVWQ2czlMdW9RMmRpZFp3Z0Z5SWt1cG1ZRW90RkhkMUFsTXdxUXhFaWJIZG1WOE5GbHE5R0RzbmR5ZkN6M2U0aUt3X3J0eHlqVTl5SUxrRFJ2UHpDcnlrbDNDRjhmUHdGOU9GeXNURmtSUFRWWTdPU3lORHN6a0s3VWtYTUh0QmdtaTlGNWtLbw?oc=5",
+     "time": "2026-12-11T13:00:05+00:00"
+    },
+    {
+     "title": "Can Meta Bring Back The Buzz In Muse AI? Zuckerberg Eyes Expansion",
+     "publisher": "Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRmRLLU5kZTU2RlV3ek92cUVaeG16TGF3YmJnRnNOWnFFXzRWcklkTHMweHBiNkp1WU85MlZIWkRVb1pYZlVMd3JSb0xQVGlPNlM3dXgxN1NmZE1ONnlwQ212OUI4S285Q3JGMXZZbjdYMzB1SXdYSXBYbGJfa3R3ZTRjeWpweGxhczE1aGl5d1ZaUQ?oc=5",
+     "time": "2026-12-11T13:00:00+00:00"
+    },
+    {
+     "title": "Meta Is Closing WhatsApp to Outside AI Assistants. Who Loses and What Meta Gains.",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3lSal85djF6X21DNkJiWmZpbUk4VnViV2Nya3h5d0J2SUZIV192c2IxTmtWNnRXczlFbjlLODdIbkU2TUFLdmtySHc0dTI3N1hHTFlmendhR3ZnbzJJX3FKWmdMdnRaVzNyZUE2djYtalhLaVViQmJEMUlPcUlKM25aOEQ3Uk5pM0hRcHhvUXlhei03ZTRWRU0xbE9LYjFUTWN4SDNzdHdKcDg4dW9FTTVGQlpBNUtiYTVtN1RfY0c?oc=5",
+     "time": "2026-12-11T12:18:00+00:00"
+    },
+    {
+     "title": "MEXC Cash Dividend Settlement for META and STRC Stock Futures",
+     "publisher": "https://www.mexc.co/",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbW90ZzFucjdndjdUZXRJNTRqU2JjblZKaTVnbVc1cGY1eTYzTWc2UDBrZG5fLWdQWXlvWUdVaVhhMmY3RUc3ODhLUVg3SkU3SXZ4a05WbFF3T1VxVW1HdHJMVzVQcVZWMFB4cVhBTmRnekxOaEJMaXdVcUdOTWJlalk2N19vVWlvWV9sRUhkUklnbUg3NklQai1sb2xLX1pZbVNxZWpzWHhOVkVmdjc0c0JWMGVoaVlqOWZ4TEZ5ckpyQQ?oc=5",
+     "time": "2026-12-11T08:51:16+00:00"
+    },
+    {
+     "title": "Meta Platforms (META) Stock Price Prediction: Pullback holds above support as analysts stay constructive",
+     "publisher": "Blockchain News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemY0SThIU2k0QlV5bHVwOE40eDVBbVhhem9sYWJCd2FQRE8tTzZhWFdiWkRlem5LZmsyMmhFcjVQM1N5MHFuMGNmMlVGREp4STYzSEM2SzR0ZVU0T3NNbktubTdRMEh1ekxjUUxMTmhyZGlCY0U3aVM1a2E2WVJYQVp1Q0daazB4Z05lU3ROQ19DQ0RWb3VLbHlYaG5YTzZkOFE?oc=5",
+     "time": "2026-12-11T08:07:00+00:00"
+    },
+    {
+     "title": "What Is Meta Platforms (NASDAQ:META), an S&P 500 Stock, Bringing to Europe With Muse?",
+     "publisher": "Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR0szMTl5anhRNUU4ZjBVcEZqOWg3cmYzWk45MWVmeTZZRnJ6Tnc0X2tqODFRTXVkN3hWZXJkVkpoRFE2a1B5Y3hZeEcyUmtVTGFlV0V4MG1LWHZ3SjJvZURWQVNBQ0E1X1I0Y2tmQWlVZ0pPMUhJbjdRaEVtel9QSTFjQmdNT3dITlVYS19UM1FjdHB6SlQ4akxFVkxJa1pYbHRKVExQMks3WDYyVnVPSzhYWUNpYjJFeUtsdUFta2lhRlhvZVE?oc=5",
+     "time": "2026-12-11T08:05:00+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 400.64,
+   "price": 400.65,
    "prev_close": 385.31,
    "change_pct": 4.0,
    "trigger_change": 3.5,
@@ -183,8 +258,8 @@
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 164.24,
-    "change_pct": 1.1
+    "price": 164.29,
+    "change_pct": 1.13
    },
    "chart": {
     "ema8": 4.5,
@@ -246,76 +321,76 @@
    "brief": null
   },
   {
-   "symbol": "META",
-   "name": "Meta",
-   "list": "portfolio",
-   "price": 675.25,
-   "prev_close": 649.34,
-   "change_pct": 4.0,
-   "trigger_change": 3.5,
-   "peak_change": 4.0,
-   "first_seen": "2026-12-11T14:56:31+00:00",
+   "symbol": "MELI",
+   "name": "MercadoLibre",
+   "list": "watchlist",
+   "price": 1468.53,
+   "prev_close": 1420.0,
+   "change_pct": 3.4,
+   "trigger_change": 3.4,
+   "peak_change": 3.4,
+   "first_seen": "2026-12-11T15:36:49+00:00",
    "sector": {
-    "etf": "XLC",
-    "name": "Communication",
-    "price": 110.4,
-    "change_pct": 0.79
+    "etf": "XLY",
+    "name": "Consumer discr.",
+    "price": 116.27,
+    "change_pct": 1.67
    },
    "chart": {
-    "ema8": 3.8,
-    "ema21": 5.7,
-    "sma50": 3.2,
-    "sma200": 7.6,
-    "momentum": true
+    "ema8": 0.0,
+    "ema21": -1.8,
+    "sma50": -9.6,
+    "sma200": -15.3,
+    "momentum": false
    },
    "headlines": [
     {
-     "title": "Why is Meta Platforms stock rallying today?",
-     "publisher": "Investing.com",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd2NpRk5kRDJwbi0zNzhDRGRKN00yaEM3WVBUVDBCcXFUUmM3blNoaE5qYUdBVVlaNkpQRTliZkpnNTFsZjZmemtSempabVVLN3pwamtVbTdfOTh0OWZ4bVFvaFhxNWdoQ0xlaEtOeFRLQ3BGV2MzdG1BUjZuLUZVUjNqU0FVblRmcVJPeFNhbF9OODJqalFYaExiQXdsR0pSYXJjWDBLMA?oc=5",
-     "time": "2026-12-11T14:48:45+00:00"
+     "title": "A MercadoLibre (MELI) Director Grew Their Stake 8 Fold. At What Price?",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOGlDM2ZEUnFaa0Vxc0V2WHpUUjVqb0w4Zkk1QUZEM28xUXU0UGVoSGZFZkNCRWExeXdfVDViQkhOcHREN0prN2c0bG9NSWl4eGFieFFPRlp2bDM1anUyR1FJckE4eVMweW1ZVFk0SW1OTVZzS012NWZUUl8tQk81ZnMyNW9aZFF2MlNzX0RodVlxbU5VQ3RLSndFc3M4ekxwbnA5dU5xYWFiNUZlSi1aUTF3TVAzSjJCM0pYRC14S0VkbUpTa2VjUtIBzgFBVV95cUxOdGtXamxuUUlDX2l3eFRBaGR6VVFCMHVSSVJLMl8zRlhkSGR1ZTV0bzdaMGNIVUlIRVBtbjBiOFJhcDd1cFBBRVcxblhfd1ZXTGlON1VEcGFnR05tR1oyQXc1YkRtdTdtT3pULTNUdE1lMWRQMV9ZYXFEMVpmbVU1NVQyZVUtWFZfUG1waUpkNzNKX19UN1RSN3NGRVBZbEVoQVAwSnFGMWxpbnJlV3pRVXhOVi1fMHVwNHRxRXhPQ1FTQVZycnpSUzhjMndsZw?oc=5",
+     "time": "2026-12-11T14:11:46+00:00"
     },
     {
-     "title": "Dan Ives Says Bears \u2018Will Rule\u2019 In Nvidia-Led \u2018Category 5 Hurricane\u2019 Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners",
-     "publisher": "Stocktwits",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPYXNyakNqTDQ2QzdVaHVWYnZTVmdqNzM3bWkwZXYtZDloNFZEWW1ZdWh5ZmlhOTFLVTdxVFZJUFNXYTZWQWk5OTFZbE1DRnhpRXkxMzhGeGJRMW1BeHh3SjFHblBBbTY3blQ3SnowR2R4Vkp5d2JyTWV0dGthbUxKd2RjTE1HTUpWdWtGWVZ5aWk4ME5VWTBTbzdVNzlLRy1VZUl3bW5VdXEtN1RaS0hwb0lrRjMyUVQ1VFBzYmRnbkd2a05ubHAwWVJaaUc0dUlHUERuaHdocjNpNzlWdXBUcHd0aGxrOXk1UlhfRVBfOHdpMjdJMlJhMlBJclF0WXVuNFMzRnprNlpvRW5heFQ0anBn?oc=5",
-     "time": "2026-12-11T13:56:42+00:00"
-    },
-    {
-     "title": "Investors Heavily Search Meta Platforms, Inc. (META): Here is What You Need to Know",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYTVwMWYyMnVRZHQxOXdTRFBiNy0zQ2ktVWQ2czlMdW9RMmRpZFp3Z0Z5SWt1cG1ZRW90RkhkMUFsTXdxUXhFaWJIZG1WOE5GbHE5R0RzbmR5ZkN6M2U0aUt3X3J0eHlqVTl5SUxrRFJ2UHpDcnlrbDNDRjhmUHdGOU9GeXNURmtSUFRWWTdPU3lORHN6a0s3VWtYTUh0QmdtaTlGNWtLbw?oc=5",
-     "time": "2026-12-11T13:00:05+00:00"
-    },
-    {
-     "title": "Can Meta Bring Back The Buzz In Muse AI? Zuckerberg Eyes Expansion",
-     "publisher": "Investor's Business Daily",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRmRLLU5kZTU2RlV3ek92cUVaeG16TGF3YmJnRnNOWnFFXzRWcklkTHMweHBiNkp1WU85MlZIWkRVb1pYZlVMd3JSb0xQVGlPNlM3dXgxN1NmZE1ONnlwQ212OUI4S285Q3JGMXZZbjdYMzB1SXdYSXBYbGJfa3R3ZTRjeWpweGxhczE1aGl5d1ZaUQ?oc=5",
-     "time": "2026-12-11T13:00:00+00:00"
-    },
-    {
-     "title": "Meta Is Closing WhatsApp to Outside AI Assistants. Who Loses and What Meta Gains.",
+     "title": "MercadoLibre Stock: A Director Just Made the Biggest Insider Buy on Record",
      "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU3lSal85djF6X21DNkJiWmZpbUk4VnViV2Nya3h5d0J2SUZIV192c2IxTmtWNnRXczlFbjlLODdIbkU2TUFLdmtySHc0dTI3N1hHTFlmendhR3ZnbzJJX3FKWmdMdnRaVzNyZUE2djYtalhLaVViQmJEMUlPcUlKM25aOEQ3Uk5pM0hRcHhvUXlhei03ZTRWRU0xbE9LYjFUTWN4SDNzdHdKcDg4dW9FTTVGQlpBNUtiYTVtN1RfY0c?oc=5",
-     "time": "2026-12-11T12:18:00+00:00"
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNmNiV3IzNlhhVldDX0VkRGp2UnJ5MkVrOHdsZmI4aDhRTzBNMnBNeENTcm5UMWVRRzdQaVVaMEh5czI1NTZCVjhRT01haEVjOVRjZ09GM0lwQmpaVWRSRndnbHJjZld2blFobW01RG9keE45b1JPd1QwS0dOMGJaMjBhVGR3UWhlTlZHeFQwS2U3MTB6TW9rNVpEMHk0bndsTW9vQjNOZVdNeGg2SGtFYndqOWlncFoy?oc=5",
+     "time": "2026-12-11T14:07:00+00:00"
     },
     {
-     "title": "MEXC Cash Dividend Settlement for META and STRC Stock Futures",
-     "publisher": "https://www.mexc.co/",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbW90ZzFucjdndjdUZXRJNTRqU2JjblZKaTVnbVc1cGY1eTYzTWc2UDBrZG5fLWdQWXlvWUdVaVhhMmY3RUc3ODhLUVg3SkU3SXZ4a05WbFF3T1VxVW1HdHJMVzVQcVZWMFB4cVhBTmRnekxOaEJMaXdVcUdOTWJlalk2N19vVWlvWV9sRUhkUklnbUg3NklQai1sb2xLX1pZbVNxZWpzWHhOVkVmdjc0c0JWMGVoaVlqOWZ4TEZ5ckpyQQ?oc=5",
-     "time": "2026-12-11T08:51:16+00:00"
+     "title": "MercadoLibre stock faces $664 million Brazil tax provision",
+     "publisher": "ad-hoc-news.de",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRXg3ck5UX3Q0RWRWUENtS21lbWlPQkZ1ajN2bFVBLXAwa2dMYzVoU2RMdTZrT2pqM3hOWXpidEltQ013aXMzYkxSUkJZcTVuZXMyc18xTndmRDVsZmdqcldBMGdjNXdvODNpdFNIRHpMVkR3QTFCV2FFeTR0VEp3cUlRMHE4VU9sQzdrc1JBdEdhdmlJRUcyS0tzYk1NcC02eUl0MHhfVlJDa0Ftb2RtcHdzVS1mX2I1dm82Rw?oc=5",
+     "time": "2026-12-11T12:38:53+00:00"
     },
     {
-     "title": "Meta Platforms (META) Stock Price Prediction: Pullback holds above support as analysts stay constructive",
-     "publisher": "Blockchain News",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemY0SThIU2k0QlV5bHVwOE40eDVBbVhhem9sYWJCd2FQRE8tTzZhWFdiWkRlem5LZmsyMmhFcjVQM1N5MHFuMGNmMlVGREp4STYzSEM2SzR0ZVU0T3NNbktubTdRMEh1ekxjUUxMTmhyZGlCY0U3aVM1a2E2WVJYQVp1Q0daazB4Z05lU3ROQ19DQ0RWb3VLbHlYaG5YTzZkOFE?oc=5",
-     "time": "2026-12-11T08:07:00+00:00"
+     "title": "Director Richard Sanders Buys 3,500 Shares of MercadoLibre (MELI)",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlNZYlc2d2ZPSDFhcmp5SWZIRHpHZUlqNEYxZEhneFNVRURrLU1aVEpuaGdWSzY4bzlDN0lyenl3OTFYQldNSVVJRUozeHpESE54b2lDcUo3VHUxRGRlckcxMEg5V1h4RWpTY0ptRHhyLTlCRlpiMzB3ZzM1VDE3WnZqTTRZQXdLUlYwVVEwNUgzVE5KMHB6RldPQjFmam1WdGx3?oc=5",
+     "time": "2026-12-11T02:04:54+00:00"
     },
     {
-     "title": "What Is Meta Platforms (NASDAQ:META), an S&P 500 Stock, Bringing to Europe With Muse?",
-     "publisher": "Kalkine Media",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR0szMTl5anhRNUU4ZjBVcEZqOWg3cmYzWk45MWVmeTZZRnJ6Tnc0X2tqODFRTXVkN3hWZXJkVkpoRFE2a1B5Y3hZeEcyUmtVTGFlV0V4MG1LWHZ3SjJvZURWQVNBQ0E1X1I0Y2tmQWlVZ0pPMUhJbjdRaEVtel9QSTFjQmdNT3dITlVYS19UM1FjdHB6SlQ4akxFVkxJa1pYbHRKVExQMks3WDYyVnVPSzhYWUNpYjJFeUtsdUFta2lhRlhvZVE?oc=5",
-     "time": "2026-12-11T08:05:00+00:00"
+     "title": "MercadoLibre (MELI) director Sanders bought 3,500 shares for $5.03M at an average $1,436.53",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONzJpX0o2NzBEa2xlWVFPSTJTejFRTXpmbVdOamZNX0NzT3FuVmRLM25Ebm11TEYybUkzYmU2dl9uMDRtd21ycVgwb3UyaVI1OE05Y2VsLTNyTmxkVUw2T0RwcWdlSWhnWjZkVmYtN1d1MTh6ZXBOOFdXcWFHSVNjTzd2cjlqOGRteDdjQTMtZ3pMbklybXZQSE96V0dNMkJweV9vM1JLTFQ?oc=5",
+     "time": "2026-12-11T02:04:46+00:00"
+    },
+    {
+     "title": "MercadoLibre (MELI) Director Richard Sanders Buys 3,500 Shares",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdWZYc3I4TU9WdXV5M1NuUkhQMzZDNUozVy1oRE5MSGR0d2pHSzFKMUJmOC1uaEZPMmltYkRSblJRb0dSRTFLb1RQS3g1OWV6b2o1NEtaQWk2LUhZN3RWZExlbmNFb2NZN0x3a01jY3JDSWtnVEZUdElFcmlWSGNKYkQ4dUQzSmtTUFRuLThZa0ZvRVRPX3VxdWExTk0wWlk?oc=5",
+     "time": "2026-12-11T00:44:33+00:00"
+    },
+    {
+     "title": "MercadoLibre (NASDAQ:MELI) Director Acquires $5,027,855.00 in Stock",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa2QtVWZkbko5VXVtRlAzZnMzVUtTZHlDYWxuOHEyRGYzMzZmd0pHZTNzMGJPeUV6VmxEdWVWTnBRNm15cXkzdV81a2VxVDRiaXBZZE01azVMZlNMdWVNbWdWcGg0Q1BidkZlTHZFTl94RVh0LXBYemVsRy1mUXVGQTJRcmRpckdTVlY1elZkS3pmMHFtTzBXMG45OFA2eXBxY2J0TFd3bXZlZmNyMklOWWluQ1ZCOXpDMTRLdnF1ODk?oc=5",
+     "time": "2026-12-11T00:21:31+00:00"
+    },
+    {
+     "title": "MercadoLibre Director Purchased Shares Worth Over $5M",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFJWX1MyX1RDczAwNGNURzJHQWJrMkh1LWtHbGtLUXNHSkJLamt5X3c4SHUzbEZUNlV4S3ZHYUJkRkk3UFItSnBvVGlhSGZCUzZUZkxPU0Z1MWVLYlpJSmNPaGxVeE5FSTJkaGpyOTlUekJRSzNjYk15V0JVNXBmTi1xRFdTSm5tZjJzSUNGaWxWQVpMcEp6TWQwd3QtQ1BPQURHU2FTU213TnRxTEFXbDF3UGE?oc=5",
+     "time": "2026-12-10T23:40:00+00:00"
     }
    ],
    "brief": null
@@ -324,7 +399,7 @@
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 77.43,
+   "price": 77.47,
    "prev_close": 79.95,
    "change_pct": -3.1,
    "trigger_change": -3.2,
@@ -333,12 +408,12 @@
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 97.57,
+    "price": 97.58,
     "change_pct": -0.16
    },
    "chart": {
     "ema8": -7.3,
-    "ema21": -15.3,
+    "ema21": -15.2,
     "sma50": -32.0,
     "sma200": -30.9,
     "momentum": false
