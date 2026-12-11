@@ -1,22 +1,22 @@
 {
  "date": "2026-12-11",
  "threshold": 3.0,
- "updated": "2026-12-11T17:17:20+00:00",
+ "updated": "2026-12-11T17:42:33+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 709.61,
-   "change_pct": 0.87
+   "price": 709.01,
+   "change_pct": 0.78
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 642.74,
-   "change_pct": 1.6
+   "price": 642.91,
+   "change_pct": 1.63
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.97,
-   "change_pct": 0.52
+   "price": 82.01,
+   "change_pct": 0.56
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 345.35,
+   "price": 346.08,
    "prev_close": 322.66,
-   "change_pct": 7.0,
+   "change_pct": 7.3,
    "trigger_change": 3.9,
-   "peak_change": 7.3,
+   "peak_change": 7.4,
    "first_seen": "2026-12-11T14:56:31+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 426.83,
-    "change_pct": 3.23
+    "price": 426.9,
+    "change_pct": 3.24
    },
    "chart": {
-    "ema8": 5.8,
-    "ema21": 5.7,
-    "sma50": 3.2,
-    "sma200": -5.9,
+    "ema8": 6.0,
+    "ema21": 5.9,
+    "sma50": 3.5,
+    "sma200": -5.7,
     "momentum": false
    },
    "headlines": [
@@ -99,9 +99,9 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 84.88,
+   "price": 84.29,
    "prev_close": 90.23,
-   "change_pct": -5.9,
+   "change_pct": -6.6,
    "trigger_change": -6.1,
    "peak_change": -7.7,
    "first_seen": "2026-12-11T14:56:31+00:00",
@@ -112,10 +112,10 @@
     "change_pct": 0.52
    },
    "chart": {
-    "ema8": -10.0,
-    "ema21": -19.4,
-    "sma50": -41.2,
-    "sma200": -52.7,
+    "ema8": -10.5,
+    "ema21": -19.9,
+    "sma50": -41.6,
+    "sma200": -53.1,
     "momentum": false
    },
    "headlines": [
@@ -174,7 +174,7 @@
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 683.82,
+   "price": 683.59,
    "prev_close": 649.34,
    "change_pct": 5.3,
    "trigger_change": 3.5,
@@ -183,11 +183,11 @@
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 111.33,
-    "change_pct": 1.64
+    "price": 111.64,
+    "change_pct": 1.93
    },
    "chart": {
-    "ema8": 4.9,
+    "ema8": 4.8,
     "ema21": 6.9,
     "sma50": 4.5,
     "sma200": 9.0,
@@ -249,23 +249,23 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 309.32,
+   "price": 309.83,
    "prev_close": 296.9,
-   "change_pct": 4.2,
+   "change_pct": 4.4,
    "trigger_change": 3.5,
    "peak_change": 5.0,
    "first_seen": "2026-12-11T16:17:02+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 426.83,
-    "change_pct": 3.23
+    "price": 426.9,
+    "change_pct": 3.24
    },
    "chart": {
-    "ema8": -2.4,
-    "ema21": -7.5,
-    "sma50": -19.8,
-    "sma200": -30.5,
+    "ema8": -2.3,
+    "ema21": -7.3,
+    "sma50": -19.7,
+    "sma200": -30.4,
     "momentum": false
    },
    "headlines": [
@@ -324,23 +324,23 @@
    "symbol": "MELI",
    "name": "MercadoLibre",
    "list": "watchlist",
-   "price": 1473.25,
+   "price": 1476.11,
    "prev_close": 1420.0,
-   "change_pct": 3.8,
+   "change_pct": 4.0,
    "trigger_change": 3.4,
    "peak_change": 4.4,
    "first_seen": "2026-12-11T15:36:49+00:00",
    "sector": {
     "etf": "XLY",
     "name": "Consumer discr.",
-    "price": 116.28,
-    "change_pct": 1.68
+    "price": 116.09,
+    "change_pct": 1.52
    },
    "chart": {
-    "ema8": 0.3,
-    "ema21": -1.5,
-    "sma50": -9.4,
-    "sma200": -15.0,
+    "ema8": 0.4,
+    "ema21": -1.4,
+    "sma50": -9.2,
+    "sma200": -14.9,
     "momentum": false
    },
    "headlines": [
@@ -396,89 +396,14 @@
    "brief": "2026-12-11-MELI"
   },
   {
-   "symbol": "AXON",
-   "name": "Axon",
-   "list": "watchlist",
-   "price": 398.98,
-   "prev_close": 385.31,
-   "change_pct": 3.5,
-   "trigger_change": 3.5,
-   "peak_change": 5.1,
-   "first_seen": "2026-12-11T14:56:31+00:00",
-   "sector": {
-    "etf": "XLI",
-    "name": "Industrials",
-    "price": 164.8,
-    "change_pct": 1.44
-   },
-   "chart": {
-    "ema8": 4.2,
-    "ema21": 8.9,
-    "sma50": 6.1,
-    "sma200": -12.7,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "Axon Enterprise to Exclude Dedrone Deployments From Outloook Without Shipment Timeline, BofA Securities Says",
-     "publisher": "marketscreener.com",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDZ4UWdkdnNlSGc5a0hERlhRWmdRZTg2ZE1hWWM2Z0JMdHcxTXd3eVRvUV9zR0NhQTJfb0NoX1Y4X1Y1aGRCN1JUZ3I1SUFPbjFMYUljSlpLNmE4QWVHSVhfVlVHYmlpRXd4OE5yNEVhNnJIWG1JbnQtZG5Rd0tKNDNtU2lPY0VVbXR4bnBaM0pfeHM2bzFtTk11azRocVBtR1RvVWhpb3FXMG9RWjBuNTFiSE9TTFRGZ19qenR3M3prdURrVjZram5VV3l3VUc0YVpKSUFHZVFHM2ZXb3l1NnNGRG9maTA?oc=5",
-     "time": "2026-12-11T15:44:50+00:00"
-    },
-    {
-     "title": "AXON Price Target Lowered to $630 by B of A Securities",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYUZHNTBXXzRTaGtCd2ZudlEzVllsT0h0N2ZEUzFrNlNNaGgwUklGLUw2ekNSdHFzZk9pTjRva2lMaUtSUjAzbE9xOUZUNVVPSnRHdUZ0ampvd1Q4ZFVKMUpkeUpONlMwZnVEYTAzOENtVHlmNjVMbU5rLVFMQXE5OWRoZEdoNnFFMmd3Z3VTSG8weGdVX3NV?oc=5",
-     "time": "2026-12-11T15:09:35+00:00"
-    },
-    {
-     "title": "Axon Enterprise (NASDAQ:AXON) Given New $630.00 Price Target at Bank of America",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT3dzQXQtVnpRd3Z2M0V0N056bnVianNfS01SSFVKZ29XUjdxelpoSXl4T0JFT1dXanJyQ0VySjUtcTdYNVFGT2ZTUUUwNnJxMmhqckN5QUJUekdDMVRub1FDM1FBSEg0X3h2VDBGX05QclZoNWVRMElnWlN1M2JWaVRNdU0xR0Y1dlpvVkxodzZtRmdYQTVBVFdVUEVCT3dKV1h0ZjhvaU5MZ0hIbGswQWIxMzM4M0ZneUpvaXhrX3RnZ2RtTnFvSzlCb1h6eDdBSUJF?oc=5",
-     "time": "2026-12-11T14:46:49+00:00"
-    },
-    {
-     "title": "Axon Enterprise vs. Synopsys: Which Stock Is a Better Buy for 2027?",
-     "publisher": "Nasdaq",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZDV5aWh2VEZxZTVrQnd1WU1wZnFvZXdWMWdUTTUwZGxKY0tzSF8xWnlDX1hCQ1BBZlM5LXR4dC0tam4xTEZVWkZaWm9yZFdXV3Ezb2NOOXF3cWM4QmJ4cE93dEZnOVBCX2RkRnFLTUpvQUNNbElJbU9kUWhyYlk2bTNTRTExWDdLWmFuMzBXbHA?oc=5",
-     "time": "2026-12-11T14:23:00+00:00"
-    },
-    {
-     "title": "New Analyst Forecast: $AXON Given $630 Price Target",
-     "publisher": "Quiver Quantitative",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenJXdmJUbWVIaVV6cWMzOXZ1N2xBMXB2NVBtazg0NGpPSVpOd1NkU0ZQNTRHYXlUaTFOaEpaaFFRenhzQVc5bEsxZzBOczE0T3k2YUp1WVFXZFhFYm5OazlLMHFEY1dHOUlkYmtuYnRfMFdNdFBrX1hSeHFjQ1pTdnNmN1RMYkg1VmRuSVUtcUxMLWxM?oc=5",
-     "time": "2026-12-11T14:21:00+00:00"
-    },
-    {
-     "title": "Axon Gains From Strength in Connected Devices Unit: Can It Sustain?",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMzlTTmdhdnh3NHpyRFhNTmxkMHZxRzRVdmluaFBVaEV2WUw5dXRKN1I3QW5GWVFlMWtrdFlYb3dQMlBxVXZOSmZxeUdLSm83TGVmZ3liRllyZnNrZFY5Q2VoSE04VllMYWZVdHk1X3pSYkE2ZlluSk1OUnM2amRFZDhvUTBCS2tIZmw4R1JqR1drNGxNd0VmdXNqVDRKVnRvNnVja0t5UTEtT3c1a2JsUzlUX2Zva3ZjcmdvTnh3?oc=5",
-     "time": "2026-12-11T13:44:00+00:00"
-    },
-    {
-     "title": "Axon Enterprise (NASDAQ:AXON) Stock Picked Up by Analysts at Canaccord Genuity Group",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUFpQWmlyN01XVXpwakl3QWZZMERRRWp3TzM5Y1JjUFVOS0FtcGc5RmhOMU5LZ3AwcDJ3eUpwNmwxNndENEtmRGdPMnczVUo3ckVIaGJ0TjVYMTRCdTFmWWJpUHRnc2c2SFp0cGlHeUk1el9UYWlyUFV3SXBZMlBnRzBHREt3VjVFdUtVSXZ2R3hLeHh2dmgzQ05xb1dha1FtNGtiZnlFZlFTU0lqRUZUaVJWelg2cjVXTjhNYnY1clpoeHRyY2Y5bEpjRkxVZjBGNWc0UnQ4UWx5LWxZ?oc=5",
-     "time": "2026-12-11T13:28:21+00:00"
-    },
-    {
-     "title": "BofA Securities Adjusts Axon Enterprise Price Target to $630 From $700, Maintains Buy Rating",
-     "publisher": "marketscreener.com",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjdQWnk2dk5OeTFQZ0JaQm8wUG1lcDBIV05GRHA1S0dELWRIaHFwR3JDSW1SdFB0RG1BUFBoZVVRbTVVQjFhb2R6RVZuaF9faXQzSjJkRW85TDhUWjE2ei1xbnVLa2NSM29rUHozTHlRV21ub3lJLW1PTDVNdDkyNFV6S2FLaXVERFlvZFVwRkFiZFRaWloxX1RNZklkNFFYM1lvUVZtRGhMUWVZNWM4SndjSDgwWHRmMXR1TV9OeGl3WkhucktYMFJSWldmVi13MUxERlM3aVladw?oc=5",
-     "time": "2026-12-11T13:21:12+00:00"
-    }
-   ],
-   "brief": "2026-12-11-AXON"
-  },
-  {
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 77.13,
+   "price": 76.86,
    "prev_close": 79.95,
-   "change_pct": -3.5,
+   "change_pct": -3.9,
    "trigger_change": -3.2,
-   "peak_change": -3.5,
+   "peak_change": -3.9,
    "first_seen": "2026-12-11T15:21:37+00:00",
    "sector": {
     "etf": "IGV",
@@ -487,10 +412,10 @@
     "change_pct": 0.52
    },
    "chart": {
-    "ema8": -7.6,
-    "ema21": -15.6,
-    "sma50": -32.3,
-    "sma200": -31.2,
+    "ema8": -7.9,
+    "ema21": -15.9,
+    "sma50": -32.5,
+    "sma200": -31.4,
     "momentum": false
    },
    "headlines": [
@@ -546,12 +471,162 @@
    "brief": "2026-12-11-NOW"
   },
   {
+   "symbol": "NFLX",
+   "name": "Netflix",
+   "list": "portfolio",
+   "price": 62.33,
+   "prev_close": 59.99,
+   "change_pct": 3.9,
+   "trigger_change": 3.9,
+   "peak_change": 3.9,
+   "first_seen": "2026-12-11T17:42:33+00:00",
+   "sector": {
+    "etf": "XLC",
+    "name": "Communication",
+    "price": 111.64,
+    "change_pct": 1.93
+   },
+   "chart": {
+    "ema8": 3.4,
+    "ema21": 2.6,
+    "sma50": -2.3,
+    "sma200": -20.7,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Sports shocker: Netflix may have the next two Men's World Cups behind a paywall (NFLX:NASDAQ)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVFNpdTczb0pEOXM1eUMzVlFwczl4dVV4cGRrZjVnZWU2SkJKc0Y3ZEMwSWR5SldBMzFJZFhnZWdZRTh4c1YwcjY2NzEzRERoNGVBeGo4U1pNWkJMWi1KbFNGTjFMaHJRRVpQM0pZVDRDNDdjd3FxMFNEZTYtWUt4VWxRNmZSbm9Zcl9lVEI1WG1WNlo0Zi04UDUxM0xuaF9weW4taDdrNmVzRDBpcGxabWwxVzhUQQ?oc=5",
+     "time": "2026-12-11T16:51:56+00:00"
+    },
+    {
+     "title": "Netflix Stock Is Down 36%. Here Are 5 Reasons 2027 Could Be Better.",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQblc2MVdCNU5wbUdWU1ZHZlRmRlFlRmxDT296VE9Fc3MwVmdFbGlWT1lOemx3M3N1MU5tbE9sRzlRV1RqM0hhYUlhQ2pOOHJIOHZ6NkJkZWNzcXRIbllfbzdpQTVfNHJRM2ZlMnlWQ2dmalo0RW9Dc0lOTHVibmRBa2h5d3d3LUpEdmdDNjhDS2hiZkgyam51UG96MDVpS21yVjBKTFh5MHZkRTg?oc=5",
+     "time": "2026-12-11T16:48:02+00:00"
+    },
+    {
+     "title": "Netflix Slips as Piper Sandler Cuts Rating and Price Target",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR2d1aUF0dkJWbVNKT3NYYVJqUEIyVHZBMWVMelUtdDZqeVYwdUs1eEQwYjQ4dHZSWjNQbHllX3VsVVpxWXV6TksxNkl0Qm1OQjVKUzVjMWQxQTdVWHdic0ZnT1plVG1veDB5a1EtZk9iRDBRWlRnWm9TOHVWd0lEeFcyRlA3TGlNbF9ERGcyTTUxMjVOYlptWnJlTzBidi1IaTdJT2E2SjNncEZkVEpHNzRSRDhReFhuQlM0?oc=5",
+     "time": "2026-12-11T15:55:01+00:00"
+    },
+    {
+     "title": "Netflix Stock Downgraded As Viewer Engagement Wanes",
+     "publisher": "Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWmpHM01SZEs0bzZpQ3BWUGVCR3p4bkxiQmxjRFpPbV9NSVZJdzlQdmo3SkZBTmo3dnotazJWMDZzUG5UXzBRR3dPZzFKUF9DVVIwWVRJMDJhbG5LOTg0cWV1UnlLQXlsNnE1eS1rY3RRNklpbUhjSllFd0JaYmdZRmx1OWtvbjdwX01EaGRqdlNQbGRYYXc?oc=5",
+     "time": "2026-12-11T15:42:00+00:00"
+    },
+    {
+     "title": "Piper Sandler downgrades Netflix to Neutral, cuts PT to $70 (NFLX:NASDAQ)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWW84WkN1MTNTbEFkbENDQ19UZUhwN3U3RjRMMUEzT3U2dlhCX292Vmw2am0wcHk0WGJOMUljTHUwX1FPY2JsUzJHSmVvWUF4RlVYektrWmc1ckNDQTBRTXhZbVhwS0tFbmhscGtmN2lsTXNhdHVYRDQtRGVUaWlXRGp5aVhRY21OSE53elZzb3hRWjgtWmxfV2F4dw?oc=5",
+     "time": "2026-12-11T14:39:07+00:00"
+    },
+    {
+     "title": "Netflix Subscribers Stuck Around After Its Latest Price Hike. Is the Stock Finally a Buy?",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaVJUc3FDQ0h0LUJTTDRhekZBUXVhVEZ2WjdpdFZ1VFpsM0JQcTlsTVpJN1BxbXM4c3dkNDliaFF0emJINm5wNDNWTlJKblVDZTd2VHpFbHZteG0tR09YOVFZdEZwVFlZbUFINTBFZVRwQld4RWhlbEZFNkdZdUF5TkowM01LbTk0WXR4ZXNwZTN4Vjk5dHpyQnE0dXhlU1NkSHRJT3RUWGNpcXBFalRkN1J2Vm1jVnRncy1FTVZfRkh4OTVvVWFuOURxTQ?oc=5",
+     "time": "2026-12-11T14:17:00+00:00"
+    },
+    {
+     "title": "Is Wall Street Underpricing Netflix Stock?",
+     "publisher": "Trefis",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdkdGOXNXTkh0UlU0eHBjZC1vS3BYVmswWElnU25JX2dlNWo2b2xXM0hfWnRubDk1TlVUaEdzT1pBVFk2bUl1TGloWC1OSzZjWVZuMGxXenNoUWxrSGNDVjQtRWpZM1AzeFdlMThUelRIeXFKNnpVT0ZVeTROQklZRUZtSWlidlhJQ0kwOUk5RFpmN3VrZmJLQXQzNk11Uk9sZFZIMg?oc=5",
+     "time": "2026-12-11T13:37:23+00:00"
+    },
+    {
+     "title": "Netflix downgraded by Piper Sandler with a new price target",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaHhpNklfeEFrVkJMd1Q4WVJiRlJqUDdoQ05CaUU5bUpHUHgxZVBWZ0JQR21qdC12bHdHRDF6a3lvMlpxbHBPbEZud084dk84VnYyUnFiTE5qOF92ZjFSUzUzQ0xWNGZiUDQ2VFdMVlBJLXUyRTZYbThhNGFGRlAxMmc5aEF0Q0lBTTVwdUVENHRrZnZkdTVjYTBtTFdUQXBfSWY4MA?oc=5",
+     "time": "2026-12-11T12:48:00+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "AXON",
+   "name": "Axon",
+   "list": "watchlist",
+   "price": 396.2,
+   "prev_close": 385.31,
+   "change_pct": 2.8,
+   "trigger_change": 3.5,
+   "peak_change": 5.1,
+   "first_seen": "2026-12-11T14:56:31+00:00",
+   "sector": {
+    "etf": "XLI",
+    "name": "Industrials",
+    "price": 164.66,
+    "change_pct": 1.35
+   },
+   "chart": {
+    "ema8": 3.6,
+    "ema21": 8.2,
+    "sma50": 5.4,
+    "sma200": -13.3,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Axon Enterprise to Exclude Dedrone Deployments From Outloook Without Shipment Timeline, BofA Securities Says",
+     "publisher": "marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUDZ4UWdkdnNlSGc5a0hERlhRWmdRZTg2ZE1hWWM2Z0JMdHcxTXd3eVRvUV9zR0NhQTJfb0NoX1Y4X1Y1aGRCN1JUZ3I1SUFPbjFMYUljSlpLNmE4QWVHSVhfVlVHYmlpRXd4OE5yNEVhNnJIWG1JbnQtZG5Rd0tKNDNtU2lPY0VVbXR4bnBaM0pfeHM2bzFtTk11azRocVBtR1RvVWhpb3FXMG9RWjBuNTFiSE9TTFRGZ19qenR3M3prdURrVjZram5VV3l3VUc0YVpKSUFHZVFHM2ZXb3l1NnNGRG9maTA?oc=5",
+     "time": "2026-12-11T15:44:50+00:00"
+    },
+    {
+     "title": "AXON Price Target Lowered to $630 by B of A Securities",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYUZHNTBXXzRTaGtCd2ZudlEzVllsT0h0N2ZEUzFrNlNNaGgwUklGLUw2ekNSdHFzZk9pTjRva2lMaUtSUjAzbE9xOUZUNVVPSnRHdUZ0ampvd1Q4ZFVKMUpkeUpONlMwZnVEYTAzOENtVHlmNjVMbU5rLVFMQXE5OWRoZEdoNnFFMmd3Z3VTSG8weGdVX3NV?oc=5",
+     "time": "2026-12-11T15:09:35+00:00"
+    },
+    {
+     "title": "Axon Enterprise (NASDAQ:AXON) Given New $630.00 Price Target at Bank of America",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT3dzQXQtVnpRd3Z2M0V0N056bnVianNfS01SSFVKZ29XUjdxelpoSXl4T0JFT1dXanJyQ0VySjUtcTdYNVFGT2ZTUUUwNnJxMmhqckN5QUJUekdDMVRub1FDM1FBSEg0X3h2VDBGX05QclZoNWVRMElnWlN1M2JWaVRNdU0xR0Y1dlpvVkxodzZtRmdYQTVBVFdVUEVCT3dKV1h0ZjhvaU5MZ0hIbGswQWIxMzM4M0ZneUpvaXhrX3RnZ2RtTnFvSzlCb1h6eDdBSUJF?oc=5",
+     "time": "2026-12-11T14:46:49+00:00"
+    },
+    {
+     "title": "Axon Enterprise vs. Synopsys: Which Stock Is a Better Buy for 2027?",
+     "publisher": "Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZDV5aWh2VEZxZTVrQnd1WU1wZnFvZXdWMWdUTTUwZGxKY0tzSF8xWnlDX1hCQ1BBZlM5LXR4dC0tam4xTEZVWkZaWm9yZFdXV3Ezb2NOOXF3cWM4QmJ4cE93dEZnOVBCX2RkRnFLTUpvQUNNbElJbU9kUWhyYlk2bTNTRTExWDdLWmFuMzBXbHA?oc=5",
+     "time": "2026-12-11T14:23:00+00:00"
+    },
+    {
+     "title": "New Analyst Forecast: $AXON Given $630 Price Target",
+     "publisher": "Quiver Quantitative",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenJXdmJUbWVIaVV6cWMzOXZ1N2xBMXB2NVBtazg0NGpPSVpOd1NkU0ZQNTRHYXlUaTFOaEpaaFFRenhzQVc5bEsxZzBOczE0T3k2YUp1WVFXZFhFYm5OazlLMHFEY1dHOUlkYmtuYnRfMFdNdFBrX1hSeHFjQ1pTdnNmN1RMYkg1VmRuSVUtcUxMLWxM?oc=5",
+     "time": "2026-12-11T14:21:00+00:00"
+    },
+    {
+     "title": "Axon Gains From Strength in Connected Devices Unit: Can It Sustain?",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMzlTTmdhdnh3NHpyRFhNTmxkMHZxRzRVdmluaFBVaEV2WUw5dXRKN1I3QW5GWVFlMWtrdFlYb3dQMlBxVXZOSmZxeUdLSm83TGVmZ3liRllyZnNrZFY5Q2VoSE04VllMYWZVdHk1X3pSYkE2ZlluSk1OUnM2amRFZDhvUTBCS2tIZmw4R1JqR1drNGxNd0VmdXNqVDRKVnRvNnVja0t5UTEtT3c1a2JsUzlUX2Zva3ZjcmdvTnh3?oc=5",
+     "time": "2026-12-11T13:44:00+00:00"
+    },
+    {
+     "title": "Axon Enterprise (NASDAQ:AXON) Stock Picked Up by Analysts at Canaccord Genuity Group",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUFpQWmlyN01XVXpwakl3QWZZMERRRWp3TzM5Y1JjUFVOS0FtcGc5RmhOMU5LZ3AwcDJ3eUpwNmwxNndENEtmRGdPMnczVUo3ckVIaGJ0TjVYMTRCdTFmWWJpUHRnc2c2SFp0cGlHeUk1el9UYWlyUFV3SXBZMlBnRzBHREt3VjVFdUtVSXZ2R3hLeHh2dmgzQ05xb1dha1FtNGtiZnlFZlFTU0lqRUZUaVJWelg2cjVXTjhNYnY1clpoeHRyY2Y5bEpjRkxVZjBGNWc0UnQ4UWx5LWxZ?oc=5",
+     "time": "2026-12-11T13:28:21+00:00"
+    },
+    {
+     "title": "BofA Securities Adjusts Axon Enterprise Price Target to $630 From $700, Maintains Buy Rating",
+     "publisher": "marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjdQWnk2dk5OeTFQZ0JaQm8wUG1lcDBIV05GRHA1S0dELWRIaHFwR3JDSW1SdFB0RG1BUFBoZVVRbTVVQjFhb2R6RVZuaF9faXQzSjJkRW85TDhUWjE2ei1xbnVLa2NSM29rUHozTHlRV21ub3lJLW1PTDVNdDkyNFV6S2FLaXVERFlvZFVwRkFiZFRaWloxX1RNZklkNFFYM1lvUVZtRGhMUWVZNWM4SndjSDgwWHRmMXR1TV9OeGl3WkhucktYMFJSWldmVi13MUxERlM3aVladw?oc=5",
+     "time": "2026-12-11T13:21:12+00:00"
+    }
+   ],
+   "brief": "2026-12-11-AXON"
+  },
+  {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 447.51,
+   "price": 447.96,
    "prev_close": 438.37,
-   "change_pct": 2.1,
+   "change_pct": 2.2,
    "trigger_change": 3.2,
    "peak_change": 3.2,
    "first_seen": "2026-12-11T16:32:03+00:00",
@@ -562,10 +637,10 @@
     "change_pct": 0.52
    },
    "chart": {
-    "ema8": 5.4,
-    "ema21": 12.3,
-    "sma50": 33.3,
-    "sma200": 10.7,
+    "ema8": 5.5,
+    "ema21": 12.4,
+    "sma50": 33.4,
+    "sma200": 10.8,
     "momentum": true
    },
    "headlines": [
