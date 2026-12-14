@@ -1,22 +1,22 @@
 {
  "date": "2026-12-14",
  "threshold": 3.0,
- "updated": "2026-12-14T17:34:21+00:00",
+ "updated": "2026-12-14T17:39:22+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 700.22,
-   "change_pct": -0.72
+   "price": 701.33,
+   "change_pct": -0.56
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 635.75,
-   "change_pct": -0.75
+   "price": 637.04,
+   "change_pct": -0.55
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 82.27,
-   "change_pct": 0.59
+   "price": 82.32,
+   "change_pct": 0.66
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "NFLX",
    "name": "Netflix",
    "list": "portfolio",
-   "price": 58.95,
+   "price": 59.15,
    "prev_close": 61.89,
-   "change_pct": -4.8,
+   "change_pct": -4.4,
    "trigger_change": -3.2,
    "peak_change": -4.8,
    "first_seen": "2026-12-14T15:13:10+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 109.03,
-    "change_pct": -1.76
+    "price": 109.25,
+    "change_pct": -1.56
    },
    "chart": {
-    "ema8": -1.6,
-    "ema21": -2.6,
-    "sma50": -7.4,
-    "sma200": -24.8,
+    "ema8": -1.3,
+    "ema21": -2.3,
+    "sma50": -7.1,
+    "sma200": -24.5,
     "momentum": false
    },
    "headlines": [
@@ -96,101 +96,26 @@
    "brief": "2026-12-14-NFLX"
   },
   {
-   "symbol": "APP",
-   "name": "AppLovin",
-   "list": "portfolio",
-   "price": 430.29,
-   "prev_close": 448.53,
-   "change_pct": -4.1,
-   "trigger_change": -3.2,
-   "peak_change": -4.6,
-   "first_seen": "2026-12-14T15:58:34+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 96.54,
-    "change_pct": -0.57
-   },
-   "chart": {
-    "ema8": 1.0,
-    "ema21": 7.2,
-    "sma50": 27.0,
-    "sma200": 6.5,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "453.50 AppLovin Corporation (APP) Stock Price | APPUSDT Live Market Data and Trading",
-     "publisher": "WEEX",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYeDdlbmJzZy1JZVJEcTR2YkdLdnd4UHllTEVhRHdwbEIxS3ZrNVphR0R1YU9KTVNvQ3g5MUhrU0ZxTWwwNnZrTVY4d0E?oc=5",
-     "time": "2026-12-14T14:43:06+00:00"
-    },
-    {
-     "title": "Brighthouse Financial's $4.1 Billion Deal Is Dead, but Buyers Are Still Circling",
-     "publisher": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUFVra3kwRF9HVVlSNmVSOVByMFpVM1UzSkxJelF6N2lORXNNR1Yzb0s4WkJ0TGdlbU51OE1XWnFUUHdXRzRPQ0pRenlZbDdkMlFrTjl2LTVTd2puV1lyNmo4cFZKa3hlTXlqa09jNXktZWRZd1k3eEJZMTZTQnl4YzJsaFpFcmh1VWtTMjhKZGk4dFJ3RzZHQi1iRjU0QmdBRnFDSEx4dkUwaTBRcWxWVVVRLUQ0NEhFOGo4TGgwOGJ6QW5rX00xQm1zM3pjeDQ?oc=5",
-     "time": "2026-12-14T13:06:46+00:00"
-    },
-    {
-     "title": "AppLovin stock gets JPMorgan upgrade on AXON expansion case",
-     "publisher": "ad-hoc-news.de",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19mR0F5V3FyckVLbTFPeDJuU1ZZYXhPbGVZc3U3ZlFZTGM3X1RvR2lKQ0IyaDVxbkVVWW9MZlZvU0ZUOS1Wa256cHRLdGxWaE8yYmlfdy1iUEQ5d0FHa3FJN1M3NnRCSHdfdEdhR1ozd2RFa0s3aWJyaUtOU3lQdmhWcmxYTFlULWdmb0RzOWpYWHlLTXoySHZYUXBsRnUzOEx1WGRVOVNONm1BY0FLRmdiTGtVaVNCNl8xOExMQQ?oc=5",
-     "time": "2026-12-14T11:55:45+00:00"
-    },
-    {
-     "title": "How Far Can APP Stock Fall Next Year?",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUkYyVl9XSTlYMkhLUi1JR0xCbmQ3ajVqZUwyVV9URllFRUN5YVJKTDh1NXlFTEN1aUJGY2llZXJoR2xBM3JVN3ZEcnozclhxZ09SRU85QkZUcDAtNm1jWFBGaVUtRm02cGx3WkdNNE1tUXlzVjlPV2xhejZjb2ZhU2RYdXBvTWExZ1FHYmtRSWR5d3c?oc=5",
-     "time": "2026-12-14T11:02:58+00:00"
-    },
-    {
-     "title": "Can App stock\u2019s 2.32% gain clear $453.82 daily upper Bollinger band with MACD still mixed?",
-     "publisher": "The Cryptonomist",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vcDFEOWMwdkluSkVaQlhYbFhuMjlqVVhyZld5M0VpVkFwdzFfQVFSbTFMQU40blNpZEotSVhjZ3gxUEl3Y3FJQTVhQWpnYzh2bmFNRDVMZ0x3a0JId21RcVBVeUJYQzJzWHplaVNLampqWUhteUZ4Wm91TnM?oc=5",
-     "time": "2026-12-14T11:00:39+00:00"
-    },
-    {
-     "title": "Jabil Likely To Report Higher Q1 Earnings; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call",
-     "publisher": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQ3BXRGF3M0Joc0tUZFRoQ2hqR1JUdFM3SElYQ1pDRUYxRzMxWTVHYnhzbWFVRUtzcjE2VFpTZG8ydXRqVElxZEl0c1BOeEtYOVhocHBlX2ktRGVMWkFiWmFDYV9WVWkxanZ5UHktVGtuWmJuS0k4bmd0ZGZkTXJ2WHZCZnJ4RXlPSzN4c0tVdGRUQWNGSm1pOExtVk5mVksyd0RObmxKaldZS2dCWk02ay0tbkJLWWcyZ0dWWjhhTXpaaUxGM2gxdjhpbmZMN1Z5OU52Qk9qTzdycm9VVEN3cjM5QzFsU2J0ZElDQ0pkelJENk5MUDBlaWxB?oc=5",
-     "time": "2026-12-14T10:45:27+00:00"
-    },
-    {
-     "title": "Applovin (APP) Stock Forum and Discussion",
-     "publisher": "Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPUnpiX2pBd0FPSlE0a3BSWU9tNW90S0RtVVFNZkFJR3RQR3NmRzNCb1FDbnpfUEpzRjZWVDJ1SkJCYWEwYXBFQ3RmZjh6VDJPOHAzWUxWNGd2clA1ekJkX0lHVFVuSnUtWXVvV3VTMWRuYzR4dlp6OVlzUmVGTWxmUjlDTFlHT1lQOWNubWRJWTdROTlvY0ltTFJFdDg3S0h6YXB6a0NHcjI2MEdRTjFCdzlRSS1hY1BoMkN4eXlNOEFienQ4aTRtcXRoS1NpNFhBN2dZdXBTOXJLUUszX1hIU1ZTdGtrV1NIbjRfNGtiSXZITVphNjd3RlI0d1dWY0drc0RCanViTFNjSGVqY3ZYQkh4NHNIZG4ycEp5bS04bHhJbmd2TWszd3VRTlptNkp1ZjFXMHNR?oc=5",
-     "time": "2026-12-14T10:04:46+00:00"
-    },
-    {
-     "title": "Nordson Gears Up For Q4 Print; Here Are The Recent Forecast Changes From Wall Street's Most Accurate Analysts",
-     "publisher": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTVlpSGxrNTFWU2NMOG5VUVkxOEN3bnVCTGtuV2RDREwzWFZvOHBfLWJoRnc3dmt0WHJPd1Z3V3kxOEhyelU3Vm5BZkNqTlMxeUU4RmpITE5PM3l2REctUnI2Sm1HX1F6US1FQVJDYXB3R1drdzB3QlJQdW95S0ZEaXhnX2pmcEdFNW84SzEza2lvMFUxcW5raDl5dHVmSTFTNGoyYVh4VC1GYXR6Wk1TdUlTOXprdHl4d2llS081MHdaOU5zYUpDNjFVY1Q5Mlp1aFQ2X3dvVUg0cERSWGpVRjgwSXhnUGJFVkY3R3U2N0ZGdWJrX0pz?oc=5",
-     "time": "2026-12-14T10:04:44+00:00"
-    }
-   ],
-   "brief": "2026-12-14-APP"
-  },
-  {
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 661.34,
+   "price": 662.76,
    "prev_close": 687.34,
-   "change_pct": -3.8,
+   "change_pct": -3.6,
    "trigger_change": -3.5,
    "peak_change": -4.2,
    "first_seen": "2026-12-14T17:24:14+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 109.03,
-    "change_pct": -1.76
+    "price": 109.25,
+    "change_pct": -1.56
    },
    "chart": {
-    "ema8": 1.0,
-    "ema21": 3.1,
-    "sma50": 1.3,
-    "sma200": 5.4,
+    "ema8": 1.2,
+    "ema21": 3.3,
+    "sma50": 1.5,
+    "sma200": 5.6,
     "momentum": true
    },
    "headlines": [
@@ -246,26 +171,101 @@
    "brief": null
   },
   {
+   "symbol": "APP",
+   "name": "AppLovin",
+   "list": "portfolio",
+   "price": 432.61,
+   "prev_close": 448.53,
+   "change_pct": -3.5,
+   "trigger_change": -3.2,
+   "peak_change": -4.6,
+   "first_seen": "2026-12-14T15:58:34+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 96.79,
+    "change_pct": -0.31
+   },
+   "chart": {
+    "ema8": 1.4,
+    "ema21": 7.7,
+    "sma50": 27.6,
+    "sma200": 7.0,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "453.50 AppLovin Corporation (APP) Stock Price | APPUSDT Live Market Data and Trading",
+     "publisher": "WEEX",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYeDdlbmJzZy1JZVJEcTR2YkdLdnd4UHllTEVhRHdwbEIxS3ZrNVphR0R1YU9KTVNvQ3g5MUhrU0ZxTWwwNnZrTVY4d0E?oc=5",
+     "time": "2026-12-14T14:43:06+00:00"
+    },
+    {
+     "title": "Brighthouse Financial's $4.1 Billion Deal Is Dead, but Buyers Are Still Circling",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUFVra3kwRF9HVVlSNmVSOVByMFpVM1UzSkxJelF6N2lORXNNR1Yzb0s4WkJ0TGdlbU51OE1XWnFUUHdXRzRPQ0pRenlZbDdkMlFrTjl2LTVTd2puV1lyNmo4cFZKa3hlTXlqa09jNXktZWRZd1k3eEJZMTZTQnl4YzJsaFpFcmh1VWtTMjhKZGk4dFJ3RzZHQi1iRjU0QmdBRnFDSEx4dkUwaTBRcWxWVVVRLUQ0NEhFOGo4TGgwOGJ6QW5rX00xQm1zM3pjeDQ?oc=5",
+     "time": "2026-12-14T13:06:46+00:00"
+    },
+    {
+     "title": "AppLovin stock gets JPMorgan upgrade on AXON expansion case",
+     "publisher": "ad-hoc-news.de",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19mR0F5V3FyckVLbTFPeDJuU1ZZYXhPbGVZc3U3ZlFZTGM3X1RvR2lKQ0IyaDVxbkVVWW9MZlZvU0ZUOS1Wa256cHRLdGxWaE8yYmlfdy1iUEQ5d0FHa3FJN1M3NnRCSHdfdEdhR1ozd2RFa0s3aWJyaUtOU3lQdmhWcmxYTFlULWdmb0RzOWpYWHlLTXoySHZYUXBsRnUzOEx1WGRVOVNONm1BY0FLRmdiTGtVaVNCNl8xOExMQQ?oc=5",
+     "time": "2026-12-14T11:55:45+00:00"
+    },
+    {
+     "title": "How Far Can APP Stock Fall Next Year?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUkYyVl9XSTlYMkhLUi1JR0xCbmQ3ajVqZUwyVV9URllFRUN5YVJKTDh1NXlFTEN1aUJGY2llZXJoR2xBM3JVN3ZEcnozclhxZ09SRU85QkZUcDAtNm1jWFBGaVUtRm02cGx3WkdNNE1tUXlzVjlPV2xhejZjb2ZhU2RYdXBvTWExZ1FHYmtRSWR5d3c?oc=5",
+     "time": "2026-12-14T11:02:58+00:00"
+    },
+    {
+     "title": "Can App stock\u2019s 2.32% gain clear $453.82 daily upper Bollinger band with MACD still mixed?",
+     "publisher": "The Cryptonomist",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vcDFEOWMwdkluSkVaQlhYbFhuMjlqVVhyZld5M0VpVkFwdzFfQVFSbTFMQU40blNpZEotSVhjZ3gxUEl3Y3FJQTVhQWpnYzh2bmFNRDVMZ0x3a0JId21RcVBVeUJYQzJzWHplaVNLampqWUhteUZ4Wm91TnM?oc=5",
+     "time": "2026-12-14T11:00:39+00:00"
+    },
+    {
+     "title": "Jabil Likely To Report Higher Q1 Earnings; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQ3BXRGF3M0Joc0tUZFRoQ2hqR1JUdFM3SElYQ1pDRUYxRzMxWTVHYnhzbWFVRUtzcjE2VFpTZG8ydXRqVElxZEl0c1BOeEtYOVhocHBlX2ktRGVMWkFiWmFDYV9WVWkxanZ5UHktVGtuWmJuS0k4bmd0ZGZkTXJ2WHZCZnJ4RXlPSzN4c0tVdGRUQWNGSm1pOExtVk5mVksyd0RObmxKaldZS2dCWk02ay0tbkJLWWcyZ0dWWjhhTXpaaUxGM2gxdjhpbmZMN1Z5OU52Qk9qTzdycm9VVEN3cjM5QzFsU2J0ZElDQ0pkelJENk5MUDBlaWxB?oc=5",
+     "time": "2026-12-14T10:45:27+00:00"
+    },
+    {
+     "title": "Applovin (APP) Stock Forum and Discussion",
+     "publisher": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPUnpiX2pBd0FPSlE0a3BSWU9tNW90S0RtVVFNZkFJR3RQR3NmRzNCb1FDbnpfUEpzRjZWVDJ1SkJCYWEwYXBFQ3RmZjh6VDJPOHAzWUxWNGd2clA1ekJkX0lHVFVuSnUtWXVvV3VTMWRuYzR4dlp6OVlzUmVGTWxmUjlDTFlHT1lQOWNubWRJWTdROTlvY0ltTFJFdDg3S0h6YXB6a0NHcjI2MEdRTjFCdzlRSS1hY1BoMkN4eXlNOEFienQ4aTRtcXRoS1NpNFhBN2dZdXBTOXJLUUszX1hIU1ZTdGtrV1NIbjRfNGtiSXZITVphNjd3RlI0d1dWY0drc0RCanViTFNjSGVqY3ZYQkh4NHNIZG4ycEp5bS04bHhJbmd2TWszd3VRTlptNkp1ZjFXMHNR?oc=5",
+     "time": "2026-12-14T10:04:46+00:00"
+    },
+    {
+     "title": "Nordson Gears Up For Q4 Print; Here Are The Recent Forecast Changes From Wall Street's Most Accurate Analysts",
+     "publisher": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTVlpSGxrNTFWU2NMOG5VUVkxOEN3bnVCTGtuV2RDREwzWFZvOHBfLWJoRnc3dmt0WHJPd1Z3V3kxOEhyelU3Vm5BZkNqTlMxeUU4RmpITE5PM3l2REctUnI2Sm1HX1F6US1FQVJDYXB3R1drdzB3QlJQdW95S0ZEaXhnX2pmcEdFNW84SzEza2lvMFUxcW5raDl5dHVmSTFTNGoyYVh4VC1GYXR6Wk1TdUlTOXprdHl4d2llS081MHdaOU5zYUpDNjFVY1Q5Mlp1aFQ2X3dvVUg0cERSWGpVRjgwSXhnUGJFVkY3R3U2N0ZGdWJrX0pz?oc=5",
+     "time": "2026-12-14T10:04:44+00:00"
+    }
+   ],
+   "brief": "2026-12-14-APP"
+  },
+  {
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 298.95,
+   "price": 300.77,
    "prev_close": 309.87,
-   "change_pct": -3.5,
+   "change_pct": -2.9,
    "trigger_change": -3.1,
    "peak_change": -4.1,
    "first_seen": "2026-12-14T16:53:56+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 420.42,
-    "change_pct": -1.55
+    "price": 421.4,
+    "change_pct": -1.32
    },
    "chart": {
-    "ema8": -4.5,
-    "ema21": -9.7,
-    "sma50": -21.5,
-    "sma200": -32.7,
+    "ema8": -4.1,
+    "ema21": -9.2,
+    "sma50": -21.1,
+    "sma200": -32.3,
     "momentum": false
    },
    "headlines": [
@@ -324,22 +324,22 @@
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 77.3,
+   "price": 77.36,
    "prev_close": 75.55,
-   "change_pct": 2.3,
+   "change_pct": 2.4,
    "trigger_change": 3.1,
    "peak_change": -5.5,
    "first_seen": "2026-12-14T15:28:14+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 96.54,
-    "change_pct": -0.57
+    "price": 96.79,
+    "change_pct": -0.31
    },
    "chart": {
-    "ema8": -5.6,
-    "ema21": -14.1,
-    "sma50": -31.5,
+    "ema8": -5.5,
+    "ema21": -14.0,
+    "sma50": -31.4,
     "sma200": -30.9,
     "momentum": false
    },
@@ -399,7 +399,7 @@
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 192.54,
+   "price": 192.56,
    "prev_close": 189.56,
    "change_pct": 1.6,
    "trigger_change": 4.9,
@@ -408,8 +408,8 @@
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 420.42,
-    "change_pct": -1.55
+    "price": 421.4,
+    "change_pct": -1.32
    },
    "chart": {
     "ema8": 0.7,
@@ -474,23 +474,23 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 353.59,
+   "price": 354.59,
    "prev_close": 350.8,
-   "change_pct": 0.8,
+   "change_pct": 1.1,
    "trigger_change": 3.3,
    "peak_change": 8.7,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 420.42,
-    "change_pct": -1.55
+    "price": 421.4,
+    "change_pct": -1.32
    },
    "chart": {
-    "ema8": 6.1,
-    "ema21": 7.3,
-    "sma50": 5.7,
-    "sma200": -3.7,
+    "ema8": 6.3,
+    "ema21": 7.6,
+    "sma50": 6.0,
+    "sma200": -3.4,
     "momentum": true
    },
    "headlines": [
@@ -546,101 +546,26 @@
    "brief": "2026-12-14-AVGO"
   },
   {
-   "symbol": "AXON",
-   "name": "Axon",
-   "list": "watchlist",
-   "price": 392.62,
-   "prev_close": 394.08,
-   "change_pct": -0.4,
-   "trigger_change": 3.5,
-   "peak_change": 3.8,
-   "first_seen": "2026-12-14T14:57:12+00:00",
-   "sector": {
-    "etf": "XLI",
-    "name": "Industrials",
-    "price": 162.57,
-    "change_pct": -0.59
-   },
-   "chart": {
-    "ema8": 2.2,
-    "ema21": 6.6,
-    "sma50": 4.6,
-    "sma200": -13.9,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "AXON Stock Declines 28.5% in the Past Year: Exit Now or Stay Put?",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkxQcXBGY3JvT1lSNXFMa0JtUExweVNmRHAtNEQ1M0JBRmQ5aW1DTlpZNHJqWEJVOFZWOWRWTE9xV01yM1lTYThMUUdjaUZmYVZ4ZXBJTUZpOFpiY0ViVkMwd0lLbmpYa3J5MWp1WG5HX0xqZEMxWlVyMEo0NXU4UW1yVWVYd0RrZ2hfSVlNZ3lIY0E?oc=5",
-     "time": "2026-12-14T14:54:00+00:00"
-    },
-    {
-     "title": "Axon Enterprise stock rating reiterated by TD Cowen after bull/bear dinner",
-     "publisher": "Investing.com India",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVTY2NDRXREozZ043c3J4WGRXbTl4a0hSaG9uWXE0V2E4ZHRCeTlsUWs3X3dyNVFGTzBETjRTN1NLX2pocS1Hc3gwbURfZ2ZpZTF3MU51dzlmVS1xTmxOSVRJR3BVYm1PMExaLTl2LTZxaGdSU1hsbC1HaUw2NDBYM2Y1U3R3LUdxMFZYcFNZYU5sMHI5eUJWT192d3dmRWNleFktZUtYSHlqTTVWUEVfa1ZHNDJaTUJJdmdyX1FFMmpVc01uOGZMVllrcVJqOTQ?oc=5",
-     "time": "2026-12-14T14:38:36+00:00"
-    },
-    {
-     "title": "Will Texas Police Rollouts Change Axon Stock Narrative",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLTVqblJlUGpjT1R2ZkhYMlVIeUJLZjZFQ1hwNVh5eWFEZm1jX0IyTWROX1pxNk9fTmowTHI1UUw2YlVqam9GcGRTZXhMbUlEVm82eVFYUm1zMVZSTVFRemdqRUVPWmY0dTZZdHlzUld2R1ZTWTJaMXRxM3NSTW5qczJQNXJSb3Ezd09GWU5sQTJPQzBZZGJPRmF2LUduQmhJVlRxejVLdDZMSGlXSnB2aTkzTFlWTVRMZWNVcnAtSmxkWk0wVlFEb2RieWlvd9IB0wFBVV95cUxNX29iOS1fMjUzNmpFZnprZXpGVXJyX2J0Y0swUWxQbjJTWFRrQWhQVy14OFNEd0hzZ3QzR18wbk5hazNwRTJpMTZJUlpBYUNMRlZEbDlOaFZRNjJXVHVkanVDN3FxSTFONGRGSVg4VWwwRlpqR0Z6Z3pzdzlfeHNmb0JYRm01VjhLTmhDaWgtN21Sb2c0SlJ3MEMwam0wejF0TDluYWd0N2JYQmtzaHl4aEFQclpmQ1RCN1hvSXo1QXdZV1FkTjdrOFZZS0VvTHRNZUxn?oc=5",
-     "time": "2026-12-14T13:10:58+00:00"
-    },
-    {
-     "title": "AppLovin stock gets JPMorgan upgrade on AXON expansion case",
-     "publisher": "ad-hoc-news.de",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19mR0F5V3FyckVLbTFPeDJuU1ZZYXhPbGVZc3U3ZlFZTGM3X1RvR2lKQ0IyaDVxbkVVWW9MZlZvU0ZUOS1Wa256cHRLdGxWaE8yYmlfdy1iUEQ5d0FHa3FJN1M3NnRCSHdfdEdhR1ozd2RFa0s3aWJyaUtOU3lQdmhWcmxYTFlULWdmb0RzOWpYWHlLTXoySHZYUXBsRnUzOEx1WGRVOVNONm1BY0FLRmdiTGtVaVNCNl8xOExMQQ?oc=5",
-     "time": "2026-12-14T11:55:45+00:00"
-    },
-    {
-     "title": "Needham reiterates Axon stock Buy rating at $500 after law enforcement webinar",
-     "publisher": "Investing.com India",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcmpHMVdzRUJlc2J3czh6eGZDaHgxME5KaEpzYVM4dkNuM3BEckc0b2lkUVdJYzQ5THVZeUlVekZfYVpoZm4zdkFCSTdhWDFXWk5CWUlOVnNuWlNjb2NoR0dTT0ZZakxqOHM4QXY4Nk1Lb0JIdHpOdWEzamU3M252a2dEazdsNXdKSHZ0Wld6RHF5NzJCNzV2N3UxVU9oT3AyZzNsMURZRHZpTUpZOE5lU01rMzJWZk5PeE9RbXc1ak84Uk9UQU9aaVhXejFLbVd5cWhXeg?oc=5",
-     "time": "2026-12-14T11:39:50+00:00"
-    },
-    {
-     "title": "AXON Jan 2027 430.000 call (AXON270108C00430000) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zNzNPRm9Xbm5UZS1fSFpHRGxhU1pGdmF3LU8zVE5PRC1TajhjVkd0cTE0b0NVWGVZVGdqbVVQTXlxTWIyMXZXdnM1eHVBdkxkdFhsTlVjSXYyNGdQY0hYdk9qOWpjUQ?oc=5",
-     "time": "2026-12-13T16:31:54+00:00"
-    },
-    {
-     "title": "Axon Enterprise, Inc. (AXON) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FaFY2blB3Sm1pMS1PY0ZEYlVlaENiTHZ3UXB2YnZPUGhaQm40SHdVdFVzVEtPeXp0cTRGcVZMYTJrY2pvd0N1MWVYS3d0RDdnYnc?oc=5",
-     "time": "2026-12-13T15:05:34+00:00"
-    },
-    {
-     "title": "Axon Enterprise, Inc. (AXON) Stock Forecasts",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPckhfTGpRVG96a2xiaU4zNHJUOTVBazF2bEM5NGtITmgwMmFXVzRJNHpuaXVxaHdWQWxsNWxodnJaRWFWRjd6djlabmZqR1NzZFB4Wl92NlBCQnFLR3E2Q01uWEY5MDFlQVJqRW5ETmZERjZ6TkU1S3haQkNzRk1LUEZ0UEZybEZDU0NWZ2hDU2Q?oc=5",
-     "time": "2026-12-13T13:22:29+00:00"
-    }
-   ],
-   "brief": "2026-12-14-AXON"
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 84.3,
+   "price": 84.77,
    "prev_close": 84.29,
-   "change_pct": 0.0,
+   "change_pct": 0.6,
    "trigger_change": 6.1,
    "peak_change": -6.6,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 96.54,
-    "change_pct": -0.57
+    "price": 96.79,
+    "change_pct": -0.31
    },
    "chart": {
-    "ema8": -8.3,
-    "ema21": -18.4,
-    "sma50": -40.3,
-    "sma200": -53.1,
+    "ema8": -7.9,
+    "ema21": -18.0,
+    "sma50": -40.0,
+    "sma200": -52.8,
     "momentum": false
    },
    "headlines": [
@@ -694,6 +619,81 @@
     }
    ],
    "brief": "2026-12-14-NBIS"
+  },
+  {
+   "symbol": "AXON",
+   "name": "Axon",
+   "list": "watchlist",
+   "price": 393.71,
+   "prev_close": 394.08,
+   "change_pct": -0.1,
+   "trigger_change": 3.5,
+   "peak_change": 3.8,
+   "first_seen": "2026-12-14T14:57:12+00:00",
+   "sector": {
+    "etf": "XLI",
+    "name": "Industrials",
+    "price": 162.67,
+    "change_pct": -0.53
+   },
+   "chart": {
+    "ema8": 2.4,
+    "ema21": 6.9,
+    "sma50": 4.8,
+    "sma200": -13.7,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "AXON Stock Declines 28.5% in the Past Year: Exit Now or Stay Put?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkxQcXBGY3JvT1lSNXFMa0JtUExweVNmRHAtNEQ1M0JBRmQ5aW1DTlpZNHJqWEJVOFZWOWRWTE9xV01yM1lTYThMUUdjaUZmYVZ4ZXBJTUZpOFpiY0ViVkMwd0lLbmpYa3J5MWp1WG5HX0xqZEMxWlVyMEo0NXU4UW1yVWVYd0RrZ2hfSVlNZ3lIY0E?oc=5",
+     "time": "2026-12-14T14:54:00+00:00"
+    },
+    {
+     "title": "Axon Enterprise stock rating reiterated by TD Cowen after bull/bear dinner",
+     "publisher": "Investing.com India",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVTY2NDRXREozZ043c3J4WGRXbTl4a0hSaG9uWXE0V2E4ZHRCeTlsUWs3X3dyNVFGTzBETjRTN1NLX2pocS1Hc3gwbURfZ2ZpZTF3MU51dzlmVS1xTmxOSVRJR3BVYm1PMExaLTl2LTZxaGdSU1hsbC1HaUw2NDBYM2Y1U3R3LUdxMFZYcFNZYU5sMHI5eUJWT192d3dmRWNleFktZUtYSHlqTTVWUEVfa1ZHNDJaTUJJdmdyX1FFMmpVc01uOGZMVllrcVJqOTQ?oc=5",
+     "time": "2026-12-14T14:38:36+00:00"
+    },
+    {
+     "title": "Will Texas Police Rollouts Change Axon Stock Narrative",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLTVqblJlUGpjT1R2ZkhYMlVIeUJLZjZFQ1hwNVh5eWFEZm1jX0IyTWROX1pxNk9fTmowTHI1UUw2YlVqam9GcGRTZXhMbUlEVm82eVFYUm1zMVZSTVFRemdqRUVPWmY0dTZZdHlzUld2R1ZTWTJaMXRxM3NSTW5qczJQNXJSb3Ezd09GWU5sQTJPQzBZZGJPRmF2LUduQmhJVlRxejVLdDZMSGlXSnB2aTkzTFlWTVRMZWNVcnAtSmxkWk0wVlFEb2RieWlvd9IB0wFBVV95cUxNX29iOS1fMjUzNmpFZnprZXpGVXJyX2J0Y0swUWxQbjJTWFRrQWhQVy14OFNEd0hzZ3QzR18wbk5hazNwRTJpMTZJUlpBYUNMRlZEbDlOaFZRNjJXVHVkanVDN3FxSTFONGRGSVg4VWwwRlpqR0Z6Z3pzdzlfeHNmb0JYRm01VjhLTmhDaWgtN21Sb2c0SlJ3MEMwam0wejF0TDluYWd0N2JYQmtzaHl4aEFQclpmQ1RCN1hvSXo1QXdZV1FkTjdrOFZZS0VvTHRNZUxn?oc=5",
+     "time": "2026-12-14T13:10:58+00:00"
+    },
+    {
+     "title": "AppLovin stock gets JPMorgan upgrade on AXON expansion case",
+     "publisher": "ad-hoc-news.de",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19mR0F5V3FyckVLbTFPeDJuU1ZZYXhPbGVZc3U3ZlFZTGM3X1RvR2lKQ0IyaDVxbkVVWW9MZlZvU0ZUOS1Wa256cHRLdGxWaE8yYmlfdy1iUEQ5d0FHa3FJN1M3NnRCSHdfdEdhR1ozd2RFa0s3aWJyaUtOU3lQdmhWcmxYTFlULWdmb0RzOWpYWHlLTXoySHZYUXBsRnUzOEx1WGRVOVNONm1BY0FLRmdiTGtVaVNCNl8xOExMQQ?oc=5",
+     "time": "2026-12-14T11:55:45+00:00"
+    },
+    {
+     "title": "Needham reiterates Axon stock Buy rating at $500 after law enforcement webinar",
+     "publisher": "Investing.com India",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcmpHMVdzRUJlc2J3czh6eGZDaHgxME5KaEpzYVM4dkNuM3BEckc0b2lkUVdJYzQ5THVZeUlVekZfYVpoZm4zdkFCSTdhWDFXWk5CWUlOVnNuWlNjb2NoR0dTT0ZZakxqOHM4QXY4Nk1Lb0JIdHpOdWEzamU3M252a2dEazdsNXdKSHZ0Wld6RHF5NzJCNzV2N3UxVU9oT3AyZzNsMURZRHZpTUpZOE5lU01rMzJWZk5PeE9RbXc1ak84Uk9UQU9aaVhXejFLbVd5cWhXeg?oc=5",
+     "time": "2026-12-14T11:39:50+00:00"
+    },
+    {
+     "title": "AXON Jan 2027 430.000 call (AXON270108C00430000) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zNzNPRm9Xbm5UZS1fSFpHRGxhU1pGdmF3LU8zVE5PRC1TajhjVkd0cTE0b0NVWGVZVGdqbVVQTXlxTWIyMXZXdnM1eHVBdkxkdFhsTlVjSXYyNGdQY0hYdk9qOWpjUQ?oc=5",
+     "time": "2026-12-13T16:31:54+00:00"
+    },
+    {
+     "title": "Axon Enterprise, Inc. (AXON) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FaFY2blB3Sm1pMS1PY0ZEYlVlaENiTHZ3UXB2YnZPUGhaQm40SHdVdFVzVEtPeXp0cTRGcVZMYTJrY2pvd0N1MWVYS3d0RDdnYnc?oc=5",
+     "time": "2026-12-13T15:05:34+00:00"
+    },
+    {
+     "title": "Axon Enterprise, Inc. (AXON) Stock Forecasts",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPckhfTGpRVG96a2xiaU4zNHJUOTVBazF2bEM5NGtITmgwMmFXVzRJNHpuaXVxaHdWQWxsNWxodnJaRWFWRjd6djlabmZqR1NzZFB4Wl92NlBCQnFLR3E2Q01uWEY5MDFlQVJqRW5ETmZERjZ6TkU1S3haQkNzRk1LUEZ0UEZybEZDU0NWZ2hDU2Q?oc=5",
+     "time": "2026-12-13T13:22:29+00:00"
+    }
+   ],
+   "brief": "2026-12-14-AXON"
   }
  ]
 }
