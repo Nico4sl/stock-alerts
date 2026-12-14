@@ -1,17 +1,17 @@
 {
  "date": "2026-12-14",
  "threshold": 3.0,
- "updated": "2026-12-14T15:43:27+00:00",
+ "updated": "2026-12-14T15:48:35+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 709.51,
-   "change_pct": 0.6
+   "price": 708.54,
+   "change_pct": 0.46
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 647.18,
-   "change_pct": 1.03
+   "price": 645.94,
+   "change_pct": 0.84
   },
   "TLT": {
    "name": "Long Treasuries",
@@ -21,100 +21,25 @@
  },
  "movers": [
   {
-   "symbol": "AVGO",
-   "name": "Broadcom",
-   "list": "portfolio",
-   "price": 350.8,
-   "prev_close": 322.66,
-   "change_pct": 8.7,
-   "trigger_change": 3.3,
-   "peak_change": 8.7,
-   "first_seen": "2026-12-14T14:57:12+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 432.1,
-    "change_pct": 1.19
-   },
-   "chart": {
-    "ema8": 7.1,
-    "ema21": 7.2,
-    "sma50": 4.8,
-    "sma200": -4.4,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "Broadcom Inc Stock (AVGO) Opened Up by 4.09% on Dec 14: Facts Behind the Movement",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeWdvQmM2bjFsaTMtWW0yNERDOXUzNlUxcmJIbWlJSTNicUp6YmpkRXpGQ1JDRE9kVDRBVUYySWY4cHZpNDhuVkxOMlBUenZfeUxmeE9Jb2FMQldtTnZfWm5kSDNVVzRrNElxSG1JMDg4UV9XNTlQcDN6ejdlWXVkd3NlMmQ3MUlaakM4?oc=5",
-     "time": "2026-12-14T14:47:24+00:00"
-    },
-    {
-     "title": "US Stocks Open Higher as Broadcom, Micron and Airlines Advance on Morning Screener",
-     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFcmw1ZC1Jd2tSZlFlSkNUN0ZBWTB1OGhqM2hTX3c2RVYycEY5TXRiX0dKNzBkMkpOMlltWU15cFE5SlRYU2FnalhhWlJROTNZNUZaSFVBSWJMekdtR0JlSmd3?oc=5",
-     "time": "2026-12-14T14:35:20+00:00"
-    },
-    {
-     "title": "Broadcom Says XPUs Are \u201cRapidly Gaining Share\u201d From GPUs. AMD Has the Most to Lose",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZkNUUE9aLWpHbW1rcUtNZEhmU29saEppd09GMDR5b3pUQnVtd0V3eVZtblN3cHZRVWQyNXBkclNCYnhMWW5lczQxZzhkU2NybDN1dWtKaGM2ekIxS0dBVEJBcFZ6NFlkSGtONDl2dzMxWDRteDZxWTVfUWpZZEs1WHRUamN2clpIRHNyb3M3ZFZzSFZ0aGtRdzRnemlnWGM?oc=5",
-     "time": "2026-12-14T14:33:21+00:00"
-    },
-    {
-     "title": "Broadcom Is the Real Winner of Anthropic\u2019s $121 Billion Google Cloud Pledge",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRUZ5NW5MalhqRDBjQ0UyNUI2NFlScTNiNmtXN2hKNWNfNGRMZ0ZCeFc1UDJXWkFTYzZobTY2ckllWFFXOTY2OTdBTktxekpZX09wanhvSTJucFVNb2JVamJ6X0N4bTlnc3RkeV9YTGxYNzd1NHJqYUpDdWs0eEoxRVA3OUl6ZVdfQXVjQmhlQXdmdjNTbC0zYV84TjR1ZVd5?oc=5",
-     "time": "2026-12-14T13:48:24+00:00"
-    },
-    {
-     "title": "Broadcom Stock (AVGO) Gives U.S. Chess Champion a Lift After Q4 Results",
-     "publisher": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcWFJdm5aRlU2NVlwbjBRY25pOVRQRzNlRmRGVW9wYm40ZFdEb2V1QUdfUDVxM2xEV1B2c09QQkFpbUhvaFlmdjRjbWRvQ1QtVWtNQ0REaEd5WjdObzZwYWx4bWpkeTY4UGNLQkZMSEpVSURiV0xDandLNGFOWlpYUG5BSG14QmoyaFVuQTN1WEdpQ3VTMmpXaEt2RF90OVU?oc=5",
-     "time": "2026-12-14T13:22:28+00:00"
-    },
-    {
-     "title": "Nvidia investors may be walking into a dangerous trap",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
-     "time": "2026-12-14T13:16:00+00:00"
-    },
-    {
-     "title": "Prediction: This Will Be Broadcom\u2019s Stock Price in 2027 After Its Phenomenal Q4 Results",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcGJzc1lNRVIxSTJYdEdSTk1xRkQ5R29LblQtbzFva0R1MUlzYV9qMHhidzV3eHJycWNjRUlaOXU2MXJwZ012by1SdXlBSjVVYTNNa0hfUTlkdTZ3SVhQUW5BQWJNRHpDWkIxN180Y1BuY3FYajVFSENSQzBOVGUxQWR4SmM4NGR5RktVR0FFa05lcE1iZmFDMElpTy04RWhFRVVaQ3lOOVUtQmMwLUJyRUM2NmdpNW5hb0ozc0pDY0hjb3J4d2pCdg?oc=5",
-     "time": "2026-12-14T13:15:01+00:00"
-    },
-    {
-     "title": "Zacks Investment Ideas feature highlights: NVIDIA, Broadcom and Vertiv",
-     "publisher": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbGJXM1BONjU3cGFoQkRhb1VlQVJDSHNNY3dwZjZ2LVNXakhMQzcwTHZ2NUx1RHBEU0ltSkJpVnVzX0pZVWZ3MzdEOEhsdHNmZjMxaHlUX1VoYl91SnpvQm14VV9Wem1nNTNtaGE0dEZSeV91ZHA0SHZwdWtLQkJhZFRrVUpkd0tFUjhGRGlYTDhjZFdzaW44ano4eEVpMkZETVdyM255a1A5b0RfUUtacHlhcmdfZFVSb0hGMWVQM3lqNUpFeWM4UGEwN2U2SWxaYjUyTkFzaFVZbHRGMWJWUUkzeXpiU0It?oc=5",
-     "time": "2026-12-14T12:55:27+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 88.39,
+   "price": 88.32,
    "prev_close": 84.29,
-   "change_pct": 4.9,
+   "change_pct": 4.8,
    "trigger_change": 6.1,
    "peak_change": 6.1,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 97.09,
-    "change_pct": -0.65
+    "price": 98.41,
+    "change_pct": 1.36
    },
    "chart": {
-    "ema8": -4.8,
-    "ema21": -14.7,
-    "sma50": -37.4,
+    "ema8": -4.9,
+    "ema21": -14.8,
+    "sma50": -37.5,
     "sma200": -50.8,
     "momentum": false
    },
@@ -174,23 +99,21 @@
    "symbol": "NFLX",
    "name": "Netflix",
    "list": "portfolio",
-   "price": 59.27,
+   "price": 59.13,
    "prev_close": 61.89,
-   "change_pct": -4.2,
+   "change_pct": -4.5,
    "trigger_change": -3.2,
-   "peak_change": -4.2,
+   "peak_change": -4.5,
    "first_seen": "2026-12-14T15:13:10+00:00",
    "sector": {
     "etf": "XLC",
-    "name": "Communication",
-    "price": 110.81,
-    "change_pct": -0.16
+    "name": "Communication"
    },
    "chart": {
-    "ema8": -1.2,
-    "ema21": -2.1,
-    "sma50": -6.9,
-    "sma200": -24.4,
+    "ema8": -1.4,
+    "ema21": -2.3,
+    "sma50": -7.1,
+    "sma200": -24.6,
     "momentum": false
    },
    "headlines": [
@@ -246,26 +169,101 @@
    "brief": null
   },
   {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "list": "portfolio",
+   "price": 362.26,
+   "prev_close": 350.8,
+   "change_pct": 3.3,
+   "trigger_change": 3.3,
+   "peak_change": 8.7,
+   "first_seen": "2026-12-14T14:57:12+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 431.8,
+    "change_pct": 1.12
+   },
+   "chart": {
+    "ema8": 8.1,
+    "ema21": 9.7,
+    "sma50": 8.2,
+    "sma200": -1.4,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Broadcom Inc Stock (AVGO) Opened Up by 4.09% on Dec 14: Facts Behind the Movement",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeWdvQmM2bjFsaTMtWW0yNERDOXUzNlUxcmJIbWlJSTNicUp6YmpkRXpGQ1JDRE9kVDRBVUYySWY4cHZpNDhuVkxOMlBUenZfeUxmeE9Jb2FMQldtTnZfWm5kSDNVVzRrNElxSG1JMDg4UV9XNTlQcDN6ejdlWXVkd3NlMmQ3MUlaakM4?oc=5",
+     "time": "2026-12-14T14:47:24+00:00"
+    },
+    {
+     "title": "US Stocks Open Higher as Broadcom, Micron and Airlines Advance on Morning Screener",
+     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFcmw1ZC1Jd2tSZlFlSkNUN0ZBWTB1OGhqM2hTX3c2RVYycEY5TXRiX0dKNzBkMkpOMlltWU15cFE5SlRYU2FnalhhWlJROTNZNUZaSFVBSWJMekdtR0JlSmd3?oc=5",
+     "time": "2026-12-14T14:35:20+00:00"
+    },
+    {
+     "title": "Broadcom Says XPUs Are \u201cRapidly Gaining Share\u201d From GPUs. AMD Has the Most to Lose",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZkNUUE9aLWpHbW1rcUtNZEhmU29saEppd09GMDR5b3pUQnVtd0V3eVZtblN3cHZRVWQyNXBkclNCYnhMWW5lczQxZzhkU2NybDN1dWtKaGM2ekIxS0dBVEJBcFZ6NFlkSGtONDl2dzMxWDRteDZxWTVfUWpZZEs1WHRUamN2clpIRHNyb3M3ZFZzSFZ0aGtRdzRnemlnWGM?oc=5",
+     "time": "2026-12-14T14:33:21+00:00"
+    },
+    {
+     "title": "Broadcom Is the Real Winner of Anthropic\u2019s $121 Billion Google Cloud Pledge",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRUZ5NW5MalhqRDBjQ0UyNUI2NFlScTNiNmtXN2hKNWNfNGRMZ0ZCeFc1UDJXWkFTYzZobTY2ckllWFFXOTY2OTdBTktxekpZX09wanhvSTJucFVNb2JVamJ6X0N4bTlnc3RkeV9YTGxYNzd1NHJqYUpDdWs0eEoxRVA3OUl6ZVdfQXVjQmhlQXdmdjNTbC0zYV84TjR1ZVd5?oc=5",
+     "time": "2026-12-14T13:48:24+00:00"
+    },
+    {
+     "title": "Broadcom Stock (AVGO) Gives U.S. Chess Champion a Lift After Q4 Results",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcWFJdm5aRlU2NVlwbjBRY25pOVRQRzNlRmRGVW9wYm40ZFdEb2V1QUdfUDVxM2xEV1B2c09QQkFpbUhvaFlmdjRjbWRvQ1QtVWtNQ0REaEd5WjdObzZwYWx4bWpkeTY4UGNLQkZMSEpVSURiV0xDandLNGFOWlpYUG5BSG14QmoyaFVuQTN1WEdpQ3VTMmpXaEt2RF90OVU?oc=5",
+     "time": "2026-12-14T13:22:28+00:00"
+    },
+    {
+     "title": "Nvidia investors may be walking into a dangerous trap",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
+     "time": "2026-12-14T13:16:00+00:00"
+    },
+    {
+     "title": "Prediction: This Will Be Broadcom\u2019s Stock Price in 2027 After Its Phenomenal Q4 Results",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcGJzc1lNRVIxSTJYdEdSTk1xRkQ5R29LblQtbzFva0R1MUlzYV9qMHhidzV3eHJycWNjRUlaOXU2MXJwZ012by1SdXlBSjVVYTNNa0hfUTlkdTZ3SVhQUW5BQWJNRHpDWkIxN180Y1BuY3FYajVFSENSQzBOVGUxQWR4SmM4NGR5RktVR0FFa05lcE1iZmFDMElpTy04RWhFRVVaQ3lOOVUtQmMwLUJyRUM2NmdpNW5hb0ozc0pDY0hjb3J4d2pCdg?oc=5",
+     "time": "2026-12-14T13:15:01+00:00"
+    },
+    {
+     "title": "Zacks Investment Ideas feature highlights: NVIDIA, Broadcom and Vertiv",
+     "publisher": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbGJXM1BONjU3cGFoQkRhb1VlQVJDSHNNY3dwZjZ2LVNXakhMQzcwTHZ2NUx1RHBEU0ltSkJpVnVzX0pZVWZ3MzdEOEhsdHNmZjMxaHlUX1VoYl91SnpvQm14VV9Wem1nNTNtaGE0dEZSeV91ZHA0SHZwdWtLQkJhZFRrVUpkd0tFUjhGRGlYTDhjZFdzaW44ano4eEVpMkZETVdyM255a1A5b0RfUUtacHlhcmdfZFVSb0hGMWVQM3lqNUpFeWM4UGEwN2U2SWxaYjUyTkFzaFVZbHRGMWJWUUkzeXpiU0It?oc=5",
+     "time": "2026-12-14T12:55:27+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 196.65,
+   "price": 195.7,
    "prev_close": 189.56,
-   "change_pct": 3.7,
+   "change_pct": 3.2,
    "trigger_change": 4.9,
    "peak_change": 5.3,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 432.1,
-    "change_pct": 1.19
+    "price": 431.8,
+    "change_pct": 1.12
    },
    "chart": {
-    "ema8": 2.3,
-    "ema21": 4.0,
-    "sma50": 4.7,
-    "sma200": 14.1,
+    "ema8": 2.0,
+    "ema21": 3.6,
+    "sma50": 4.2,
+    "sma200": 13.5,
     "momentum": true
    },
    "headlines": [
@@ -318,22 +316,22 @@
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 77.85,
+   "price": 77.92,
    "prev_close": 75.55,
-   "change_pct": 3.0,
+   "change_pct": 3.1,
    "trigger_change": 3.1,
    "peak_change": 3.1,
    "first_seen": "2026-12-14T15:28:14+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 97.09,
-    "change_pct": -0.65
+    "price": 98.41,
+    "change_pct": 1.36
    },
    "chart": {
     "ema8": -5.0,
-    "ema21": -13.5,
-    "sma50": -31.0,
+    "ema21": -13.4,
+    "sma50": -30.9,
     "sma200": -30.4,
     "momentum": false
    },
@@ -393,23 +391,23 @@
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 404.64,
+   "price": 403.35,
    "prev_close": 394.08,
-   "change_pct": 2.7,
+   "change_pct": 2.4,
    "trigger_change": 3.5,
    "peak_change": 3.8,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 163.82,
-    "change_pct": 0.18
+    "price": 163.59,
+    "change_pct": 0.04
    },
    "chart": {
-    "ema8": 4.6,
-    "ema21": 9.6,
-    "sma50": 7.7,
-    "sma200": -11.3,
+    "ema8": 4.3,
+    "ema21": 9.2,
+    "sma50": 7.3,
+    "sma200": -11.6,
     "momentum": true
    },
    "headlines": [
