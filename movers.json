@@ -1,115 +1,46 @@
 {
  "date": "2026-12-14",
  "threshold": 3.0,
- "updated": "2026-12-14T15:28:14+00:00",
+ "updated": "2026-12-14T15:33:17+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 710.21,
-   "change_pct": 0.7
+   "price": 705.29,
+   "change_pct": 0.25
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 648.1,
-   "change_pct": 1.18
+   "price": 640.57,
+   "change_pct": 1.26
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.83,
-   "change_pct": 0.06
+   "price": 81.78,
+   "change_pct": 0.28
   }
  },
  "movers": [
   {
-   "symbol": "ANET",
-   "name": "Arista Networks",
-   "list": "portfolio",
-   "price": 199.59,
-   "prev_close": 189.56,
-   "change_pct": 5.3,
-   "trigger_change": 4.9,
-   "peak_change": 5.3,
-   "first_seen": "2026-12-14T14:57:12+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 432.65,
-    "change_pct": 1.32
-   },
-   "chart": {
-    "ema8": 3.5,
-    "ema21": 5.5,
-    "sma50": 6.3,
-    "sma200": 15.8,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "Arista Networks, Coherent added to JP Morgan's Analyst Focus List (ANET)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaS1kSXRWbHMxNHhGdHNfc0dfdF9wcC1wY3g2M0JfWmxGX0hCV1MxMjM1SnI5aWVRMG5fXzZpa1UzMU1uU0luT09xVFRSbEMzWmhYYUhCekxhSjIzMW5wRXFSeHM5NzJsTDVldWM3cVl1Nll1cjJ0RGZZc3dFaWd2QVhLZTdIMm1Sai0zeVVtZUNqV0JCdmNaQXZVTmpTeF9jdUJn?oc=5",
-     "time": "2026-12-14T13:48:06+00:00"
-    },
-    {
-     "title": "The Zacks Analyst Blog Highlights Arista Networks, Alibaba, Qualcomm and F & M Bank",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0dJV0N6R2tWbzA1TE5FUWJSUFJGTFJRR2Z5VHU5aExCQXF4Y2w3MVFsdldaVGxGd0ZBbE0xWVEzdmVJeDVfY0doMHFSOEJORTFrMmo1WXNueFdRMmhiUVJlalVnTG0yNTBDTk5rOEhtN0pyNEQtTWNIdUVaemY1Ti10MExpakVqS3drR3hTRC00eVdwRUQxOHMwY3NpTU5mbmZN?oc=5",
-     "time": "2026-12-14T10:16:00+00:00"
-    },
-    {
-     "title": "Arista Networks, Inc. (NYSE:ANET) Stock Rated \"Buy\" by Sell-Side Analysts",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzJiY1FTYndHWGo3TGVqUkVVaXhJUVRGTVU1ekkzZnI0WlVGUjVpWU12MUJZX2pvdkFMZnlwamlsVW9wU1hkeWVKa3Y0LTROT200NU5abzU1b2lCdW8tOTVhMmJHcVRNdFFfRkNBamNpYXRMdGNlWTJaclc0aGZmc2NHZlV6b0RmQ2tpZEk0Y05GWjl0YTJ6RnJzUG9RWTJ6bE9CQkhac3ZPdHZDdDFsU1Brb2FJUUcwdXQtemZtVG1MM0h4NUNjSnJNMA?oc=5",
-     "time": "2026-12-14T07:26:25+00:00"
-    },
-    {
-     "title": "Would You Love To Own Arista Stock At A Discount?",
-     "publisher": "Trefis",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFBPWEdZam1rVkR0MzNJamtSNWg3czkwYnhFcElHMW5qM1hNeVBsTjJoNmxobUpDWms1bTZjdGFINVZTQUdDWDU1VUZqVHdpZGFFM2RNamF6aFl3M2d4MU9QUFNKbVNyRC1GRGRGd2U4ekYtSnJ2a3VkZ3lGd3QzSFNBajRCcWlYSlJzSk5qancwaG1RbFRXV2tnaUYySS1LLWxHV3gzVGFpcHdRdmc?oc=5",
-     "time": "2026-12-14T06:28:21+00:00"
-    },
-    {
-     "title": "S&P 500 Stock in Focus: Arista (NYSE:ANET) Rallies on a Reaffirmed AI Outlook",
-     "publisher": "Kalkine Media",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYWQwLXNMWDJ2RjZUelNPckNlOXlmTGxYZTlQMnZEWkw2eDFwX2dhb1hxYXdFU2RwMWFGbW81aXNZR08tV3hBUDNBUWpUWlphb1BRcUpuZ3FGNHBaVlp0TlY2dmhTSWxnNVJlZ24tQ0JLbExTQWIxc3JwRk1LX2REeFJ6eVhzaWdYWTF4VGtjRUs0bWRqZzNBN0RBbElEcWVtc3N2UTdEZEZjM0VFd2xvM0J3UGU5THBkUDdrN1kzS2hXM3hE?oc=5",
-     "time": "2026-12-14T05:53:00+00:00"
-    },
-    {
-     "title": "Why Arista Networks Stock Is Central To The AI Infrastructure Buildout",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORHNjRTZvRksteFRSSlI1MUszQUtRb2UyelJjRmRuZ21CUzNuSGczM013YmdBZWRaeHRSMzV4bzhJbmVVWENld0dpd3BVZXdEdFRlNDBFcFg0TFU1VEdGRVhheDZpZVczQTdXT0JsT0FZWU9lWVYzU2x6T0oyUE5rVkVrYkhfMEJZXzBVRV95OU90YnhVNHBMWW9Ua2p2TXpJcThQc29mSjJhNHI4cHZyZGw2R0RQTWF5dzE2cXFJTzFQSnB3OXZzQmxFZ0RqckxRc1FYMWpMSFhuY0J0UTRFaWEyRdIB6AFBVV95cUxPQUVVVEg5bzBXQzRidFRiZmlCd1RrM1RBZndTZWs2WXRSXzI0SDd6M25jVDBTZ2xqZGZsczQzREpOTVlnYU5ZQUtWZGE3NURNOW1nWlhvMmhScXBxNEVOR2ZwanRZanI1Q1g3ZnF4Y2NMZjN0bFlyNGRhTFNweWZUQUdJU25yblRlNFZvNUtmWi15SFpUM1VaRElPVWR4TUtkemZPRXJlQ0FST2lwc2lxYjF6aVRkcnJMSjlUQnhBcHlIMzVZMlhLcGRUZ2lGVzFyaGkybnM4bmNlLXhVV1F3SGNGdnNFWFNY?oc=5",
-     "time": "2026-12-13T16:10:30+00:00"
-    },
-    {
-     "title": "Primer: Arista Networks (ANET US) - Dec 2026",
-     "publisher": "Smartkarma",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnY3ZlZyQnh4d3RpWlpuVHpHc2Nic0lRSzltOW9kOTNXUHF5REZRY2hiUnVxWERnTE1hUy15cElUUkFpNDNyeXJyR1NlMXRwOHAxUGlGaVdoUkVkSVRKcU9pZFJwZGxEaVY1X3R5OVQ2bjZ5a0ZWaWRJelhWMW4wZ3lvaFNqd242UGNCc0J5X0FVVE1UdWEtTXhHemRvUVQ2Y01RajhGSVp2QQ?oc=5",
-     "time": "2026-12-12T21:07:19+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 88.39,
+   "price": 88.88,
    "prev_close": 84.29,
-   "change_pct": 4.9,
+   "change_pct": 5.4,
    "trigger_change": 6.1,
    "peak_change": 6.1,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.83,
-    "change_pct": 1.8
+    "price": 98.72,
+    "change_pct": 1.68
    },
    "chart": {
-    "ema8": -4.8,
-    "ema21": -14.7,
-    "sma50": -37.4,
-    "sma200": -50.8,
+    "ema8": -4.4,
+    "ema21": -14.3,
+    "sma50": -37.1,
+    "sma200": -50.5,
     "momentum": false
    },
    "headlines": [
@@ -165,76 +96,70 @@
    "brief": null
   },
   {
-   "symbol": "AVGO",
-   "name": "Broadcom",
+   "symbol": "ANET",
+   "name": "Arista Networks",
    "list": "portfolio",
-   "price": 362.77,
-   "prev_close": 350.8,
-   "change_pct": 3.4,
-   "trigger_change": 3.3,
-   "peak_change": 8.7,
+   "price": 198.82,
+   "prev_close": 189.56,
+   "change_pct": 4.9,
+   "trigger_change": 4.9,
+   "peak_change": 5.3,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 432.65,
-    "change_pct": 1.32
+    "price": 431.73,
+    "change_pct": 1.1
    },
    "chart": {
-    "ema8": 8.2,
-    "ema21": 9.8,
-    "sma50": 8.4,
-    "sma200": -1.2,
+    "ema8": 3.2,
+    "ema21": 5.1,
+    "sma50": 5.9,
+    "sma200": 15.3,
     "momentum": true
    },
    "headlines": [
     {
-     "title": "Broadcom Inc Stock (AVGO) Opened Up by 4.09% on Dec 14: Facts Behind the Movement",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeWdvQmM2bjFsaTMtWW0yNERDOXUzNlUxcmJIbWlJSTNicUp6YmpkRXpGQ1JDRE9kVDRBVUYySWY4cHZpNDhuVkxOMlBUenZfeUxmeE9Jb2FMQldtTnZfWm5kSDNVVzRrNElxSG1JMDg4UV9XNTlQcDN6ejdlWXVkd3NlMmQ3MUlaakM4?oc=5",
-     "time": "2026-12-14T14:47:24+00:00"
+     "title": "Arista Networks, Coherent added to JP Morgan's Analyst Focus List (ANET)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaS1kSXRWbHMxNHhGdHNfc0dfdF9wcC1wY3g2M0JfWmxGX0hCV1MxMjM1SnI5aWVRMG5fXzZpa1UzMU1uU0luT09xVFRSbEMzWmhYYUhCekxhSjIzMW5wRXFSeHM5NzJsTDVldWM3cVl1Nll1cjJ0RGZZc3dFaWd2QVhLZTdIMm1Sai0zeVVtZUNqV0JCdmNaQXZVTmpTeF9jdUJn?oc=5",
+     "time": "2026-12-14T13:48:06+00:00"
     },
     {
-     "title": "US Stocks Open Higher as Broadcom, Micron and Airlines Advance on Morning Screener",
-     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFcmw1ZC1Jd2tSZlFlSkNUN0ZBWTB1OGhqM2hTX3c2RVYycEY5TXRiX0dKNzBkMkpOMlltWU15cFE5SlRYU2FnalhhWlJROTNZNUZaSFVBSWJMekdtR0JlSmd3?oc=5",
-     "time": "2026-12-14T14:35:20+00:00"
-    },
-    {
-     "title": "Broadcom Says XPUs Are \u201cRapidly Gaining Share\u201d From GPUs. AMD Has the Most to Lose",
+     "title": "The Zacks Analyst Blog Highlights Arista Networks, Alibaba, Qualcomm and F & M Bank",
      "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZkNUUE9aLWpHbW1rcUtNZEhmU29saEppd09GMDR5b3pUQnVtd0V3eVZtblN3cHZRVWQyNXBkclNCYnhMWW5lczQxZzhkU2NybDN1dWtKaGM2ekIxS0dBVEJBcFZ6NFlkSGtONDl2dzMxWDRteDZxWTVfUWpZZEs1WHRUamN2clpIRHNyb3M3ZFZzSFZ0aGtRdzRnemlnWGM?oc=5",
-     "time": "2026-12-14T14:33:21+00:00"
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0dJV0N6R2tWbzA1TE5FUWJSUFJGTFJRR2Z5VHU5aExCQXF4Y2w3MVFsdldaVGxGd0ZBbE0xWVEzdmVJeDVfY0doMHFSOEJORTFrMmo1WXNueFdRMmhiUVJlalVnTG0yNTBDTk5rOEhtN0pyNEQtTWNIdUVaemY1Ti10MExpakVqS3drR3hTRC00eVdwRUQxOHMwY3NpTU5mbmZN?oc=5",
+     "time": "2026-12-14T10:16:00+00:00"
     },
     {
-     "title": "Broadcom Is the Real Winner of Anthropic\u2019s $121 Billion Google Cloud Pledge",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRUZ5NW5MalhqRDBjQ0UyNUI2NFlScTNiNmtXN2hKNWNfNGRMZ0ZCeFc1UDJXWkFTYzZobTY2ckllWFFXOTY2OTdBTktxekpZX09wanhvSTJucFVNb2JVamJ6X0N4bTlnc3RkeV9YTGxYNzd1NHJqYUpDdWs0eEoxRVA3OUl6ZVdfQXVjQmhlQXdmdjNTbC0zYV84TjR1ZVd5?oc=5",
-     "time": "2026-12-14T13:48:24+00:00"
+     "title": "Arista Networks, Inc. (NYSE:ANET) Stock Rated \"Buy\" by Sell-Side Analysts",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzJiY1FTYndHWGo3TGVqUkVVaXhJUVRGTVU1ekkzZnI0WlVGUjVpWU12MUJZX2pvdkFMZnlwamlsVW9wU1hkeWVKa3Y0LTROT200NU5abzU1b2lCdW8tOTVhMmJHcVRNdFFfRkNBamNpYXRMdGNlWTJaclc0aGZmc2NHZlV6b0RmQ2tpZEk0Y05GWjl0YTJ6RnJzUG9RWTJ6bE9CQkhac3ZPdHZDdDFsU1Brb2FJUUcwdXQtemZtVG1MM0h4NUNjSnJNMA?oc=5",
+     "time": "2026-12-14T07:26:25+00:00"
     },
     {
-     "title": "Broadcom Stock (AVGO) Gives U.S. Chess Champion a Lift After Q4 Results",
-     "publisher": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcWFJdm5aRlU2NVlwbjBRY25pOVRQRzNlRmRGVW9wYm40ZFdEb2V1QUdfUDVxM2xEV1B2c09QQkFpbUhvaFlmdjRjbWRvQ1QtVWtNQ0REaEd5WjdObzZwYWx4bWpkeTY4UGNLQkZMSEpVSURiV0xDandLNGFOWlpYUG5BSG14QmoyaFVuQTN1WEdpQ3VTMmpXaEt2RF90OVU?oc=5",
-     "time": "2026-12-14T13:22:28+00:00"
+     "title": "Would You Love To Own Arista Stock At A Discount?",
+     "publisher": "Trefis",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFBPWEdZam1rVkR0MzNJamtSNWg3czkwYnhFcElHMW5qM1hNeVBsTjJoNmxobUpDWms1bTZjdGFINVZTQUdDWDU1VUZqVHdpZGFFM2RNamF6aFl3M2d4MU9QUFNKbVNyRC1GRGRGd2U4ekYtSnJ2a3VkZ3lGd3QzSFNBajRCcWlYSlJzSk5qancwaG1RbFRXV2tnaUYySS1LLWxHV3gzVGFpcHdRdmc?oc=5",
+     "time": "2026-12-14T06:28:21+00:00"
     },
     {
-     "title": "Nvidia investors may be walking into a dangerous trap",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
-     "time": "2026-12-14T13:16:00+00:00"
+     "title": "S&P 500 Stock in Focus: Arista (NYSE:ANET) Rallies on a Reaffirmed AI Outlook",
+     "publisher": "Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYWQwLXNMWDJ2RjZUelNPckNlOXlmTGxYZTlQMnZEWkw2eDFwX2dhb1hxYXdFU2RwMWFGbW81aXNZR08tV3hBUDNBUWpUWlphb1BRcUpuZ3FGNHBaVlp0TlY2dmhTSWxnNVJlZ24tQ0JLbExTQWIxc3JwRk1LX2REeFJ6eVhzaWdYWTF4VGtjRUs0bWRqZzNBN0RBbElEcWVtc3N2UTdEZEZjM0VFd2xvM0J3UGU5THBkUDdrN1kzS2hXM3hE?oc=5",
+     "time": "2026-12-14T05:53:00+00:00"
     },
     {
-     "title": "Prediction: This Will Be Broadcom\u2019s Stock Price in 2027 After Its Phenomenal Q4 Results",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcGJzc1lNRVIxSTJYdEdSTk1xRkQ5R29LblQtbzFva0R1MUlzYV9qMHhidzV3eHJycWNjRUlaOXU2MXJwZ012by1SdXlBSjVVYTNNa0hfUTlkdTZ3SVhQUW5BQWJNRHpDWkIxN180Y1BuY3FYajVFSENSQzBOVGUxQWR4SmM4NGR5RktVR0FFa05lcE1iZmFDMElpTy04RWhFRVVaQ3lOOVUtQmMwLUJyRUM2NmdpNW5hb0ozc0pDY0hjb3J4d2pCdg?oc=5",
-     "time": "2026-12-14T13:15:01+00:00"
+     "title": "Why Arista Networks Stock Is Central To The AI Infrastructure Buildout",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORHNjRTZvRksteFRSSlI1MUszQUtRb2UyelJjRmRuZ21CUzNuSGczM013YmdBZWRaeHRSMzV4bzhJbmVVWENld0dpd3BVZXdEdFRlNDBFcFg0TFU1VEdGRVhheDZpZVczQTdXT0JsT0FZWU9lWVYzU2x6T0oyUE5rVkVrYkhfMEJZXzBVRV95OU90YnhVNHBMWW9Ua2p2TXpJcThQc29mSjJhNHI4cHZyZGw2R0RQTWF5dzE2cXFJTzFQSnB3OXZzQmxFZ0RqckxRc1FYMWpMSFhuY0J0UTRFaWEyRdIB6AFBVV95cUxPQUVVVEg5bzBXQzRidFRiZmlCd1RrM1RBZndTZWs2WXRSXzI0SDd6M25jVDBTZ2xqZGZsczQzREpOTVlnYU5ZQUtWZGE3NURNOW1nWlhvMmhScXBxNEVOR2ZwanRZanI1Q1g3ZnF4Y2NMZjN0bFlyNGRhTFNweWZUQUdJU25yblRlNFZvNUtmWi15SFpUM1VaRElPVWR4TUtkemZPRXJlQ0FST2lwc2lxYjF6aVRkcnJMSjlUQnhBcHlIMzVZMlhLcGRUZ2lGVzFyaGkybnM4bmNlLXhVV1F3SGNGdnNFWFNY?oc=5",
+     "time": "2026-12-13T16:10:30+00:00"
     },
     {
-     "title": "Zacks Investment Ideas feature highlights: NVIDIA, Broadcom and Vertiv",
-     "publisher": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbGJXM1BONjU3cGFoQkRhb1VlQVJDSHNNY3dwZjZ2LVNXakhMQzcwTHZ2NUx1RHBEU0ltSkJpVnVzX0pZVWZ3MzdEOEhsdHNmZjMxaHlUX1VoYl91SnpvQm14VV9Wem1nNTNtaGE0dEZSeV91ZHA0SHZwdWtLQkJhZFRrVUpkd0tFUjhGRGlYTDhjZFdzaW44ano4eEVpMkZETVdyM255a1A5b0RfUUtacHlhcmdfZFVSb0hGMWVQM3lqNUpFeWM4UGEwN2U2SWxaYjUyTkFzaFVZbHRGMWJWUUkzeXpiU0It?oc=5",
-     "time": "2026-12-14T12:55:27+00:00"
+     "title": "Primer: Arista Networks (ANET US) - Dec 2026",
+     "publisher": "Smartkarma",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnY3ZlZyQnh4d3RpWlpuVHpHc2Nic0lRSzltOW9kOTNXUHF5REZRY2hiUnVxWERnTE1hUy15cElUUkFpNDNyeXJyR1NlMXRwOHAxUGlGaVdoUkVkSVRKcU9pZFJwZGxEaVY1X3R5OVQ2bjZ5a0ZWaWRJelhWMW4wZ3lvaFNqd242UGNCc0J5X0FVVE1UdWEtTXhHemRvUVQ2Y01RajhGSVp2QQ?oc=5",
+     "time": "2026-12-12T21:07:19+00:00"
     }
    ],
    "brief": null
@@ -243,23 +168,23 @@
    "symbol": "NFLX",
    "name": "Netflix",
    "list": "portfolio",
-   "price": 59.86,
+   "price": 59.52,
    "prev_close": 61.89,
-   "change_pct": -3.3,
+   "change_pct": -3.8,
    "trigger_change": -3.2,
-   "peak_change": -3.4,
+   "peak_change": -3.8,
    "first_seen": "2026-12-14T15:13:10+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 110.87,
-    "change_pct": -0.1
+    "price": 110.91,
+    "change_pct": -0.06
    },
    "chart": {
-    "ema8": -0.4,
-    "ema21": -1.2,
-    "sma50": -6.0,
-    "sma200": -23.6,
+    "ema8": -0.9,
+    "ema21": -1.7,
+    "sma50": -6.5,
+    "sma200": -24.1,
     "momentum": false
    },
    "headlines": [
@@ -315,26 +240,101 @@
    "brief": null
   },
   {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "list": "portfolio",
+   "price": 362.51,
+   "prev_close": 350.8,
+   "change_pct": 3.3,
+   "trigger_change": 3.3,
+   "peak_change": 8.7,
+   "first_seen": "2026-12-14T14:57:12+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 431.73,
+    "change_pct": 1.1
+   },
+   "chart": {
+    "ema8": 8.1,
+    "ema21": 9.7,
+    "sma50": 8.3,
+    "sma200": -1.3,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Broadcom Inc Stock (AVGO) Opened Up by 4.09% on Dec 14: Facts Behind the Movement",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeWdvQmM2bjFsaTMtWW0yNERDOXUzNlUxcmJIbWlJSTNicUp6YmpkRXpGQ1JDRE9kVDRBVUYySWY4cHZpNDhuVkxOMlBUenZfeUxmeE9Jb2FMQldtTnZfWm5kSDNVVzRrNElxSG1JMDg4UV9XNTlQcDN6ejdlWXVkd3NlMmQ3MUlaakM4?oc=5",
+     "time": "2026-12-14T14:47:24+00:00"
+    },
+    {
+     "title": "US Stocks Open Higher as Broadcom, Micron and Airlines Advance on Morning Screener",
+     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFcmw1ZC1Jd2tSZlFlSkNUN0ZBWTB1OGhqM2hTX3c2RVYycEY5TXRiX0dKNzBkMkpOMlltWU15cFE5SlRYU2FnalhhWlJROTNZNUZaSFVBSWJMekdtR0JlSmd3?oc=5",
+     "time": "2026-12-14T14:35:20+00:00"
+    },
+    {
+     "title": "Broadcom Says XPUs Are \u201cRapidly Gaining Share\u201d From GPUs. AMD Has the Most to Lose",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZkNUUE9aLWpHbW1rcUtNZEhmU29saEppd09GMDR5b3pUQnVtd0V3eVZtblN3cHZRVWQyNXBkclNCYnhMWW5lczQxZzhkU2NybDN1dWtKaGM2ekIxS0dBVEJBcFZ6NFlkSGtONDl2dzMxWDRteDZxWTVfUWpZZEs1WHRUamN2clpIRHNyb3M3ZFZzSFZ0aGtRdzRnemlnWGM?oc=5",
+     "time": "2026-12-14T14:33:21+00:00"
+    },
+    {
+     "title": "Broadcom Is the Real Winner of Anthropic\u2019s $121 Billion Google Cloud Pledge",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRUZ5NW5MalhqRDBjQ0UyNUI2NFlScTNiNmtXN2hKNWNfNGRMZ0ZCeFc1UDJXWkFTYzZobTY2ckllWFFXOTY2OTdBTktxekpZX09wanhvSTJucFVNb2JVamJ6X0N4bTlnc3RkeV9YTGxYNzd1NHJqYUpDdWs0eEoxRVA3OUl6ZVdfQXVjQmhlQXdmdjNTbC0zYV84TjR1ZVd5?oc=5",
+     "time": "2026-12-14T13:48:24+00:00"
+    },
+    {
+     "title": "Broadcom Stock (AVGO) Gives U.S. Chess Champion a Lift After Q4 Results",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcWFJdm5aRlU2NVlwbjBRY25pOVRQRzNlRmRGVW9wYm40ZFdEb2V1QUdfUDVxM2xEV1B2c09QQkFpbUhvaFlmdjRjbWRvQ1QtVWtNQ0REaEd5WjdObzZwYWx4bWpkeTY4UGNLQkZMSEpVSURiV0xDandLNGFOWlpYUG5BSG14QmoyaFVuQTN1WEdpQ3VTMmpXaEt2RF90OVU?oc=5",
+     "time": "2026-12-14T13:22:28+00:00"
+    },
+    {
+     "title": "Nvidia investors may be walking into a dangerous trap",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
+     "time": "2026-12-14T13:16:00+00:00"
+    },
+    {
+     "title": "Prediction: This Will Be Broadcom\u2019s Stock Price in 2027 After Its Phenomenal Q4 Results",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcGJzc1lNRVIxSTJYdEdSTk1xRkQ5R29LblQtbzFva0R1MUlzYV9qMHhidzV3eHJycWNjRUlaOXU2MXJwZ012by1SdXlBSjVVYTNNa0hfUTlkdTZ3SVhQUW5BQWJNRHpDWkIxN180Y1BuY3FYajVFSENSQzBOVGUxQWR4SmM4NGR5RktVR0FFa05lcE1iZmFDMElpTy04RWhFRVVaQ3lOOVUtQmMwLUJyRUM2NmdpNW5hb0ozc0pDY0hjb3J4d2pCdg?oc=5",
+     "time": "2026-12-14T13:15:01+00:00"
+    },
+    {
+     "title": "Zacks Investment Ideas feature highlights: NVIDIA, Broadcom and Vertiv",
+     "publisher": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbGJXM1BONjU3cGFoQkRhb1VlQVJDSHNNY3dwZjZ2LVNXakhMQzcwTHZ2NUx1RHBEU0ltSkJpVnVzX0pZVWZ3MzdEOEhsdHNmZjMxaHlUX1VoYl91SnpvQm14VV9Wem1nNTNtaGE0dEZSeV91ZHA0SHZwdWtLQkJhZFRrVUpkd0tFUjhGRGlYTDhjZFdzaW44ano4eEVpMkZETVdyM255a1A5b0RfUUtacHlhcmdfZFVSb0hGMWVQM3lqNUpFeWM4UGEwN2U2SWxaYjUyTkFzaFVZbHRGMWJWUUkzeXpiU0It?oc=5",
+     "time": "2026-12-14T12:55:27+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 77.88,
+   "price": 77.64,
    "prev_close": 75.55,
-   "change_pct": 3.1,
+   "change_pct": 2.8,
    "trigger_change": 3.1,
    "peak_change": 3.1,
    "first_seen": "2026-12-14T15:28:14+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.83,
-    "change_pct": 1.8
+    "price": 98.72,
+    "change_pct": 1.68
    },
    "chart": {
-    "ema8": -5.0,
-    "ema21": -13.5,
-    "sma50": -30.9,
-    "sma200": -30.4,
+    "ema8": -5.2,
+    "ema21": -13.7,
+    "sma50": -31.1,
+    "sma200": -30.6,
     "momentum": false
    },
    "headlines": [
@@ -393,23 +393,23 @@
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 405.48,
+   "price": 404.26,
    "prev_close": 394.08,
-   "change_pct": 2.9,
+   "change_pct": 2.6,
    "trigger_change": 3.5,
    "peak_change": 3.8,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 163.67,
-    "change_pct": 0.09
+    "price": 163.78,
+    "change_pct": 0.15
    },
    "chart": {
-    "ema8": 4.7,
-    "ema21": 9.8,
-    "sma50": 7.9,
-    "sma200": -11.1,
+    "ema8": 4.5,
+    "ema21": 9.5,
+    "sma50": 7.6,
+    "sma200": -11.4,
     "momentum": true
    },
    "headlines": [
