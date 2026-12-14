@@ -1,17 +1,17 @@
 {
  "date": "2026-12-14",
  "threshold": 3.0,
- "updated": "2026-12-14T17:39:22+00:00",
+ "updated": "2026-12-14T17:54:27+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 701.33,
-   "change_pct": -0.56
+   "price": 700.91,
+   "change_pct": -0.62
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 637.04,
-   "change_pct": -0.55
+   "price": 636.68,
+   "change_pct": -0.61
   },
   "TLT": {
    "name": "Long Treasuries",
@@ -24,7 +24,7 @@
    "symbol": "NFLX",
    "name": "Netflix",
    "list": "portfolio",
-   "price": 59.15,
+   "price": 59.16,
    "prev_close": 61.89,
    "change_pct": -4.4,
    "trigger_change": -3.2,
@@ -33,13 +33,13 @@
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 109.25,
-    "change_pct": -1.56
+    "price": 109.38,
+    "change_pct": -1.44
    },
    "chart": {
     "ema8": -1.3,
     "ema21": -2.3,
-    "sma50": -7.1,
+    "sma50": -7.0,
     "sma200": -24.5,
     "momentum": false
    },
@@ -99,23 +99,23 @@
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 662.76,
+   "price": 661.22,
    "prev_close": 687.34,
-   "change_pct": -3.6,
+   "change_pct": -3.8,
    "trigger_change": -3.5,
    "peak_change": -4.2,
    "first_seen": "2026-12-14T17:24:14+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 109.25,
-    "change_pct": -1.56
+    "price": 109.38,
+    "change_pct": -1.44
    },
    "chart": {
-    "ema8": 1.2,
-    "ema21": 3.3,
-    "sma50": 1.5,
-    "sma200": 5.6,
+    "ema8": 1.0,
+    "ema21": 3.0,
+    "sma50": 1.2,
+    "sma200": 5.4,
     "momentum": true
    },
    "headlines": [
@@ -168,29 +168,104 @@
      "time": "2026-12-14T13:49:30+00:00"
     }
    ],
-   "brief": null
+   "brief": "2026-12-14-META"
+  },
+  {
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "list": "portfolio",
+   "price": 299.83,
+   "prev_close": 309.87,
+   "change_pct": -3.2,
+   "trigger_change": -3.1,
+   "peak_change": -4.1,
+   "first_seen": "2026-12-14T16:53:56+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 420.39,
+    "change_pct": -1.55
+   },
+   "chart": {
+    "ema8": -4.3,
+    "ema21": -9.5,
+    "sma50": -21.3,
+    "sma200": -32.5,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Applied Materials (AMAT) China Revenue Share Fell To 27% As Taiwan Sales Rose 29%",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdUpJSElMWEoySUhZU01zTFBOVHdZQkpWemhnNkYtdlU5V2ZRa05hZGpHTFVtYVo0R09IczZ3bVJtMUJ6RFYtYnc2ZUhxSzN1Rmt4NHhUbUlwVWwtc05aYXFkaVZvQm5GLTd1R3dGekc3QlRwQ1V0TktRRlAyWlowMGFoU3g3TnozRHF2cGZJMlFPcUZKWWtOeUhuTTRWWHBoTEtYNWZWVU9VZEhONWZwVks5NHVCLXl5WExMWERuSXBFTU9HeTFHeGVlNUhzTVBYWlpMbmJaX0E0QdIB3wFBVV95cUxOY1FhMHp6MkdjOUhNNjNXV0ZWa2hOUk5YdkNTTVZvN1BSTWtfYndoMEwycnhUTWZrR3J4SzJ5T2N6QnNLUi1BVVJ6TkU5NzNaWWg2YkNqU2ktNEEydUh3dklnRVV1ZXZIR052bjFPNFFzdlY3NW9qc3BEQl9KdnNldDdGZ204ZERzcXNaR0REdXpIRmZoR3NTV3hXbzl5Nm4welY0ZjhLbFdXX1V4NDRkNllFNjRvNU55WFVKUFcxVklOMjg1aEpuX0lSbG5ncHpremVwdWtSQmVlSUdXY1JF?oc=5",
+     "time": "2026-12-14T16:09:22+00:00"
+    },
+    {
+     "title": "Applied Materials (AMAT) Reports Q4 Earnings: What Key Metrics Have to Say",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1NBcUhZZTdFX1lYeFZtVGVCejNMaGFZamZhZ1g5SXFIUGM0b2dvdkN1ZjlBMUZRdGU4Um0xT1F4cDN4OXlGWTRRSWJGSVA2em1nUkdfMDk3REp2aFFBUlN1QVpBZ05PaVlhSzFGc1dTa0VBN0ltU3dIRVBFR2hvUG1nc05iSmdNM2lIUzI3RHRJQm9oWFdEU0R1eE5Na00?oc=5",
+     "time": "2026-12-14T13:30:04+00:00"
+    },
+    {
+     "title": "HSBC Adjusts Price Target on Applied Materials to $432 From $493",
+     "publisher": "www.marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHlGcDRtX1BmaUR6ZnRDNlo3ZDQzWXdEM0ItYTZ0Y0dDN0JPUGl4cFJfVDNrZ0h6UF9ZTXdJejNqT1VOVU94SjlEMUc2eC1DUTdlMWVzczI4NlBuaDZtNUszTE5OME04RlAxcEhUSWg5X2xaQnRFMnYxaXNZQ005NWhUR042ZlBUSWFGWVowaDYtZXpPRUV4dXd3UmE1aGVQa2F0N0ptN1VYMjV6eWJoc2dBRVlDUQ?oc=5",
+     "time": "2026-12-14T12:40:22+00:00"
+    },
+    {
+     "title": "Applied Materials, Inc. (AMAT) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeDlfZWY0blhGZ2pHeFp2d00xaHNiTkZULVpwOWhuYS14ZGNMNktuUWZwU19ENDBEbFQ0TF9iaTU4ZFJobnA5NFBOalZuVlFROEE?oc=5",
+     "time": "2026-12-14T11:25:49+00:00"
+    },
+    {
+     "title": "S&P 500 Stock in Focus: Applied Materials (NASDAQ:AMAT) Reaffirms Outlook at UBS",
+     "publisher": "Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWc1cHJCNDFJU1B0OWdQUmkwQWE4ejZQX2NNcjRjREpMWXZnR3hWZ3QtM1M4ejhwZThmLTMtS1p2ZEhPSXFZendXVDBRRm54TDFpYTl6NVNSRGNYbllsTldidzh1TlBtZlY0YWFkVnd6and6QzdDeWpQTFpJSWFiYWdQRXZrTkhtUzlEUFNGY25jdnBQeFVEb0FudENBenU3SFJ3dHhRMi1TdThDdE1uMmhhQWRGenZhcWZVcnZn?oc=5",
+     "time": "2026-12-14T05:55:00+00:00"
+    },
+    {
+     "title": "BE Semiconductor Industries N.V. (BESIY) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YMjdPbDh4VUhFSG1CTzViSUdKNk9GaUxnRDlpYVJsREFINVJUVWFvLWg4bEZPcnRrbTMzZ1dQWlFGQXFjbEt5bHFyQTFaUkFVZ2RF?oc=5",
+     "time": "2026-12-13T21:46:30+00:00"
+    },
+    {
+     "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Inch Lower After July PPI Cools Fed Rate Hike Expectations",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSDMwRzJEaXlBNUN3TmVIb2hkRC15Ykp0RzhGUjB3V1d4QUJmVXVrX2xSMExad010V1hrT1ZEZG5RX2wzdnlGdExCU3dheFhVVW5JbTU1RS1EYXRtSmxDeUdzT3hjVFdhRXdFeVppSGxOSmdHTDhZcVNXWWc4anZVdHcwTkVoUXJXUER5X0tGUUlwQTlOZ2NaNFpPb1lzWEduTWJIX01sR0tXX1ZrTFNiaV9IOFoxYUF1VW55a2ZsWXl0SFBEYVN1WjllWEp3UnVzSW96QTFfdnJEcTVRTEVhUkp0eE9TLWxxeGROWGVwaF9YWmsyQ1FvSjN5NA?oc=5",
+     "time": "2026-12-13T12:15:32+00:00"
+    },
+    {
+     "title": "SpaceX Bundles Grok, X, And Cursor Into New Subscription Tiers",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWs4WEJ5SFRFdU5JMmktT0VTbVh5WWh5d05ZR2lCNWVraElLS0VvRmNXMkwwa2l0N2Y1RkJiNjU2YkgyVXM3a1VlczR1WFY5NXBhUWUweGZTZjB1d2NjTnJJOEJzVTBFekhNVTAwNnhJM3pIMU11eGtNeE5KUmttTW5TbFdmLThPalNReTVfaWFmOW1ERm1CcXZjM3lVdU9pWGZ5RTE5RTZ1OEJpVVJfSVltY3hGVzVHbXUxbWoyaWJ0VEk?oc=5",
+     "time": "2026-12-13T11:55:14+00:00"
+    }
+   ],
+   "brief": "2026-12-14-AMAT"
   },
   {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 432.61,
+   "price": 434.52,
    "prev_close": 448.53,
-   "change_pct": -3.5,
+   "change_pct": -3.1,
    "trigger_change": -3.2,
    "peak_change": -4.6,
    "first_seen": "2026-12-14T15:58:34+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 96.79,
-    "change_pct": -0.31
+    "price": 96.59,
+    "change_pct": -0.51
    },
    "chart": {
-    "ema8": 1.4,
-    "ema21": 7.7,
-    "sma50": 27.6,
-    "sma200": 7.0,
+    "ema8": 1.8,
+    "ema21": 8.1,
+    "sma50": 28.2,
+    "sma200": 7.5,
     "momentum": true
    },
    "headlines": [
@@ -246,101 +321,26 @@
    "brief": "2026-12-14-APP"
   },
   {
-   "symbol": "AMAT",
-   "name": "Applied Materials",
-   "list": "portfolio",
-   "price": 300.77,
-   "prev_close": 309.87,
-   "change_pct": -2.9,
-   "trigger_change": -3.1,
-   "peak_change": -4.1,
-   "first_seen": "2026-12-14T16:53:56+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 421.4,
-    "change_pct": -1.32
-   },
-   "chart": {
-    "ema8": -4.1,
-    "ema21": -9.2,
-    "sma50": -21.1,
-    "sma200": -32.3,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Applied Materials (AMAT) China Revenue Share Fell To 27% As Taiwan Sales Rose 29%",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdUpJSElMWEoySUhZU01zTFBOVHdZQkpWemhnNkYtdlU5V2ZRa05hZGpHTFVtYVo0R09IczZ3bVJtMUJ6RFYtYnc2ZUhxSzN1Rmt4NHhUbUlwVWwtc05aYXFkaVZvQm5GLTd1R3dGekc3QlRwQ1V0TktRRlAyWlowMGFoU3g3TnozRHF2cGZJMlFPcUZKWWtOeUhuTTRWWHBoTEtYNWZWVU9VZEhONWZwVks5NHVCLXl5WExMWERuSXBFTU9HeTFHeGVlNUhzTVBYWlpMbmJaX0E0QdIB3wFBVV95cUxOY1FhMHp6MkdjOUhNNjNXV0ZWa2hOUk5YdkNTTVZvN1BSTWtfYndoMEwycnhUTWZrR3J4SzJ5T2N6QnNLUi1BVVJ6TkU5NzNaWWg2YkNqU2ktNEEydUh3dklnRVV1ZXZIR052bjFPNFFzdlY3NW9qc3BEQl9KdnNldDdGZ204ZERzcXNaR0REdXpIRmZoR3NTV3hXbzl5Nm4welY0ZjhLbFdXX1V4NDRkNllFNjRvNU55WFVKUFcxVklOMjg1aEpuX0lSbG5ncHpremVwdWtSQmVlSUdXY1JF?oc=5",
-     "time": "2026-12-14T16:09:22+00:00"
-    },
-    {
-     "title": "Applied Materials (AMAT) Reports Q4 Earnings: What Key Metrics Have to Say",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1NBcUhZZTdFX1lYeFZtVGVCejNMaGFZamZhZ1g5SXFIUGM0b2dvdkN1ZjlBMUZRdGU4Um0xT1F4cDN4OXlGWTRRSWJGSVA2em1nUkdfMDk3REp2aFFBUlN1QVpBZ05PaVlhSzFGc1dTa0VBN0ltU3dIRVBFR2hvUG1nc05iSmdNM2lIUzI3RHRJQm9oWFdEU0R1eE5Na00?oc=5",
-     "time": "2026-12-14T13:30:04+00:00"
-    },
-    {
-     "title": "HSBC Adjusts Price Target on Applied Materials to $432 From $493",
-     "publisher": "www.marketscreener.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHlGcDRtX1BmaUR6ZnRDNlo3ZDQzWXdEM0ItYTZ0Y0dDN0JPUGl4cFJfVDNrZ0h6UF9ZTXdJejNqT1VOVU94SjlEMUc2eC1DUTdlMWVzczI4NlBuaDZtNUszTE5OME04RlAxcEhUSWg5X2xaQnRFMnYxaXNZQ005NWhUR042ZlBUSWFGWVowaDYtZXpPRUV4dXd3UmE1aGVQa2F0N0ptN1VYMjV6eWJoc2dBRVlDUQ?oc=5",
-     "time": "2026-12-14T12:40:22+00:00"
-    },
-    {
-     "title": "Applied Materials, Inc. (AMAT) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeDlfZWY0blhGZ2pHeFp2d00xaHNiTkZULVpwOWhuYS14ZGNMNktuUWZwU19ENDBEbFQ0TF9iaTU4ZFJobnA5NFBOalZuVlFROEE?oc=5",
-     "time": "2026-12-14T11:25:49+00:00"
-    },
-    {
-     "title": "S&P 500 Stock in Focus: Applied Materials (NASDAQ:AMAT) Reaffirms Outlook at UBS",
-     "publisher": "Kalkine Media",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWc1cHJCNDFJU1B0OWdQUmkwQWE4ejZQX2NNcjRjREpMWXZnR3hWZ3QtM1M4ejhwZThmLTMtS1p2ZEhPSXFZendXVDBRRm54TDFpYTl6NVNSRGNYbllsTldidzh1TlBtZlY0YWFkVnd6and6QzdDeWpQTFpJSWFiYWdQRXZrTkhtUzlEUFNGY25jdnBQeFVEb0FudENBenU3SFJ3dHhRMi1TdThDdE1uMmhhQWRGenZhcWZVcnZn?oc=5",
-     "time": "2026-12-14T05:55:00+00:00"
-    },
-    {
-     "title": "BE Semiconductor Industries N.V. (BESIY) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YMjdPbDh4VUhFSG1CTzViSUdKNk9GaUxnRDlpYVJsREFINVJUVWFvLWg4bEZPcnRrbTMzZ1dQWlFGQXFjbEt5bHFyQTFaUkFVZ2RF?oc=5",
-     "time": "2026-12-13T21:46:30+00:00"
-    },
-    {
-     "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Inch Lower After July PPI Cools Fed Rate Hike Expectations",
-     "publisher": "Stocktwits",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSDMwRzJEaXlBNUN3TmVIb2hkRC15Ykp0RzhGUjB3V1d4QUJmVXVrX2xSMExad010V1hrT1ZEZG5RX2wzdnlGdExCU3dheFhVVW5JbTU1RS1EYXRtSmxDeUdzT3hjVFdhRXdFeVppSGxOSmdHTDhZcVNXWWc4anZVdHcwTkVoUXJXUER5X0tGUUlwQTlOZ2NaNFpPb1lzWEduTWJIX01sR0tXX1ZrTFNiaV9IOFoxYUF1VW55a2ZsWXl0SFBEYVN1WjllWEp3UnVzSW96QTFfdnJEcTVRTEVhUkp0eE9TLWxxeGROWGVwaF9YWmsyQ1FvSjN5NA?oc=5",
-     "time": "2026-12-13T12:15:32+00:00"
-    },
-    {
-     "title": "SpaceX Bundles Grok, X, And Cursor Into New Subscription Tiers",
-     "publisher": "Stocktwits",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWs4WEJ5SFRFdU5JMmktT0VTbVh5WWh5d05ZR2lCNWVraElLS0VvRmNXMkwwa2l0N2Y1RkJiNjU2YkgyVXM3a1VlczR1WFY5NXBhUWUweGZTZjB1d2NjTnJJOEJzVTBFekhNVTAwNnhJM3pIMU11eGtNeE5KUmttTW5TbFdmLThPalNReTVfaWFmOW1ERm1CcXZjM3lVdU9pWGZ5RTE5RTZ1OEJpVVJfSVltY3hGVzVHbXUxbWoyaWJ0VEk?oc=5",
-     "time": "2026-12-13T11:55:14+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 77.36,
+   "price": 76.86,
    "prev_close": 75.55,
-   "change_pct": 2.4,
+   "change_pct": 1.7,
    "trigger_change": 3.1,
    "peak_change": -5.5,
    "first_seen": "2026-12-14T15:28:14+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 96.79,
-    "change_pct": -0.31
+    "price": 96.59,
+    "change_pct": -0.51
    },
    "chart": {
-    "ema8": -5.5,
-    "ema21": -14.0,
-    "sma50": -31.4,
-    "sma200": -30.9,
+    "ema8": -6.0,
+    "ema21": -14.5,
+    "sma50": -31.8,
+    "sma200": -31.3,
     "momentum": false
    },
    "headlines": [
@@ -399,23 +399,23 @@
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 192.56,
+   "price": 191.98,
    "prev_close": 189.56,
-   "change_pct": 1.6,
+   "change_pct": 1.3,
    "trigger_change": 4.9,
    "peak_change": 5.3,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 421.4,
-    "change_pct": -1.32
+    "price": 420.39,
+    "change_pct": -1.55
    },
    "chart": {
-    "ema8": 0.7,
-    "ema21": 2.1,
-    "sma50": 2.6,
-    "sma200": 11.7,
+    "ema8": 0.5,
+    "ema21": 1.8,
+    "sma50": 2.3,
+    "sma200": 11.4,
     "momentum": true
    },
    "headlines": [
@@ -474,23 +474,23 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 354.59,
+   "price": 353.2,
    "prev_close": 350.8,
-   "change_pct": 1.1,
+   "change_pct": 0.7,
    "trigger_change": 3.3,
    "peak_change": 8.7,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 421.4,
-    "change_pct": -1.32
+    "price": 420.39,
+    "change_pct": -1.55
    },
    "chart": {
-    "ema8": 6.3,
-    "ema21": 7.6,
-    "sma50": 6.0,
-    "sma200": -3.4,
+    "ema8": 6.0,
+    "ema21": 7.2,
+    "sma50": 5.6,
+    "sma200": -3.8,
     "momentum": true
    },
    "headlines": [
@@ -546,101 +546,26 @@
    "brief": "2026-12-14-AVGO"
   },
   {
-   "symbol": "NBIS",
-   "name": "Nebius",
-   "list": "portfolio",
-   "price": 84.77,
-   "prev_close": 84.29,
-   "change_pct": 0.6,
-   "trigger_change": 6.1,
-   "peak_change": -6.6,
-   "first_seen": "2026-12-14T14:57:12+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 96.79,
-    "change_pct": -0.31
-   },
-   "chart": {
-    "ema8": -7.9,
-    "ema21": -18.0,
-    "sma50": -40.0,
-    "sma200": -52.8,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Nebius Rises 2% as CoreWeave\u2019s \u201cInvestment-Grade\u201d $4.3 Billion Loan Eases Neocloud Financing Fears",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU3NNY1dnY21zX1pkcllCWlN3aDdhdzJkYmZlSFI5S1g1YjcwNGRzMnVJUnJBaXJ2Vi1XSGVvYTM3WUgtb0NEYWtxZEVKX1dhd2MwVzZYY21HazJkMTJWQmxteTZISWRfZG5Lck0zM180YUJxaGZrX29uMXlEYUZ0WWlJdG5Lc0NQOWwxM2w0MFV6YW5sNDk1V0Ftb2diSVVuM2dha2pFdVc5bHhMN0lIaXQwRENaUkN4SWJJ?oc=5",
-     "time": "2026-12-14T16:48:21+00:00"
-    },
-    {
-     "title": "Nebius Group (NASDAQ:NBIS) Strengthens AI Cloud Strategy Amid Market Pressure",
-     "publisher": "Kalkine Media",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOHZoSGpjdGRJR3FLSlNxR1kyR1ZiQVltaVYwNHVJd1ZqMzZSdHZSVURDMFB2UnMtcXZBQkVzZWxNQlZhTXl1SUVYOHhGLXlqS05QdzlLelpCSnhYNXZJeEdqYWtyOVdwZDE1Q2dyR3NILUdYYjJTMk5SMFh3dFk2RmxtQnh4ZE90TVdvZU1tNTZDVDhwZ0FjSkFILVJ5LUI0T3BFQzBjY3V2NUh4NzZ4TGJBNG5icGNwalhaQ1psR2I?oc=5",
-     "time": "2026-12-14T15:29:00+00:00"
-    },
-    {
-     "title": "The AI Trade Has a Delivery Problem\u2014Cloudflare and Nebius Have a Plan",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUV6TVRyTVM0cnphOUxxSU5ZNk1SQnpwQll3dmZQazNlTGJSNE40QzdFVTczUmNDa3pmQzN2aksyVXNLN0k2OVdjek9rbWIwVGdzRUJROHFRZGc5NjE1NEV6VHl4VU1LaDFoS3ZIOVNfbFdKemtZaFltRm1IbWstcmpRZ2RCVkZJa1hEMHJ0VERtdUV6cGtRVllkWER0NVRXaHVpRTlxQ2Y?oc=5",
-     "time": "2026-12-14T14:59:00+00:00"
-    },
-    {
-     "title": "Nebius Beats CoreWeave, Yet Both Are Sells (NASDAQ:CRWV)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2x0ZlM0Z0xzcjV1V2o4Y3lkWEdEbGtCSlJNYzN5aWo2SDFOaUNEcXhhWFdQVEd3NU0yeTQyNWN5VXd4TjBEZUx0WHc0Vzh3aExyS3ZRXy00QkNuZWFzd015MG12VjNtQVdRTEQ3aFNLMnNOSWJEbURtbTN4R1B0Uy1WUkxOeXlZeXpZRWpHYmhVRHdH?oc=5",
-     "time": "2026-12-14T13:15:55+00:00"
-    },
-    {
-     "title": "New Era Energy Stock Almost Tripled in 1 Month. Here's Why It Matters for Neocloud Investors",
-     "publisher": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNbW5Oa0k4MGcyNnVKaUVQNXNtZUs5NXViNGhSemlnbnJqZGhiTWJlX05nYUpfRTJSMG1CSk9RNV9TbE9jTVBXMkxDUjE0WE5GdjJRblVrV2V5cGV5VlJfSXdFdFpEb3ZXQmt2b2hCbUNCZk9iWDJMcUlQbVBKRHVOMExzU3BrWGl3WEg4YUJGNmJlclJnOHBHeTRXR0d6TjROUjZRT2U5dHZVeFNieEtRNFF1RERvd0ljclZMTXFyb3Rha3JlSEM3cW9jaVIxZXJ5Zlhwd1hRWUxjTnM1QkdnRE9UUWtWTEd5akxJWVhGVXpEQVBYV0h6aGp4anBaaXpTbjYyd093?oc=5",
-     "time": "2026-12-14T12:38:56+00:00"
-    },
-    {
-     "title": "CoreWeave vs. Nebius: 1 Has the Bigger AI Backlog. 1 Has a Stronger Balance Sheet.",
-     "publisher": "Barchart.com",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbDdrNDNmdHJIdTQyMV9nWm1CUGtTUFZvU0taOVdGZm8yNjlGTHQ0a184YXZNX3JmbGEzWkJsVXJTeWF1UG9FcUhWTF9pZ1lfV1dxWUF6N0FmVWszcG9KaFZKX0g0bHRZSEFMeFdVRVBEdXg2Q3VlMURoQ2dqOGtjeWU2Q3lXQzdPVVNKOHB5ZHpEVWg0VXRCQjdXS3E1ajF5TEtGTEpTWnM4RlZqY0NoRWVKNXZBN1JsSGx5NzRzQQ?oc=5",
-     "time": "2026-12-14T12:30:02+00:00"
-    },
-    {
-     "title": "Nebius Falls 1% Before Regular Trading",
-     "publisher": "Timothy Sykes",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lQkgyTVhYMVlwR0VyLTlQdGVRRFEyRFZ4eW5lRy1JMDJ2VDNQdmxqZmxlZTdOcGJ1NFV2ajltOEU4d2ZhVDJOeGhXeHNUUko0dlF0Wi1GbC1fNjF4YTVQTU9Xdk1ORTZCSVhBa2JRSkVlcFVpYlV3czFCbEI?oc=5",
-     "time": "2026-12-14T11:10:00+00:00"
-    },
-    {
-     "title": "Nebius Faces Investigation Over 40 Billion Dollar AI Contracts",
-     "publisher": "bsinews.id",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tZ2QwcWxkS1J4Rk45S05aaHlzNlJjNC1QcmdOSXVRSVNjaUllYjhPZm85Z0pfNW5uUHhkemNtbElBd0dvNkJlT0Ewcko0dDI0N19oMGZfNVdXdk1QcW41OGFVLVpBZw?oc=5",
-     "time": "2026-12-14T09:38:32+00:00"
-    }
-   ],
-   "brief": "2026-12-14-NBIS"
-  },
-  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 393.71,
+   "price": 393.22,
    "prev_close": 394.08,
-   "change_pct": -0.1,
+   "change_pct": -0.2,
    "trigger_change": 3.5,
    "peak_change": 3.8,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 162.67,
-    "change_pct": -0.53
+    "price": 162.76,
+    "change_pct": -0.47
    },
    "chart": {
-    "ema8": 2.4,
-    "ema21": 6.9,
-    "sma50": 4.8,
-    "sma200": -13.7,
+    "ema8": 2.3,
+    "ema21": 6.8,
+    "sma50": 4.7,
+    "sma200": -13.8,
     "momentum": true
    },
    "headlines": [
@@ -694,6 +619,81 @@
     }
    ],
    "brief": "2026-12-14-AXON"
+  },
+  {
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "list": "portfolio",
+   "price": 84.36,
+   "prev_close": 84.29,
+   "change_pct": 0.1,
+   "trigger_change": 6.1,
+   "peak_change": -6.6,
+   "first_seen": "2026-12-14T14:57:12+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 96.59,
+    "change_pct": -0.51
+   },
+   "chart": {
+    "ema8": -8.3,
+    "ema21": -18.3,
+    "sma50": -40.3,
+    "sma200": -53.0,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Nebius Rises 2% as CoreWeave\u2019s \u201cInvestment-Grade\u201d $4.3 Billion Loan Eases Neocloud Financing Fears",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU3NNY1dnY21zX1pkcllCWlN3aDdhdzJkYmZlSFI5S1g1YjcwNGRzMnVJUnJBaXJ2Vi1XSGVvYTM3WUgtb0NEYWtxZEVKX1dhd2MwVzZYY21HazJkMTJWQmxteTZISWRfZG5Lck0zM180YUJxaGZrX29uMXlEYUZ0WWlJdG5Lc0NQOWwxM2w0MFV6YW5sNDk1V0Ftb2diSVVuM2dha2pFdVc5bHhMN0lIaXQwRENaUkN4SWJJ?oc=5",
+     "time": "2026-12-14T16:48:21+00:00"
+    },
+    {
+     "title": "Nebius Group (NASDAQ:NBIS) Strengthens AI Cloud Strategy Amid Market Pressure",
+     "publisher": "Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOHZoSGpjdGRJR3FLSlNxR1kyR1ZiQVltaVYwNHVJd1ZqMzZSdHZSVURDMFB2UnMtcXZBQkVzZWxNQlZhTXl1SUVYOHhGLXlqS05QdzlLelpCSnhYNXZJeEdqYWtyOVdwZDE1Q2dyR3NILUdYYjJTMk5SMFh3dFk2RmxtQnh4ZE90TVdvZU1tNTZDVDhwZ0FjSkFILVJ5LUI0T3BFQzBjY3V2NUh4NzZ4TGJBNG5icGNwalhaQ1psR2I?oc=5",
+     "time": "2026-12-14T15:29:00+00:00"
+    },
+    {
+     "title": "The AI Trade Has a Delivery Problem\u2014Cloudflare and Nebius Have a Plan",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUV6TVRyTVM0cnphOUxxSU5ZNk1SQnpwQll3dmZQazNlTGJSNE40QzdFVTczUmNDa3pmQzN2aksyVXNLN0k2OVdjek9rbWIwVGdzRUJROHFRZGc5NjE1NEV6VHl4VU1LaDFoS3ZIOVNfbFdKemtZaFltRm1IbWstcmpRZ2RCVkZJa1hEMHJ0VERtdUV6cGtRVllkWER0NVRXaHVpRTlxQ2Y?oc=5",
+     "time": "2026-12-14T14:59:00+00:00"
+    },
+    {
+     "title": "Nebius Beats CoreWeave, Yet Both Are Sells (NASDAQ:CRWV)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2x0ZlM0Z0xzcjV1V2o4Y3lkWEdEbGtCSlJNYzN5aWo2SDFOaUNEcXhhWFdQVEd3NU0yeTQyNWN5VXd4TjBEZUx0WHc0Vzh3aExyS3ZRXy00QkNuZWFzd015MG12VjNtQVdRTEQ3aFNLMnNOSWJEbURtbTN4R1B0Uy1WUkxOeXlZeXpZRWpHYmhVRHdH?oc=5",
+     "time": "2026-12-14T13:15:55+00:00"
+    },
+    {
+     "title": "New Era Energy Stock Almost Tripled in 1 Month. Here's Why It Matters for Neocloud Investors",
+     "publisher": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNbW5Oa0k4MGcyNnVKaUVQNXNtZUs5NXViNGhSemlnbnJqZGhiTWJlX05nYUpfRTJSMG1CSk9RNV9TbE9jTVBXMkxDUjE0WE5GdjJRblVrV2V5cGV5VlJfSXdFdFpEb3ZXQmt2b2hCbUNCZk9iWDJMcUlQbVBKRHVOMExzU3BrWGl3WEg4YUJGNmJlclJnOHBHeTRXR0d6TjROUjZRT2U5dHZVeFNieEtRNFF1RERvd0ljclZMTXFyb3Rha3JlSEM3cW9jaVIxZXJ5Zlhwd1hRWUxjTnM1QkdnRE9UUWtWTEd5akxJWVhGVXpEQVBYV0h6aGp4anBaaXpTbjYyd093?oc=5",
+     "time": "2026-12-14T12:38:56+00:00"
+    },
+    {
+     "title": "CoreWeave vs. Nebius: 1 Has the Bigger AI Backlog. 1 Has a Stronger Balance Sheet.",
+     "publisher": "Barchart.com",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbDdrNDNmdHJIdTQyMV9nWm1CUGtTUFZvU0taOVdGZm8yNjlGTHQ0a184YXZNX3JmbGEzWkJsVXJTeWF1UG9FcUhWTF9pZ1lfV1dxWUF6N0FmVWszcG9KaFZKX0g0bHRZSEFMeFdVRVBEdXg2Q3VlMURoQ2dqOGtjeWU2Q3lXQzdPVVNKOHB5ZHpEVWg0VXRCQjdXS3E1ajF5TEtGTEpTWnM4RlZqY0NoRWVKNXZBN1JsSGx5NzRzQQ?oc=5",
+     "time": "2026-12-14T12:30:02+00:00"
+    },
+    {
+     "title": "Nebius Falls 1% Before Regular Trading",
+     "publisher": "Timothy Sykes",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lQkgyTVhYMVlwR0VyLTlQdGVRRFEyRFZ4eW5lRy1JMDJ2VDNQdmxqZmxlZTdOcGJ1NFV2ajltOEU4d2ZhVDJOeGhXeHNUUko0dlF0Wi1GbC1fNjF4YTVQTU9Xdk1ORTZCSVhBa2JRSkVlcFVpYlV3czFCbEI?oc=5",
+     "time": "2026-12-14T11:10:00+00:00"
+    },
+    {
+     "title": "Nebius Faces Investigation Over 40 Billion Dollar AI Contracts",
+     "publisher": "bsinews.id",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tZ2QwcWxkS1J4Rk45S05aaHlzNlJjNC1QcmdOSXVRSVNjaUllYjhPZm85Z0pfNW5uUHhkemNtbElBd0dvNkJlT0Ewcko0dDI0N19oMGZfNVdXdk1QcW41OGFVLVpBZw?oc=5",
+     "time": "2026-12-14T09:38:32+00:00"
+    }
+   ],
+   "brief": "2026-12-14-NBIS"
   }
  ]
 }
