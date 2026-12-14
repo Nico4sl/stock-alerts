@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
  "threshold": 3.0,
- "updated": "2026-12-14T21:00:46+00:00",
+ "updated": "2026-12-14T21:05:54+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
@@ -20,6 +20,32 @@
   }
  },
  "movers": [
+  {
+   "symbol": "NFLX",
+   "name": "Netflix",
+   "list": "portfolio",
+   "price": 59.26,
+   "prev_close": 61.89,
+   "change_pct": -4.2,
+   "trigger_change": -3.2,
+   "peak_change": -4.8,
+   "first_seen": "2026-12-14T15:13:10+00:00",
+   "sector": {
+    "etf": "XLC",
+    "name": "Communication",
+    "price": 108.85,
+    "change_pct": -1.92
+   },
+   "chart": {
+    "ema8": -1.2,
+    "ema21": -2.1,
+    "sma50": -6.9,
+    "sma200": -24.4,
+    "momentum": false
+   },
+   "headlines": [],
+   "brief": "2026-12-14-NFLX"
+  },
   {
    "symbol": "AMAT",
    "name": "Applied Materials",
@@ -50,7 +76,7 @@
    "symbol": "META",
    "name": "Meta",
    "list": "portfolio",
-   "price": 659.14,
+   "price": 659.06,
    "prev_close": 687.34,
    "change_pct": -4.1,
    "trigger_change": -3.5,
@@ -64,39 +90,13 @@
    },
    "chart": {
     "ema8": 0.7,
-    "ema21": 2.8,
+    "ema21": 2.7,
     "sma50": 0.9,
     "sma200": 5.0,
     "momentum": true
    },
    "headlines": [],
    "brief": "2026-12-14-META"
-  },
-  {
-   "symbol": "NFLX",
-   "name": "Netflix",
-   "list": "portfolio",
-   "price": 59.44,
-   "prev_close": 61.89,
-   "change_pct": -4.0,
-   "trigger_change": -3.2,
-   "peak_change": -4.8,
-   "first_seen": "2026-12-14T15:13:10+00:00",
-   "sector": {
-    "etf": "XLC",
-    "name": "Communication",
-    "price": 108.85,
-    "change_pct": -1.92
-   },
-   "chart": {
-    "ema8": -1.0,
-    "ema21": -1.9,
-    "sma50": -6.6,
-    "sma200": -24.2,
-    "momentum": false
-   },
-   "headlines": [],
-   "brief": "2026-12-14-NFLX"
   },
   {
    "symbol": "APP",
@@ -151,6 +151,81 @@
    "brief": "2026-12-14-NOW"
   },
   {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "list": "portfolio",
+   "price": 123.43,
+   "prev_close": 127.53,
+   "change_pct": -3.2,
+   "trigger_change": -3.2,
+   "peak_change": -3.2,
+   "first_seen": "2026-12-14T21:05:54+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 416.0,
+    "change_pct": -2.58
+   },
+   "chart": {
+    "ema8": -6.6,
+    "ema21": -16.0,
+    "sma50": -32.4,
+    "sma200": -38.3,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia A Buy Now?",
+     "publisher": "Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY0E1S0FhYlM1WHVGb2dWNTdFcVNkbDhHdjIzZzIxeC1wNnpvQ284TG5kOE1JRXhFN3REVDc1WXYzSU5taktqRHhCMDU5Sld6cTFEa1Mza0RqeHAyUGRVNE5oMXRqTExDSVpWbE15UFA4RG9zTEk2VlE2SktqVVQ4eg?oc=5",
+     "time": "2026-12-14T19:52:00+00:00"
+    },
+    {
+     "title": "Nvidia Stock Just Took a 36% Price Target Cut, but Bank of America Still Sees 40% Upside. Is It a Buy?",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZnphVmVsSkhpMTZkWElGZUUwb2ZqYlRzZFpEUXNwUXZNSWhvSE1UaXRVeGlXQkxrX3plQ1hHcU5BSjlaYl9GRmNNbTlBc0FKM0RjQVdYR01nYWVIOGVGZTZOMWExVmd1LXF0eXRybzFZczdxaGpqWlFGZnFQLWJLWF9wUEpDaUNtel9aNzc5WUJhelNobndWNE0tWC1ZbXVxM1pGeEVZVllTMUdiU20tSVM5VGtGZGUxalJDMDZqbTQ3V2w4T3VjZUh6WTFGMkstYkQwTDFNSQ?oc=5",
+     "time": "2026-12-14T19:38:55+00:00"
+    },
+    {
+     "title": "Remember when DeepSeek wiped $589 billion off Nvidia (NVDA) in a day? It just revealed a new AI model trai",
+     "publisher": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQNjV3YV9pajd5TlllNHBMaWd0NjBJUDZfRllDanZidWppNFdrV2xVaU82TkNYQ2NkQW9MTFpLNy00N0x0b0ZmZ1pOLVpLZ3N3OU5aUUZmYVpqckJfTTktaDkyZG9SLW84cU5LbWswWnhXbmN3NGJhS0xvenlwWEVSS0dNZy1DbVR1d2k2aml4RXQ5M1dkOWVLWWJjMTN3NVNiemVkX2tKcjFKTVpnYXh5NnNGNzRoeFpKVUJMNmRickxaQnVzT3ByZi0yMkhjX19SekZBVDZmVk5SRnRpLWJaLWozN05KX2NhVWxfM1d3YWhJNkNXbUZGRFR6LW44TGQ4cU9MTTRTSGVFWVk2YXpGTUFRcXBYOW1oeTJQTjl0dE1KNnMwcmRPM0g4VW5hU2VOZnI1ZlpjdGhRXzdnTHRKRjZMU3JzTExCNW1uTWJmSnFPX1JrTHBuTnVaQVk5cmtQZWfSAecCQVVfeXFMTm1TYzB6eGd3UEhTcHRJcEVrbzBSbU1zN1gzRDFNU08zZDZoSkFVN0JwbUJ4NWpadXBoY1VwQzhNZVNMTjlEYjJIV0pLNHl6eTBjNEtXSzh3V2h3MWxzMktFd1ZOYVJaRzVqQzlTZ1VXMWh5V1VKTEg3dV9rOHFHOGhTS0NNOTFuNGdQM3VnM0dibE5FdUpJb1FPVTJpbG9BUVNCLVpXQVRGZVE4ODNxRm9PdnJ2WjFZbHVnTjBkZjZhZ2tacldtamdKWHdpNWVVWGZ2NFl4U05xLV9aa3Q3WUE3cndBcWJrZ3lsVWJNdDRVZEZjMWp1MTBLUXFTNHJ5bjBQN2dhalJTRXlwdzJRMUN0NGtFUlZEeXhzOHB2LVFBME9xOWtNUW1VaXhiT0F5eW1TdE1nM1lfWEE4c0tMUkk2S0xQVG1rT3FTUDc2d3hzVkNFbHIzU2NEYm0wZUw1WDMxRERuQzg?oc=5",
+     "time": "2026-12-14T19:13:16+00:00"
+    },
+    {
+     "title": "Nvidia's Discount Is Too Big To Last (NASDAQ:NVDA)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbDR3SExlTWRVbTJ3TU9IVm1faWFMRFFLYmc2d2I5bXU0dGt2ZHlVaE80c2dZb2E1WHdTVUkwZk5vZGM1Qk1rT3hCUzNNZS1namU2UThGM0VJTjZHcUlRSm9zSEZnMDdPa0h1a0V5VElUSGZJcHBCdjR1UkJQSE1SLQ?oc=5",
+     "time": "2026-12-14T18:58:49+00:00"
+    },
+    {
+     "title": "Howard Lutnick Hearing \u2018Could Be the Straw that Broke the Camel\u2019s Back\u2019 for Nvidia Stock, Jensen Huang",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPOF92TS03eFRPLVhNRXd5S1ZWT25RNHJ1RUNTZHhyeVpEWTZpWHZuYVRPZ3ZNbFR5dEtpblBlWkJKU3oxd2IyUEZCMTNCMEdqNlJaMXNTTDl4czFkQ2FNTU81Y1hDMGxpTTRzdXYwZXRNRDR1anJNUEFjTDVsOHVPeVA1UGNGeFk3ZWFHeTBEaEx4UjA4VG5QTXJYWEFnYkJnb2lFeUpQMFRDNTE3VDlNR3RRWXZjYnZyTUJzaG05eXd5cFJxTEszOWQxRjh0OXFTZl9iX2pTLTc1VXlXQkkxcVNvVHFtTjlWSkMyN3JjZ3pXcXllWldHUGh5UG1NZUM2T0hJeA?oc=5",
+     "time": "2026-12-14T18:56:51+00:00"
+    },
+    {
+     "title": "Here is Why Bank of America Cut its Nvidia Stock Price Target for 2027 by Over 35%",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTENhLXI0WnA3b041NlVJenRJVkNFRVluQ3BGX3E5Q01mLU1yRzREQmsxcW1hRnV1cVpGZkI5cFpES3FIVWpaeUZwcjlvSnpQYTlPMHdZMnRSZnR2WkFmUjdrRkhpZTJ5emtnM0FrUEN2dHVNUVhQdjhhcFdPSUNhQndERXRRemUzSDdDdm5HNEtJdkNEWjBjS0hKOWM1dmpaZDN2cEtXUnFwTUQ3VHJFUFVYek9nWUs1VkVhYW0tQjZ2WHAzcjdfMGJhWXk4MTI2TVJockY2cWM?oc=5",
+     "time": "2026-12-14T18:31:27+00:00"
+    },
+    {
+     "title": "Nvidia Stock\u2019s Next Big Catalyst Is in Washington, Not Wall Street",
+     "publisher": "Barron's",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVjZoZVl5SFBTNm1RZk05OUV6bGFRMVFNOEhiRjhuUUdaTE9oYzNVMnpwMWJ5S2ZocEZFSzNkaE1mT0dxTWRqWGZReTRteVcwWHhHVWVoN0JuMHI0ZWhyWlhYWFdKZTkwQ2xhUm9NdlN1aGF5cWV4NDdKbXkydlpocm5aSVI?oc=5",
+     "time": "2026-12-14T18:25:00+00:00"
+    },
+    {
+     "title": "Nvidia: Indicator? Bargain? Falling Knife?",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcVNUNGUzV2lWb3o3R1F5SVJyZ0Q1S056akEybEtlOGNpcWtmbUhOLUp2WGx2RUluckVXWFMzMDdVZUsyaTc4SjFlcGNTTERadEw5UHFCd2NVdmd0ejNDRHd1TjdMY1MxbTRUSG5iMkZGQ0xmT0UxLVlValo1NTlsVjFkcVZwQQ?oc=5",
+     "time": "2026-12-14T18:10:00+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
@@ -180,9 +255,9 @@
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 348.24,
+   "price": 348.12,
    "prev_close": 350.8,
-   "change_pct": -0.7,
+   "change_pct": -0.8,
    "trigger_change": 3.3,
    "peak_change": 8.7,
    "first_seen": "2026-12-14T14:57:12+00:00",
@@ -193,7 +268,7 @@
     "change_pct": -2.58
    },
    "chart": {
-    "ema8": 4.9,
+    "ema8": 4.8,
     "ema21": 5.8,
     "sma50": 4.1,
     "sma200": -5.2,
@@ -201,32 +276,6 @@
    },
    "headlines": [],
    "brief": "2026-12-14-AVGO"
-  },
-  {
-   "symbol": "NBIS",
-   "name": "Nebius",
-   "list": "portfolio",
-   "price": 84.15,
-   "prev_close": 84.29,
-   "change_pct": -0.2,
-   "trigger_change": 6.1,
-   "peak_change": -6.6,
-   "first_seen": "2026-12-14T14:57:12+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 96.0,
-    "change_pct": -1.12
-   },
-   "chart": {
-    "ema8": -8.4,
-    "ema21": -18.5,
-    "sma50": -40.4,
-    "sma200": -53.1,
-    "momentum": false
-   },
-   "headlines": [],
-   "brief": "2026-12-14-NBIS"
   },
   {
    "symbol": "ANET",
@@ -253,6 +302,32 @@
    },
    "headlines": [],
    "brief": "2026-12-14-ANET"
+  },
+  {
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "list": "portfolio",
+   "price": 84.39,
+   "prev_close": 84.29,
+   "change_pct": 0.1,
+   "trigger_change": 6.1,
+   "peak_change": -6.6,
+   "first_seen": "2026-12-14T14:57:12+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 96.0,
+    "change_pct": -1.12
+   },
+   "chart": {
+    "ema8": -8.2,
+    "ema21": -18.3,
+    "sma50": -40.2,
+    "sma200": -53.0,
+    "momentum": false
+   },
+   "headlines": [],
+   "brief": "2026-12-14-NBIS"
   }
  ]
 }
