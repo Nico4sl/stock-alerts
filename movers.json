@@ -1,22 +1,22 @@
 {
  "date": "2026-12-14",
  "threshold": 3.0,
- "updated": "2026-12-14T16:43:54+00:00",
+ "updated": "2026-12-14T16:53:56+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 705.38,
-   "change_pct": 0.01
+   "price": 702.91,
+   "change_pct": -0.34
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 641.93,
-   "change_pct": 0.21
+   "price": 639.49,
+   "change_pct": -0.17
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 82.29,
-   "change_pct": 0.62
+   "price": 82.37,
+   "change_pct": 0.72
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 431.83,
+   "price": 429.68,
    "prev_close": 448.53,
-   "change_pct": -3.7,
+   "change_pct": -4.2,
    "trigger_change": -3.2,
-   "peak_change": -3.7,
+   "peak_change": -4.2,
    "first_seen": "2026-12-14T15:58:34+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 97.56,
-    "change_pct": 0.48
+    "price": 97.35,
+    "change_pct": 0.27
    },
    "chart": {
-    "ema8": 1.3,
-    "ema21": 7.5,
-    "sma50": 27.4,
-    "sma200": 6.9,
+    "ema8": 0.9,
+    "ema21": 7.0,
+    "sma50": 26.8,
+    "sma200": 6.3,
     "momentum": true
    },
    "headlines": [
@@ -93,29 +93,29 @@
      "time": "2026-12-14T06:49:48+00:00"
     }
    ],
-   "brief": null
+   "brief": "2026-12-14-APP"
   },
   {
    "symbol": "NFLX",
    "name": "Netflix",
    "list": "portfolio",
-   "price": 59.73,
+   "price": 59.49,
    "prev_close": 61.89,
-   "change_pct": -3.5,
+   "change_pct": -3.9,
    "trigger_change": -3.2,
    "peak_change": -4.5,
    "first_seen": "2026-12-14T15:13:10+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 109.91,
-    "change_pct": -0.96
+    "price": 109.75,
+    "change_pct": -1.11
    },
    "chart": {
-    "ema8": -0.6,
-    "ema21": -1.4,
-    "sma50": -6.2,
-    "sma200": -23.8,
+    "ema8": -0.9,
+    "ema21": -1.8,
+    "sma50": -6.5,
+    "sma200": -24.1,
     "momentum": false
    },
    "headlines": [
@@ -171,26 +171,101 @@
    "brief": "2026-12-14-NFLX"
   },
   {
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "list": "portfolio",
+   "price": 300.23,
+   "prev_close": 309.87,
+   "change_pct": -3.1,
+   "trigger_change": -3.1,
+   "peak_change": -3.1,
+   "first_seen": "2026-12-14T16:53:56+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 423.81,
+    "change_pct": -0.75
+   },
+   "chart": {
+    "ema8": -4.2,
+    "ema21": -9.4,
+    "sma50": -21.2,
+    "sma200": -32.5,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Applied Materials (AMAT) China Revenue Share Fell To 27% As Taiwan Sales Rose 29%",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdUpJSElMWEoySUhZU01zTFBOVHdZQkpWemhnNkYtdlU5V2ZRa05hZGpHTFVtYVo0R09IczZ3bVJtMUJ6RFYtYnc2ZUhxSzN1Rmt4NHhUbUlwVWwtc05aYXFkaVZvQm5GLTd1R3dGekc3QlRwQ1V0TktRRlAyWlowMGFoU3g3TnozRHF2cGZJMlFPcUZKWWtOeUhuTTRWWHBoTEtYNWZWVU9VZEhONWZwVks5NHVCLXl5WExMWERuSXBFTU9HeTFHeGVlNUhzTVBYWlpMbmJaX0E0QdIB3wFBVV95cUxOY1FhMHp6MkdjOUhNNjNXV0ZWa2hOUk5YdkNTTVZvN1BSTWtfYndoMEwycnhUTWZrR3J4SzJ5T2N6QnNLUi1BVVJ6TkU5NzNaWWg2YkNqU2ktNEEydUh3dklnRVV1ZXZIR052bjFPNFFzdlY3NW9qc3BEQl9KdnNldDdGZ204ZERzcXNaR0REdXpIRmZoR3NTV3hXbzl5Nm4welY0ZjhLbFdXX1V4NDRkNllFNjRvNU55WFVKUFcxVklOMjg1aEpuX0lSbG5ncHpremVwdWtSQmVlSUdXY1JF?oc=5",
+     "time": "2026-12-14T16:09:22+00:00"
+    },
+    {
+     "title": "Applied Materials (AMAT) Reports Q4 Earnings: What Key Metrics Have to Say",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1NBcUhZZTdFX1lYeFZtVGVCejNMaGFZamZhZ1g5SXFIUGM0b2dvdkN1ZjlBMUZRdGU4Um0xT1F4cDN4OXlGWTRRSWJGSVA2em1nUkdfMDk3REp2aFFBUlN1QVpBZ05PaVlhSzFGc1dTa0VBN0ltU3dIRVBFR2hvUG1nc05iSmdNM2lIUzI3RHRJQm9oWFdEU0R1eE5Na00?oc=5",
+     "time": "2026-12-14T13:30:04+00:00"
+    },
+    {
+     "title": "HSBC Adjusts Price Target on Applied Materials to $432 From $493",
+     "publisher": "www.marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHlGcDRtX1BmaUR6ZnRDNlo3ZDQzWXdEM0ItYTZ0Y0dDN0JPUGl4cFJfVDNrZ0h6UF9ZTXdJejNqT1VOVU94SjlEMUc2eC1DUTdlMWVzczI4NlBuaDZtNUszTE5OME04RlAxcEhUSWg5X2xaQnRFMnYxaXNZQ005NWhUR042ZlBUSWFGWVowaDYtZXpPRUV4dXd3UmE1aGVQa2F0N0ptN1VYMjV6eWJoc2dBRVlDUQ?oc=5",
+     "time": "2026-12-14T12:40:22+00:00"
+    },
+    {
+     "title": "Applied Materials, Inc. (AMAT) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeDlfZWY0blhGZ2pHeFp2d00xaHNiTkZULVpwOWhuYS14ZGNMNktuUWZwU19ENDBEbFQ0TF9iaTU4ZFJobnA5NFBOalZuVlFROEE?oc=5",
+     "time": "2026-12-14T11:25:49+00:00"
+    },
+    {
+     "title": "S&P 500 Stock in Focus: Applied Materials (NASDAQ:AMAT) Reaffirms Outlook at UBS",
+     "publisher": "Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWc1cHJCNDFJU1B0OWdQUmkwQWE4ejZQX2NNcjRjREpMWXZnR3hWZ3QtM1M4ejhwZThmLTMtS1p2ZEhPSXFZendXVDBRRm54TDFpYTl6NVNSRGNYbllsTldidzh1TlBtZlY0YWFkVnd6and6QzdDeWpQTFpJSWFiYWdQRXZrTkhtUzlEUFNGY25jdnBQeFVEb0FudENBenU3SFJ3dHhRMi1TdThDdE1uMmhhQWRGenZhcWZVcnZn?oc=5",
+     "time": "2026-12-14T05:55:00+00:00"
+    },
+    {
+     "title": "BE Semiconductor Industries N.V. (BESI.AS) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vQmI5dXUyd1h6YS0taGR1STR6RVdjajdSUFRzMDB2ZC1BajZVR0x1SXEzUWVhaVk0TFBYTU1RaHB2dGoySEZxVmswYmZkWGFXM2E1QkFR?oc=5",
+     "time": "2026-12-13T21:34:47+00:00"
+    },
+    {
+     "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Inch Lower After July PPI Cools Fed Rate Hike Expectations",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSDMwRzJEaXlBNUN3TmVIb2hkRC15Ykp0RzhGUjB3V1d4QUJmVXVrX2xSMExad010V1hrT1ZEZG5RX2wzdnlGdExCU3dheFhVVW5JbTU1RS1EYXRtSmxDeUdzT3hjVFdhRXdFeVppSGxOSmdHTDhZcVNXWWc4anZVdHcwTkVoUXJXUER5X0tGUUlwQTlOZ2NaNFpPb1lzWEduTWJIX01sR0tXX1ZrTFNiaV9IOFoxYUF1VW55a2ZsWXl0SFBEYVN1WjllWEp3UnVzSW96QTFfdnJEcTVRTEVhUkp0eE9TLWxxeGROWGVwaF9YWmsyQ1FvSjN5NA?oc=5",
+     "time": "2026-12-13T12:15:32+00:00"
+    },
+    {
+     "title": "SpaceX Bundles Grok, X, And Cursor Into New Subscription Tiers",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWs4WEJ5SFRFdU5JMmktT0VTbVh5WWh5d05ZR2lCNWVraElLS0VvRmNXMkwwa2l0N2Y1RkJiNjU2YkgyVXM3a1VlczR1WFY5NXBhUWUweGZTZjB1d2NjTnJJOEJzVTBFekhNVTAwNnhJM3pIMU11eGtNeE5KUmttTW5TbFdmLThPalNReTVfaWFmOW1ERm1CcXZjM3lVdU9pWGZ5RTE5RTZ1OEJpVVJfSVltY3hGVzVHbXUxbWoyaWJ0VEk?oc=5",
+     "time": "2026-12-13T11:55:14+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 77.97,
+   "price": 77.64,
    "prev_close": 75.55,
-   "change_pct": 3.2,
+   "change_pct": 2.8,
    "trigger_change": 3.1,
    "peak_change": -5.5,
    "first_seen": "2026-12-14T15:28:14+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 97.56,
-    "change_pct": 0.48
+    "price": 97.35,
+    "change_pct": 0.27
    },
    "chart": {
-    "ema8": -4.9,
-    "ema21": -13.4,
-    "sma50": -30.9,
-    "sma200": -30.3,
+    "ema8": -5.2,
+    "ema21": -13.7,
+    "sma50": -31.1,
+    "sma200": -30.6,
     "momentum": false
    },
    "headlines": [
@@ -249,23 +324,23 @@
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 195.26,
+   "price": 193.46,
    "prev_close": 189.56,
-   "change_pct": 3.0,
+   "change_pct": 2.1,
    "trigger_change": 4.9,
    "peak_change": 5.3,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 425.95,
-    "change_pct": -0.25
+    "price": 423.81,
+    "change_pct": -0.75
    },
    "chart": {
-    "ema8": 1.8,
-    "ema21": 3.4,
-    "sma50": 4.0,
-    "sma200": 13.3,
+    "ema8": 1.1,
+    "ema21": 2.5,
+    "sma50": 3.1,
+    "sma200": 12.2,
     "momentum": true
    },
    "headlines": [
@@ -321,101 +396,26 @@
    "brief": "2026-12-14-ANET"
   },
   {
-   "symbol": "AVGO",
-   "name": "Broadcom",
-   "list": "portfolio",
-   "price": 356.3,
-   "prev_close": 350.8,
-   "change_pct": 1.6,
-   "trigger_change": 3.3,
-   "peak_change": 8.7,
-   "first_seen": "2026-12-14T14:57:12+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 425.95,
-    "change_pct": -0.25
-   },
-   "chart": {
-    "ema8": 6.7,
-    "ema21": 8.0,
-    "sma50": 6.5,
-    "sma200": -3.0,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "Broadcom, Micron emerge as 'preferred picks' as AI hardware faces risks in 2027: GF",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX25BelZuVzBMVUFYNGZXZ25NQVdhRllYMjJ5dzJOUmR2a3ZFN2dDMW5Rb0ZVckVHT21sYnRFS0RrY0pyNVBqX0VoUmdLazlCRGZQVjFiUEk1c1d5aElCamF0SVZBQUI5QVlxbnVWT0dFS0Zydjg5Z1ZhSEtocVprejBwU253eXBqNld6VE5NcS00Qkh5Q2ctZFBVWlVmSFotTmpfTEpOTEQ1WGIwcWhRX1dDRTgxN3Ja?oc=5",
-     "time": "2026-12-14T15:59:31+00:00"
-    },
-    {
-     "title": "Broadcom stock analysis: Will the post-earnings gains continue?",
-     "publisher": "Invezz",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUW9qNm8tSTJzdm9ab3NuMkFyQlpjaDBhZ09uZWZ6cV9rUTBKX0VLdm5wM0M5MV9hZUtmVllaWVpvTmd2aE9ZVWpxQTNlUVhqZzJ6TmNocE9sRXo1R1VmY2xSMGJsYkZtLXpDZDBPa2hiM0RnYWxWaWxZR0FGdFhYSHdfOGRMQXdGX0VmcWFsMjBrcDIwMTE5czZzQlhTM2NoT2c?oc=5",
-     "time": "2026-12-14T15:58:11+00:00"
-    },
-    {
-     "title": "AI-Written Chip Code Threatens \u201cNvidia\u2019s Software Moat.\u201d That\u2019s Great News for AMD",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdTlzU2QzUnVfUUdOOTdUc2E5YS1yai10VTlLRzNROXZ0eXl6bVpSbC1xRlp6UktNLUkzdTk3T01xVUlhR01TQjBjSWM4NFlHSFFKU05EdndEZHVTdjh4ckp1Wk1McTF1bE45N0R6ZWF3aFNHNTdPMHdzWUVxazAzZnQ1cGh2Y1pGV2xidW1kaER1LUxkZnJqM1pVWndOejVpXzNlVm5R?oc=5",
-     "time": "2026-12-14T15:49:04+00:00"
-    },
-    {
-     "title": "These 3 Stocks Could Outperform Even Wall Street\u2019s Expectations",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZERuTW9IeG1jMGFVcTFtT2xBM2p5eUNReXB5VEU1OG1xRGJ2azhVR2RxZlozTmkwSnVhbmtfTFRPX0ZDTjZtUHhUNHVPQklfT282NkZUaWtRaEhJUnVkWlJkX3JXeTJsdy1IUUpCNnV2QnBKV2VkWm9YUVc5bUF1ZTUxcTJLbUpqRmNDLUZ2ZzMtLVZXY2p2dURFcU9mb0ZQSm9KSGJvVnpKUQ?oc=5",
-     "time": "2026-12-14T15:47:00+00:00"
-    },
-    {
-     "title": "Broadcom \u201cNeeds to Keep Going to $350\u201d for the Market\u2019s Biggest Trade to Pay Off, per CNBC\u2019s Oliver Rennick",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeFRibUU0QTM1b1l4Y0ZXWGFfcThkN2w5bXBpaTlheVMyU2VnOGdfVTRLQ3BNdU9wWlhWNG5vOVlMeUc5aC1IcUtaa0lxOHZseXdPWi1ZdGtOdXBqZGM5Qi1UYVJoWkF5Mmc3cEZna2JFanlIV1ZzNUo5X2ZGU19YNGZ1QWNJbHZjc25pYUxod3hKQU9XdnpEdXc0bUE0ZDMxcDNfRE1pekh1ODVwMzlPMG9aaGNKMk81RGc?oc=5",
-     "time": "2026-12-14T15:36:52+00:00"
-    },
-    {
-     "title": "Broadcom stock advances while testing the 200-day moving average and buyer support holds",
-     "publisher": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQWZ3aXpITV9DcU5Nd3RBWHhvOEpiNG9qZ0ZqMFNxbXRDb0x0UXR0RGQ2QjI2YTlzWkRPZzRpOXpVZ0oxejFLTTE4MW5tQkV6WW8xbkZyQXdNYko0ZnVsR2JJZWhLMHNhU2cwcnktbjlzZndxRnhzaUVqZTZrZkU5d2hTc1VnWnB1WHpfR3dhblRpYlRT?oc=5",
-     "time": "2026-12-14T15:17:40+00:00"
-    },
-    {
-     "title": "Broadcom Inc Stock (AVGO) Opened Up by 4.09% on Dec 14: Facts Behind the Movement",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeWdvQmM2bjFsaTMtWW0yNERDOXUzNlUxcmJIbWlJSTNicUp6YmpkRXpGQ1JDRE9kVDRBVUYySWY4cHZpNDhuVkxOMlBUenZfeUxmeE9Jb2FMQldtTnZfWm5kSDNVVzRrNElxSG1JMDg4UV9XNTlQcDN6ejdlWXVkd3NlMmQ3MUlaakM4?oc=5",
-     "time": "2026-12-14T14:47:24+00:00"
-    },
-    {
-     "title": "US Stocks Open Higher as Broadcom, Micron and Airlines Advance on Morning Screener",
-     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFcmw1ZC1Jd2tSZlFlSkNUN0ZBWTB1OGhqM2hTX3c2RVYycEY5TXRiX0dKNzBkMkpOMlltWU15cFE5SlRYU2FnalhhWlJROTNZNUZaSFVBSWJMekdtR0JlSmd3?oc=5",
-     "time": "2026-12-14T14:35:20+00:00"
-    }
-   ],
-   "brief": "2026-12-14-AVGO"
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 85.64,
+   "price": 85.44,
    "prev_close": 84.29,
-   "change_pct": 1.6,
+   "change_pct": 1.4,
    "trigger_change": 6.1,
    "peak_change": -6.6,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 97.56,
-    "change_pct": 0.48
+    "price": 97.35,
+    "change_pct": 0.27
    },
    "chart": {
-    "ema8": -7.2,
-    "ema21": -17.2,
-    "sma50": -39.4,
-    "sma200": -52.3,
+    "ema8": -7.3,
+    "ema21": -17.4,
+    "sma50": -39.5,
+    "sma200": -52.4,
     "momentum": false
    },
    "headlines": [
@@ -471,26 +471,101 @@
    "brief": "2026-12-14-NBIS"
   },
   {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "list": "portfolio",
+   "price": 354.0,
+   "prev_close": 350.8,
+   "change_pct": 0.9,
+   "trigger_change": 3.3,
+   "peak_change": 8.7,
+   "first_seen": "2026-12-14T14:57:12+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 423.81,
+    "change_pct": -0.75
+   },
+   "chart": {
+    "ema8": 6.2,
+    "ema21": 7.4,
+    "sma50": 5.8,
+    "sma200": -3.6,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Broadcom, Micron emerge as 'preferred picks' as AI hardware faces risks in 2027: GF",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX25BelZuVzBMVUFYNGZXZ25NQVdhRllYMjJ5dzJOUmR2a3ZFN2dDMW5Rb0ZVckVHT21sYnRFS0RrY0pyNVBqX0VoUmdLazlCRGZQVjFiUEk1c1d5aElCamF0SVZBQUI5QVlxbnVWT0dFS0Zydjg5Z1ZhSEtocVprejBwU253eXBqNld6VE5NcS00Qkh5Q2ctZFBVWlVmSFotTmpfTEpOTEQ1WGIwcWhRX1dDRTgxN3Ja?oc=5",
+     "time": "2026-12-14T15:59:31+00:00"
+    },
+    {
+     "title": "Broadcom stock analysis: Will the post-earnings gains continue?",
+     "publisher": "Invezz",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUW9qNm8tSTJzdm9ab3NuMkFyQlpjaDBhZ09uZWZ6cV9rUTBKX0VLdm5wM0M5MV9hZUtmVllaWVpvTmd2aE9ZVWpxQTNlUVhqZzJ6TmNocE9sRXo1R1VmY2xSMGJsYkZtLXpDZDBPa2hiM0RnYWxWaWxZR0FGdFhYSHdfOGRMQXdGX0VmcWFsMjBrcDIwMTE5czZzQlhTM2NoT2c?oc=5",
+     "time": "2026-12-14T15:58:11+00:00"
+    },
+    {
+     "title": "AI-Written Chip Code Threatens \u201cNvidia\u2019s Software Moat.\u201d That\u2019s Great News for AMD",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdTlzU2QzUnVfUUdOOTdUc2E5YS1yai10VTlLRzNROXZ0eXl6bVpSbC1xRlp6UktNLUkzdTk3T01xVUlhR01TQjBjSWM4NFlHSFFKU05EdndEZHVTdjh4ckp1Wk1McTF1bE45N0R6ZWF3aFNHNTdPMHdzWUVxazAzZnQ1cGh2Y1pGV2xidW1kaER1LUxkZnJqM1pVWndOejVpXzNlVm5R?oc=5",
+     "time": "2026-12-14T15:49:04+00:00"
+    },
+    {
+     "title": "These 3 Stocks Could Outperform Even Wall Street\u2019s Expectations",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZERuTW9IeG1jMGFVcTFtT2xBM2p5eUNReXB5VEU1OG1xRGJ2azhVR2RxZlozTmkwSnVhbmtfTFRPX0ZDTjZtUHhUNHVPQklfT282NkZUaWtRaEhJUnVkWlJkX3JXeTJsdy1IUUpCNnV2QnBKV2VkWm9YUVc5bUF1ZTUxcTJLbUpqRmNDLUZ2ZzMtLVZXY2p2dURFcU9mb0ZQSm9KSGJvVnpKUQ?oc=5",
+     "time": "2026-12-14T15:47:00+00:00"
+    },
+    {
+     "title": "Broadcom \u201cNeeds to Keep Going to $350\u201d for the Market\u2019s Biggest Trade to Pay Off, per CNBC\u2019s Oliver Rennick",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeFRibUU0QTM1b1l4Y0ZXWGFfcThkN2w5bXBpaTlheVMyU2VnOGdfVTRLQ3BNdU9wWlhWNG5vOVlMeUc5aC1IcUtaa0lxOHZseXdPWi1ZdGtOdXBqZGM5Qi1UYVJoWkF5Mmc3cEZna2JFanlIV1ZzNUo5X2ZGU19YNGZ1QWNJbHZjc25pYUxod3hKQU9XdnpEdXc0bUE0ZDMxcDNfRE1pekh1ODVwMzlPMG9aaGNKMk81RGc?oc=5",
+     "time": "2026-12-14T15:36:52+00:00"
+    },
+    {
+     "title": "Broadcom stock advances while testing the 200-day moving average and buyer support holds",
+     "publisher": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQWZ3aXpITV9DcU5Nd3RBWHhvOEpiNG9qZ0ZqMFNxbXRDb0x0UXR0RGQ2QjI2YTlzWkRPZzRpOXpVZ0oxejFLTTE4MW5tQkV6WW8xbkZyQXdNYko0ZnVsR2JJZWhLMHNhU2cwcnktbjlzZndxRnhzaUVqZTZrZkU5d2hTc1VnWnB1WHpfR3dhblRpYlRT?oc=5",
+     "time": "2026-12-14T15:17:40+00:00"
+    },
+    {
+     "title": "Broadcom Inc Stock (AVGO) Opened Up by 4.09% on Dec 14: Facts Behind the Movement",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeWdvQmM2bjFsaTMtWW0yNERDOXUzNlUxcmJIbWlJSTNicUp6YmpkRXpGQ1JDRE9kVDRBVUYySWY4cHZpNDhuVkxOMlBUenZfeUxmeE9Jb2FMQldtTnZfWm5kSDNVVzRrNElxSG1JMDg4UV9XNTlQcDN6ejdlWXVkd3NlMmQ3MUlaakM4?oc=5",
+     "time": "2026-12-14T14:47:24+00:00"
+    },
+    {
+     "title": "US Stocks Open Higher as Broadcom, Micron and Airlines Advance on Morning Screener",
+     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFcmw1ZC1Jd2tSZlFlSkNUN0ZBWTB1OGhqM2hTX3c2RVYycEY5TXRiX0dKNzBkMkpOMlltWU15cFE5SlRYU2FnalhhWlJROTNZNUZaSFVBSWJMekdtR0JlSmd3?oc=5",
+     "time": "2026-12-14T14:35:20+00:00"
+    }
+   ],
+   "brief": "2026-12-14-AVGO"
+  },
+  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 398.89,
+   "price": 396.4,
    "prev_close": 394.08,
-   "change_pct": 1.2,
+   "change_pct": 0.6,
    "trigger_change": 3.5,
    "peak_change": 3.8,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 163.19,
-    "change_pct": -0.21
+    "price": 162.79,
+    "change_pct": -0.45
    },
    "chart": {
-    "ema8": 3.4,
-    "ema21": 8.2,
-    "sma50": 6.2,
-    "sma200": -12.6,
+    "ema8": 2.9,
+    "ema21": 7.5,
+    "sma50": 5.5,
+    "sma200": -13.1,
     "momentum": true
    },
    "headlines": [
