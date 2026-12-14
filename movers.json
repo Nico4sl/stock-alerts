@@ -1,22 +1,22 @@
 {
  "date": "2026-12-14",
  "threshold": 3.0,
- "updated": "2026-12-14T15:13:10+00:00",
+ "updated": "2026-12-14T15:18:13+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 709.61,
-   "change_pct": 0.61
+   "price": 710.36,
+   "change_pct": 0.72
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 646.99,
-   "change_pct": 1.0
+   "price": 647.82,
+   "change_pct": 1.13
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.89,
-   "change_pct": 0.13
+   "price": 81.85,
+   "change_pct": 0.09
   }
  },
  "movers": [
@@ -24,17 +24,17 @@
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 88.57,
+   "price": 88.54,
    "prev_close": 84.29,
-   "change_pct": 5.1,
+   "change_pct": 5.0,
    "trigger_change": 6.1,
    "peak_change": 6.1,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.2,
-    "change_pct": 1.14
+    "price": 98.43,
+    "change_pct": 1.38
    },
    "chart": {
     "ema8": -4.7,
@@ -96,101 +96,26 @@
    "brief": null
   },
   {
-   "symbol": "AXON",
-   "name": "Axon",
-   "list": "watchlist",
-   "price": 409.0,
-   "prev_close": 394.08,
-   "change_pct": 3.8,
-   "trigger_change": 3.5,
-   "peak_change": 3.8,
-   "first_seen": "2026-12-14T14:57:12+00:00",
-   "sector": {
-    "etf": "XLI",
-    "name": "Industrials",
-    "price": 163.61,
-    "change_pct": 0.05
-   },
-   "chart": {
-    "ema8": 5.4,
-    "ema21": 10.6,
-    "sma50": 8.8,
-    "sma200": -10.4,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "Axon Enterprise stock rating reiterated by TD Cowen after bull/bear dinner",
-     "publisher": "Investing.com India",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVTY2NDRXREozZ043c3J4WGRXbTl4a0hSaG9uWXE0V2E4ZHRCeTlsUWs3X3dyNVFGTzBETjRTN1NLX2pocS1Hc3gwbURfZ2ZpZTF3MU51dzlmVS1xTmxOSVRJR3BVYm1PMExaLTl2LTZxaGdSU1hsbC1HaUw2NDBYM2Y1U3R3LUdxMFZYcFNZYU5sMHI5eUJWT192d3dmRWNleFktZUtYSHlqTTVWUEVfa1ZHNDJaTUJJdmdyX1FFMmpVc01uOGZMVllrcVJqOTQ?oc=5",
-     "time": "2026-12-14T14:38:36+00:00"
-    },
-    {
-     "title": "Will Texas Police Rollouts Change Axon Stock Narrative",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLTVqblJlUGpjT1R2ZkhYMlVIeUJLZjZFQ1hwNVh5eWFEZm1jX0IyTWROX1pxNk9fTmowTHI1UUw2YlVqam9GcGRTZXhMbUlEVm82eVFYUm1zMVZSTVFRemdqRUVPWmY0dTZZdHlzUld2R1ZTWTJaMXRxM3NSTW5qczJQNXJSb3Ezd09GWU5sQTJPQzBZZGJPRmF2LUduQmhJVlRxejVLdDZMSGlXSnB2aTkzTFlWTVRMZWNVcnAtSmxkWk0wVlFEb2RieWlvd9IB0wFBVV95cUxNX29iOS1fMjUzNmpFZnprZXpGVXJyX2J0Y0swUWxQbjJTWFRrQWhQVy14OFNEd0hzZ3QzR18wbk5hazNwRTJpMTZJUlpBYUNMRlZEbDlOaFZRNjJXVHVkanVDN3FxSTFONGRGSVg4VWwwRlpqR0Z6Z3pzdzlfeHNmb0JYRm01VjhLTmhDaWgtN21Sb2c0SlJ3MEMwam0wejF0TDluYWd0N2JYQmtzaHl4aEFQclpmQ1RCN1hvSXo1QXdZV1FkTjdrOFZZS0VvTHRNZUxn?oc=5",
-     "time": "2026-12-14T13:10:58+00:00"
-    },
-    {
-     "title": "AppLovin stock gets JPMorgan upgrade on AXON expansion case",
-     "publisher": "ad-hoc-news.de",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19mR0F5V3FyckVLbTFPeDJuU1ZZYXhPbGVZc3U3ZlFZTGM3X1RvR2lKQ0IyaDVxbkVVWW9MZlZvU0ZUOS1Wa256cHRLdGxWaE8yYmlfdy1iUEQ5d0FHa3FJN1M3NnRCSHdfdEdhR1ozd2RFa0s3aWJyaUtOU3lQdmhWcmxYTFlULWdmb0RzOWpYWHlLTXoySHZYUXBsRnUzOEx1WGRVOVNONm1BY0FLRmdiTGtVaVNCNl8xOExMQQ?oc=5",
-     "time": "2026-12-14T11:55:45+00:00"
-    },
-    {
-     "title": "Needham reiterates Axon stock Buy rating at $500 after law enforcement webinar",
-     "publisher": "Investing.com India",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcmpHMVdzRUJlc2J3czh6eGZDaHgxME5KaEpzYVM4dkNuM3BEckc0b2lkUVdJYzQ5THVZeUlVekZfYVpoZm4zdkFCSTdhWDFXWk5CWUlOVnNuWlNjb2NoR0dTT0ZZakxqOHM4QXY4Nk1Lb0JIdHpOdWEzamU3M252a2dEazdsNXdKSHZ0Wld6RHF5NzJCNzV2N3UxVU9oT3AyZzNsMURZRHZpTUpZOE5lU01rMzJWZk5PeE9RbXc1ak84Uk9UQU9aaVhXejFLbVd5cWhXeg?oc=5",
-     "time": "2026-12-14T11:39:50+00:00"
-    },
-    {
-     "title": "Axon Enterprise Inc (AXON) Financials: Income Statement, Balance Sheet and Cash Flow",
-     "publisher": "TechGraph",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56VHduLUFBR2gteTdOOTZmeU9kcmpJT3ZBYXJhNFdIdUhBaW1YNlo1RUpFdUlaOUt4cnpkMk5zQzNnWk1Na1NRVWZ5T0JJSVRjZzVwQV9YdDZZS3V5MndiaTg3V25vWDA?oc=5",
-     "time": "2026-12-14T05:03:11+00:00"
-    },
-    {
-     "title": "AXON Dec 2026 355.000 call (AXON261224C00355000) interactive stock chart",
-     "publisher": "Yahoo Finance Australia",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rQi1POUJRSjhwQUwzTjBWY3I2UzNLTDh1azJBNzlRbFRNRzBiZmJhT2RhX1liWG5pQ0tjamNhUXNMdXlNNVN0cXJLMkdWTXFRUlpoT2t4MHBMMHN6QlZGdDZTNEF4emVRTDBETDVR?oc=5",
-     "time": "2026-12-13T17:10:36+00:00"
-    },
-    {
-     "title": "AXON Jan 2027 430.000 call (AXON270108C00430000) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zNzNPRm9Xbm5UZS1fSFpHRGxhU1pGdmF3LU8zVE5PRC1TajhjVkd0cTE0b0NVWGVZVGdqbVVQTXlxTWIyMXZXdnM1eHVBdkxkdFhsTlVjSXYyNGdQY0hYdk9qOWpjUQ?oc=5",
-     "time": "2026-12-13T16:31:54+00:00"
-    },
-    {
-     "title": "Axon Enterprise, Inc. (AXON) Stock Forecasts",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPckhfTGpRVG96a2xiaU4zNHJUOTVBazF2bEM5NGtITmgwMmFXVzRJNHpuaXVxaHdWQWxsNWxodnJaRWFWRjd6djlabmZqR1NzZFB4Wl92NlBCQnFLR3E2Q01uWEY5MDFlQVJqRW5ETmZERjZ6TkU1S3haQkNzRk1LUEZ0UEZybEZDU0NWZ2hDU2Q?oc=5",
-     "time": "2026-12-13T13:22:29+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 196.68,
+   "price": 197.29,
    "prev_close": 189.56,
-   "change_pct": 3.8,
+   "change_pct": 4.1,
    "trigger_change": 4.9,
    "peak_change": 4.9,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 431.93,
-    "change_pct": 1.15
+    "price": 432.81,
+    "change_pct": 1.35
    },
    "chart": {
-    "ema8": 2.4,
-    "ema21": 4.1,
-    "sma50": 4.8,
-    "sma200": 14.1,
+    "ema8": 2.6,
+    "ema21": 4.4,
+    "sma50": 5.1,
+    "sma200": 14.4,
     "momentum": true
    },
    "headlines": [
@@ -243,7 +168,7 @@
    "symbol": "NFLX",
    "name": "Netflix",
    "list": "portfolio",
-   "price": 59.88,
+   "price": 59.94,
    "prev_close": 61.89,
    "change_pct": -3.2,
    "trigger_change": -3.2,
@@ -252,14 +177,14 @@
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 110.98,
-    "change_pct": 0.0
+    "price": 111.06,
+    "change_pct": 0.07
    },
    "chart": {
-    "ema8": -0.4,
-    "ema21": -1.2,
-    "sma50": -5.9,
-    "sma200": -23.6,
+    "ema8": -0.3,
+    "ema21": -1.1,
+    "sma50": -5.8,
+    "sma200": -23.5,
     "momentum": false
    },
    "headlines": [
@@ -315,26 +240,101 @@
    "brief": null
   },
   {
+   "symbol": "AXON",
+   "name": "Axon",
+   "list": "watchlist",
+   "price": 406.16,
+   "prev_close": 394.08,
+   "change_pct": 3.1,
+   "trigger_change": 3.5,
+   "peak_change": 3.8,
+   "first_seen": "2026-12-14T14:57:12+00:00",
+   "sector": {
+    "etf": "XLI",
+    "name": "Industrials",
+    "price": 163.83,
+    "change_pct": 0.18
+   },
+   "chart": {
+    "ema8": 4.9,
+    "ema21": 9.9,
+    "sma50": 8.1,
+    "sma200": -11.0,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Axon Enterprise stock rating reiterated by TD Cowen after bull/bear dinner",
+     "publisher": "Investing.com India",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVTY2NDRXREozZ043c3J4WGRXbTl4a0hSaG9uWXE0V2E4ZHRCeTlsUWs3X3dyNVFGTzBETjRTN1NLX2pocS1Hc3gwbURfZ2ZpZTF3MU51dzlmVS1xTmxOSVRJR3BVYm1PMExaLTl2LTZxaGdSU1hsbC1HaUw2NDBYM2Y1U3R3LUdxMFZYcFNZYU5sMHI5eUJWT192d3dmRWNleFktZUtYSHlqTTVWUEVfa1ZHNDJaTUJJdmdyX1FFMmpVc01uOGZMVllrcVJqOTQ?oc=5",
+     "time": "2026-12-14T14:38:36+00:00"
+    },
+    {
+     "title": "Will Texas Police Rollouts Change Axon Stock Narrative",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLTVqblJlUGpjT1R2ZkhYMlVIeUJLZjZFQ1hwNVh5eWFEZm1jX0IyTWROX1pxNk9fTmowTHI1UUw2YlVqam9GcGRTZXhMbUlEVm82eVFYUm1zMVZSTVFRemdqRUVPWmY0dTZZdHlzUld2R1ZTWTJaMXRxM3NSTW5qczJQNXJSb3Ezd09GWU5sQTJPQzBZZGJPRmF2LUduQmhJVlRxejVLdDZMSGlXSnB2aTkzTFlWTVRMZWNVcnAtSmxkWk0wVlFEb2RieWlvd9IB0wFBVV95cUxNX29iOS1fMjUzNmpFZnprZXpGVXJyX2J0Y0swUWxQbjJTWFRrQWhQVy14OFNEd0hzZ3QzR18wbk5hazNwRTJpMTZJUlpBYUNMRlZEbDlOaFZRNjJXVHVkanVDN3FxSTFONGRGSVg4VWwwRlpqR0Z6Z3pzdzlfeHNmb0JYRm01VjhLTmhDaWgtN21Sb2c0SlJ3MEMwam0wejF0TDluYWd0N2JYQmtzaHl4aEFQclpmQ1RCN1hvSXo1QXdZV1FkTjdrOFZZS0VvTHRNZUxn?oc=5",
+     "time": "2026-12-14T13:10:58+00:00"
+    },
+    {
+     "title": "AppLovin stock gets JPMorgan upgrade on AXON expansion case",
+     "publisher": "ad-hoc-news.de",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19mR0F5V3FyckVLbTFPeDJuU1ZZYXhPbGVZc3U3ZlFZTGM3X1RvR2lKQ0IyaDVxbkVVWW9MZlZvU0ZUOS1Wa256cHRLdGxWaE8yYmlfdy1iUEQ5d0FHa3FJN1M3NnRCSHdfdEdhR1ozd2RFa0s3aWJyaUtOU3lQdmhWcmxYTFlULWdmb0RzOWpYWHlLTXoySHZYUXBsRnUzOEx1WGRVOVNONm1BY0FLRmdiTGtVaVNCNl8xOExMQQ?oc=5",
+     "time": "2026-12-14T11:55:45+00:00"
+    },
+    {
+     "title": "Needham reiterates Axon stock Buy rating at $500 after law enforcement webinar",
+     "publisher": "Investing.com India",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcmpHMVdzRUJlc2J3czh6eGZDaHgxME5KaEpzYVM4dkNuM3BEckc0b2lkUVdJYzQ5THVZeUlVekZfYVpoZm4zdkFCSTdhWDFXWk5CWUlOVnNuWlNjb2NoR0dTT0ZZakxqOHM4QXY4Nk1Lb0JIdHpOdWEzamU3M252a2dEazdsNXdKSHZ0Wld6RHF5NzJCNzV2N3UxVU9oT3AyZzNsMURZRHZpTUpZOE5lU01rMzJWZk5PeE9RbXc1ak84Uk9UQU9aaVhXejFLbVd5cWhXeg?oc=5",
+     "time": "2026-12-14T11:39:50+00:00"
+    },
+    {
+     "title": "Axon Enterprise Inc (AXON) Financials: Income Statement, Balance Sheet and Cash Flow",
+     "publisher": "TechGraph",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56VHduLUFBR2gteTdOOTZmeU9kcmpJT3ZBYXJhNFdIdUhBaW1YNlo1RUpFdUlaOUt4cnpkMk5zQzNnWk1Na1NRVWZ5T0JJSVRjZzVwQV9YdDZZS3V5MndiaTg3V25vWDA?oc=5",
+     "time": "2026-12-14T05:03:11+00:00"
+    },
+    {
+     "title": "AXON Dec 2026 355.000 call (AXON261224C00355000) interactive stock chart",
+     "publisher": "Yahoo Finance Australia",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rQi1POUJRSjhwQUwzTjBWY3I2UzNLTDh1azJBNzlRbFRNRzBiZmJhT2RhX1liWG5pQ0tjamNhUXNMdXlNNVN0cXJLMkdWTXFRUlpoT2t4MHBMMHN6QlZGdDZTNEF4emVRTDBETDVR?oc=5",
+     "time": "2026-12-13T17:10:36+00:00"
+    },
+    {
+     "title": "AXON Jan 2027 430.000 call (AXON270108C00430000) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zNzNPRm9Xbm5UZS1fSFpHRGxhU1pGdmF3LU8zVE5PRC1TajhjVkd0cTE0b0NVWGVZVGdqbVVQTXlxTWIyMXZXdnM1eHVBdkxkdFhsTlVjSXYyNGdQY0hYdk9qOWpjUQ?oc=5",
+     "time": "2026-12-13T16:31:54+00:00"
+    },
+    {
+     "title": "Axon Enterprise, Inc. (AXON) Stock Forecasts",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPckhfTGpRVG96a2xiaU4zNHJUOTVBazF2bEM5NGtITmgwMmFXVzRJNHpuaXVxaHdWQWxsNWxodnJaRWFWRjd6djlabmZqR1NzZFB4Wl92NlBCQnFLR3E2Q01uWEY5MDFlQVJqRW5ETmZERjZ6TkU1S3haQkNzRk1LUEZ0UEZybEZDU0NWZ2hDU2Q?oc=5",
+     "time": "2026-12-13T13:22:29+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 361.48,
+   "price": 361.14,
    "prev_close": 350.8,
-   "change_pct": 3.0,
+   "change_pct": 2.9,
    "trigger_change": 3.3,
    "peak_change": 8.7,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 431.93,
-    "change_pct": 1.15
+    "price": 432.81,
+    "change_pct": 1.35
    },
    "chart": {
-    "ema8": 7.9,
-    "ema21": 9.5,
-    "sma50": 8.0,
-    "sma200": -1.6,
+    "ema8": 7.8,
+    "ema21": 9.4,
+    "sma50": 7.9,
+    "sma200": -1.7,
     "momentum": true
    },
    "headlines": [
