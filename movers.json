@@ -1,196 +1,46 @@
 {
  "date": "2026-12-14",
  "threshold": 3.0,
- "updated": "2026-12-14T15:53:34+00:00",
+ "updated": "2026-12-14T15:58:34+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 708.27,
-   "change_pct": 0.42
+   "price": 705.29,
+   "change_pct": 0.25
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 645.48,
-   "change_pct": 0.77
+   "price": 645.01,
+   "change_pct": 0.69
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.9,
-   "change_pct": 0.15
+   "price": 81.92,
+   "change_pct": 0.17
   }
  },
  "movers": [
   {
-   "symbol": "NOW",
-   "name": "ServiceNow",
-   "list": "portfolio",
-   "price": 75.55,
-   "prev_close": 79.95,
-   "change_pct": -5.5,
-   "trigger_change": 3.1,
-   "peak_change": -5.5,
-   "first_seen": "2026-12-14T15:28:14+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 98.83,
-    "change_pct": 1.8
-   },
-   "chart": {
-    "ema8": -9.1,
-    "ema21": -17.2,
-    "sma50": -33.7,
-    "sma200": -32.6,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Editorial: President Lee Jae Myung Tells Foreign Media Korean Stocks Are Cheap",
-     "publisher": "\uc870\uc120\uc77c\ubcf4",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR21aaTlJQVVrSlJxRWRBV2pHQk1tM0ZrRzNfeFVaalczV3hsXzhlYVRBc3Vwdk1qR0JQNXlubHNqYVRQX2pxRUZPWmR0ZmdfOGI2MWhncjlrakFqamRpMWtaNHhadmxSNUhVM0dNbDVCdTZRd2xDekhGWmUzdHhyZ1BnVVhHMUE?oc=5",
-     "time": "2026-12-14T15:04:17+00:00"
-    },
-    {
-     "title": "PANW vs. FTNT: Which Cybersecurity Stock Has an Edge Right Now?",
-     "publisher": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZHJXRW5hVEd2Tk54QTVuc1BVR25NNFF4YWU2RGtfU2w1bTJwQTlsaFRhNkhDSFFkNG9lOGIwbUM4Y2ZLSUxYTlBfdDFGMERfQUVNNHRWVXh5bDdqY3p6UGVDZXlZVFV4aHV4QXR0Zk9TdU5qMHNTUHo1VzlCNHozbGlYMEtvcEduWDJfRXJHdEtfUmZEbGQ3cThXUFZLSy0yZVgtai1VNnk1UzNJQWFOUjdqbnY1SG0zMkwxVGltZ05uak9IZTE5MndmVXdBTEdBM1RmVnpKNzI0MUNZWFE?oc=5",
-     "time": "2026-12-14T15:02:04+00:00"
-    },
-    {
-     "title": "These 3 Software Stocks Are at Their Cheapest in 13 Years",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcTFCRFdpdklWbjRPOEVkY3dzYVc5c1RMcDh3VmpTQ3RtMHpxamg4aGhqQXd6dkRuMTViYVluNWd5Z0N0WTBJaVRabUY5LWZubENCS25EYXlYMnVaSk9aYURNZElmMzZ3Z3NOdzlrX1FyOXZGSVNrSzRxQXhZcFpFLVJJM3g3Ry1IVU41bkw4OUFIYWdZQWdjUkc3Q29qQ25KSDdF?oc=5",
-     "time": "2026-12-14T14:22:00+00:00"
-    },
-    {
-     "title": "OKLO Stock Slides 20% in Six Sessions: Is It Worth Buying Now?",
-     "publisher": "Zacks Investment Research",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmtraU91Z2VfNktrcHh1RDVoUU9aUHRXakxVZkplOFpVNUhlZTJka3dvS0FTOTByaHVhNU9UMl9tajdWcGp1eV8xdVhJQjZ2NXJmVUh5V0Z1cjZ0VWVkWmkyWFlmYmxTdll4d0EtcHFJZ2JRbU41N0NkUF82WElkYXJDYjFzVDUzNWsxRGZuMXNVRk5IemFLaThxUnU2LXdHLWc?oc=5",
-     "time": "2026-12-14T14:11:58+00:00"
-    },
-    {
-     "title": "What Just Happened To NOW Stock?",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMXkxM0FYLVNtSDZyTTl4Wm94eUozRUZpcFhVYUlkRkt3NDROOXNmay1CMDM3aGcwN3VXYm1ueU42X2dFZTBFTkttM3VkMjc2NGZtWUVEQXBqZHd4X3VvcG5qeGk5VmRFemNSUWxfNVBrZzFiVkZ0eU13amx3OHo1VW5wc09oVl9xQUR2aFRSa1NaUQ?oc=5",
-     "time": "2026-12-14T14:09:14+00:00"
-    },
-    {
-     "title": "Harsh: \u201cYou\u2019re Lucky if 5%\u201d of Staff Matter at Salesforce or HubSpot, per SaaStr\u2019s Jason Lemkin. Salesforce\u2019s Margins Could Jump",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVE5pWFRxWmNmYi14XzYzT1RjZGpMSndtbGF3R2lnQ0hJVkw5WGtJR2YzOTZmMVRZWkR2eldmel9EWUpwTHFoNDlDQmlEZDh5akRaRFJHemt0U2ptQTl1VFFOVmlkZ3ZQYy15WnVsNXhhNGlaa1E2MV9QT04wRDM2eXZqUQ?oc=5",
-     "time": "2026-12-14T13:48:24+00:00"
-    },
-    {
-     "title": "How Is Public Service Enterprise\u2019s Stock Performance Compared to Other Utility Stocks",
-     "publisher": "Barchart.com",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcVlKbE1JNV9yUTZ4TUZ0aWtGNEpkdHRNcVNEMFNaUUhCWUNoRHFfZ1p0Tm5yV0pmSFJLaS00c0cwWjVQaE5UbXNPdHd6VE5DSGlzTmhmbTFLTDFHM3ZoNTcwVVJDZGYxWUx2SDVUaHJ3VkhSRERsQVVSbWp2Q3VvSjNjdk04cTdKQ2FlM2ZKVkFmM3Ztdm9OdVEzVGMyWm45a2VkYTJ4R1VRRk9NWGdwZVp4eldEeXZxNk9CRmV1c3k0VXBqcVFV?oc=5",
-     "time": "2026-12-14T13:38:08+00:00"
-    },
-    {
-     "title": "ServiceNow Doesn\u2019t Need \u201cthe Ferrari of Models to Go to the 7-Eleven,\u201d Says Its CFO. That\u2019s a Problem for Anthropic",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUnFmcUVEQzlvYnhXRDhPcUpUQkdPcmRFeGZkTEtOejU3dGcyazVMb3ktaVU3OHVCRXh6MnJXRFViejE3WmsyeUk4b1lQVmZqLUo4UERWZjhmUXdkc3MxTURzUkNaMGlCTzk0N0c1VnJCVHZZQ0MzU0pPUE9wUDhwalB4a0l3NVJyX05pUGJvLVRILVV6MDVRd2p0bXNCQzIyNF8za0RGcFNiUURMVzlBMmVzN0U5aWxPQjlUc3pIQ1FlaVpVRlp3aFMxZHZNeU4ydXdaY3F6eDRhLW9DS1lETTNR?oc=5",
-     "time": "2026-12-14T13:30:00+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
-   "symbol": "NFLX",
-   "name": "Netflix",
-   "list": "portfolio",
-   "price": 59.18,
-   "prev_close": 61.89,
-   "change_pct": -4.4,
-   "trigger_change": -3.2,
-   "peak_change": -4.5,
-   "first_seen": "2026-12-14T15:13:10+00:00",
-   "sector": {
-    "etf": "XLC",
-    "name": "Communication",
-    "price": 110.52,
-    "change_pct": -0.41
-   },
-   "chart": {
-    "ema8": -1.3,
-    "ema21": -2.3,
-    "sma50": -7.0,
-    "sma200": -24.5,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Netflix",
-     "publisher": "Ticker News",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HUjhTalhNODBfTlAzclFubkhMVklxYkVpZklldmZFQktXOXVKWDhJd3JmZS1TNFc0OVdISGVVaXVNb2NuaVNYMQ?oc=5",
-     "time": "2026-12-14T15:01:03+00:00"
-    },
-    {
-     "title": "Netflix Reportedly Paid $3.5 Billion for the World Cup. Can It Turn The Stock Around?",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYW1oR0hhMmVqUDlSenhySHRTYklZaTlqLUNSejk1OU9zS0VOTUg4dWsyTFFCZ09xSGp3YjZic1RpWVphM1BiVDFRZS1OWHYzRGx2cHcyVlVtRk5NWm1jUlNXTnZwQ1BiTng5VUVVaWl3WHFYVHRzWGVzaktPUnlYdGJYVzR3UFRuUWRKVjFYLTBCNkVGejhrbVlIOUttOFQ0SUNlVWRZRHNzT2dOUEdPRXU5MTQ3Y1FMQUxTNmphNUdIZUhG?oc=5",
-     "time": "2026-12-14T12:47:00+00:00"
-    },
-    {
-     "title": "Is NFLX Undervalued? DCF Says Worth $94",
-     "publisher": "GuruFocus",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNjIzQUxPdnlRZDBmVVZaYzJfdC1UbjZERlQxNGtndWJjWWVrV21MbDdMZFR3YWJBeW1pNS1rNnBWR0hYMVNzSTVEWTlOY05XUnU1QmVoT213c3Z0QVNxVVRiZFdWZEZTZ2xFa0R2UjRKd1g4RVhmWG9KYnFmWkw2eDd3?oc=5",
-     "time": "2026-12-14T12:31:23+00:00"
-    },
-    {
-     "title": "Netflix (NFLX) Gets a Buy from Morgan Stanley",
-     "publisher": "The Globe and Mail",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdTFkM2Zlalo5QmdJZVZScE9zdzVvOTJoOG1ieFJndWFDc0QyY2F2dGhSRVVab1hydnZUU3ZHX3FlR2ZpTVVQYkJadmdPaHRMQVMwTDdLRzVaWkhTV0hNZjFpbkxudXdfYnlldEg2Mm11ODBzR2FueXFzN0VVeWNvaVdqRDdvZWV5MllhWUhQMEhZbVY1SlNZTW9SOGdlb1NUNGNUOG9KcTBTZVNldmwzaXZoRmNOWV9VeFJ3UEdOVHpyVExYVV9j?oc=5",
-     "time": "2026-12-14T11:51:39+00:00"
-    },
-    {
-     "title": "Netflix Makes $4 Billion World Cup Power Play, Outbids Amazon and Fox: Report",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVWVnRGZUVm0xNnA1NWxCcUg1c05VaXdOTFB0Rm45d1dNZ1M2em5JZVVCTDVHNkNaQ3hEeDBYVl80U3ZyMVlENmhiWUhQQzhSQ3RhZ2NQM09IM0NoRGFBem5rR1RBd0MzZW1mMjRJQTEyaEppeXcweWV5RVA3aDNHTm11OHE4aUZpa1k0N2dGVnZoSFViN05FSzZ3aGpCdFFfTmh4SUxGYTVka3Q5YUt0RGRnZEFlUVdRU1B2d2V1cEZwaF94?oc=5",
-     "time": "2026-12-14T10:51:55+00:00"
-    },
-    {
-     "title": "Netflix director Richard Barton sells $55,871 in stock By Investing.com",
-     "publisher": "Investing.com Nigeria",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYURnQWZDWlNUNTZIaFBLQ0g0TXdoNkxlOFlDT0hUNTQ3V3Z6ZE8tVEJfSHp3MUUyelB5LTdjbFhqMHBIcGQzRDY1N2gzUlJhN2Y4TlZ0RFU4c3ZYMnBMYURRTjd2c05PbEpPX1FGZDJReUM5SXNQSjVXNEJkMTF3ODNuWDIzWExWY3ctdDRPQ3NieEppZnVvbFg1dUxXS3k3ZllWYjhoU294aVJHX3Iza0pMbw?oc=5",
-     "time": "2026-12-14T07:20:19+00:00"
-    },
-    {
-     "title": "NFLX 261218 2260.00C (NFLX261218C2260000) Stock Options Chain | Quotes & News",
-     "publisher": "Moomoo",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uOFhYZ3cwYWVOWVAza3Atd3drQ0ZLSUpDbG12YU9mTG02MERyN0lOb3ZhVzQyeFZNQUpQVU1uUnBnRHFxMFZwdEhtSmJQN28xTEtfOHV0UDZ1VjBfR3ZjRzFR?oc=5",
-     "time": "2026-12-14T07:06:02+00:00"
-    },
-    {
-     "title": "S&P 500 Stock in Focus: Netflix (NASDAQ:NFLX) Details TV-Led Plans for Film and Sports",
-     "publisher": "Kalkine Media",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTjdwb29VTjdBbHpodk9Gb2RDYXUwUEhnNE9nOWh6dW5DV2g2b2syU1kwSjNHQ3M1VkZ2aWF6WkpySE5RWkVaWE1udXJha1JHNDRuR3BwOGsxZDYweUc2a0Q4ekpuakJBeTRKWmJ6OW14aE9uUUpEdjFiNzI0OW4yWFNQMVhGNkJoX1hEU0pBaktvcjFVRWlFYTlHWG9RN1JnRjVSLTRXd196X28tRTRlWWt0akg0TXJXUWM4d0syWnFSNW1RU3MzT3FR?oc=5",
-     "time": "2026-12-14T04:37:00+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 87.71,
-   "prev_close": 84.29,
-   "change_pct": 4.1,
+   "price": 84.29,
+   "prev_close": 90.23,
+   "change_pct": -6.6,
    "trigger_change": 6.1,
-   "peak_change": 6.1,
+   "peak_change": -6.6,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 98.83,
-    "change_pct": 1.8
+    "price": 97.09,
+    "change_pct": -0.65
    },
    "chart": {
-    "ema8": -5.4,
-    "ema21": -15.3,
-    "sma50": -37.9,
-    "sma200": -51.2,
+    "ema8": -10.5,
+    "ema21": -19.9,
+    "sma50": -41.6,
+    "sma200": -53.1,
     "momentum": false
    },
    "headlines": [
@@ -243,98 +93,104 @@
      "time": "2026-12-14T08:26:15+00:00"
     }
    ],
-   "brief": null
+   "brief": "2026-12-14-NBIS"
   },
   {
-   "symbol": "ANET",
-   "name": "Arista Networks",
+   "symbol": "NFLX",
+   "name": "Netflix",
    "list": "portfolio",
-   "price": 195.62,
-   "prev_close": 189.56,
-   "change_pct": 3.2,
-   "trigger_change": 4.9,
-   "peak_change": 5.3,
-   "first_seen": "2026-12-14T14:57:12+00:00",
+   "price": 59.27,
+   "prev_close": 61.89,
+   "change_pct": -4.2,
+   "trigger_change": -3.2,
+   "peak_change": -4.5,
+   "first_seen": "2026-12-14T15:13:10+00:00",
    "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 429.94,
-    "change_pct": 0.68
+    "etf": "XLC",
+    "name": "Communication",
+    "price": 110.6,
+    "change_pct": -0.34
    },
    "chart": {
-    "ema8": 1.9,
-    "ema21": 3.6,
-    "sma50": 4.2,
-    "sma200": 13.5,
-    "momentum": true
+    "ema8": -1.2,
+    "ema21": -2.1,
+    "sma50": -6.9,
+    "sma200": -24.4,
+    "momentum": false
    },
    "headlines": [
     {
-     "title": "Arista Networks, Coherent added to JP Morgan's Analyst Focus List (ANET)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaS1kSXRWbHMxNHhGdHNfc0dfdF9wcC1wY3g2M0JfWmxGX0hCV1MxMjM1SnI5aWVRMG5fXzZpa1UzMU1uU0luT09xVFRSbEMzWmhYYUhCekxhSjIzMW5wRXFSeHM5NzJsTDVldWM3cVl1Nll1cjJ0RGZZc3dFaWd2QVhLZTdIMm1Sai0zeVVtZUNqV0JCdmNaQXZVTmpTeF9jdUJn?oc=5",
-     "time": "2026-12-14T13:48:06+00:00"
+     "title": "Netflix",
+     "publisher": "Ticker News",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9HUjhTalhNODBfTlAzclFubkhMVklxYkVpZklldmZFQktXOXVKWDhJd3JmZS1TNFc0OVdISGVVaXVNb2NuaVNYMQ?oc=5",
+     "time": "2026-12-14T15:01:03+00:00"
     },
     {
-     "title": "The Zacks Analyst Blog Highlights Arista Networks, Alibaba, Qualcomm and F & M Bank",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0dJV0N6R2tWbzA1TE5FUWJSUFJGTFJRR2Z5VHU5aExCQXF4Y2w3MVFsdldaVGxGd0ZBbE0xWVEzdmVJeDVfY0doMHFSOEJORTFrMmo1WXNueFdRMmhiUVJlalVnTG0yNTBDTk5rOEhtN0pyNEQtTWNIdUVaemY1Ti10MExpakVqS3drR3hTRC00eVdwRUQxOHMwY3NpTU5mbmZN?oc=5",
-     "time": "2026-12-14T10:16:00+00:00"
+     "title": "Netflix Reportedly Paid $3.5 Billion for the World Cup. Can It Turn The Stock Around?",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYW1oR0hhMmVqUDlSenhySHRTYklZaTlqLUNSejk1OU9zS0VOTUg4dWsyTFFCZ09xSGp3YjZic1RpWVphM1BiVDFRZS1OWHYzRGx2cHcyVlVtRk5NWm1jUlNXTnZwQ1BiTng5VUVVaWl3WHFYVHRzWGVzaktPUnlYdGJYVzR3UFRuUWRKVjFYLTBCNkVGejhrbVlIOUttOFQ0SUNlVWRZRHNzT2dOUEdPRXU5MTQ3Y1FMQUxTNmphNUdIZUhG?oc=5",
+     "time": "2026-12-14T12:47:00+00:00"
     },
     {
-     "title": "Arista Networks, Inc. (NYSE:ANET) Stock Rated \"Buy\" by Sell-Side Analysts",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzJiY1FTYndHWGo3TGVqUkVVaXhJUVRGTVU1ekkzZnI0WlVGUjVpWU12MUJZX2pvdkFMZnlwamlsVW9wU1hkeWVKa3Y0LTROT200NU5abzU1b2lCdW8tOTVhMmJHcVRNdFFfRkNBamNpYXRMdGNlWTJaclc0aGZmc2NHZlV6b0RmQ2tpZEk0Y05GWjl0YTJ6RnJzUG9RWTJ6bE9CQkhac3ZPdHZDdDFsU1Brb2FJUUcwdXQtemZtVG1MM0h4NUNjSnJNMA?oc=5",
-     "time": "2026-12-14T07:26:25+00:00"
+     "title": "Is NFLX Undervalued? DCF Says Worth $94",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNjIzQUxPdnlRZDBmVVZaYzJfdC1UbjZERlQxNGtndWJjWWVrV21MbDdMZFR3YWJBeW1pNS1rNnBWR0hYMVNzSTVEWTlOY05XUnU1QmVoT213c3Z0QVNxVVRiZFdWZEZTZ2xFa0R2UjRKd1g4RVhmWG9KYnFmWkw2eDd3?oc=5",
+     "time": "2026-12-14T12:31:23+00:00"
     },
     {
-     "title": "Would You Love To Own Arista Stock At A Discount?",
-     "publisher": "Trefis",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFBPWEdZam1rVkR0MzNJamtSNWg3czkwYnhFcElHMW5qM1hNeVBsTjJoNmxobUpDWms1bTZjdGFINVZTQUdDWDU1VUZqVHdpZGFFM2RNamF6aFl3M2d4MU9QUFNKbVNyRC1GRGRGd2U4ekYtSnJ2a3VkZ3lGd3QzSFNBajRCcWlYSlJzSk5qancwaG1RbFRXV2tnaUYySS1LLWxHV3gzVGFpcHdRdmc?oc=5",
-     "time": "2026-12-14T06:28:21+00:00"
+     "title": "Netflix (NFLX) Gets a Buy from Morgan Stanley",
+     "publisher": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdTFkM2Zlalo5QmdJZVZScE9zdzVvOTJoOG1ieFJndWFDc0QyY2F2dGhSRVVab1hydnZUU3ZHX3FlR2ZpTVVQYkJadmdPaHRMQVMwTDdLRzVaWkhTV0hNZjFpbkxudXdfYnlldEg2Mm11ODBzR2FueXFzN0VVeWNvaVdqRDdvZWV5MllhWUhQMEhZbVY1SlNZTW9SOGdlb1NUNGNUOG9KcTBTZVNldmwzaXZoRmNOWV9VeFJ3UEdOVHpyVExYVV9j?oc=5",
+     "time": "2026-12-14T11:51:39+00:00"
     },
     {
-     "title": "S&P 500 Stock in Focus: Arista (NYSE:ANET) Rallies on a Reaffirmed AI Outlook",
+     "title": "Netflix Makes $4 Billion World Cup Power Play, Outbids Amazon and Fox: Report",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVWVnRGZUVm0xNnA1NWxCcUg1c05VaXdOTFB0Rm45d1dNZ1M2em5JZVVCTDVHNkNaQ3hEeDBYVl80U3ZyMVlENmhiWUhQQzhSQ3RhZ2NQM09IM0NoRGFBem5rR1RBd0MzZW1mMjRJQTEyaEppeXcweWV5RVA3aDNHTm11OHE4aUZpa1k0N2dGVnZoSFViN05FSzZ3aGpCdFFfTmh4SUxGYTVka3Q5YUt0RGRnZEFlUVdRU1B2d2V1cEZwaF94?oc=5",
+     "time": "2026-12-14T10:51:55+00:00"
+    },
+    {
+     "title": "Netflix director Richard Barton sells $55,871 in stock By Investing.com",
+     "publisher": "Investing.com Nigeria",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYURnQWZDWlNUNTZIaFBLQ0g0TXdoNkxlOFlDT0hUNTQ3V3Z6ZE8tVEJfSHp3MUUyelB5LTdjbFhqMHBIcGQzRDY1N2gzUlJhN2Y4TlZ0RFU4c3ZYMnBMYURRTjd2c05PbEpPX1FGZDJReUM5SXNQSjVXNEJkMTF3ODNuWDIzWExWY3ctdDRPQ3NieEppZnVvbFg1dUxXS3k3ZllWYjhoU294aVJHX3Iza0pMbw?oc=5",
+     "time": "2026-12-14T07:20:19+00:00"
+    },
+    {
+     "title": "NFLX 261218 2260.00C (NFLX261218C2260000) Stock Options Chain | Quotes & News",
+     "publisher": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uOFhYZ3cwYWVOWVAza3Atd3drQ0ZLSUpDbG12YU9mTG02MERyN0lOb3ZhVzQyeFZNQUpQVU1uUnBnRHFxMFZwdEhtSmJQN28xTEtfOHV0UDZ1VjBfR3ZjRzFR?oc=5",
+     "time": "2026-12-14T07:06:02+00:00"
+    },
+    {
+     "title": "S&P 500 Stock in Focus: Netflix (NASDAQ:NFLX) Details TV-Led Plans for Film and Sports",
      "publisher": "Kalkine Media",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYWQwLXNMWDJ2RjZUelNPckNlOXlmTGxYZTlQMnZEWkw2eDFwX2dhb1hxYXdFU2RwMWFGbW81aXNZR08tV3hBUDNBUWpUWlphb1BRcUpuZ3FGNHBaVlp0TlY2dmhTSWxnNVJlZ24tQ0JLbExTQWIxc3JwRk1LX2REeFJ6eVhzaWdYWTF4VGtjRUs0bWRqZzNBN0RBbElEcWVtc3N2UTdEZEZjM0VFd2xvM0J3UGU5THBkUDdrN1kzS2hXM3hE?oc=5",
-     "time": "2026-12-14T05:53:00+00:00"
-    },
-    {
-     "title": "Why Arista Networks Stock Is Central To The AI Infrastructure Buildout",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORHNjRTZvRksteFRSSlI1MUszQUtRb2UyelJjRmRuZ21CUzNuSGczM013YmdBZWRaeHRSMzV4bzhJbmVVWENld0dpd3BVZXdEdFRlNDBFcFg0TFU1VEdGRVhheDZpZVczQTdXT0JsT0FZWU9lWVYzU2x6T0oyUE5rVkVrYkhfMEJZXzBVRV95OU90YnhVNHBMWW9Ua2p2TXpJcThQc29mSjJhNHI4cHZyZGw2R0RQTWF5dzE2cXFJTzFQSnB3OXZzQmxFZ0RqckxRc1FYMWpMSFhuY0J0UTRFaWEyRdIB6AFBVV95cUxPQUVVVEg5bzBXQzRidFRiZmlCd1RrM1RBZndTZWs2WXRSXzI0SDd6M25jVDBTZ2xqZGZsczQzREpOTVlnYU5ZQUtWZGE3NURNOW1nWlhvMmhScXBxNEVOR2ZwanRZanI1Q1g3ZnF4Y2NMZjN0bFlyNGRhTFNweWZUQUdJU25yblRlNFZvNUtmWi15SFpUM1VaRElPVWR4TUtkemZPRXJlQ0FST2lwc2lxYjF6aVRkcnJMSjlUQnhBcHlIMzVZMlhLcGRUZ2lGVzFyaGkybnM4bmNlLXhVV1F3SGNGdnNFWFNY?oc=5",
-     "time": "2026-12-13T16:10:30+00:00"
-    },
-    {
-     "title": "Primer: Arista Networks (ANET US) - Dec 2026",
-     "publisher": "Smartkarma",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnY3ZlZyQnh4d3RpWlpuVHpHc2Nic0lRSzltOW9kOTNXUHF5REZRY2hiUnVxWERnTE1hUy15cElUUkFpNDNyeXJyR1NlMXRwOHAxUGlGaVdoUkVkSVRKcU9pZFJwZGxEaVY1X3R5OVQ2bjZ5a0ZWaWRJelhWMW4wZ3lvaFNqd242UGNCc0J5X0FVVE1UdWEtTXhHemRvUVQ2Y01RajhGSVp2QQ?oc=5",
-     "time": "2026-12-12T21:07:19+00:00"
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTjdwb29VTjdBbHpodk9Gb2RDYXUwUEhnNE9nOWh6dW5DV2g2b2syU1kwSjNHQ3M1VkZ2aWF6WkpySE5RWkVaWE1udXJha1JHNDRuR3BwOGsxZDYweUc2a0Q4ekpuakJBeTRKWmJ6OW14aE9uUUpEdjFiNzI0OW4yWFNQMVhGNkJoX1hEU0pBaktvcjFVRWlFYTlHWG9RN1JnRjVSLTRXd196X28tRTRlWWt0akg0TXJXUWM4d0syWnFSNW1RU3MzT3FR?oc=5",
+     "time": "2026-12-14T04:37:00+00:00"
     }
    ],
-   "brief": null
+   "brief": "2026-12-14-NFLX"
   },
   {
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 361.1,
+   "price": 362.32,
    "prev_close": 350.8,
-   "change_pct": 2.9,
+   "change_pct": 3.3,
    "trigger_change": 3.3,
    "peak_change": 8.7,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 429.94,
-    "change_pct": 0.68
+    "price": 427.03,
+    "change_pct": 3.27
    },
    "chart": {
-    "ema8": 7.8,
-    "ema21": 9.4,
-    "sma50": 7.9,
-    "sma200": -1.7,
+    "ema8": 8.1,
+    "ema21": 9.7,
+    "sma50": 8.2,
+    "sma200": -1.3,
     "momentum": true
    },
    "headlines": [
@@ -387,29 +243,199 @@
      "time": "2026-12-14T12:55:27+00:00"
     }
    ],
+   "brief": "2026-12-14-AVGO"
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "list": "portfolio",
+   "price": 195.69,
+   "prev_close": 189.56,
+   "change_pct": 3.2,
+   "trigger_change": 4.9,
+   "peak_change": 5.3,
+   "first_seen": "2026-12-14T14:57:12+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 427.03,
+    "change_pct": 3.27
+   },
+   "chart": {
+    "ema8": 2.0,
+    "ema21": 3.6,
+    "sma50": 4.2,
+    "sma200": 13.5,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Arista Networks, Coherent added to JP Morgan's Analyst Focus List (ANET)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaS1kSXRWbHMxNHhGdHNfc0dfdF9wcC1wY3g2M0JfWmxGX0hCV1MxMjM1SnI5aWVRMG5fXzZpa1UzMU1uU0luT09xVFRSbEMzWmhYYUhCekxhSjIzMW5wRXFSeHM5NzJsTDVldWM3cVl1Nll1cjJ0RGZZc3dFaWd2QVhLZTdIMm1Sai0zeVVtZUNqV0JCdmNaQXZVTmpTeF9jdUJn?oc=5",
+     "time": "2026-12-14T13:48:06+00:00"
+    },
+    {
+     "title": "The Zacks Analyst Blog Highlights Arista Networks, Alibaba, Qualcomm and F & M Bank",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0dJV0N6R2tWbzA1TE5FUWJSUFJGTFJRR2Z5VHU5aExCQXF4Y2w3MVFsdldaVGxGd0ZBbE0xWVEzdmVJeDVfY0doMHFSOEJORTFrMmo1WXNueFdRMmhiUVJlalVnTG0yNTBDTk5rOEhtN0pyNEQtTWNIdUVaemY1Ti10MExpakVqS3drR3hTRC00eVdwRUQxOHMwY3NpTU5mbmZN?oc=5",
+     "time": "2026-12-14T10:16:00+00:00"
+    },
+    {
+     "title": "Arista Networks, Inc. (NYSE:ANET) Stock Rated \"Buy\" by Sell-Side Analysts",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzJiY1FTYndHWGo3TGVqUkVVaXhJUVRGTVU1ekkzZnI0WlVGUjVpWU12MUJZX2pvdkFMZnlwamlsVW9wU1hkeWVKa3Y0LTROT200NU5abzU1b2lCdW8tOTVhMmJHcVRNdFFfRkNBamNpYXRMdGNlWTJaclc0aGZmc2NHZlV6b0RmQ2tpZEk0Y05GWjl0YTJ6RnJzUG9RWTJ6bE9CQkhac3ZPdHZDdDFsU1Brb2FJUUcwdXQtemZtVG1MM0h4NUNjSnJNMA?oc=5",
+     "time": "2026-12-14T07:26:25+00:00"
+    },
+    {
+     "title": "Would You Love To Own Arista Stock At A Discount?",
+     "publisher": "Trefis",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFBPWEdZam1rVkR0MzNJamtSNWg3czkwYnhFcElHMW5qM1hNeVBsTjJoNmxobUpDWms1bTZjdGFINVZTQUdDWDU1VUZqVHdpZGFFM2RNamF6aFl3M2d4MU9QUFNKbVNyRC1GRGRGd2U4ekYtSnJ2a3VkZ3lGd3QzSFNBajRCcWlYSlJzSk5qancwaG1RbFRXV2tnaUYySS1LLWxHV3gzVGFpcHdRdmc?oc=5",
+     "time": "2026-12-14T06:28:21+00:00"
+    },
+    {
+     "title": "S&P 500 Stock in Focus: Arista (NYSE:ANET) Rallies on a Reaffirmed AI Outlook",
+     "publisher": "Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYWQwLXNMWDJ2RjZUelNPckNlOXlmTGxYZTlQMnZEWkw2eDFwX2dhb1hxYXdFU2RwMWFGbW81aXNZR08tV3hBUDNBUWpUWlphb1BRcUpuZ3FGNHBaVlp0TlY2dmhTSWxnNVJlZ24tQ0JLbExTQWIxc3JwRk1LX2REeFJ6eVhzaWdYWTF4VGtjRUs0bWRqZzNBN0RBbElEcWVtc3N2UTdEZEZjM0VFd2xvM0J3UGU5THBkUDdrN1kzS2hXM3hE?oc=5",
+     "time": "2026-12-14T05:53:00+00:00"
+    },
+    {
+     "title": "Why Arista Networks Stock Is Central To The AI Infrastructure Buildout",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORHNjRTZvRksteFRSSlI1MUszQUtRb2UyelJjRmRuZ21CUzNuSGczM013YmdBZWRaeHRSMzV4bzhJbmVVWENld0dpd3BVZXdEdFRlNDBFcFg0TFU1VEdGRVhheDZpZVczQTdXT0JsT0FZWU9lWVYzU2x6T0oyUE5rVkVrYkhfMEJZXzBVRV95OU90YnhVNHBMWW9Ua2p2TXpJcThQc29mSjJhNHI4cHZyZGw2R0RQTWF5dzE2cXFJTzFQSnB3OXZzQmxFZ0RqckxRc1FYMWpMSFhuY0J0UTRFaWEyRdIB6AFBVV95cUxPQUVVVEg5bzBXQzRidFRiZmlCd1RrM1RBZndTZWs2WXRSXzI0SDd6M25jVDBTZ2xqZGZsczQzREpOTVlnYU5ZQUtWZGE3NURNOW1nWlhvMmhScXBxNEVOR2ZwanRZanI1Q1g3ZnF4Y2NMZjN0bFlyNGRhTFNweWZUQUdJU25yblRlNFZvNUtmWi15SFpUM1VaRElPVWR4TUtkemZPRXJlQ0FST2lwc2lxYjF6aVRkcnJMSjlUQnhBcHlIMzVZMlhLcGRUZ2lGVzFyaGkybnM4bmNlLXhVV1F3SGNGdnNFWFNY?oc=5",
+     "time": "2026-12-13T16:10:30+00:00"
+    },
+    {
+     "title": "Primer: Arista Networks (ANET US) - Dec 2026",
+     "publisher": "Smartkarma",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnY3ZlZyQnh4d3RpWlpuVHpHc2Nic0lRSzltOW9kOTNXUHF5REZRY2hiUnVxWERnTE1hUy15cElUUkFpNDNyeXJyR1NlMXRwOHAxUGlGaVdoUkVkSVRKcU9pZFJwZGxEaVY1X3R5OVQ2bjZ5a0ZWaWRJelhWMW4wZ3lvaFNqd242UGNCc0J5X0FVVE1UdWEtTXhHemRvUVQ2Y01RajhGSVp2QQ?oc=5",
+     "time": "2026-12-12T21:07:19+00:00"
+    }
+   ],
+   "brief": "2026-12-14-ANET"
+  },
+  {
+   "symbol": "APP",
+   "name": "AppLovin",
+   "list": "portfolio",
+   "price": 434.2,
+   "prev_close": 448.53,
+   "change_pct": -3.2,
+   "trigger_change": -3.2,
+   "peak_change": -3.2,
+   "first_seen": "2026-12-14T15:58:34+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 97.09,
+    "change_pct": -0.65
+   },
+   "chart": {
+    "ema8": 1.7,
+    "ema21": 8.1,
+    "sma50": 28.1,
+    "sma200": 7.4,
+    "momentum": true
+   },
+   "headlines": [],
    "brief": null
+  },
+  {
+   "symbol": "NOW",
+   "name": "ServiceNow",
+   "list": "portfolio",
+   "price": 77.63,
+   "prev_close": 75.55,
+   "change_pct": 2.8,
+   "trigger_change": 3.1,
+   "peak_change": -5.5,
+   "first_seen": "2026-12-14T15:28:14+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 97.09,
+    "change_pct": -0.65
+   },
+   "chart": {
+    "ema8": -5.2,
+    "ema21": -13.7,
+    "sma50": -31.2,
+    "sma200": -30.6,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Editorial: President Lee Jae Myung Tells Foreign Media Korean Stocks Are Cheap",
+     "publisher": "\uc870\uc120\uc77c\ubcf4",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR21aaTlJQVVrSlJxRWRBV2pHQk1tM0ZrRzNfeFVaalczV3hsXzhlYVRBc3Vwdk1qR0JQNXlubHNqYVRQX2pxRUZPWmR0ZmdfOGI2MWhncjlrakFqamRpMWtaNHhadmxSNUhVM0dNbDVCdTZRd2xDekhGWmUzdHhyZ1BnVVhHMUE?oc=5",
+     "time": "2026-12-14T15:04:17+00:00"
+    },
+    {
+     "title": "PANW vs. FTNT: Which Cybersecurity Stock Has an Edge Right Now?",
+     "publisher": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZHJXRW5hVEd2Tk54QTVuc1BVR25NNFF4YWU2RGtfU2w1bTJwQTlsaFRhNkhDSFFkNG9lOGIwbUM4Y2ZLSUxYTlBfdDFGMERfQUVNNHRWVXh5bDdqY3p6UGVDZXlZVFV4aHV4QXR0Zk9TdU5qMHNTUHo1VzlCNHozbGlYMEtvcEduWDJfRXJHdEtfUmZEbGQ3cThXUFZLSy0yZVgtai1VNnk1UzNJQWFOUjdqbnY1SG0zMkwxVGltZ05uak9IZTE5MndmVXdBTEdBM1RmVnpKNzI0MUNZWFE?oc=5",
+     "time": "2026-12-14T15:02:04+00:00"
+    },
+    {
+     "title": "These 3 Software Stocks Are at Their Cheapest in 13 Years",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcTFCRFdpdklWbjRPOEVkY3dzYVc5c1RMcDh3VmpTQ3RtMHpxamg4aGhqQXd6dkRuMTViYVluNWd5Z0N0WTBJaVRabUY5LWZubENCS25EYXlYMnVaSk9aYURNZElmMzZ3Z3NOdzlrX1FyOXZGSVNrSzRxQXhZcFpFLVJJM3g3Ry1IVU41bkw4OUFIYWdZQWdjUkc3Q29qQ25KSDdF?oc=5",
+     "time": "2026-12-14T14:22:00+00:00"
+    },
+    {
+     "title": "OKLO Stock Slides 20% in Six Sessions: Is It Worth Buying Now?",
+     "publisher": "Zacks Investment Research",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmtraU91Z2VfNktrcHh1RDVoUU9aUHRXakxVZkplOFpVNUhlZTJka3dvS0FTOTByaHVhNU9UMl9tajdWcGp1eV8xdVhJQjZ2NXJmVUh5V0Z1cjZ0VWVkWmkyWFlmYmxTdll4d0EtcHFJZ2JRbU41N0NkUF82WElkYXJDYjFzVDUzNWsxRGZuMXNVRk5IemFLaThxUnU2LXdHLWc?oc=5",
+     "time": "2026-12-14T14:11:58+00:00"
+    },
+    {
+     "title": "What Just Happened To NOW Stock?",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMXkxM0FYLVNtSDZyTTl4Wm94eUozRUZpcFhVYUlkRkt3NDROOXNmay1CMDM3aGcwN3VXYm1ueU42X2dFZTBFTkttM3VkMjc2NGZtWUVEQXBqZHd4X3VvcG5qeGk5VmRFemNSUWxfNVBrZzFiVkZ0eU13amx3OHo1VW5wc09oVl9xQUR2aFRSa1NaUQ?oc=5",
+     "time": "2026-12-14T14:09:14+00:00"
+    },
+    {
+     "title": "Harsh: \u201cYou\u2019re Lucky if 5%\u201d of Staff Matter at Salesforce or HubSpot, per SaaStr\u2019s Jason Lemkin. Salesforce\u2019s Margins Could Jump",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVE5pWFRxWmNmYi14XzYzT1RjZGpMSndtbGF3R2lnQ0hJVkw5WGtJR2YzOTZmMVRZWkR2eldmel9EWUpwTHFoNDlDQmlEZDh5akRaRFJHemt0U2ptQTl1VFFOVmlkZ3ZQYy15WnVsNXhhNGlaa1E2MV9QT04wRDM2eXZqUQ?oc=5",
+     "time": "2026-12-14T13:48:24+00:00"
+    },
+    {
+     "title": "How Is Public Service Enterprise\u2019s Stock Performance Compared to Other Utility Stocks",
+     "publisher": "Barchart.com",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcVlKbE1JNV9yUTZ4TUZ0aWtGNEpkdHRNcVNEMFNaUUhCWUNoRHFfZ1p0Tm5yV0pmSFJLaS00c0cwWjVQaE5UbXNPdHd6VE5DSGlzTmhmbTFLTDFHM3ZoNTcwVVJDZGYxWUx2SDVUaHJ3VkhSRERsQVVSbWp2Q3VvSjNjdk04cTdKQ2FlM2ZKVkFmM3Ztdm9OdVEzVGMyWm45a2VkYTJ4R1VRRk9NWGdwZVp4eldEeXZxNk9CRmV1c3k0VXBqcVFV?oc=5",
+     "time": "2026-12-14T13:38:08+00:00"
+    },
+    {
+     "title": "ServiceNow Doesn\u2019t Need \u201cthe Ferrari of Models to Go to the 7-Eleven,\u201d Says Its CFO. That\u2019s a Problem for Anthropic",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUnFmcUVEQzlvYnhXRDhPcUpUQkdPcmRFeGZkTEtOejU3dGcyazVMb3ktaVU3OHVCRXh6MnJXRFViejE3WmsyeUk4b1lQVmZqLUo4UERWZjhmUXdkc3MxTURzUkNaMGlCTzk0N0c1VnJCVHZZQ0MzU0pPUE9wUDhwalB4a0l3NVJyX05pUGJvLVRILVV6MDVRd2p0bXNCQzIyNF8za0RGcFNiUURMVzlBMmVzN0U5aWxPQjlUc3pIQ1FlaVpVRlp3aFMxZHZNeU4ydXdaY3F6eDRhLW9DS1lETTNR?oc=5",
+     "time": "2026-12-14T13:30:00+00:00"
+    }
+   ],
+   "brief": "2026-12-14-NOW"
   },
   {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 402.72,
-   "prev_close": 394.08,
-   "change_pct": 2.2,
+   "price": 394.08,
+   "prev_close": 385.31,
+   "change_pct": 2.3,
    "trigger_change": 3.5,
    "peak_change": 3.8,
    "first_seen": "2026-12-14T14:57:12+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 163.44,
-    "change_pct": -0.06
+    "price": 163.6,
+    "change_pct": 0.04
    },
    "chart": {
-    "ema8": 4.2,
-    "ema21": 9.1,
-    "sma50": 7.2,
-    "sma200": -11.7,
+    "ema8": 3.2,
+    "ema21": 7.7,
+    "sma50": 4.8,
+    "sma200": -13.8,
     "momentum": true
    },
    "headlines": [
@@ -462,7 +488,7 @@
      "time": "2026-12-13T13:22:29+00:00"
     }
    ],
-   "brief": null
+   "brief": "2026-12-14-AXON"
   }
  ]
 }
