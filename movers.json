@@ -1,7 +1,7 @@
 {
  "date": "2026-12-15",
  "threshold": 3.0,
- "updated": "2026-12-15T16:38:38+00:00",
+ "updated": "2026-12-15T16:43:37+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
@@ -15,32 +15,58 @@
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 82.04,
-   "change_pct": -0.36
+   "price": 82.06,
+   "change_pct": -0.35
   }
  },
  "movers": [
   {
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "list": "portfolio",
+   "price": 193.87,
+   "prev_close": 189.23,
+   "change_pct": 2.4,
+   "trigger_change": 3.3,
+   "peak_change": 3.3,
+   "first_seen": "2026-12-15T16:28:28+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 415.15,
+    "change_pct": 0.07
+   },
+   "chart": {
+    "ema8": 1.4,
+    "ema21": 2.7,
+    "sma50": 3.5,
+    "sma200": 12.3,
+    "momentum": true
+   },
+   "headlines": [],
+   "brief": null
+  },
+  {
    "symbol": "NFLX",
    "name": "Netflix",
    "list": "portfolio",
-   "price": 59.41,
-   "prev_close": 61.89,
-   "change_pct": -4.0,
+   "price": 58.35,
+   "prev_close": 59.41,
+   "change_pct": -1.8,
    "trigger_change": -4.0,
    "peak_change": -4.0,
    "first_seen": "2026-12-15T16:13:20+00:00",
    "sector": {
     "etf": "XLC",
     "name": "Communication",
-    "price": 109.38,
-    "change_pct": 0.49
+    "price": 109.1,
+    "change_pct": 0.23
    },
    "chart": {
-    "ema8": -1.0,
-    "ema21": -1.9,
-    "sma50": -6.7,
-    "sma200": -24.2,
+    "ema8": -2.2,
+    "ema21": -3.3,
+    "sma50": -8.1,
+    "sma200": -25.4,
     "momentum": false
    },
    "headlines": [
@@ -99,9 +125,9 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 234.16,
-   "prev_close": 227.34,
-   "change_pct": 3.0,
+   "price": 227.34,
+   "prev_close": 231.4,
+   "change_pct": -1.8,
    "trigger_change": 3.2,
    "peak_change": 3.2,
    "first_seen": "2026-12-15T16:28:28+00:00",
@@ -112,10 +138,10 @@
     "change_pct": 1.7
    },
    "chart": {
-    "ema8": -1.4,
-    "ema21": -1.4,
-    "sma50": -2.8,
-    "sma200": 25.1,
+    "ema8": -4.6,
+    "ema21": -4.4,
+    "sma50": -6.0,
+    "sma200": 21.9,
     "momentum": true
    },
    "headlines": [
