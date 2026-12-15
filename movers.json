@@ -1,96 +1,171 @@
 {
  "date": "2026-12-15",
  "threshold": 3.0,
- "updated": "2026-12-15T18:14:05+00:00",
+ "updated": "2026-12-15T20:59:52+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 693.9,
-   "change_pct": -0.51
+   "price": 689.27,
+   "change_pct": -1.17
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 633.63,
-   "change_pct": 0.29
+   "price": 627.33,
+   "change_pct": -0.71
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 82.24,
-   "change_pct": -0.12
+   "price": 82.27,
+   "change_pct": -0.09
   }
  },
  "movers": [
   {
-   "symbol": "NBIS",
-   "name": "Nebius",
+   "symbol": "NVDA",
+   "name": "Nvidia",
    "list": "portfolio",
-   "price": 87.24,
-   "prev_close": 84.4,
-   "change_pct": 3.4,
-   "trigger_change": 3.4,
-   "peak_change": 3.4,
-   "first_seen": "2026-12-15T18:14:05+00:00",
+   "price": 119.18,
+   "prev_close": 123.62,
+   "change_pct": -3.6,
+   "trigger_change": -3.6,
+   "peak_change": -3.6,
+   "first_seen": "2026-12-15T20:59:52+00:00",
    "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 97.63,
-    "change_pct": 1.7
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 410.05,
+    "change_pct": -1.16
    },
    "chart": {
-    "ema8": -4.0,
-    "ema21": -14.3,
-    "sma50": -36.9,
-    "sma200": -51.4,
+    "ema8": -7.9,
+    "ema21": -17.5,
+    "sma50": -33.9,
+    "sma200": -40.3,
     "momentum": false
    },
    "headlines": [
     {
-     "title": "Nebius Wins New Street Buy, If It Can Fund the Buildout",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOEJfNzI3bDBkODBVYXNUS0JyOVdoRmkyVVFKRXljelM5Vzl0c1JqMHF1TGRFVmJ3aUdwVEJQWjVtMFhqamVvRlNUSEJnNy1FTzF0N1NVRzhxUHNvaDNnUk9Va0U4ZTlJOS1DbGxvbm0zbVVyWjk0SXh3MGdTa3dHMzAwbU56Vnh0YUJqQXZIS1JGcWRuZEhHWE9SYWpXQkJ2WUl4aVloQU1RYUMwLXlmbV82cDg?oc=5",
-     "time": "2026-12-15T16:55:08+00:00"
+     "title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
+     "publisher": "Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUxUQ0xjUUs4UWVyLWdrZTFFbEpRTHVWT3pVTVpmbkc3ZHl0WHR5c29sQjZxaTVKbzA0ZXFTN1p6dVE5WGMzWFVQOE5hZkdScXlHbF94OERxSGtxUFR6TWJZUjdmbFhZTm9DcWxjeW85VVljcE5La19UT21Ub0xuSTNNZzZMby1HdUJ3OER0WWw?oc=5",
+     "time": "2026-12-15T20:34:00+00:00"
     },
     {
-     "title": "Opinion: Neoclouds \u201cAre Going to Default Next Year,\u201d per Ed Elson. CoreWeave\u2019s Shareholders Stand Behind Its Bondholders",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQnk3NWxkVDlBVFJscTNTZVBpdWViak5XWTgxdmx0bF8xZWRjSXFfN1BXcDB5SWV2MVl0Y180dTBvX29Xai0yTDdCMEh1NDkwN0VqYi15emU2OVQzNm02WWZlZTZzczdaQTlxa0NwejhtYmJhWHBJdm1DTXlEU1pHT2R4ODhnYTNUV29tR3UwODNzbFljdlhZQkd4Mjl0bjFMSFNGM0dGbE9JTUFFem1fYkN4WDlTbV9zYzVkdDdrMGJsc1FBZVpLbG5YTG84Vkp4TmtGVFl3RjdIb25zQjlXOFF4MEJyWXo2VVR2emZBM19GVnB1dUJEOUV5bmVZMFRWSThrWnVnOVhDeXRlR2c?oc=5",
-     "time": "2026-12-15T16:26:19+00:00"
+     "title": "History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUFdrTDl3UjlkbmItVU1Yb1NfelVvaDhPMlZXdGkzdmNYQTZ0b2gwT3ZaVXQ3TldpYlhKVUtoNkhVbFpVMTI5NE04anNhSEY1a091eURsbzk5eUNfYXk5Ync1emFGTl95bDY0cGJxdURMSFVLY2JLMUlIWnlJdVF1QkVxclNWZEV2VlBtc195NXo1Wk04MGNBUm1HbXYxTDBaR0NN?oc=5",
+     "time": "2026-12-15T20:33:01+00:00"
     },
     {
-     "title": "Why CoreWeave, Nebius and IREN shares are up on Tuesday?",
-     "publisher": "Invezz",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWluV2VlRmRhOEY0dEdQOElPbXJSQWxQNE9QY0ZVdjVzQktGMlEzaDFTWFhJNzg2VUhSc25LUjVVTGQySFJyNjVQU3BXT3p2SFJsS0JsYzV3THFMc0k2LXZncVZTa3VYbnFMdXZJWHZLcFRxbGtNTGFfN1ZQTFdvLUNWZ0VyVG52aWcxb19Kalg2WUh2cUl3dA?oc=5",
-     "time": "2026-12-15T16:20:08+00:00"
+     "title": "Nvidia stock sinks 2%, on pace for lowest close since May 2025",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5",
+     "time": "2026-12-15T20:12:01+00:00"
     },
     {
-     "title": "Nebius Is Down 24% in a Month Even After Today's 4% Bounce. What Will It Take to Get NBIS Stock Back to $115?",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc2F3aGdxc2tQTUp6NWcyVGp1S3lBVFZTMF9jclp3Z3hjbms3TnlmSXdLQWVKMmI3c041T1BPeWtMMUFFLWY5WnVHSGd3QUhJbGFsWEJsZnIyeGJpdkpDNVQ3UEFKT3ZDOV9qQXhDOGpzQWFUVWJ1UXpUTHRBYlVTZjNrcGUtX0xacWczWlVwcEZHOTZaUnNCTXNXeXE0elRmLVAyOERadFFfUHNFbVNjR0JhZVNpMFhNOVBZbUZEejlOTnFQVHpSQnRaZGpNdDlGMnh3Uy1WYVVkWGVNNGg4Rw?oc=5",
-     "time": "2026-12-15T14:57:00+00:00"
+     "title": "Nvidia Halts China AI Chip Shipments & $35B RTX Pro 5500 Orders: Full Chip List & NVDA Stock Impact",
+     "publisher": "theoptimist.news",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFb1o3X01JcHZfd2gyeW1JU2lMOWw1OGw1c1h6U2RkU195RzIxQThRNzJ4TTNFVVhQZWFkcy1DbGZ3T2hhaU1wZEpfdjZZcmJXVm1GLWJFZ05Mc280eGNjTzlXRm9FZDI4V0E?oc=5",
+     "time": "2026-12-15T19:55:22+00:00"
     },
     {
-     "title": "Nebius Group N.V. Rises 3% Despite Shareholder Investigation Notice",
-     "publisher": "Timothy Sykes",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96eFRrby1va0F4VDV6N3F0ckMxb0pJeWw1SjhKbVFGbVBMQlRUaVhvVzl6WXNlaDZTTnAzeXlpcDNWY0lOWWhaeU5HMDktTDNhdGJCbjFHOEZWSzc0NFNxUUxmbzBqY2dGSzF4cW4tcU1OWWpfYkczOXY5alQ?oc=5",
-     "time": "2026-12-15T12:35:00+00:00"
-    },
-    {
-     "title": "Nebius: Shunning All Neoclouds Would Be A Mistake",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYTZOc0hJekhCMTdrSld5YXVLR2xZZFhkZmZodUwxbkZHUmlUMG5adUtSSzRTcUc2bUQ3LTlFTEFiUWk1Ukt1WWJJMVVTODBDUm94T09feWFUUUstQi1TdEpORG1mMWZ0eE5LYU5sajFsYTR5NHFxV2xPSlhvMkpMb1JmSm9zWjBCbWl3WFJLRGdhLXc?oc=5",
-     "time": "2026-12-15T11:19:27+00:00"
-    },
-    {
-     "title": "Why Are Neocloud Stocks CoreWeave and Nebius Rising in Overnight Trading on December 14?",
+     "title": "Nvidia Stock (NVDA) Sinks to 52-Week Low, Erasing All the Gains Since CEO Jensen Huang Returned",
      "publisher": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVDUtY1M4anBxcmN5dXpraUNxOHZ0eW1oZE1vbjdIUTlmZnpzTDFrRVpXV281OTBiZGR3UHFRM01tRmFvZUlUVEdZdGt2MHJGd2lBUEhlR2hTam90U1VQSEtMdnV0SW1SQUdHY0hYOThjdDlOclN4RTh6WHg3TkoxMnoxcThZS1luMmRsMXVnZDN3N0hOeG85N0RwMUVNcmZlVEw2N2ZLRFgtUERNMUQxZEJPWmt3eTIy?oc=5",
-     "time": "2026-12-15T11:04:04+00:00"
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdXNCYzJuZms5UjJNUVgyX0xWel9fNEhwMkVsMGJWQndNSWlxMzdmYXlDS2NpY0N5MGtGSERkTXE2Q1FSRE90MmMtdTUtdmZjcDk5ZEV0dU1KVXlyZHBibEhOOUdhTmY4bEZ0T1llbmpUWU9lRi1naDlzVjJFTl9nNkoxYTNnLWpZc08tbHA2T0Q0V2JNcFRYRVlsMVVQYjZKeWtTanliNFhZTEdsMlIwaWlQRmVZWHZBT09sLVlKNA?oc=5",
+     "time": "2026-12-15T19:31:23+00:00"
     },
     {
-     "title": "Tradr 2X Long NBIS Daily ETF (NEBX) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JenI4WFd4Sk5hakVYdnFhNnhqMFVUdkNrbjhoRTY2TjUybXRoTl9PeXJ1dm9kRUlLeGZfZlJYSVJhUk9BUGJicXl5RVpueXd6ZEE?oc=5",
-     "time": "2026-12-15T08:41:13+00:00"
+     "title": "Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now?",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjdiS2RzVnhGRlFRdFp5WVozRUtTUmNhTnhUblZHTDg5cXB4aGlRQjhGV2w0MG5XSVNoQW5YN0xCMGN3WGxZZXRibGoySml3X0dlNFBJcDBxbjhZd3dRTDZna3ZkWGdYdFhhMnZOTldrMkJ1ZUFTd2VvNFN5eDhXZHp5R1dZTF9KazA1ZkoxQ3ZOUVhwdVJ1WEtrS0ZhUWs?oc=5",
+     "time": "2026-12-15T19:00:02+00:00"
+    },
+    {
+     "title": "Dow falls 640 points as Nvidia stock hits a new low for the year",
+     "publisher": "Quartz",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QZEo3a2J1UWZKT0hvejBTaGhBbWoxZFV6dmZDTjA3eFI3b1ZIaDhkNzdMaDIxV0JFWXY4VGFmLS10VnBtbnVzWW9EdEFESkxRYkQ0cjZPQkhXeHVCcEc2TEljbV81Ukpw?oc=5",
+     "time": "2026-12-15T18:19:38+00:00"
+    },
+    {
+     "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One.",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw?oc=5",
+     "time": "2026-12-15T18:15:01+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "SOFI",
+   "name": "SoFi",
+   "list": "portfolio",
+   "price": 12.07,
+   "prev_close": 12.45,
+   "change_pct": -3.1,
+   "trigger_change": -3.1,
+   "peak_change": -3.1,
+   "first_seen": "2026-12-15T20:59:52+00:00",
+   "sector": {
+    "etf": "XLF",
+    "name": "Financials",
+    "price": 52.81,
+    "change_pct": -1.58
+   },
+   "chart": {
+    "ema8": -5.1,
+    "ema21": -10.0,
+    "sma50": -17.8,
+    "sma200": -27.4,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "SoFi\u2019s Schuppenhauer Plans to Sell 3,411 Shares, Partly for Tax | SOFI SEC Filing - Form 144",
+     "publisher": "StockTitan",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbzhVOGlsWGxTMHhkNDRUVE9VVUcyZUpsVTlnSktETGhNZ19maHhWSi0ydkJSQ3hVX2RNQThfMjZ5aTVQR2FmMV9QMmhOT0J3dmV0LU52akxYUWxGczc1U1NoNGRmRkdaUllwdDJiaGhKV1pPZV9vNWk3TmJkUHdlV1dTRkIweC1tRzI2RTI4VFlENjNUZmZPYjZPSV92c05n?oc=5",
+     "time": "2026-12-15T20:51:40+00:00"
+    },
+    {
+     "title": "SOFI: Officer Robert Lavet plans to sell 15,703 SoFi shares",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOERLeTJicGVYMGE3TEFwTWtiUVpKRUQxV1RFU1N2Qzd4cnQ1SEVKd2lkZHhKOF9oaWcxX2FYQk15Z0JfRHcyYUotQUJDTUt3R1duNVpnS1Z4SXozanRHeEM5eWhkc0tBa1NJUjZIck92bG1yX2hEUEZsaGswU3NJUUI2S3dHenAyRXc?oc=5",
+     "time": "2026-12-15T20:48:46+00:00"
+    },
+    {
+     "title": "SoFi Technologies\u2019 Lavet Plans 15,703-Share Sale, in Part for Tax | SOFI SEC Filing - Form 144",
+     "publisher": "StockTitan",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOFE3MFlkREVoQjBxNGxvLTlfc19MMjFLUjI3MEFIblphQ044UTh0ZUlXUFBmY2RoeHFMNjRNQmZhUGlWTXRONGdsYnVPSlp3WWViQVRSNmZzYXlENTJkdWplc1VZNDdkYXNUaWI3ZFpQZ21jaF83NmdyRkNwZ09xdE5mR2prQ2RoeXpUT202amdnLTNFeXJyNFpnNGhYWlVa?oc=5",
+     "time": "2026-12-15T20:41:29+00:00"
+    },
+    {
+     "title": "SoFi Stock Drops 54% in 2026 Amid Rising Interest Rates and Market Pressures",
+     "publisher": "KuCoin",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOXBNdXczSzE3N2dsMXJVUF9wYm5UcUFjclBCUnZUMzBXQ0FqOXA1VGFpd0NBa1RJd3FzaGpoSHBLS1JaQTRCS0J0WUpUeG5jRVdJMlNrOS1xR2E1U0ZGNWtWTFdReU9Tdk9BSk1Oa2Jaejk2RmRBSEpnUHVxd2xUTkZ1YTZxNFo5OThlZVdlVzVURTg4V2Y0N0U3LUpleEJEd3lBN1NrU3RjWWdHZFE?oc=5",
+     "time": "2026-12-15T20:15:58+00:00"
+    },
+    {
+     "title": "SoFi Stock Has Lost More Than Half Its Value In 2026: What's Going On?",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaVRMUC1TVlF2cEY1RFgwS3M2dzVTU0ZsSFY0SUVnZG1iRTVVSEVYYnVSUTRDQjFjd1FlZTRWZlA5eFVObHphYjNHX3gxN2M5YllUb2tidmlfcHpRQ3lhR01yRDBZNGNjc1ZWSWhlUldId2h2QUdxRU1MTW54WWF0SlRhVjZLSG1sanpwM1V6My1oSmRVRjF5WUhsUFVBU2laLUVqdHNBaG91YjczeWgtOHB6UFJxb28tMlRhUFlIcEtoQWtDc1BZ?oc=5",
+     "time": "2026-12-15T19:48:13+00:00"
+    },
+    {
+     "title": "SoFi Shares Fall 2.29% as Price Holds Above $12.06 Band",
+     "publisher": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vT2poRE15S1ZUdllIdDBkQmtfVElhVVFTak5sS2lhcEZoMzh2VDM2MWR3Z2xqSmNrNUY3OTgtOE5INWNBaU43NDdfS196VnlKdUZ3QWlGU2dBdw?oc=5",
+     "time": "2026-12-15T19:25:40+00:00"
+    },
+    {
+     "title": "SoFi stock Analysis trades at $12.165, down 2.29%",
+     "publisher": "The Cryptonomist",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa0VRZGJvR0htcmhCV3VHN012ck4ybFRkTGVXV1g3YmJMbTA0OWxxSGdXY2R1M0d6SkhPYkh6V1ZfMlp2X3EwMGxGZzBfNmJ3WE40LTZ0UEdaWHZ2T0ItVGlNWHRxNDMyZnRsbl8xOHhzMHRUYVJmVS01aWU0S0dXSm9fOA?oc=5",
+     "time": "2026-12-15T19:20:21+00:00"
+    },
+    {
+     "title": "SOFI Stock Slips as Options Traders Lean Bearish; Put/Call Ratio Climbs",
+     "publisher": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS3NMZEF6OEtVeUJHTGIwbGdPUkh6ZUVxREkyZkVkNlUtUHN5MzhrZ3lqSmc3RHVXMWh4NnJoTEhqNlRDeG01UWlPek5Wc29hTS1FTllMT2lUWDdiNUI3Z0RuQTNOWGJqTkkzVVJVSU5va08tb2xLTC1ER2VzTGJETVJpZHRKcTJhZXlPTkZYZmFlQ09LSElMRE82Q0l0NXZuQTlSYTZJZ2pwbzVP?oc=5",
+     "time": "2026-12-15T18:54:28+00:00"
     }
    ],
    "brief": null
@@ -99,26 +174,38 @@
    "symbol": "CRWD",
    "name": "CrowdStrike",
    "list": "portfolio",
-   "price": 234.31,
+   "price": 231.75,
    "prev_close": 227.34,
-   "change_pct": 3.1,
+   "change_pct": 1.9,
    "trigger_change": 3.2,
-   "peak_change": 3.6,
+   "peak_change": 4.1,
    "first_seen": "2026-12-15T16:28:28+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 97.63,
-    "change_pct": 1.7
+    "price": 97.39,
+    "change_pct": 1.45
    },
    "chart": {
-    "ema8": -1.3,
-    "ema21": -1.3,
-    "sma50": -2.8,
-    "sma200": 25.2,
-    "momentum": true
+    "ema8": -2.2,
+    "ema21": -2.3,
+    "sma50": -3.8,
+    "sma200": 23.8,
+    "momentum": false
    },
    "headlines": [
+    {
+     "title": "CrowdStrike adds 3%, rebounding after four-session slide (CRWD)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkttVURZdXo0MFF5QnY4R3ZQRVpqWV9VWk5jeUEta3ZHQUo1NGkxaHJ1SlpfYW5oQ2steVFtSWpKUks3em9ORTRvVENNR3V0VkliRGN0dzgyc1EwaU1jRElsMVZ4X0Q0YU9WM3VvSlZsa012WkMxRk5rZWIteFRad00xX0h2Mnl1WUlVcXFfOFNzZ2JaZ1o4?oc=5",
+     "time": "2026-12-15T18:56:41+00:00"
+    },
+    {
+     "title": "CrowdStrike Holdings Inc Stock (CRWD) Moved Up by 3.08% on Dec 15: Key Drivers Unveiled",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS21yMjFCX2hXUC1SR3JXZGpuVER5MWo2eHFkMDh3QzQ4cmE1X2FkSFA4QXAzZnpUcnJvQUIxREwxRVdIb1NSU0M4LU1JSmI3RFZiaHpSbTJhWEtZSlIyNEZIblFaQ2tTM2l0RlExZURRXzlLcE16RUpsWV9lZm0zYldoTUdPVUJQVGdn?oc=5",
+     "time": "2026-12-15T18:15:19+00:00"
+    },
     {
      "title": "PANW, CRWD lead large-cap tech stocks with top momentum grades (XLK)",
      "publisher": "Seeking Alpha",
@@ -154,46 +241,190 @@
      "publisher": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZXRHZV9QcFlQcHRnNnZFako2UGwxLVI1Y05XUlpFcy1MUjJSUXFJWVZXbDZvT1VrYW14WHJKeHlBS0tfX2RYYXozNHotYW5oTVBOdkprSXlRRnZ1WUNIaFY5UHJxZmtKamZXa1hYWktOUXNhcGQ2YU5RZ25BTTR6VFBEWFZzc1REdTloMWRmRTV1SjdXSDBiY2FB?oc=5",
      "time": "2026-12-14T22:36:00+00:00"
-    },
-    {
-     "title": "Palo Alto Networks vs. CrowdStrike: Valuation Gap Widens as Cybersecurity Stocks Face 2027 Test",
-     "publisher": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xdnM1WV9ZeUV3V1lPeFJCRDdJTV9KVlpPYUhuajNWNUhHUFA0M3FsMGhtY2xZQ2ZHYzVGUmN1b0NfWFBUZnhRMkdkSTA1NS12alN2blJZYVdleG1wRzVUbF9ablpfTHJiZ1VTMzUyTFFBQXpGU1E?oc=5",
-     "time": "2026-12-14T20:05:00+00:00"
-    },
-    {
-     "title": "CrowdStrike Stock Pulls Back After Sector's Major Breaches",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPclZGN01reWRlalhDZmFSVmw5aWdib2t5WmhYMWFXdGx2NW5yV1BBaU1mbzRuQ2toYWFQV3d0QlZNWHFnTTExRUdvTm4tSUhaa0hUQ0tDZ1VfLVoyLWx6cTJ3MXU2MnV2ei1WTDBTcXV0eVRoN1JVVUxiVnBIR212M0RXejBQamF4UVFhdExPV05sZk92NVJjZ1B2WVdPbjlpWjVES0lna3hHWjl3ZlBLRVpoZldrZEdUbFE?oc=5",
-     "time": "2026-12-14T19:40:12+00:00"
     }
    ],
    "brief": "2026-12-15-CRWD"
   },
   {
+   "symbol": "NFLX",
+   "name": "Netflix",
+   "list": "portfolio",
+   "price": 58.6,
+   "prev_close": 59.41,
+   "change_pct": -1.4,
+   "trigger_change": -4.0,
+   "peak_change": -4.0,
+   "first_seen": "2026-12-15T16:13:20+00:00",
+   "sector": {
+    "etf": "XLC",
+    "name": "Communication",
+    "price": 108.32,
+    "change_pct": -0.49
+   },
+   "chart": {
+    "ema8": -1.8,
+    "ema21": -3.0,
+    "sma50": -7.7,
+    "sma200": -25.1,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Why Jefferies Urges Selectivity on Netflix (NFLX)",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkc3TTV1bWVvQ3NIdTluWHhTSHhBcExXOXpibmFmZTA1QmE1Z29uTTNFeUpsZFE3a2xRaDZfd21fVVFWRTBCNFJzNlNZS0FsS0hSdnYxamxqcVNxNXJlLWxEaUR1c1k1NW1KamZacjV4MXFxakNfZ0pvUXVNUDJaRGI2enFQTUI1cTIwcmM4cjFzSHA3d0pCQmpnbXRQX3hXZEsyVHYzWQ?oc=5",
+     "time": "2026-12-15T17:20:36+00:00"
+    },
+    {
+     "title": "3 Key Reasons to Hold Netflix Stock Despite a 24.5% Decline in 6 Months",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUWw0TFBVLUoxUEF1MGpGdmpyQU85bFl6WE50SWNWWEVabUQ3YTFSMHRMRkRYNF9wQ0dsR3hjSVBzU3B1MnVtdkZZR1lqLTZBdW8zVzhIVmVEX2htUm1JSTBNSTNRay1VQlJKRXlaT0VkYUJCelMyMndDLWJLQ1Nzci1Kb29fNlM2RG90S21DZDVId1A4TVh4el83eWI4VG1uY3RXVzZYTExFS1lQUThxLUE0U3FlbXl2Q081LXoxeHVVY0VM?oc=5",
+     "time": "2026-12-15T13:53:00+00:00"
+    },
+    {
+     "title": "Jefferies\u2019 $80 Target Says Netflix\u2019s Selloff Went Too Far",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbENBSVYtRzhnNzRhNHRkT0hYeEhTWHZxazdWWEIta1BQaXRJcld5OFNDMlgtUWdmbVBRUzlSdXZjNDNQam9QRGg5RlVxVFh2Sjl5RWFPUXl3QTlnTElBQUpORk1nb2RpcmdsT0JPYTJZS3M3VXFfTXllX2kxbWhWalBWeEU4UGg5TjFGeUtHTmtPZnBXSEZDVQ?oc=5",
+     "time": "2026-12-15T11:48:45+00:00"
+    },
+    {
+     "title": "Can Netflix Stock Jump 50%?",
+     "publisher": "Trefis",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRXMzdXo5dzhDS0d1SllGcnBiOEZOMU0xMzlOZEd2SndWOGx5VGs3dVZFaHBaQUpPVEc1T29xMmRpMm9rX09tUldRQzI3LVBLZEcxT2lVd2ZFem5ocHhvcHhhUDNaMWdGazJyLXJNQWxkMGhoZEhHRk1yZlduOUQybnM4WEhMMGZUUkFsYmFZUQ?oc=5",
+     "time": "2026-12-15T09:37:25+00:00"
+    },
+    {
+     "title": "Evercore Picks AMZN, META, NFLX Stocks As Favorites Going Into 2027 \u2014 \u2018It\u2019s The Most Attractive Setup I\u2019ve Seen Since 2023\u2019",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUkYySGxlOU85U3o0a3Y2WHlqdGhWdk5IZnAzUnBIR1JmaFRvRWtQSDVOWFo3YnpGV2s2UVM3RXlEaWFYNGVVd1YzdzRxbUdqOVZlX3hOSWIyRDVXN3UxZFIzSWpOOE5zRVJSeElxTDBXQ1BWeTFIMld4aHJYWWdqRE5VcU5YaVVra3VFdzBtUFJSYTR2eVJNazlR?oc=5",
+     "time": "2026-12-15T08:10:32+00:00"
+    },
+    {
+     "title": "SA Asks: Netflix hit a 52-week low this week. Is now the time to buy?",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVlRhZGlhdkJaMFBFeHZYSnQtdTdMZnpKeHZHd0JXVlk2RHVJTlBmN0ZDbm9lNVpBMUMzOUZrVEFack5vb09tWnh0NkF6LUNpMU5MUldCVDA0bEhoWWIwWklTOVJvdTBXVFEwSkktVFJzeXNfbTJYTmJPNmFzbVNjVGhjR0pXbW44LTJqUjRVUWxyd3hUNDJjUGRPdk9xRGkxdktBTWxYcll4UXd0TDBXRTBaVTZNY2NyWVo5Vkg5czNGNUQ3bXJJ?oc=5",
+     "time": "2026-12-15T07:03:47+00:00"
+    },
+    {
+     "title": "NFLX Vs DIS Vs CMCSA: Which Streaming Service Is Poised To Win In 2026?",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQalY0cTdYN3kwbE5EQmw1azg5UXpaejFQdTFyT3pXZFY0bmwtdzNINGRDUVE4UXhkXzlBY3dPbmVZV1ZZcUw2aHJrem1wbS1vMF95U0ZyUi0yeVdMQUtYeTBObVdLbDRqNC1JOHBldHBqUHlTODB4X2M2RU95UDc5TjdLME12OXFMcWdhQkZlUHhpV2ZWcWJuRDlfTVNjYWt4MHNXZHA2VWlIbGlUVWFkMWZ3Yzd0bFh5MXdDNV9Ya3kzX2NzcGU1NVZ3?oc=5",
+     "time": "2026-12-15T05:54:00+00:00"
+    },
+    {
+     "title": "Netflix Stock (NFLX) Falls 4.0% as Jefferies Revises View (Dec 14)",
+     "publisher": "Gotrade",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRTBXTnNYOXBPSklJeGtuRUIyenJodE9Sckc0WGhONmdBQnlDZDdESnhWeUlTUjIzNk5rSUh0aTl4WmdoeURMRi1NSE4wRVd1UWoxcVZjOF94S1VkbTk3TlYwb1FuU0x3ZGE3c1VaNkNRZFBnU2dPWmM4eTNCTUcxejd3?oc=5",
+     "time": "2026-12-15T03:00:00+00:00"
+    }
+   ],
+   "brief": "2026-12-15-NFLX"
+  },
+  {
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "list": "portfolio",
+   "price": 85.54,
+   "prev_close": 84.4,
+   "change_pct": 1.4,
+   "trigger_change": 3.4,
+   "peak_change": 3.4,
+   "first_seen": "2026-12-15T18:14:05+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 97.39,
+    "change_pct": 1.45
+   },
+   "chart": {
+    "ema8": -5.5,
+    "ema21": -15.9,
+    "sma50": -38.1,
+    "sma200": -52.4,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Nebius Is Down 4% in a Year Despite 571% Revenue Growth. Is It Really \u201ca Hyperscaler Model\u201d?",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVZDWUVBU2NrbjJtamI5VGFIc2d6SjFISVNWSmN6bnVDdjFMQkl5eTNWdlhhWjFOcmlsbDRqeVAyNklMNDg4OTdZd29BNDhwMkRrbk1Kb1cyZG51ejZzYVVDQ2hqM1BUS1V5OWNkOGc0YkpMbndxM294TUE0VzVLT1FQa3VyYlllS1ZidjU1SENrUkxudkpycmZQNzBaemprV0FNVnEyZERBWGN1N2oyR09B?oc=5",
+     "time": "2026-12-15T19:40:22+00:00"
+    },
+    {
+     "title": "Nebius\u2019 IR Head on Nvidia: \u201cThere\u2019s No Guarantees, Backstop, Revenue Share.\u201d Nvidia\u2019s 10-Q Can Check That",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkdCekNJY1BtbG4xYmlNSmFoVXVIaFg2SlpaRUtvY2RQYUFkZ0xoUUhVU3YzR29oYTVJdEtuUk1TVWN0TFpVRVhsYzd0MXhFWUFTZWtEOGFmNmxVMVNHWU1iU1hqSDlTZE5IclJjZElQNDVLb1l3YVdSWUY0MzlpX0NWVThZclJWZVJVVmxMTkdraWFzeG1aQm9MVFZ3azFLZWE3R19iaEJtQWVMYlZSR2FTWjF3YUVEaFNpZ1JSRQ?oc=5",
+     "time": "2026-12-15T18:57:30+00:00"
+    },
+    {
+     "title": "Why CoreWeave, Nebius and IREN shares are up on Tuesday?",
+     "publisher": "Invezz",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX3o2TW1xNmpGN0g2VVM2em96eTBMbEdMRmpJRG16bkt3b0ZydnhWLTlTQ0NSZWRPRkZpY0VRay1IbTViVzZrb2pTSFpZRzNnVDZHTVFPaU5jdEpxZkIxRE1hQTRLSTQtRzZGc3RZaVF0MGRIUTF5TzJ4RFJYSzMzRFQzc3kxeGNtUk1feGJ3aTNod3FMVHFpMw?oc=5",
+     "time": "2026-12-15T16:27:44+00:00"
+    },
+    {
+     "title": "Opinion: Neoclouds \u201cAre Going to Default Next Year,\u201d per Ed Elson. CoreWeave\u2019s Shareholders Stand Behind Its Bondholders",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQnk3NWxkVDlBVFJscTNTZVBpdWViak5XWTgxdmx0bF8xZWRjSXFfN1BXcDB5SWV2MVl0Y180dTBvX29Xai0yTDdCMEh1NDkwN0VqYi15emU2OVQzNm02WWZlZTZzczdaQTlxa0NwejhtYmJhWHBJdm1DTXlEU1pHT2R4ODhnYTNUV29tR3UwODNzbFljdlhZQkd4Mjl0bjFMSFNGM0dGbE9JTUFFem1fYkN4WDlTbV9zYzVkdDdrMGJsc1FBZVpLbG5YTG84Vkp4TmtGVFl3RjdIb25zQjlXOFF4MEJyWXo2VVR2emZBM19GVnB1dUJEOUV5bmVZMFRWSThrWnVnOVhDeXRlR2c?oc=5",
+     "time": "2026-12-15T16:26:19+00:00"
+    },
+    {
+     "title": "Nebius Is Down 24% in a Month Even After Today's 4% Bounce. What Will It Take to Get NBIS Stock Back to $115?",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc2F3aGdxc2tQTUp6NWcyVGp1S3lBVFZTMF9jclp3Z3hjbms3TnlmSXdLQWVKMmI3c041T1BPeWtMMUFFLWY5WnVHSGd3QUhJbGFsWEJsZnIyeGJpdkpDNVQ3UEFKT3ZDOV9qQXhDOGpzQWFUVWJ1UXpUTHRBYlVTZjNrcGUtX0xacWczWlVwcEZHOTZaUnNCTXNXeXE0elRmLVAyOERadFFfUHNFbVNjR0JhZVNpMFhNOVBZbUZEejlOTnFQVHpSQnRaZGpNdDlGMnh3Uy1WYVVkWGVNNGg4Rw?oc=5",
+     "time": "2026-12-15T14:57:00+00:00"
+    },
+    {
+     "title": "Nebius Group N.V. Rises 3% Despite Shareholder Investigation Notice",
+     "publisher": "Timothy Sykes",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96eFRrby1va0F4VDV6N3F0ckMxb0pJeWw1SjhKbVFGbVBMQlRUaVhvVzl6WXNlaDZTTnAzeXlpcDNWY0lOWWhaeU5HMDktTDNhdGJCbjFHOEZWSzc0NFNxUUxmbzBqY2dGSzF4cW4tcU1OWWpfYkczOXY5alQ?oc=5",
+     "time": "2026-12-15T12:35:00+00:00"
+    },
+    {
+     "title": "Nebius: Shunning All Neoclouds Would Be A Mistake",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYTZOc0hJekhCMTdrSld5YXVLR2xZZFhkZmZodUwxbkZHUmlUMG5adUtSSzRTcUc2bUQ3LTlFTEFiUWk1Ukt1WWJJMVVTODBDUm94T09feWFUUUstQi1TdEpORG1mMWZ0eE5LYU5sajFsYTR5NHFxV2xPSlhvMkpMb1JmSm9zWjBCbWl3WFJLRGdhLXc?oc=5",
+     "time": "2026-12-15T11:19:27+00:00"
+    },
+    {
+     "title": "Why Are Neocloud Stocks CoreWeave and Nebius Rising in Overnight Trading on December 14?",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVDUtY1M4anBxcmN5dXpraUNxOHZ0eW1oZE1vbjdIUTlmZnpzTDFrRVpXV281OTBiZGR3UHFRM01tRmFvZUlUVEdZdGt2MHJGd2lBUEhlR2hTam90U1VQSEtMdnV0SW1SQUdHY0hYOThjdDlOclN4RTh6WHg3TkoxMnoxcThZS1luMmRsMXVnZDN3N0hOeG85N0RwMUVNcmZlVEw2N2ZLRFgtUERNMUQxZEJPWmt3eTIy?oc=5",
+     "time": "2026-12-15T11:04:04+00:00"
+    }
+   ],
+   "brief": "2026-12-15-NBIS"
+  },
+  {
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 194.1,
+   "price": 190.48,
    "prev_close": 189.23,
-   "change_pct": 2.6,
+   "change_pct": 0.7,
    "trigger_change": 3.3,
    "peak_change": 3.3,
    "first_seen": "2026-12-15T16:28:28+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 417.52,
-    "change_pct": 0.64
+    "price": 410.05,
+    "change_pct": -1.16
    },
    "chart": {
-    "ema8": 1.5,
-    "ema21": 2.8,
-    "sma50": 3.6,
-    "sma200": 12.4,
+    "ema8": -0.0,
+    "ema21": 1.0,
+    "sma50": 1.7,
+    "sma200": 10.3,
     "momentum": true
    },
    "headlines": [
+    {
+     "title": "CSCO is Overvalued at 20.79X P/E: Should You Still Buy the Stock?",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODlfd2FIaUZxaWpOWlk0WGo2Sl85MTVVQ0JLNHpwYnJLSFUzR3piZUM3a2w4aF92M0U4empTMk1pU1ppRGRPVUE4dENBZVVDNFUwNUdEcDdYUElsbVZPMmJhalM0eERZMHBPWHFUNFQzNWJPSmMtUDBzZGpSak9uZlJxUmhjNzBxcDRFcHhvem1QZFBocUdkNjdtQnVtT1NHdmxQdEt5c1NELVNBMFFobE5MRFlQbUVvUVdj?oc=5",
+     "time": "2026-12-15T17:32:00+00:00"
+    },
     {
      "title": "Investors Heavily Search Arista Networks, Inc. (ANET): Here is What You Need to Know",
      "publisher": "Yahoo Finance",
@@ -235,90 +466,9 @@
      "publisher": "TradingView",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMEFNbzRoWDBJRVBuZS1QQWhWc0ZubDhocmtTVFdWRHpRQUdxcWZJTTlpeVRCcXptZkxNcmhvazdkS3RfTUNscTA4WlFaTlRzaUtyejNmWmtNcWxLSUxoT0tKU0ZfSnVwb0k2QXZFc3k4REJtWnA4YVZPS01uYVdaejBCYkZsZC1udmNTUVRJWHFHY1lNRzQwWE9sQ0dEMklDZ2stR0N5ZERnUGFTRENVVk53ZGo4ZGpFV2wzdzNR?oc=5",
      "time": "2026-12-14T14:20:00+00:00"
-    },
-    {
-     "title": "Arista Networks, Coherent added to JP Morgan's Analyst Focus List (ANET)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaS1kSXRWbHMxNHhGdHNfc0dfdF9wcC1wY3g2M0JfWmxGX0hCV1MxMjM1SnI5aWVRMG5fXzZpa1UzMU1uU0luT09xVFRSbEMzWmhYYUhCekxhSjIzMW5wRXFSeHM5NzJsTDVldWM3cVl1Nll1cjJ0RGZZc3dFaWd2QVhLZTdIMm1Sai0zeVVtZUNqV0JCdmNaQXZVTmpTeF9jdUJn?oc=5",
-     "time": "2026-12-14T13:48:06+00:00"
     }
    ],
    "brief": "2026-12-15-ANET"
-  },
-  {
-   "symbol": "NFLX",
-   "name": "Netflix",
-   "list": "portfolio",
-   "price": 58.22,
-   "prev_close": 59.41,
-   "change_pct": -2.0,
-   "trigger_change": -4.0,
-   "peak_change": -4.0,
-   "first_seen": "2026-12-15T16:13:20+00:00",
-   "sector": {
-    "etf": "XLC",
-    "name": "Communication",
-    "price": 108.79,
-    "change_pct": -0.06
-   },
-   "chart": {
-    "ema8": -2.3,
-    "ema21": -3.5,
-    "sma50": -8.3,
-    "sma200": -25.6,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Netflix (NASDAQ:NFLX) Cools Off As Traders Lock In Gains After A World Cup Surge",
-     "publisher": "Kalkine Media",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSFVNWTBUb3pTYU1rZzRhcFhnY3VMNGtQaHVxbmtrLVZ0a0hxYWNQUm05dG0yN2ZTaWVfVURJOEQtaHBySnYzWVZzNkVTWmMxQVVLNlR6ZkhDa1BmV3dQeFQ2dXlQVVJjcnZSVW5QcFA2YVQ4bjdhRFVFS19lc1JLNmNBSjZVdjdXV1AtT3FXZEQtdURQTmFtVWh3aGFHOE1DQVFxdzhXUXZUdFl5aUt2SjBjdngxallaekxkQklvV2VyZDFn?oc=5",
-     "time": "2026-12-15T17:21:00+00:00"
-    },
-    {
-     "title": "Why Jefferies Urges Selectivity on Netflix (NFLX)",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkc3TTV1bWVvQ3NIdTluWHhTSHhBcExXOXpibmFmZTA1QmE1Z29uTTNFeUpsZFE3a2xRaDZfd21fVVFWRTBCNFJzNlNZS0FsS0hSdnYxamxqcVNxNXJlLWxEaUR1c1k1NW1KamZacjV4MXFxakNfZ0pvUXVNUDJaRGI2enFQTUI1cTIwcmM4cjFzSHA3d0pCQmpnbXRQX3hXZEsyVHYzWQ?oc=5",
-     "time": "2026-12-15T17:20:36+00:00"
-    },
-    {
-     "title": "3 Key Reasons to Hold Netflix Stock Despite a 24.5% Decline in 6 Months",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUWw0TFBVLUoxUEF1MGpGdmpyQU85bFl6WE50SWNWWEVabUQ3YTFSMHRMRkRYNF9wQ0dsR3hjSVBzU3B1MnVtdkZZR1lqLTZBdW8zVzhIVmVEX2htUm1JSTBNSTNRay1VQlJKRXlaT0VkYUJCelMyMndDLWJLQ1Nzci1Kb29fNlM2RG90S21DZDVId1A4TVh4el83eWI4VG1uY3RXVzZYTExFS1lQUThxLUE0U3FlbXl2Q081LXoxeHVVY0VM?oc=5",
-     "time": "2026-12-15T13:53:00+00:00"
-    },
-    {
-     "title": "Jefferies\u2019 $80 Target Says Netflix\u2019s Selloff Went Too Far",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbENBSVYtRzhnNzRhNHRkT0hYeEhTWHZxazdWWEIta1BQaXRJcld5OFNDMlgtUWdmbVBRUzlSdXZjNDNQam9QRGg5RlVxVFh2Sjl5RWFPUXl3QTlnTElBQUpORk1nb2RpcmdsT0JPYTJZS3M3VXFfTXllX2kxbWhWalBWeEU4UGg5TjFGeUtHTmtPZnBXSEZDVQ?oc=5",
-     "time": "2026-12-15T11:48:45+00:00"
-    },
-    {
-     "title": "Can Netflix Stock Jump 50%?",
-     "publisher": "Trefis",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRXMzdXo5dzhDS0d1SllGcnBiOEZOMU0xMzlOZEd2SndWOGx5VGs3dVZFaHBaQUpPVEc1T29xMmRpMm9rX09tUldRQzI3LVBLZEcxT2lVd2ZFem5ocHhvcHhhUDNaMWdGazJyLXJNQWxkMGhoZEhHRk1yZlduOUQybnM4WEhMMGZUUkFsYmFZUQ?oc=5",
-     "time": "2026-12-15T09:37:25+00:00"
-    },
-    {
-     "title": "Evercore Picks AMZN, META, NFLX Stocks As Favorites Going Into 2027 \u2014 \u2018It\u2019s The Most Attractive Setup I\u2019ve Seen Since 2023\u2019",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxON1pwc0ZSVzdmX3hCZkdPX1FUcEVka05yRHZoSkw1UWlRVTFTYjhxSHdFOUVHNGNMemRIak4tTlJtanFDMlZhV2tpbE1OMF9wdEgyeVFFWXJVajE4Qm1WTG5hN25PM1ppQnVHYUxxcFVHaDNLWkpBN0ttaHdkSWFnUXRacjdXTXhkM3p3NWdPNEpaTGtFdnBoQTFnZHNsY18zOERsX3QyQTVJajBzTy1BX1hVc2Q0cXotaXZBSDU1M1dpRUJXcFJLNHlBRmVILWw4amR2S0FYV1hfUzRhOURKcXdqRnVoWTBrWTVtd0VUa1dURS1seXF0ai11X2YtcWJfRTRmcmJCd0JUZw?oc=5",
-     "time": "2026-12-15T08:10:32+00:00"
-    },
-    {
-     "title": "NFLX Vs DIS Vs CMCSA: Which Streaming Service Is Poised To Win In 2026?",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQalY0cTdYN3kwbE5EQmw1azg5UXpaejFQdTFyT3pXZFY0bmwtdzNINGRDUVE4UXhkXzlBY3dPbmVZV1ZZcUw2aHJrem1wbS1vMF95U0ZyUi0yeVdMQUtYeTBObVdLbDRqNC1JOHBldHBqUHlTODB4X2M2RU95UDc5TjdLME12OXFMcWdhQkZlUHhpV2ZWcWJuRDlfTVNjYWt4MHNXZHA2VWlIbGlUVWFkMWZ3Yzd0bFh5MXdDNV9Ya3kzX2NzcGU1NVZ3?oc=5",
-     "time": "2026-12-15T05:54:00+00:00"
-    },
-    {
-     "title": "Netflix Stock (NFLX) Falls 4.0% as Jefferies Revises View (Dec 14)",
-     "publisher": "Gotrade",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRTBXTnNYOXBPSklJeGtuRUIyenJodE9Sckc0WGhONmdBQnlDZDdESnhWeUlTUjIzNk5rSUh0aTl4WmdoeURMRi1NSE4wRVd1UWoxcVZjOF94S1VkbTk3TlYwb1FuU0x3ZGE3c1VaNkNRZFBnU2dPWmM4eTNCTUcxejd3?oc=5",
-     "time": "2026-12-15T03:00:00+00:00"
-    }
-   ],
-   "brief": "2026-12-15-NFLX"
   }
  ]
 }
