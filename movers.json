@@ -1,22 +1,22 @@
 {
  "date": "2026-12-16",
  "threshold": 3.0,
- "updated": "2026-12-16T17:35:50+00:00",
+ "updated": "2026-12-16T17:40:51+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 692.4,
-   "change_pct": 0.56
+   "price": 692.93,
+   "change_pct": 0.63
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 632.9,
-   "change_pct": 1.02
+   "price": 633.44,
+   "change_pct": 1.1
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.42,
-   "change_pct": -1.11
+   "price": 81.33,
+   "change_pct": -1.22
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 200.23,
+   "price": 199.8,
    "prev_close": 190.48,
-   "change_pct": 5.1,
+   "change_pct": 4.9,
    "trigger_change": 3.0,
    "peak_change": 5.3,
    "first_seen": "2026-12-16T15:08:46+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 423.61,
-    "change_pct": 3.43
+    "price": 423.9,
+    "change_pct": 3.5
    },
    "chart": {
-    "ema8": 3.9,
-    "ema21": 5.6,
-    "sma50": 7.1,
-    "sma200": 15.7,
+    "ema8": 3.8,
+    "ema21": 5.4,
+    "sma50": 6.9,
+    "sma200": 15.4,
     "momentum": true
    },
    "headlines": [
@@ -99,17 +99,17 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 301.08,
+   "price": 301.0,
    "prev_close": 290.13,
-   "change_pct": 3.8,
+   "change_pct": 3.7,
    "trigger_change": 4.7,
    "peak_change": 5.8,
    "first_seen": "2026-12-16T14:57:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 423.61,
-    "change_pct": 3.43
+    "price": 423.9,
+    "change_pct": 3.5
    },
    "chart": {
     "ema8": -1.7,
@@ -174,7 +174,7 @@
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 74.49,
+   "price": 74.47,
    "prev_close": 77.27,
    "change_pct": -3.6,
    "trigger_change": -3.0,
@@ -183,8 +183,8 @@
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 96.92,
-    "change_pct": 0.34
+    "price": 96.96,
+    "change_pct": 0.37
    },
    "chart": {
     "ema8": -6.3,
@@ -249,7 +249,7 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 42869.8,
+   "price": 42871.9,
    "prev_close": 44238.6,
    "change_pct": -3.1,
    "trigger_change": -3.4,
@@ -257,7 +257,7 @@
    "first_seen": "2026-12-16T15:39:09+00:00",
    "sector": null,
    "chart": {
-    "ema8": -6.9,
+    "ema8": -6.8,
     "ema21": -15.5,
     "sma50": -31.0,
     "sma200": -38.1,
@@ -316,101 +316,26 @@
    "brief": "2026-12-16-BTC-USD"
   },
   {
-   "symbol": "AVGO",
-   "name": "Broadcom",
-   "list": "portfolio",
-   "price": 357.21,
-   "prev_close": 349.95,
-   "change_pct": 2.1,
-   "trigger_change": 3.4,
-   "peak_change": 3.4,
-   "first_seen": "2026-12-16T15:23:56+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 423.61,
-    "change_pct": 3.43
-   },
-   "chart": {
-    "ema8": 4.8,
-    "ema21": 7.2,
-    "sma50": 7.0,
-    "sma200": -2.8,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "BofA names five semiconductor stocks it expects...",
-     "publisher": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZzVxMVV0OEVzbnMtWXJDbVRwb1UwMVJ0emtrb1kwZ3Z0dWdSTEQwdF9sY2lhRjMzc2M5S3NjLWxRNnFTNjBvcDhKQ28wRHJVa3dLbzBBRDMycl9LOGhDZHhwV2JodEh1T3Q4MVlXa2RKV0h2R3Z4ZmI3YmlWU2ZjYlFKdl9kdFk?oc=5",
-     "time": "2026-12-16T16:27:47+00:00"
-    },
-    {
-     "title": "Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWS1IdVUwaExTbUNmdEJwZkVZWkFhZnBRNGJ4T1hXR3hYSWRZR0g5Smc0MVdFb0pzX05VbkVFM256M0tNZkk5Nk5fX09CMHpOUlY5Si1CRDVEeXBtQ1N5MVlDUzBMYk9KUFJaZHFYWWM0aWFKc3lOSm03M1QwQ2FsTzVlMmNVVE9adkI3R3NYSE5yNzktcmg1UXJRUU1xREo2bm5yaVpubFVNaTVDS0xCd29mUG81SVFK?oc=5",
-     "time": "2026-12-16T16:22:01+00:00"
-    },
-    {
-     "title": "Broadcom stock extends higher as buyers dominate intraday price action",
-     "publisher": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRDdSRXB6UEpwUEtjTmNuclcxS1BBUmJaMllGMjFnWWwxMXFjOExXZ2ZKcmlVSndLYmh6MEhoVW8tSTJKeE5tZzMzUFdaeFdRRlRldWU3NFpmMC02elljLWV5VFV1NmhRMHBuWEVfaFl2YlhlcGoxSDdEcGZpM3RWVkhpS09jWHU0RVdSRExJMWEtbnNs?oc=5",
-     "time": "2026-12-16T16:00:48+00:00"
-    },
-    {
-     "title": "Broadcom Short Interest Rises After Q4 Results",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYVhEN05OektMQnBfU3pLcmdEYjNVNTBEUnRabDFNNTVSWURqbVdBWUpBTGJITENqYXhFVXQxSThodEhlcTM5a0JZODF6d1pSeXVCQWI5RWRyRlVNTnZZRm5GSm9KRFRMWmZuaWkzbkZXSnp4VjRJWjk5Z2dabldKOWFTT1MwaGlKYS02NFZhSXZPOGxCeFZENjZhSGhtR1l5dlkzMVJlV0lPQ083YVVKVC1R?oc=5",
-     "time": "2026-12-16T16:00:13+00:00"
-    },
-    {
-     "title": "Broadcom stock rises 2.80% as tech rally and AI demand boost shares",
-     "publisher": "scanx.trade",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUxqODcwSFhfbUtCNWp6TnJwZVMzdUhUbERSdGhYcWhublE5cHpMQkt5UGtXMUt5R3RsTjl1aThKMUFmSktxdVUzWWJTMVpqYmwtY1RYOUtyVWxob2w3OThYVFdoM3lVZW1BRkQ4SldYbjhhWTVaUERHYVhpYW1SWXpmUHZOT3p5UWFHTXQ2N09ScU5COHRlRlAtQnlhRlpRNlFxNTZzSW43T0JILWZCU1UwUnFtNEk?oc=5",
-     "time": "2026-12-16T15:42:40+00:00"
-    },
-    {
-     "title": "Broadcom: The Hidden 2027 Growth Engine (NASDAQ:AVGO)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd21tYldCcENmZ0xDQTUyMVhlcTJJN2x6cThIdXBrN0hiOVZSbE5aWkNJTlh5Q1Q2czM2cGRkMGpibGxpc3BIdi1vQnRCWlRNZDBaYlloay1TZmN3cUxnX0pSWEdfTTRrQVNDeW9IUUJwN0h6QTRFc19PN1VZMTZhUUp3MWU0UQ?oc=5",
-     "time": "2026-12-16T15:39:26+00:00"
-    },
-    {
-     "title": "Anthropic Stock Surges as $1.78T Market Cap Surpasses Meta and Broadcom",
-     "publisher": "Coinpaper",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajc2WHIwQWlUd0xSWVdIY2pmaVJrMHNUbnpVdUR6WmtaTG1rU09QZEVpUFBrcHQ3ZzhTdzlGdWZBMS1LVFlEb1VTcF92YVlKVjVVQndDR0xSZ25tajRhRlctZU5PYXAtSWhfYkxCWEowcEpaZjkzeUhGaVRtTlJaeEpzTTRVemgxdGhnSFBTUnZJSUVqbndSUHkxM0N3SjB1?oc=5",
-     "time": "2026-12-16T15:37:11+00:00"
-    },
-    {
-     "title": "AMD Rises 5% as Semiconductor Stocks Rally on China Chip Hopes",
-     "publisher": "grafa.com",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb25PTWkyUnlEVXhKV2ppZDJDc2ZVQVF3RHB4ZmM0aTBIcGJLeHBYUHN2MXhzbngxejFnWFh1Y011RmkySUlGbmJQYnZYM1hpeWhIN1RXSUFIV2tFc1lscWFCUzVxaWw3Wlc3UzZhUlhURUhRT0EwemVBR1p0SjRxSExlTlU0eDRKNDNidGtnQkFDcV9PZGgxTE56WV8?oc=5",
-     "time": "2026-12-16T15:37:05+00:00"
-    }
-   ],
-   "brief": "2026-12-16-AVGO"
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 87.24,
+   "price": 87.63,
    "prev_close": 85.57,
-   "change_pct": 2.0,
+   "change_pct": 2.4,
    "trigger_change": 3.2,
    "peak_change": 3.2,
    "first_seen": "2026-12-16T15:23:56+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 96.92,
-    "change_pct": 0.34
+    "price": 96.96,
+    "change_pct": 0.37
    },
    "chart": {
-    "ema8": -2.9,
-    "ema21": -13.1,
-    "sma50": -35.4,
-    "sma200": -51.4,
+    "ema8": -2.5,
+    "ema21": -12.7,
+    "sma50": -35.1,
+    "sma200": -51.2,
     "momentum": false
    },
    "headlines": [
@@ -466,101 +391,101 @@
    "brief": "2026-12-16-NBIS"
   },
   {
-   "symbol": "AXON",
-   "name": "Axon",
-   "list": "watchlist",
-   "price": 385.28,
-   "prev_close": 391.94,
-   "change_pct": -1.7,
-   "trigger_change": -3.3,
-   "peak_change": -3.8,
-   "first_seen": "2026-12-16T15:59:49+00:00",
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "list": "portfolio",
+   "price": 358.04,
+   "prev_close": 349.95,
+   "change_pct": 2.3,
+   "trigger_change": 3.4,
+   "peak_change": 3.4,
+   "first_seen": "2026-12-16T15:23:56+00:00",
    "sector": {
-    "etf": "XLI",
-    "name": "Industrials",
-    "price": 159.5,
-    "change_pct": 0.19
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 423.9,
+    "change_pct": 3.5
    },
    "chart": {
-    "ema8": -0.1,
-    "ema21": 3.6,
-    "sma50": 2.9,
-    "sma200": -15.2,
+    "ema8": 5.0,
+    "ema21": 7.4,
+    "sma50": 7.2,
+    "sma200": -2.6,
     "momentum": true
    },
    "headlines": [
     {
-     "title": "Axon Enterprise (AXON) Pulled Back Despite Strong Results",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaTBqaFBtMm4xV0VlUU1rVlJDdzZMWnNCQXZ1ZFQyX1k2YVltdG5zeHBOSDlUc0FBbkVBVUhOZkRiT3A4UUNLY2RjRlJHdlJTX3hXRVZJTlZlMGZlUk9Bd0dKMEh4WTgySlpPM1AwUDFmaFc2MFdDalR1T2RhTUh2WFNSdXU3VmlpRlFIWkpQVUJ4WHQ3c2ZsbVJsYzRzdw?oc=5",
-     "time": "2026-12-16T14:08:37+00:00"
+     "title": "BofA names five semiconductor stocks it expects...",
+     "publisher": "Pluang",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZzVxMVV0OEVzbnMtWXJDbVRwb1UwMVJ0emtrb1kwZ3Z0dWdSTEQwdF9sY2lhRjMzc2M5S3NjLWxRNnFTNjBvcDhKQ28wRHJVa3dLbzBBRDMycl9LOGhDZHhwV2JodEh1T3Q4MVlXa2RKV0h2R3Z4ZmI3YmlWU2ZjYlFKdl9kdFk?oc=5",
+     "time": "2026-12-16T16:27:47+00:00"
     },
     {
-     "title": "Axon Just Gained 24% in a Month While the S&P 500 Fell. Take Profits, or Buy More?",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVU1TOUVjYXhnOFY4dWFOWDM4cmIzOWoxQ0hwWFptdUNsZ25xRVBkTUJyQm5LUGR0TDgyVE1CWWhTc2xic1lfTWxHWXdxQ1A5Yk1zbEJsa1l6WWlWV2wtZm1SeFlxdjUya3VpUVVyYWtSNjY1N1dqNVVGQkNoTGswSkRGaEhOQzNmYVBSd2hjNlktcHh4WUUteUM0UUVwb2ZUUWRLTXRn?oc=5",
-     "time": "2026-12-16T11:48:45+00:00"
+     "title": "Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWS1IdVUwaExTbUNmdEJwZkVZWkFhZnBRNGJ4T1hXR3hYSWRZR0g5Smc0MVdFb0pzX05VbkVFM256M0tNZkk5Nk5fX09CMHpOUlY5Si1CRDVEeXBtQ1N5MVlDUzBMYk9KUFJaZHFYWWM0aWFKc3lOSm03M1QwQ2FsTzVlMmNVVE9adkI3R3NYSE5yNzktcmg1UXJRUU1xREo2bm5yaVpubFVNaTVDS0xCd29mUG81SVFK?oc=5",
+     "time": "2026-12-16T16:22:01+00:00"
     },
     {
-     "title": "AXON Dec 2026 475.000 call (AXON261211C00475000) interactive stock chart",
-     "publisher": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DWDJRVjNvWkl2REFST3pBak90cVRHTVpVb01WWEZ1ekNUbkNmOWpaYnl0S0tYVnlMZF9HcDJIdzNydGlhOWcwcVBNTERjczZZSGoyTVQ1YjVWYkt0MDBoQlJZNkxUUmo0SmVlcWJR?oc=5",
-     "time": "2026-12-16T09:58:55+00:00"
+     "title": "Broadcom stock extends higher as buyers dominate intraday price action",
+     "publisher": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRDdSRXB6UEpwUEtjTmNuclcxS1BBUmJaMllGMjFnWWwxMXFjOExXZ2ZKcmlVSndLYmh6MEhoVW8tSTJKeE5tZzMzUFdaeFdRRlRldWU3NFpmMC02elljLWV5VFV1NmhRMHBuWEVfaFl2YlhlcGoxSDdEcGZpM3RWVkhpS09jWHU0RVdSRExJMWEtbnNs?oc=5",
+     "time": "2026-12-16T16:00:48+00:00"
     },
     {
-     "title": "Axon Enterprise, Inc. (AXON) stock price, news, quote and history",
-     "publisher": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjSkdPUWhwOUlZSXhuc2pzWDJuXzFCam54MVhvY1hMQzFkcGhPVE1xRjNHbmRscTY5RVNybk5pdDZjYmdsWWZlRV9iOFB3UEpkRkE?oc=5",
-     "time": "2026-12-16T04:07:58+00:00"
+     "title": "Broadcom Short Interest Rises After Q4 Results",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYVhEN05OektMQnBfU3pLcmdEYjNVNTBEUnRabDFNNTVSWURqbVdBWUpBTGJITENqYXhFVXQxSThodEhlcTM5a0JZODF6d1pSeXVCQWI5RWRyRlVNTnZZRm5GSm9KRFRMWmZuaWkzbkZXSnp4VjRJWjk5Z2dabldKOWFTT1MwaGlKYS02NFZhSXZPOGxCeFZENjZhSGhtR1l5dlkzMVJlV0lPQ083YVVKVC1R?oc=5",
+     "time": "2026-12-16T16:00:13+00:00"
     },
     {
-     "title": "Axon Enterprise, Inc. (AXON) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FaFY2blB3Sm1pMS1PY0ZEYlVlaENiTHZ3UXB2YnZPUGhaQm40SHdVdFVzVEtPeXp0cTRGcVZMYTJrY2pvd0N1MWVYS3d0RDdnYnc?oc=5",
-     "time": "2026-12-16T03:36:23+00:00"
+     "title": "Broadcom stock rises 2.80% as tech rally and AI demand boost shares",
+     "publisher": "scanx.trade",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUxqODcwSFhfbUtCNWp6TnJwZVMzdUhUbERSdGhYcWhublE5cHpMQkt5UGtXMUt5R3RsTjl1aThKMUFmSktxdVUzWWJTMVpqYmwtY1RYOUtyVWxob2w3OThYVFdoM3lVZW1BRkQ4SldYbjhhWTVaUERHYVhpYW1SWXpmUHZOT3p5UWFHTXQ2N09ScU5COHRlRlAtQnlhRlpRNlFxNTZzSW43T0JILWZCU1UwUnFtNEk?oc=5",
+     "time": "2026-12-16T15:42:40+00:00"
     },
     {
-     "title": "AXON Dec 2026 315.000 put (AXON261218P00315000) interactive stock chart",
-     "publisher": "Yahoo Finance Australia",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UYm92dHZZUTVPQmM2ZGdua1ByNDBVUEtKckkzbGMtWjVfZHlEcy1COTZjbGlXZWpqbTFxY2I1M0RRT093b281VERuOEpvX3NsNzd3NUl6UUpGbEd2dkZCNTZ3VUt5dWhtSnI2MXV3?oc=5",
-     "time": "2026-12-16T01:12:59+00:00"
+     "title": "Broadcom: The Hidden 2027 Growth Engine (NASDAQ:AVGO)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd21tYldCcENmZ0xDQTUyMVhlcTJJN2x6cThIdXBrN0hiOVZSbE5aWkNJTlh5Q1Q2czM2cGRkMGpibGxpc3BIdi1vQnRCWlRNZDBaYlloay1TZmN3cUxnX0pSWEdfTTRrQVNDeW9IUUJwN0h6QTRFc19PN1VZMTZhUUp3MWU0UQ?oc=5",
+     "time": "2026-12-16T15:39:26+00:00"
     },
     {
-     "title": "AXON Dec 2026 332.500 call (AXON261218C00332500) interactive stock chart",
-     "publisher": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByLWlKcDR6YWpzYTJNdXU2N2s1emdSWEVGaEpTQ1FlQzFSM3ZFb0w1dGRlZnoyOW5KT2dGS18tUTBSZlNsOU1RNXNkNzJFSUZ1dGtfSnRXcXR6M0RXbzBWcEw4WVJWbUhvd2lkTkt3?oc=5",
-     "time": "2026-12-16T00:15:35+00:00"
+     "title": "Anthropic Stock Surges as $1.78T Market Cap Surpasses Meta and Broadcom",
+     "publisher": "Coinpaper",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajc2WHIwQWlUd0xSWVdIY2pmaVJrMHNUbnpVdUR6WmtaTG1rU09QZEVpUFBrcHQ3ZzhTdzlGdWZBMS1LVFlEb1VTcF92YVlKVjVVQndDR0xSZ25tajRhRlctZU5PYXAtSWhfYkxCWEowcEpaZjkzeUhGaVRtTlJaeEpzTTRVemgxdGhnSFBTUnZJSUVqbndSUHkxM0N3SjB1?oc=5",
+     "time": "2026-12-16T15:37:11+00:00"
     },
     {
-     "title": "AXON Dec 2026 375.000 call (AXON261218C00375000) interactive stock chart",
-     "publisher": "Yahoo Finance Australia",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uVnlYdE1TQjZJdmo0bUNMMm43N2dINXdjTEhaM2J4QnIwR0VndDB4QXdtcU1aTVdRLUlDZVVYVWpYcjdUUVEwQ2I4TzFHV3hzNk5sSXBvQXRIazdjbjI1OWxiNXVnT0xzRTU4bHh3?oc=5",
-     "time": "2026-12-15T23:48:41+00:00"
+     "title": "AMD Rises 5% as Semiconductor Stocks Rally on China Chip Hopes",
+     "publisher": "grafa.com",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb25PTWkyUnlEVXhKV2ppZDJDc2ZVQVF3RHB4ZmM0aTBIcGJLeHBYUHN2MXhzbngxejFnWFh1Y011RmkySUlGbmJQYnZYM1hpeWhIN1RXSUFIV2tFc1lscWFCUzVxaWw3Wlc3UzZhUlhURUhRT0EwemVBR1p0SjRxSExlTlU0eDRKNDNidGtnQkFDcV9PZGgxTE56WV8?oc=5",
+     "time": "2026-12-16T15:37:05+00:00"
     }
    ],
-   "brief": "2026-12-16-AXON"
+   "brief": "2026-12-16-AVGO"
   },
   {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 439.04,
+   "price": 439.43,
    "prev_close": 432.54,
-   "change_pct": 1.5,
+   "change_pct": 1.6,
    "trigger_change": 4.8,
    "peak_change": 4.8,
    "first_seen": "2026-12-16T15:08:46+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 96.92,
-    "change_pct": 0.34
+    "price": 96.96,
+    "change_pct": 0.37
    },
    "chart": {
-    "ema8": 2.0,
-    "ema21": 7.7,
-    "sma50": 27.2,
-    "sma200": 8.6,
+    "ema8": 2.1,
+    "ema21": 7.8,
+    "sma50": 27.3,
+    "sma200": 8.7,
     "momentum": true
    },
    "headlines": [
@@ -614,6 +539,81 @@
     }
    ],
    "brief": "2026-12-16-APP"
+  },
+  {
+   "symbol": "AXON",
+   "name": "Axon",
+   "list": "watchlist",
+   "price": 386.18,
+   "prev_close": 391.94,
+   "change_pct": -1.5,
+   "trigger_change": -3.3,
+   "peak_change": -3.8,
+   "first_seen": "2026-12-16T15:59:49+00:00",
+   "sector": {
+    "etf": "XLI",
+    "name": "Industrials",
+    "price": 159.59,
+    "change_pct": 0.25
+   },
+   "chart": {
+    "ema8": 0.1,
+    "ema21": 3.9,
+    "sma50": 3.1,
+    "sma200": -15.0,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Axon Enterprise (AXON) Pulled Back Despite Strong Results",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaTBqaFBtMm4xV0VlUU1rVlJDdzZMWnNCQXZ1ZFQyX1k2YVltdG5zeHBOSDlUc0FBbkVBVUhOZkRiT3A4UUNLY2RjRlJHdlJTX3hXRVZJTlZlMGZlUk9Bd0dKMEh4WTgySlpPM1AwUDFmaFc2MFdDalR1T2RhTUh2WFNSdXU3VmlpRlFIWkpQVUJ4WHQ3c2ZsbVJsYzRzdw?oc=5",
+     "time": "2026-12-16T14:08:37+00:00"
+    },
+    {
+     "title": "Axon Just Gained 24% in a Month While the S&P 500 Fell. Take Profits, or Buy More?",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVU1TOUVjYXhnOFY4dWFOWDM4cmIzOWoxQ0hwWFptdUNsZ25xRVBkTUJyQm5LUGR0TDgyVE1CWWhTc2xic1lfTWxHWXdxQ1A5Yk1zbEJsa1l6WWlWV2wtZm1SeFlxdjUya3VpUVVyYWtSNjY1N1dqNVVGQkNoTGswSkRGaEhOQzNmYVBSd2hjNlktcHh4WUUteUM0UUVwb2ZUUWRLTXRn?oc=5",
+     "time": "2026-12-16T11:48:45+00:00"
+    },
+    {
+     "title": "AXON Dec 2026 475.000 call (AXON261211C00475000) interactive stock chart",
+     "publisher": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DWDJRVjNvWkl2REFST3pBak90cVRHTVpVb01WWEZ1ekNUbkNmOWpaYnl0S0tYVnlMZF9HcDJIdzNydGlhOWcwcVBNTERjczZZSGoyTVQ1YjVWYkt0MDBoQlJZNkxUUmo0SmVlcWJR?oc=5",
+     "time": "2026-12-16T09:58:55+00:00"
+    },
+    {
+     "title": "Axon Enterprise, Inc. (AXON) stock price, news, quote and history",
+     "publisher": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjSkdPUWhwOUlZSXhuc2pzWDJuXzFCam54MVhvY1hMQzFkcGhPVE1xRjNHbmRscTY5RVNybk5pdDZjYmdsWWZlRV9iOFB3UEpkRkE?oc=5",
+     "time": "2026-12-16T04:07:58+00:00"
+    },
+    {
+     "title": "Axon Enterprise, Inc. (AXON) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FaFY2blB3Sm1pMS1PY0ZEYlVlaENiTHZ3UXB2YnZPUGhaQm40SHdVdFVzVEtPeXp0cTRGcVZMYTJrY2pvd0N1MWVYS3d0RDdnYnc?oc=5",
+     "time": "2026-12-16T03:36:23+00:00"
+    },
+    {
+     "title": "AXON Dec 2026 315.000 put (AXON261218P00315000) interactive stock chart",
+     "publisher": "Yahoo Finance Australia",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UYm92dHZZUTVPQmM2ZGdua1ByNDBVUEtKckkzbGMtWjVfZHlEcy1COTZjbGlXZWpqbTFxY2I1M0RRT093b281VERuOEpvX3NsNzd3NUl6UUpGbEd2dkZCNTZ3VUt5dWhtSnI2MXV3?oc=5",
+     "time": "2026-12-16T01:12:59+00:00"
+    },
+    {
+     "title": "AXON Dec 2026 332.500 call (AXON261218C00332500) interactive stock chart",
+     "publisher": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByLWlKcDR6YWpzYTJNdXU2N2s1emdSWEVGaEpTQ1FlQzFSM3ZFb0w1dGRlZnoyOW5KT2dGS18tUTBSZlNsOU1RNXNkNzJFSUZ1dGtfSnRXcXR6M0RXbzBWcEw4WVJWbUhvd2lkTkt3?oc=5",
+     "time": "2026-12-16T00:15:35+00:00"
+    },
+    {
+     "title": "AXON Dec 2026 375.000 call (AXON261218C00375000) interactive stock chart",
+     "publisher": "Yahoo Finance Australia",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uVnlYdE1TQjZJdmo0bUNMMm43N2dINXdjTEhaM2J4QnIwR0VndDB4QXdtcU1aTVdRLUlDZVVYVWpYcjdUUVEwQ2I4TzFHV3hzNk5sSXBvQXRIazdjbjI1OWxiNXVnT0xzRTU4bHh3?oc=5",
+     "time": "2026-12-15T23:48:41+00:00"
+    }
+   ],
+   "brief": "2026-12-16-AXON"
   }
  ]
 }
