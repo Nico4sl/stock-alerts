@@ -1,17 +1,17 @@
 {
  "date": "2026-12-16",
  "threshold": 3.0,
- "updated": "2026-12-16T15:23:56+00:00",
+ "updated": "2026-12-16T15:29:04+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 691.84,
-   "change_pct": 0.47
+   "price": 691.13,
+   "change_pct": 0.37
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 634.53,
-   "change_pct": 1.28
+   "price": 626.53,
+   "change_pct": -0.83
   },
   "TLT": {
    "name": "Long Treasuries",
@@ -24,23 +24,23 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 306.07,
+   "price": 305.53,
    "prev_close": 290.13,
-   "change_pct": 5.5,
+   "change_pct": 5.3,
    "trigger_change": 4.7,
    "peak_change": 5.8,
    "first_seen": "2026-12-16T14:57:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 427.37,
-    "change_pct": 4.34
+    "price": 426.37,
+    "change_pct": 4.1
    },
    "chart": {
-    "ema8": -0.4,
-    "ema21": -5.9,
-    "sma50": -17.6,
-    "sma200": -31.0,
+    "ema8": -0.6,
+    "ema21": -6.1,
+    "sma50": -17.7,
+    "sma200": -31.2,
     "momentum": false
    },
    "headlines": [
@@ -108,8 +108,8 @@
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 96.6,
-    "change_pct": 0.62
+    "price": 97.36,
+    "change_pct": 0.79
    },
    "chart": {
     "ema8": 3.8,
@@ -171,81 +171,6 @@
    "brief": null
   },
   {
-   "symbol": "AVGO",
-   "name": "Broadcom",
-   "list": "portfolio",
-   "price": 361.89,
-   "prev_close": 349.95,
-   "change_pct": 3.4,
-   "trigger_change": 3.4,
-   "peak_change": 3.4,
-   "first_seen": "2026-12-16T15:23:56+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 427.37,
-    "change_pct": 4.34
-   },
-   "chart": {
-    "ema8": 5.9,
-    "ema21": 8.4,
-    "sma50": 8.4,
-    "sma200": -1.6,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "Why is Broadcom stock climbing today? By Investing.com",
-     "publisher": "Investing.com Canada",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONm1nYUJnek9zRThYaDVDbDR2bXUwSWRUcjN4Wjd6UFotSjZHa1J6SDJNZ2RXR05QS2xRc1lhUFNfajBRNmczREV6ckVsTWpMVEtSeFFOVjVjZVhWTnpLcndGaVQxWXMzb3puNW1LRWxyVWlQNG96cmd4WGpwVkZuUVAtOGRmRlQwRFU4dmZWMWM2Z3d6UTVGa01KTlFtUQ?oc=5",
-     "time": "2026-12-16T15:17:40+00:00"
-    },
-    {
-     "title": "Broadcom Inc Stock (AVGO) Moved Up by 3.07% on Dec 16: A Full Analysis",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2w5TnhicFRnS3A0RkNNU1dqZVc5T3lpZ2JHU21nQ1R5dlV4SmRKOWhJT0FwRF9GanhnUURjc19rbDFZbjY4VzdsaDM3V2xibUdkVjctU2lZd19USVhPTmRpQnJLOFd5Y0s0bFNFMGUxZUhBS0FqVmZ1NU90M2g3eGgtbUdhZmM0NDRJ?oc=5",
-     "time": "2026-12-16T15:15:32+00:00"
-    },
-    {
-     "title": "Broadcom (AVGO): Position Trimmed for Sizing as Core AI Thesis Remains Intact",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSnNmaEhpakVtUXd2WVBMeXNORi0tcThnQ2JyZXI0cjMwR05MYXNCWTZod0FqV3ExeXhVSm5LVUgzMHcwWWZxc0VIamN6M2JtM1c2bE1mekdlRTRwcDJkcUlyZmRnN19qM2VYWHZVeGxhNUtEMW5PZW8tNDJvVXNVZ3lyNWc5SmZZYXVyb1lidHl3RG9WVktoLThzT2tDZnpUTGhMaw?oc=5",
-     "time": "2026-12-16T15:02:25+00:00"
-    },
-    {
-     "title": "Broadcom Has Dropped 27%, and It's Hiding in 5 of America's Most Popular Retirement ETFs",
-     "publisher": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVHdCRmRjZVl3RlM3SlFfTWNYTzl2WkFsbS1GbXRia3pvUjZwUElLb2lzSFpPOERKZmxkUWM5Q0hGODR0aHFWRTdvbXBBMk9ocThKVnd0cHF3ZGxSMWZHVVJfenFXV3QtVXRBa3NYY3NfMGxFR05xakN6SERYMU1JSGFDYjQxckFYZElTdlFUZC1xS2RyNzNFTmE1WF9CaXJXVEJWdXNDS1dqcXJnSnhLRWJERHVjbHVxQXBGWWRKdjB5b29GTVpB?oc=5",
-     "time": "2026-12-16T14:53:00+00:00"
-    },
-    {
-     "title": "Broadcom adds security features to TrueSource Data Services By Investing.com",
-     "publisher": "Investing.com UK",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYU11NGF4SjVRTUk2aXpvaDBaZ2MzX2NZbTFVbDMzeWRLQ1UtSGkxOVhzWWpYMHNRMU1tQ2pfc0hGejRBZW40ei13YzBRd2xSa3VYdGFaTXdUcGsybWVDd0R2N2FzWWxOZHNfV2x0NlU1SFBsTTdNcTdHaEFLSk8tZUM1SVF2Qkt1aEx0aXBtLTZsSEJxWVlKLUpLU3V0Qkp2N3N5Ul9vcWpkZlYyLWZhZnEwMTN3YkRpcUE2TA?oc=5",
-     "time": "2026-12-16T14:06:00+00:00"
-    },
-    {
-     "title": "Broadcom Unveils TrueSource Database Security Tools",
-     "publisher": "StockTitan",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPckRVNW80cmxxZjA5WmRqSHpLOUZGUy1QY2Rsa2hWbHRqVlBlWlk5NEtac1JRSzhvWXZOUjM0b2NScWdOdmVUbDZReGxtNU1lZk1ZVU9XcFl0dGp3WFdkXzNqeDRReFJHY1lXTkYxRTQxbVBzRlQwWTdJR1NKUFA3eWZMUGV5TUJ3TkltUHp1TWt2Z1ZXNy1zTDMzem9CUXVNV0ZPS1VyRUxjVFpxNG1OY3RwVllWd2tQZlFmVmx6dnU?oc=5",
-     "time": "2026-12-16T14:00:00+00:00"
-    },
-    {
-     "title": "Is Broadcom (NASDAQ:AVGO) Holding Near USD 350 as Chip Stocks Whipsaw Ahead of Key Data?",
-     "publisher": "kalkine.ca",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ1QyQ0F4SEotNUNfZGFxN3l6Nk14Vkx3b25DVFRhWF81QS12SUZYVnBHMzg4ck9sbkpVRTdwZFFTRUxRRC0zY1JMdUpwU29MWUF6c2tLdkZ1TVFJeF9NM3VLV3hwZkxpeS1jbFNjbm5NV2N0dTUyXzQ1aHpHazhXWDY3cV8xM2dwdDBBUzJvRGhpS1NnZUxuRmE2N1llR29Wd2dOZXdIRkFLenBoeGQ5SnZoa183dVlQd0x3?oc=5",
-     "time": "2026-12-16T13:34:01+00:00"
-    },
-    {
-     "title": "Broadcom Inc. (AVGO) is Attracting Investor Attention: Here is What You Should Know",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGkteTVuMW52aWxJZjNsaHBaeXlRRUQ4SW5IX3lrMVJLWHQ2OUdYMUJndnoteVNtSkdvSExOZXVCQWJ6WHpfQW1EZkUtLXVLQnM2bmdmV1oxbzByZUsyWUpyaVpQLTNjN19uZ0thMlB0M0NfYmJnUjhuYXNtU1VqMWtwbWdJb3ZlYXYxaUR0aGs4RXViTXNjREhqTmVvVjJsWVNUYQ?oc=5",
-     "time": "2026-12-16T13:00:05+00:00"
-    }
-   ],
-   "brief": null
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
@@ -258,8 +183,8 @@
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 96.6,
-    "change_pct": 0.62
+    "price": 97.36,
+    "change_pct": 0.79
    },
    "chart": {
     "ema8": -1.9,
@@ -321,76 +246,76 @@
    "brief": null
   },
   {
-   "symbol": "ANET",
-   "name": "Arista Networks",
+   "symbol": "AVGO",
+   "name": "Broadcom",
    "list": "portfolio",
-   "price": 195.69,
-   "prev_close": 190.48,
-   "change_pct": 2.7,
-   "trigger_change": 3.0,
-   "peak_change": 3.3,
-   "first_seen": "2026-12-16T15:08:46+00:00",
+   "price": 360.87,
+   "prev_close": 349.95,
+   "change_pct": 3.1,
+   "trigger_change": 3.4,
+   "peak_change": 3.4,
+   "first_seen": "2026-12-16T15:23:56+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 427.37,
-    "change_pct": 4.34
+    "price": 426.37,
+    "change_pct": 4.1
    },
    "chart": {
-    "ema8": 2.1,
-    "ema21": 3.4,
-    "sma50": 4.7,
-    "sma200": 13.1,
+    "ema8": 5.7,
+    "ema21": 8.2,
+    "sma50": 8.1,
+    "sma200": -1.8,
     "momentum": true
    },
    "headlines": [
     {
-     "title": "Arista Networks (ANET) Stock May Be Above Fair Value Following AI Demand News",
+     "title": "Why is Broadcom stock climbing today? By Investing.com",
+     "publisher": "Investing.com Canada",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONm1nYUJnek9zRThYaDVDbDR2bXUwSWRUcjN4Wjd6UFotSjZHa1J6SDJNZ2RXR05QS2xRc1lhUFNfajBRNmczREV6ckVsTWpMVEtSeFFOVjVjZVhWTnpLcndGaVQxWXMzb3puNW1LRWxyVWlQNG96cmd4WGpwVkZuUVAtOGRmRlQwRFU4dmZWMWM2Z3d6UTVGa01KTlFtUQ?oc=5",
+     "time": "2026-12-16T15:17:40+00:00"
+    },
+    {
+     "title": "Broadcom Inc Stock (AVGO) Moved Up by 3.07% on Dec 16: A Full Analysis",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2w5TnhicFRnS3A0RkNNU1dqZVc5T3lpZ2JHU21nQ1R5dlV4SmRKOWhJT0FwRF9GanhnUURjc19rbDFZbjY4VzdsaDM3V2xibUdkVjctU2lZd19USVhPTmRpQnJLOFd5Y0s0bFNFMGUxZUhBS0FqVmZ1NU90M2g3eGgtbUdhZmM0NDRJ?oc=5",
+     "time": "2026-12-16T15:15:32+00:00"
+    },
+    {
+     "title": "Broadcom (AVGO): Position Trimmed for Sizing as Core AI Thesis Remains Intact",
      "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPekN4TFhVRERJLWhhQU9lQWY5TW40T3JvN1dhRDYtZnlaOG1KNDBMMEszTEVqLWZablAzLXo0YjFsRTB3MTd6UzV2UEczMmVHYl90NERfTDRvMUQxOEs5NFlrbDZicGdLTUFaVjE2d0I4R1BPYUItRFA0bXpVTTJjNTJ0Z2dZd3Z3QTdEaHdlenlNNk1DanhfeERnMA?oc=5",
-     "time": "2026-12-16T13:09:52+00:00"
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSnNmaEhpakVtUXd2WVBMeXNORi0tcThnQ2JyZXI0cjMwR05MYXNCWTZod0FqV3ExeXhVSm5LVUgzMHcwWWZxc0VIamN6M2JtM1c2bE1mekdlRTRwcDJkcUlyZmRnN19qM2VYWHZVeGxhNUtEMW5PZW8tNDJvVXNVZ3lyNWc5SmZZYXVyb1lidHl3RG9WVktoLThzT2tDZnpUTGhMaw?oc=5",
+     "time": "2026-12-16T15:02:25+00:00"
     },
     {
-     "title": "Arista Networks COO sells $187,330 in company stock",
-     "publisher": "Investing.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV05kM1Nfd3JWbUJpYlpVLVZ1bnlTcG9QOWFTeGl1OTlEZnR5UkRpSy1Qd3ZEblVuelJQaUtrWnVrUFRReF9jVEJGc2F1b0xMTEdHRU5fbk5RaEp1MnZTT05Yd3MwY0VmQnk4MlBfeDBzTWhLVThvTEJqdkFLRmd1TU5fYzNlMmNjT2NObWpTeDlSOGNaZ2RObXFwYmtCWldJbC02MnlhLWlFMldodFY4NkxrSXE?oc=5",
-     "time": "2026-12-16T04:12:28+00:00"
+     "title": "Broadcom Has Dropped 27%, and It's Hiding in 5 of America's Most Popular Retirement ETFs",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVHdCRmRjZVl3RlM3SlFfTWNYTzl2WkFsbS1GbXRia3pvUjZwUElLb2lzSFpPOERKZmxkUWM5Q0hGODR0aHFWRTdvbXBBMk9ocThKVnd0cHF3ZGxSMWZHVVJfenFXV3QtVXRBa3NYY3NfMGxFR05xakN6SERYMU1JSGFDYjQxckFYZElTdlFUZC1xS2RyNzNFTmE1WF9CaXJXVEJWdXNDS1dqcXJnSnhLRWJERHVjbHVxQXBGWWRKdjB5b29GTVpB?oc=5",
+     "time": "2026-12-16T14:53:00+00:00"
     },
     {
-     "title": "Arista Networks (NYSE:ANET) COO Todd Nightingale Sells 1,000 Shares of Stock",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMHFYT0loRFJfYnp3Ny02dUFPZGlwZ3ZILUpVS2w4VGhFX0V4bG1LMVFvQXF4UUNBS09mRkZJcEVRLXBEVXpkSjYyVkQtbTBRRzRxWmdKbWx3aE9jZF9ZSWNzWHdDd0NjVkFTQTBxdnJKbmtTOU52SEVxdmxvSEV0ZFMyZmgydlN4RklpYm4ydTUtUkczOHpwVmk0THhvOE00WUVfdklDa05TMkhMbHUwc2VTazZXN0RKOVlSei1CMWNDLVIyNzZTUTliaG9JcTFU?oc=5",
-     "time": "2026-12-16T02:15:17+00:00"
+     "title": "Broadcom adds security features to TrueSource Data Services By Investing.com",
+     "publisher": "Investing.com UK",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYU11NGF4SjVRTUk2aXpvaDBaZ2MzX2NZbTFVbDMzeWRLQ1UtSGkxOVhzWWpYMHNRMU1tQ2pfc0hGejRBZW40ei13YzBRd2xSa3VYdGFaTXdUcGsybWVDd0R2N2FzWWxOZHNfV2x0NlU1SFBsTTdNcTdHaEFLSk8tZUM1SVF2Qkt1aEx0aXBtLTZsSEJxWVlKLUpLU3V0Qkp2N3N5Ul9vcWpkZlYyLWZhZnEwMTN3YkRpcUE2TA?oc=5",
+     "time": "2026-12-16T14:06:00+00:00"
     },
     {
-     "title": "Arista Networks COO Nightingale Sells 1,000 Shares",
+     "title": "Broadcom Unveils TrueSource Database Security Tools",
      "publisher": "StockTitan",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYzNEaFVRdVBIYkJReHFPZ053VGZkRUtqUjBoOWxhc2JYWG9OOGt3NVNtUWxRQnkwb250bTVGdUg1akZZbEVVMWJMY2VYMEVuZUJxUHM3bXl3OG5Rd2pralR2NVJKOEdZUUg3bWxudDEzckUxaEpQTzN6OUxGcmFoS3dWclZUTGg5WlpMWWIwaEtXcTJ5VlVJbnNHdmt0SUtvZFA2WFBVWTAwczd6N1hIVGU2OA?oc=5",
-     "time": "2026-12-16T00:05:00+00:00"
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPckRVNW80cmxxZjA5WmRqSHpLOUZGUy1QY2Rsa2hWbHRqVlBlWlk5NEtac1JRSzhvWXZOUjM0b2NScWdOdmVUbDZReGxtNU1lZk1ZVU9XcFl0dGp3WFdkXzNqeDRReFJHY1lXTkYxRTQxbVBzRlQwWTdJR1NKUFA3eWZMUGV5TUJ3TkltUHp1TWt2Z1ZXNy1zTDMzem9CUXVNV0ZPS1VyRUxjVFpxNG1OY3RwVllWd2tQZlFmVmx6dnU?oc=5",
+     "time": "2026-12-16T14:00:00+00:00"
     },
     {
-     "title": "ANET: SEC Form 144 filed by Arista Networks Inc.",
-     "publisher": "Quantisnow",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYUpkMkVqS2l6aFBVRFFuTFdwbV83Q1l4a3I4M1JtUnFkV2N4a080eXhOUnRhdkZnXzlXRUhjQzhfVHpacHlnTzFUajF6WHg2LTNKNmRZbnR3cURjLVNKWTIza2dmUzU0dGF1M0x6WUlKU0tvT3NVWk1tamZ0dGxKRm1hd3JVZG1TLTlnRQ?oc=5",
-     "time": "2026-12-15T23:58:50+00:00"
+     "title": "Is Broadcom (NASDAQ:AVGO) Holding Near USD 350 as Chip Stocks Whipsaw Ahead of Key Data?",
+     "publisher": "kalkine.ca",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ1QyQ0F4SEotNUNfZGFxN3l6Nk14Vkx3b25DVFRhWF81QS12SUZYVnBHMzg4ck9sbkpVRTdwZFFTRUxRRC0zY1JMdUpwU29MWUF6c2tLdkZ1TVFJeF9NM3VLV3hwZkxpeS1jbFNjbm5NV2N0dTUyXzQ1aHpHazhXWDY3cV8xM2dwdDBBUzJvRGhpS1NnZUxuRmE2N1llR29Wd2dOZXdIRkFLenBoeGQ5SnZoa183dVlQd0x3?oc=5",
+     "time": "2026-12-16T13:34:01+00:00"
     },
     {
-     "title": "Is Arista Networks (ANET) Fully Priced On Analyst Optimism And AI Networking Demand?",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUjFYT0R0c092a2lqeldqSU9BQ1AzQnp5NWpRTlBTR2w4bFJvUEJ6bzdUZEd2c0tGWnZFS080b0Nvc3VhVDJnOFlGMHp1NmJZQmZUMXJlcWUwRHRXQ2ltX1hGQ3BhZ0RWWE9zS1RuRFV5MWI0U011QnhESDhoamswcFk1V0VLVlJtd0hmUmZPWklLSk5BdEFEak5HeVVmbS1XTEpfUXF6bGVjYWhEU25UUW44MXRoTWN5QV9zX2xQN3VFVXVJYkhZ0gHMAUFVX3lxTE5QZVlLOW51LWFVai1adzFlaVJhTVRqNmdfeHJ2U19paDhCNk0xa0xkSWZ0eVdpS0dXdjcybV9nczBWd18tR0d1a19RbmR0OXRsZE5XMjNmRkZYc21KcGhZNkNNYkZ4SGtWUVlUV3lPZFVZOEFrLWhPVWlmVGZzb0VUTElVVHppeWNBVmJKWVpMQ0x6SVJYQXNNRzdyNTdoNDZpTWdjaXNENnFPUTk2ZEdoSTVjOGtVa0FBT1FUT09UNWZ5MWNKaENQaF9mLQ?oc=5",
-     "time": "2026-12-15T21:11:50+00:00"
-    },
-    {
-     "title": "CSCO is Overvalued at 20.79X P/E: Should You Still Buy the Stock?",
-     "publisher": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODlfd2FIaUZxaWpOWlk0WGo2Sl85MTVVQ0JLNHpwYnJLSFUzR3piZUM3a2w4aF92M0U4empTMk1pU1ppRGRPVUE4dENBZVVDNFUwNUdEcDdYUElsbVZPMmJhalM0eERZMHBPWHFUNFQzNWJPSmMtUDBzZGpSak9uZlJxUmhjNzBxcDRFcHhvem1QZFBocUdkNjdtQnVtT1NHdmxQdEt5c1NELVNBMFFobE5MRFlQbUVvUVdj?oc=5",
-     "time": "2026-12-15T17:32:00+00:00"
-    },
-    {
-     "title": "Continued Strength in AI and Cloud Networking Infrastructure Demand Fueled Arista Networks\u2019 (ANET) Outperformance",
+     "title": "Broadcom Inc. (AVGO) is Attracting Investor Attention: Here is What You Should Know",
      "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ0I2VHVIM1dQcGRibkhKUnJfNTN2cHd0c0pibXZ2OFhrYkpMV21jX3R3SlJHeUt0cU1OUlRsN044eUIxa1E3RWFHaGR3ME9rSmRFektUUHF6REhkTHVjSFppa0VBQndaQkhUX3ZUR0VEc01Ya00wWm1UQ200VWEydk9LbGFEQUlZT3B5UWVnSDdRTVl0QW11Wmx4RGpSTVM5?oc=5",
-     "time": "2026-12-15T14:27:27+00:00"
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGkteTVuMW52aWxJZjNsaHBaeXlRRUQ4SW5IX3lrMVJLWHQ2OUdYMUJndnoteVNtSkdvSExOZXVCQWJ6WHpfQW1EZkUtLXVLQnM2bmdmV1oxbzByZUsyWUpyaVpQLTNjN19uZ0thMlB0M0NfYmJnUjhuYXNtU1VqMWtwbWdJb3ZlYXYxaUR0aGs4RXViTXNjREhqTmVvVjJsWVNUYQ?oc=5",
+     "time": "2026-12-16T13:00:05+00:00"
     }
    ],
    "brief": null
