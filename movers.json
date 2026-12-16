@@ -1,22 +1,22 @@
 {
  "date": "2026-12-16",
  "threshold": 3.0,
- "updated": "2026-12-16T18:01:23+00:00",
+ "updated": "2026-12-16T18:46:49+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 692.72,
-   "change_pct": 0.6
+   "price": 695.92,
+   "change_pct": 1.07
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 633.26,
-   "change_pct": 1.07
+   "price": 637.8,
+   "change_pct": 1.8
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.52,
-   "change_pct": -0.99
+   "price": 81.56,
+   "change_pct": -0.93
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 199.53,
+   "price": 202.01,
    "prev_close": 190.48,
-   "change_pct": 4.8,
+   "change_pct": 6.1,
    "trigger_change": 3.0,
-   "peak_change": 5.3,
+   "peak_change": 6.1,
    "first_seen": "2026-12-16T15:08:46+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 423.99,
-    "change_pct": 3.52
+    "price": 429.22,
+    "change_pct": 4.8
    },
    "chart": {
-    "ema8": 3.7,
-    "ema21": 5.3,
-    "sma50": 6.7,
-    "sma200": 15.3,
+    "ema8": 4.6,
+    "ema21": 6.5,
+    "sma50": 8.0,
+    "sma200": 16.7,
     "momentum": true
    },
    "headlines": [
@@ -96,246 +96,26 @@
    "brief": "2026-12-16-ANET"
   },
   {
-   "symbol": "BTC-USD",
-   "name": "Bitcoin",
-   "list": "watchlist",
-   "price": 42615.1,
-   "prev_close": 44238.6,
-   "change_pct": -3.7,
-   "trigger_change": -3.4,
-   "peak_change": -3.8,
-   "first_seen": "2026-12-16T15:39:09+00:00",
-   "sector": null,
-   "chart": {
-    "ema8": -7.3,
-    "ema21": -15.9,
-    "sma50": -31.5,
-    "sma200": -38.5,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Bitcoin Double Bottom Points to $61,400 if $40,000 Holds: Bitrue",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV0s0YUlXTkppRlZObmYyTlNjcjJlQ2FyVFVvaGZmR2xsN0dYMEl2bzBhU3ZwNmVUVWlVNDcycjU4Y3JobUJRUGtJVi1fX1M3NEU2X1RZZTg4Wi1BT0dwaXhZV3cyZThXUnZwR1FtNXpJWEpLYTltVncyRkNhT01VZzlCWGd6U1ZKY2JQa3psSVRpeDdIbG5DNWlUVEtzYnRnZjRKR1AzeFFKSlBEYU4zaHRHUWRhTGp4UFhTaGpB?oc=5",
-     "time": "2026-12-16T18:00:07+00:00"
-    },
-    {
-     "title": "Bitcoin Could Bottom at $40K, $30K in Worst Case \u2014 CryptoQuant CEO",
-     "publisher": "CoinMarketCap",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0JLdmhXQVdhbVlnblVCUDFqQzVxczNiWXFYTzROYUlCdnJ5Ml9jOWJlcDFXN2FuOGZ4WHZNeW5YVjZpeFNuMjJqVkIxdXZJWXlSdG5NcG1wUEp4Mi1pSURnNFJMSWR6TUh5elhFVWJ2ZGZmNEtEbVNVNlBaOGcwRkM5V3VFV1drRk1tanE2dU5DNDBDNlE?oc=5",
-     "time": "2026-12-16T18:00:00+00:00"
-    },
-    {
-     "title": "$2.1B in Bitcoin Leaves Exchanges in Biggest Weekly Exodus in a Year",
-     "publisher": "Bitcoin News",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSklaUXVrakFUMkQ4MnRodVBTbHlqajc1R3F3LXhJOFZxeXlHMGhkc2hKNy1fc2lPdUlzdF9iV1AyTU1OZlVBVks1a1dDMXNhQ2ZFRlhFWGs0aXFFLWpoMEtfd0trVDEyUmVrR3hmX2hMSnZCT1NWdDVyMWhTUmMzSnRCLUExQlRkeFNRcFh2VVJiNUk5U00zeVBRb21teVk3VnEtMEZTbVlQOWtP?oc=5",
-     "time": "2026-12-16T17:52:48+00:00"
-    },
-    {
-     "title": "Why Bitcoin Is Down Again",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vRVlqWFNjUVc5dlZhWF9WMDZwR2JyX1Y3a3J2YWhKZTBCX0ZkNHVMODJtZ3EzcFBGVHFPZkVVVlk0NHFLQ3p3X2pzbGRiRTQyWllEOFp3MTZLak5ILUxZVDdqY2ZMLXk2UHdBLVhrUXhnelZwVUUw?oc=5",
-     "time": "2026-12-16T17:51:02+00:00"
-    },
-    {
-     "title": "Bitcoin Could Crash to $10,000 Before $1M, Analyst Warns",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUJWOVlYcW5lZWZyNVpnaHZlZUd4eWRQNURmOEx4SnVlbzVJbzVUMTZnWjBieGUycXI4ZmMwd2dfRVdTcWgwLWh4SEtTUlRfRmxsNlNuMGJBQzdEZjNnZWdjWk9Fd2syUm1pVlFWbUliYnl1Z01tbGN3clBzTmhLUEd2VlctWS0zUVYtSG9yaHB1a1c3eHY5ZUZYNHBKbFlLTHJidHd2MnZfWURWYm40TWUyNjM?oc=5",
-     "time": "2026-12-16T17:34:09+00:00"
-    },
-    {
-     "title": "Crypto News Today: Bitcoin Eyes Worst Q4, BoE Caps Stablecoins",
-     "publisher": "CoinMarketCap",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1NGt5RVhDcWFralkyTzBvNHlRTVFVMDd2MUlkVUQzZlZESDZwUFJuQ25faUk3YmJaT3NtZ0l0cGtGVmFVa0tUYldla1U2ZDdwdm9IRFZhSUQycnlWbG16UkVWN05Ud1ByaVBmSkFHSi0xeWhwVG9rdWgzMA?oc=5",
-     "time": "2026-12-16T17:28:10+00:00"
-    },
-    {
-     "title": "Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out",
-     "publisher": "Bitcoin News",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFdLb3pCMEUwdGxrbzZaZ3E0cXpTSkxBZjNic0lXNWV1UGwyVjRBUmQtNnEzSXBQU0pKRU8yWENLODJNbTh1eTV1aEU5OFBGOHpjYy11ZlYtYlBGa0psZXdWeHlRMkJFQnRmVElGQTQ0eU9zRU9xNU9pR3cxLWdVelpJVXBGMk5pU0lWYTRnbVBfdUNnSDA5YXRqNDVMS3VzRGFqbFVHdVJLZw?oc=5",
-     "time": "2026-12-16T17:23:43+00:00"
-    },
-    {
-     "title": "Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K",
-     "publisher": "Bitcoin News",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWjZkLU9LMDVadEozaWdCTXJfaDUwUlRKNmlmVmVfZ0V1X25lQmhnMUc4cFUxdHpQTUhRM1RYczQ1YnJ6LThaaVlQcXkySk5EbW1nYWFGTm0zbnNVb05hYzlQQXR3WDd0M2NhTU5TN0VQMzdpNWlmbUcyLWl3NnJXeFh4ZmhoZUhwSm5VSGU2QUVMR2RIQUo1TzF5QlJZVWNGS1FFaU12STVlZw?oc=5",
-     "time": "2026-12-16T17:20:26+00:00"
-    }
-   ],
-   "brief": "2026-12-16-BTC-USD"
-  },
-  {
-   "symbol": "AMAT",
-   "name": "Applied Materials",
-   "list": "portfolio",
-   "price": 300.64,
-   "prev_close": 290.13,
-   "change_pct": 3.6,
-   "trigger_change": 4.7,
-   "peak_change": 5.8,
-   "first_seen": "2026-12-16T14:57:30+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 423.99,
-    "change_pct": 3.52
-   },
-   "chart": {
-    "ema8": -1.8,
-    "ema21": -7.4,
-    "sma50": -19.0,
-    "sma200": -32.3,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Applied Materials Inc Stock (AMAT) Moved Up by 3.49% on Dec 16: Key Drivers Unveiled",
-     "publisher": "TradingKey",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaVVLRXJ4YldBYmthSEJmWExiZzZ3ajBXRUZoZHltZG8wazB0WXRWOEdDbEdhQkVJRVdZNTRzMjljYjg2emdXYnh3eHVBdV9MSE1iRlFhdmlpWHNtZS1xREpVTFMtNkR4eXVURXJzenoxRU5KSy16TXFnWlIxM3U2QmFMSjJrUmZDY2tN?oc=5",
-     "time": "2026-12-16T16:15:26+00:00"
-    },
-    {
-     "title": "Applied Materials Has Tumbled Since June: Why Bank of America Still Sees 28% Upside",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU3lLQXpxcVp3bkxnaXpQTHlGZzBTYnJ1NE5HYTkyQzlJY084NzZXVkowUGZYTnU5TDBNZ2FqdmJQVmg1Nk5fazM4Zk9zQmlfS1JJZ3hYQ2Q2NmJ6RFJ6S0tQazdlM0RvcGZWeFZ5QnlXQk93amJqRkJIXzRSSDcwaTdZdndHV1h2ZVUycDYzMWV1Z0F2U3VuTXJHWQ?oc=5",
-     "time": "2026-12-16T15:45:00+00:00"
-    },
-    {
-     "title": "Applied Materials Shares Rise 5.27% on New York Stock Exchange",
-     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxOUJpT1pzUXdwQVprTGtoXzUwNjhDTXNPVXdtbzVRSTdNQllnWjUtV3lNT3A2c2dWZDI1cU5uVmlDdTlQS2Fnb29ZR0thMzBiaWFkWEs4aGVhcExSVVZOZlVR?oc=5",
-     "time": "2026-12-16T15:23:00+00:00"
-    },
-    {
-     "title": "Applied Materials price target lowered to $425 from $550 at Cantor Fitzgerald",
-     "publisher": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWR1VFhwUzdXYWlzcHBKRW15UnVEZ0VWbHJnNFBqdEFiMzB0aXhmV2tRUklIbkRydVltZ1loU3RnODZ6UlJxTkdYU3pLSjFKcFBKOGdEYmJ2S3lvZWw5MGZscEZHX3d5bzF2ektRZE1rWl8wVDZ4blpoNF9FVU9lZlpkTzZkWXdTQ3gxWXNLWVFWUXI0Yk9TcXg3cDNwRnZINURIdVlFNnNQa3ZiSng0Zlc4cTdaMGZlcjY1SVFZOEJiQlU?oc=5",
-     "time": "2026-12-16T12:27:33+00:00"
-    },
-    {
-     "title": "77% Upside for Applied Materials? Citi Thinks So, and Here\u2019s How",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYlJUVGc3Zk1sbU8zdWhLeG1IazNPQzFlcG5kXy1HOVpjam1Gc1ZwdGNTN2lRbXJ4VGxDU25LU1k5Ynl4eVpYNGM4cmVwQmpBSFBqbHl2dmpNRlJ2UE16Q2ZmZ2MzQ1IzdlZHckR0cUxOS0pxWmlIMGExSzFtUnlRdWt1WEZRSEx2cmZmeEE5VQ?oc=5",
-     "time": "2026-12-16T01:59:06+00:00"
-    },
-    {
-     "title": "How Investors Are Reacting To Applied Materials (AMAT) Record AI Driven Sales",
-     "publisher": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUXI1MzVLcFFSTFl3WWFiaV9NODlMWFYyUXJVYlV0eGlkQWhVaG5yWnVCd1NVV0ZxekprdzktVmJqc3d6SEFNeEpIZmNEUk40eDRxQ2RPc0ZVMnVoaVZySlFZc0IzZ2pteFZoZ2xrS2Q2ZGlwNFFhckx1MmJmbFY3Szc1Vm9hSWRXSnNtUTNmYmRxUnZreUJFUkZmTDJWemFFU3Q4NTNjOXF1VHFOekw4SWFBSFNWQmFhRHg0QlVYbmZsMGRIVHBNWU9oNXZRaWtZa0lHanlHamXSAd4BQVVfeXFMUGhLb0o4LU9qdkVBVnoxQ1BLbTJvQndCNm8tLS1FZzZrV0VVNTUxcUhhdlZCOUg3QnRfbXdZSU9ZUnBtQ0Q5SmYtV1liZTVGSk05VmdiSktSWWZkQWRuVFBhVXVvVG5Ya2Ffci01WUtoMU9nOTh0NTQyVVJWWTJ4Q1BqY2lpdGhsRUtGVVJZSVlwZVc2dzA2d0t6SGhSQUhwU0gwcENFRG5zeWUxOTdRY3l1SkFHbFdZVG5URWx2U2ZkTzdWRkt5b3JoS21DQkxKZXFsRDBOUjhCSzNlTHZR?oc=5",
-     "time": "2026-12-15T23:16:30+00:00"
-    },
-    {
-     "title": "Applied Materials Is Down 56% From Its June High. TSMC\u2019s CEO Says He\u2019s Short of Tools. Time to Buy?",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcjY1M19td1VraHNxdmIzSks3TEo3Rjg3YlotZEVIMkEwUFhoWjRjZ2xDMU54RzZNV3dueUNCaE1TTU1mUGF4U2FrX1VqU3kzcVdqSXBIWFk1RXdKUHYxQlp2NFVQYVYtNDZIckdSYXdlTExiLTcwQUUtYkpYUDdMZ003dHlROEdwSnBjRV9zenRWbFg4akgwSnV1a3kydkZMWm5rbzFueG1QS0UteFdOUWtmczRJdXhSZW13?oc=5",
-     "time": "2026-12-15T16:52:50+00:00"
-    },
-    {
-     "title": "Applied Materials (AMAT): Extended Customer Visibility Anchors Long-Term Equipment Moat",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlJOREo1UklfdmdpbXFpXzlnU0lRMVhuZHh4UWJHSWswSnZNeTY0U2h5eXlWcXRwa0tBWXZQZkxDZlhaSjZ5UUprSnpYUmRyZnpmVmxoUWUwTnZOeFMwRlh0SnJfX3I1SklicDJXS1BweVl4Mzk5RXhOSloxcWdzSE5XcXhLVUpkY2h6TUFFMzVjeFNhNXJJT3YzZWFodkd3QjNGeVY1SWk?oc=5",
-     "time": "2026-12-15T16:42:10+00:00"
-    }
-   ],
-   "brief": "2026-12-16-AMAT"
-  },
-  {
-   "symbol": "NOW",
-   "name": "ServiceNow",
-   "list": "portfolio",
-   "price": 74.65,
-   "prev_close": 77.27,
-   "change_pct": -3.4,
-   "trigger_change": -3.0,
-   "peak_change": -3.8,
-   "first_seen": "2026-12-16T15:39:09+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 96.98,
-    "change_pct": 0.4
-   },
-   "chart": {
-    "ema8": -6.2,
-    "ema21": -14.7,
-    "sma50": -32.3,
-    "sma200": -33.1,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Will ServiceNow stock avoid deeper losses amid sustained seller pressure and exhaustion signals?",
-     "publisher": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmdpSlFydlY3Qk9PNklsZ1FabWprN2kxMkdNcTNNTUhRS1NtZ2xCSUJHNm1QUlhFcmRqZmdMMlBoclRsMlRWVW5aa1dtbHl1ZVZJNDhnOC15QndhdTZyWnBDYmJuUzQwaXVVcDFXYkplYllhLU1LNmoyNENVakp1MWRNWmw0U2ZGbWg4SGxycWFhZEdWUGQ4?oc=5",
-     "time": "2026-12-16T17:49:49+00:00"
-    },
-    {
-     "title": "ServiceNow Slides As Fresh Target Cut Adds to Ongoing Growth Concerns",
-     "publisher": "Quiver Quantitative",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONDZzNGZJY19wVlF1a25sQTVjazdlOF9yXzZodXdwQ1VDeDlMb0xaNTZ4VlNPMjR6Q3FrZkVGQ040MTRhRDVYY3pPeGFkalFsYmZCc0xRek5YMEtVak01SjhCT3hHdG9NVUlyT000ckprWHFyZU5YVldHcW5SNTBrUklqS1NsbFBIdVpUUHFScDlmMnF2RlZDOTljYTJtVjdjZjBIdg?oc=5",
-     "time": "2026-12-16T16:23:00+00:00"
-    },
-    {
-     "title": "ServiceNow (NYSE:NOW) Reaches New 1-Year Low Following Analyst Downgrade",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUmRRX1BpSXNaZG01UWxDdlpXeXpUOEdlc3VzZU5JYmlUWFVVd2lQenZLTE5iLTl4SVktaWN5UGNIQTI3NG53VDA4bVQzNmgxWnE3aWp1Vk45SGlCdl9DVnlZZWJ5aHBFTGxEczRKRnhGVTJPWG0wenZXT2JWV0Y0bzB3OWdPTjd1eENTako1VUIwU3Y2Q0FHb0R3UC01RWJSb3NPOEVGOElqei1JeC12MFRkUjhsallBQ3hLWGhtdzNMcS0xLWxST2pn?oc=5",
-     "time": "2026-12-16T15:43:05+00:00"
-    },
-    {
-     "title": "ServiceNow stock price target cut to $70 from $80 by KeyBanc on growth concerns",
-     "publisher": "Investing.com",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObjl2TFdmd0M0SUdrNVB1MnZ0UDBvY05ZTUV2a0NjekRSR3pocmpCV3lDQkhDeGROLWdPQ0FKRjE2QnNWZDR4bWlIQnRDU0NSRXV6VGZDdUdzRmJ1amplU3NUVVFOaHVrRDB4VGJEM3QtVWdlZFZFZnVBQkV0LVZ6eTZQd2ZDTE1MZFJJM2d1emJFTEJXR2ljNWRraUJWSm9MTlN2Y3dSXzFjU0dVMGRFZjFtbVZZVEdnendnSzlBM0J6S3JTOHVTUGlpQk5tdW41U2Nj?oc=5",
-     "time": "2026-12-16T15:08:27+00:00"
-    },
-    {
-     "title": "ServiceNow (NYSE:NOW) Delivers Strong Growth As Coverage Remains Favorable",
-     "publisher": "Kalkine Media",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ2lTa3hrZ3VXeWJGNEJITmpjWUcwMG9UaVU5Y1BQV2dCNTNWQWJTa3pTVk9URHlfeGh0Nk5BcE9NTVdRbTNrbjJSaUk1UzlaX0VYYzlmMzFoV3JNUF84VWZPbExVczE2cXp0RHRrMkh5TF9scVdRZW56Wk9SbE1MczFNWTdKcGNZU1hmVkoyNkpUMkRqRDFycUlDTThKRnppYjdDRzZOMDRDMWs2WlY0U3pqdnVyTmw5?oc=5",
-     "time": "2026-12-16T14:37:00+00:00"
-    },
-    {
-     "title": "ServiceNow partners with BT to deliver its AI platform through sovereign cloud in UK",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNXlJaDFiSWp2ZFJaOWN5Qld2UFZtNTFSMWdWNGh1QUxoaUVRam9JeU52bEJOWVdOaU53TFNBbmczVF82MTB6WXUtVTZaOXJCVERVWG5aSmdTR3daQ21QVlllYVZoUFo0YlFObm1oRmhLVEpzdkNVek1uR3RXU3FEQnd3Y3hMWHpQRzgtNmNDakZZc01OZV9jSlpLakdFUnFUbmRXeFkwbzRhV0lqbG5YQlRwd3hnRjB4aDdPQ1ZWaw?oc=5",
-     "time": "2026-12-16T13:48:47+00:00"
-    },
-    {
-     "title": "ServiceNow (NYSE:NOW) Stock Price Target Lowered at KeyCorp",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZnNRQktfVkZtQlFuT1VEUnVDZjAtOFREd1J3c2ZqYWhIdmdFbldvT2pfbVJtRVJRaWxnb05ybWNkUmdUbGZ4anduM2xQVENoUTUzTUxfSHZLbi02UlJBU1FPMzZnMFpMeGYwUVZuMVA0WHB3a1JQYTRiYVhtR1FGSFZqUDhFOXlVM2NIRDlOZ3ZhTWxkakxjUlpxMHpWdy1mbjlYMzdNelR2ZGVxZm0xaUxFNy1SdzdEbHM0?oc=5",
-     "time": "2026-12-16T13:12:43+00:00"
-    },
-    {
-     "title": "What is KeyCorp's Estimate for ServiceNow FY2026 Earnings?",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM2NwX3ZvN0tmZkZaMXZTWmotV2duVDJ6eldKaUhNd2RfZWhxZ3pWcnU3aTFfWFA1UFZ4dmU5SEZ5QXlXMG93MERoM3RKc1ZFTEF0RzlocERSaXAzblA5dUJHRHA2RW1sMDdGU3pZanBpN05EVC11clBUcDdCUmVCbEJ0cGZHUldYYmJEY3JDVnQ4RF8zM2N5dDBpcnc5dHZ2MlBqMVRHQ0t4QXRFTldNTHNuU2pJR0lQNVMzTA?oc=5",
-     "time": "2026-12-16T12:14:48+00:00"
-    }
-   ],
-   "brief": "2026-12-16-NOW"
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 87.64,
+   "price": 89.55,
    "prev_close": 85.57,
-   "change_pct": 2.4,
+   "change_pct": 4.7,
    "trigger_change": 3.2,
-   "peak_change": 3.2,
+   "peak_change": 4.7,
    "first_seen": "2026-12-16T15:23:56+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 96.98,
-    "change_pct": 0.4
+    "price": 97.39,
+    "change_pct": 0.82
    },
    "chart": {
-    "ema8": -2.5,
-    "ema21": -12.7,
-    "sma50": -35.1,
-    "sma200": -51.2,
+    "ema8": -0.9,
+    "ema21": -11.0,
+    "sma50": -33.7,
+    "sma200": -50.1,
     "momentum": false
    },
    "headlines": [
@@ -391,26 +171,101 @@
    "brief": "2026-12-16-NBIS"
   },
   {
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "list": "portfolio",
+   "price": 302.02,
+   "prev_close": 290.13,
+   "change_pct": 4.1,
+   "trigger_change": 4.7,
+   "peak_change": 5.8,
+   "first_seen": "2026-12-16T14:57:30+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 429.22,
+    "change_pct": 4.8
+   },
+   "chart": {
+    "ema8": -1.5,
+    "ema21": -7.1,
+    "sma50": -18.7,
+    "sma200": -31.9,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Applied Materials Inc Stock (AMAT) Moved Up by 3.49% on Dec 16: Key Drivers Unveiled",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaVVLRXJ4YldBYmthSEJmWExiZzZ3ajBXRUZoZHltZG8wazB0WXRWOEdDbEdhQkVJRVdZNTRzMjljYjg2emdXYnh3eHVBdV9MSE1iRlFhdmlpWHNtZS1xREpVTFMtNkR4eXVURXJzenoxRU5KSy16TXFnWlIxM3U2QmFMSjJrUmZDY2tN?oc=5",
+     "time": "2026-12-16T16:15:26+00:00"
+    },
+    {
+     "title": "Applied Materials Has Tumbled Since June: Why Bank of America Still Sees 28% Upside",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU3lLQXpxcVp3bkxnaXpQTHlGZzBTYnJ1NE5HYTkyQzlJY084NzZXVkowUGZYTnU5TDBNZ2FqdmJQVmg1Nk5fazM4Zk9zQmlfS1JJZ3hYQ2Q2NmJ6RFJ6S0tQazdlM0RvcGZWeFZ5QnlXQk93amJqRkJIXzRSSDcwaTdZdndHV1h2ZVUycDYzMWV1Z0F2U3VuTXJHWQ?oc=5",
+     "time": "2026-12-16T15:45:00+00:00"
+    },
+    {
+     "title": "Applied Materials Shares Rise 5.27% on New York Stock Exchange",
+     "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxOUJpT1pzUXdwQVprTGtoXzUwNjhDTXNPVXdtbzVRSTdNQllnWjUtV3lNT3A2c2dWZDI1cU5uVmlDdTlQS2Fnb29ZR0thMzBiaWFkWEs4aGVhcExSVVZOZlVR?oc=5",
+     "time": "2026-12-16T15:23:00+00:00"
+    },
+    {
+     "title": "Applied Materials price target lowered to $425 from $550 at Cantor Fitzgerald",
+     "publisher": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWR1VFhwUzdXYWlzcHBKRW15UnVEZ0VWbHJnNFBqdEFiMzB0aXhmV2tRUklIbkRydVltZ1loU3RnODZ6UlJxTkdYU3pLSjFKcFBKOGdEYmJ2S3lvZWw5MGZscEZHX3d5bzF2ektRZE1rWl8wVDZ4blpoNF9FVU9lZlpkTzZkWXdTQ3gxWXNLWVFWUXI0Yk9TcXg3cDNwRnZINURIdVlFNnNQa3ZiSng0Zlc4cTdaMGZlcjY1SVFZOEJiQlU?oc=5",
+     "time": "2026-12-16T12:27:33+00:00"
+    },
+    {
+     "title": "77% Upside for Applied Materials? Citi Thinks So, and Here\u2019s How",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYlJUVGc3Zk1sbU8zdWhLeG1IazNPQzFlcG5kXy1HOVpjam1Gc1ZwdGNTN2lRbXJ4VGxDU25LU1k5Ynl4eVpYNGM4cmVwQmpBSFBqbHl2dmpNRlJ2UE16Q2ZmZ2MzQ1IzdlZHckR0cUxOS0pxWmlIMGExSzFtUnlRdWt1WEZRSEx2cmZmeEE5VQ?oc=5",
+     "time": "2026-12-16T01:59:06+00:00"
+    },
+    {
+     "title": "How Investors Are Reacting To Applied Materials (AMAT) Record AI Driven Sales",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUXI1MzVLcFFSTFl3WWFiaV9NODlMWFYyUXJVYlV0eGlkQWhVaG5yWnVCd1NVV0ZxekprdzktVmJqc3d6SEFNeEpIZmNEUk40eDRxQ2RPc0ZVMnVoaVZySlFZc0IzZ2pteFZoZ2xrS2Q2ZGlwNFFhckx1MmJmbFY3Szc1Vm9hSWRXSnNtUTNmYmRxUnZreUJFUkZmTDJWemFFU3Q4NTNjOXF1VHFOekw4SWFBSFNWQmFhRHg0QlVYbmZsMGRIVHBNWU9oNXZRaWtZa0lHanlHamXSAd4BQVVfeXFMUGhLb0o4LU9qdkVBVnoxQ1BLbTJvQndCNm8tLS1FZzZrV0VVNTUxcUhhdlZCOUg3QnRfbXdZSU9ZUnBtQ0Q5SmYtV1liZTVGSk05VmdiSktSWWZkQWRuVFBhVXVvVG5Ya2Ffci01WUtoMU9nOTh0NTQyVVJWWTJ4Q1BqY2lpdGhsRUtGVVJZSVlwZVc2dzA2d0t6SGhSQUhwU0gwcENFRG5zeWUxOTdRY3l1SkFHbFdZVG5URWx2U2ZkTzdWRkt5b3JoS21DQkxKZXFsRDBOUjhCSzNlTHZR?oc=5",
+     "time": "2026-12-15T23:16:30+00:00"
+    },
+    {
+     "title": "Applied Materials Is Down 56% From Its June High. TSMC\u2019s CEO Says He\u2019s Short of Tools. Time to Buy?",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcjY1M19td1VraHNxdmIzSks3TEo3Rjg3YlotZEVIMkEwUFhoWjRjZ2xDMU54RzZNV3dueUNCaE1TTU1mUGF4U2FrX1VqU3kzcVdqSXBIWFk1RXdKUHYxQlp2NFVQYVYtNDZIckdSYXdlTExiLTcwQUUtYkpYUDdMZ003dHlROEdwSnBjRV9zenRWbFg4akgwSnV1a3kydkZMWm5rbzFueG1QS0UteFdOUWtmczRJdXhSZW13?oc=5",
+     "time": "2026-12-15T16:52:50+00:00"
+    },
+    {
+     "title": "Applied Materials (AMAT): Extended Customer Visibility Anchors Long-Term Equipment Moat",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlJOREo1UklfdmdpbXFpXzlnU0lRMVhuZHh4UWJHSWswSnZNeTY0U2h5eXlWcXRwa0tBWXZQZkxDZlhaSjZ5UUprSnpYUmRyZnpmVmxoUWUwTnZOeFMwRlh0SnJfX3I1SklicDJXS1BweVl4Mzk5RXhOSloxcWdzSE5XcXhLVUpkY2h6TUFFMzVjeFNhNXJJT3YzZWFodkd3QjNGeVY1SWk?oc=5",
+     "time": "2026-12-15T16:42:10+00:00"
+    }
+   ],
+   "brief": "2026-12-16-AMAT"
+  },
+  {
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 357.39,
+   "price": 360.12,
    "prev_close": 349.95,
-   "change_pct": 2.1,
+   "change_pct": 2.9,
    "trigger_change": 3.4,
    "peak_change": 3.4,
    "first_seen": "2026-12-16T15:23:56+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 423.99,
-    "change_pct": 3.52
+    "price": 429.22,
+    "change_pct": 4.8
    },
    "chart": {
-    "ema8": 4.9,
-    "ema21": 7.2,
-    "sma50": 7.1,
-    "sma200": -2.8,
+    "ema8": 5.5,
+    "ema21": 8.0,
+    "sma50": 7.9,
+    "sma200": -2.0,
     "momentum": true
    },
    "headlines": [
@@ -466,26 +321,101 @@
    "brief": "2026-12-16-AVGO"
   },
   {
+   "symbol": "NOW",
+   "name": "ServiceNow",
+   "list": "portfolio",
+   "price": 75.25,
+   "prev_close": 77.27,
+   "change_pct": -2.6,
+   "trigger_change": -3.0,
+   "peak_change": -3.8,
+   "first_seen": "2026-12-16T15:39:09+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 97.39,
+    "change_pct": 0.82
+   },
+   "chart": {
+    "ema8": -5.6,
+    "ema21": -14.1,
+    "sma50": -31.8,
+    "sma200": -32.5,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Will ServiceNow stock avoid deeper losses amid sustained seller pressure and exhaustion signals?",
+     "publisher": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmdpSlFydlY3Qk9PNklsZ1FabWprN2kxMkdNcTNNTUhRS1NtZ2xCSUJHNm1QUlhFcmRqZmdMMlBoclRsMlRWVW5aa1dtbHl1ZVZJNDhnOC15QndhdTZyWnBDYmJuUzQwaXVVcDFXYkplYllhLU1LNmoyNENVakp1MWRNWmw0U2ZGbWg4SGxycWFhZEdWUGQ4?oc=5",
+     "time": "2026-12-16T17:49:49+00:00"
+    },
+    {
+     "title": "ServiceNow Slides As Fresh Target Cut Adds to Ongoing Growth Concerns",
+     "publisher": "Quiver Quantitative",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONDZzNGZJY19wVlF1a25sQTVjazdlOF9yXzZodXdwQ1VDeDlMb0xaNTZ4VlNPMjR6Q3FrZkVGQ040MTRhRDVYY3pPeGFkalFsYmZCc0xRek5YMEtVak01SjhCT3hHdG9NVUlyT000ckprWHFyZU5YVldHcW5SNTBrUklqS1NsbFBIdVpUUHFScDlmMnF2RlZDOTljYTJtVjdjZjBIdg?oc=5",
+     "time": "2026-12-16T16:23:00+00:00"
+    },
+    {
+     "title": "ServiceNow (NYSE:NOW) Reaches New 1-Year Low Following Analyst Downgrade",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUmRRX1BpSXNaZG01UWxDdlpXeXpUOEdlc3VzZU5JYmlUWFVVd2lQenZLTE5iLTl4SVktaWN5UGNIQTI3NG53VDA4bVQzNmgxWnE3aWp1Vk45SGlCdl9DVnlZZWJ5aHBFTGxEczRKRnhGVTJPWG0wenZXT2JWV0Y0bzB3OWdPTjd1eENTako1VUIwU3Y2Q0FHb0R3UC01RWJSb3NPOEVGOElqei1JeC12MFRkUjhsallBQ3hLWGhtdzNMcS0xLWxST2pn?oc=5",
+     "time": "2026-12-16T15:43:05+00:00"
+    },
+    {
+     "title": "ServiceNow stock price target cut to $70 from $80 by KeyBanc on growth concerns",
+     "publisher": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObjl2TFdmd0M0SUdrNVB1MnZ0UDBvY05ZTUV2a0NjekRSR3pocmpCV3lDQkhDeGROLWdPQ0FKRjE2QnNWZDR4bWlIQnRDU0NSRXV6VGZDdUdzRmJ1amplU3NUVVFOaHVrRDB4VGJEM3QtVWdlZFZFZnVBQkV0LVZ6eTZQd2ZDTE1MZFJJM2d1emJFTEJXR2ljNWRraUJWSm9MTlN2Y3dSXzFjU0dVMGRFZjFtbVZZVEdnendnSzlBM0J6S3JTOHVTUGlpQk5tdW41U2Nj?oc=5",
+     "time": "2026-12-16T15:08:27+00:00"
+    },
+    {
+     "title": "ServiceNow (NYSE:NOW) Delivers Strong Growth As Coverage Remains Favorable",
+     "publisher": "Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ2lTa3hrZ3VXeWJGNEJITmpjWUcwMG9UaVU5Y1BQV2dCNTNWQWJTa3pTVk9URHlfeGh0Nk5BcE9NTVdRbTNrbjJSaUk1UzlaX0VYYzlmMzFoV3JNUF84VWZPbExVczE2cXp0RHRrMkh5TF9scVdRZW56Wk9SbE1MczFNWTdKcGNZU1hmVkoyNkpUMkRqRDFycUlDTThKRnppYjdDRzZOMDRDMWs2WlY0U3pqdnVyTmw5?oc=5",
+     "time": "2026-12-16T14:37:00+00:00"
+    },
+    {
+     "title": "ServiceNow partners with BT to deliver its AI platform through sovereign cloud in UK",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNXlJaDFiSWp2ZFJaOWN5Qld2UFZtNTFSMWdWNGh1QUxoaUVRam9JeU52bEJOWVdOaU53TFNBbmczVF82MTB6WXUtVTZaOXJCVERVWG5aSmdTR3daQ21QVlllYVZoUFo0YlFObm1oRmhLVEpzdkNVek1uR3RXU3FEQnd3Y3hMWHpQRzgtNmNDakZZc01OZV9jSlpLakdFUnFUbmRXeFkwbzRhV0lqbG5YQlRwd3hnRjB4aDdPQ1ZWaw?oc=5",
+     "time": "2026-12-16T13:48:47+00:00"
+    },
+    {
+     "title": "ServiceNow (NYSE:NOW) Stock Price Target Lowered at KeyCorp",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZnNRQktfVkZtQlFuT1VEUnVDZjAtOFREd1J3c2ZqYWhIdmdFbldvT2pfbVJtRVJRaWxnb05ybWNkUmdUbGZ4anduM2xQVENoUTUzTUxfSHZLbi02UlJBU1FPMzZnMFpMeGYwUVZuMVA0WHB3a1JQYTRiYVhtR1FGSFZqUDhFOXlVM2NIRDlOZ3ZhTWxkakxjUlpxMHpWdy1mbjlYMzdNelR2ZGVxZm0xaUxFNy1SdzdEbHM0?oc=5",
+     "time": "2026-12-16T13:12:43+00:00"
+    },
+    {
+     "title": "What is KeyCorp's Estimate for ServiceNow FY2026 Earnings?",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM2NwX3ZvN0tmZkZaMXZTWmotV2duVDJ6eldKaUhNd2RfZWhxZ3pWcnU3aTFfWFA1UFZ4dmU5SEZ5QXlXMG93MERoM3RKc1ZFTEF0RzlocERSaXAzblA5dUJHRHA2RW1sMDdGU3pZanBpN05EVC11clBUcDdCUmVCbEJ0cGZHUldYYmJEY3JDVnQ4RF8zM2N5dDBpcnc5dHZ2MlBqMVRHQ0t4QXRFTldNTHNuU2pJR0lQNVMzTA?oc=5",
+     "time": "2026-12-16T12:14:48+00:00"
+    }
+   ],
+   "brief": "2026-12-16-NOW"
+  },
+  {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 438.54,
+   "price": 442.85,
    "prev_close": 432.54,
-   "change_pct": 1.4,
+   "change_pct": 2.4,
    "trigger_change": 4.8,
    "peak_change": 4.8,
    "first_seen": "2026-12-16T15:08:46+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 96.98,
-    "change_pct": 0.4
+    "price": 97.39,
+    "change_pct": 0.82
    },
    "chart": {
-    "ema8": 2.0,
-    "ema21": 7.6,
-    "sma50": 27.0,
-    "sma200": 8.5,
+    "ema8": 2.7,
+    "ema21": 8.6,
+    "sma50": 28.3,
+    "sma200": 9.6,
     "momentum": true
    },
    "headlines": [
@@ -541,10 +471,80 @@
    "brief": "2026-12-16-APP"
   },
   {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "list": "watchlist",
+   "price": 43170.5,
+   "prev_close": 44238.6,
+   "change_pct": -2.4,
+   "trigger_change": -3.4,
+   "peak_change": -3.8,
+   "first_seen": "2026-12-16T15:39:09+00:00",
+   "sector": null,
+   "chart": {
+    "ema8": -6.3,
+    "ema21": -14.9,
+    "sma50": -30.6,
+    "sma200": -37.7,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Bitcoin Double Bottom Points to $61,400 if $40,000 Holds: Bitrue",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV0s0YUlXTkppRlZObmYyTlNjcjJlQ2FyVFVvaGZmR2xsN0dYMEl2bzBhU3ZwNmVUVWlVNDcycjU4Y3JobUJRUGtJVi1fX1M3NEU2X1RZZTg4Wi1BT0dwaXhZV3cyZThXUnZwR1FtNXpJWEpLYTltVncyRkNhT01VZzlCWGd6U1ZKY2JQa3psSVRpeDdIbG5DNWlUVEtzYnRnZjRKR1AzeFFKSlBEYU4zaHRHUWRhTGp4UFhTaGpB?oc=5",
+     "time": "2026-12-16T18:00:07+00:00"
+    },
+    {
+     "title": "Bitcoin Could Bottom at $40K, $30K in Worst Case \u2014 CryptoQuant CEO",
+     "publisher": "CoinMarketCap",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0JLdmhXQVdhbVlnblVCUDFqQzVxczNiWXFYTzROYUlCdnJ5Ml9jOWJlcDFXN2FuOGZ4WHZNeW5YVjZpeFNuMjJqVkIxdXZJWXlSdG5NcG1wUEp4Mi1pSURnNFJMSWR6TUh5elhFVWJ2ZGZmNEtEbVNVNlBaOGcwRkM5V3VFV1drRk1tanE2dU5DNDBDNlE?oc=5",
+     "time": "2026-12-16T18:00:00+00:00"
+    },
+    {
+     "title": "$2.1B in Bitcoin Leaves Exchanges in Biggest Weekly Exodus in a Year",
+     "publisher": "Bitcoin News",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSklaUXVrakFUMkQ4MnRodVBTbHlqajc1R3F3LXhJOFZxeXlHMGhkc2hKNy1fc2lPdUlzdF9iV1AyTU1OZlVBVks1a1dDMXNhQ2ZFRlhFWGs0aXFFLWpoMEtfd0trVDEyUmVrR3hmX2hMSnZCT1NWdDVyMWhTUmMzSnRCLUExQlRkeFNRcFh2VVJiNUk5U00zeVBRb21teVk3VnEtMEZTbVlQOWtP?oc=5",
+     "time": "2026-12-16T17:52:48+00:00"
+    },
+    {
+     "title": "Why Bitcoin Is Down Again",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vRVlqWFNjUVc5dlZhWF9WMDZwR2JyX1Y3a3J2YWhKZTBCX0ZkNHVMODJtZ3EzcFBGVHFPZkVVVlk0NHFLQ3p3X2pzbGRiRTQyWllEOFp3MTZLak5ILUxZVDdqY2ZMLXk2UHdBLVhrUXhnelZwVUUw?oc=5",
+     "time": "2026-12-16T17:51:02+00:00"
+    },
+    {
+     "title": "Bitcoin Could Crash to $10,000 Before $1M, Analyst Warns",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUJWOVlYcW5lZWZyNVpnaHZlZUd4eWRQNURmOEx4SnVlbzVJbzVUMTZnWjBieGUycXI4ZmMwd2dfRVdTcWgwLWh4SEtTUlRfRmxsNlNuMGJBQzdEZjNnZWdjWk9Fd2syUm1pVlFWbUliYnl1Z01tbGN3clBzTmhLUEd2VlctWS0zUVYtSG9yaHB1a1c3eHY5ZUZYNHBKbFlLTHJidHd2MnZfWURWYm40TWUyNjM?oc=5",
+     "time": "2026-12-16T17:34:09+00:00"
+    },
+    {
+     "title": "Crypto News Today: Bitcoin Eyes Worst Q4, BoE Caps Stablecoins",
+     "publisher": "CoinMarketCap",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1NGt5RVhDcWFralkyTzBvNHlRTVFVMDd2MUlkVUQzZlZESDZwUFJuQ25faUk3YmJaT3NtZ0l0cGtGVmFVa0tUYldla1U2ZDdwdm9IRFZhSUQycnlWbG16UkVWN05Ud1ByaVBmSkFHSi0xeWhwVG9rdWgzMA?oc=5",
+     "time": "2026-12-16T17:28:10+00:00"
+    },
+    {
+     "title": "Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out",
+     "publisher": "Bitcoin News",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFdLb3pCMEUwdGxrbzZaZ3E0cXpTSkxBZjNic0lXNWV1UGwyVjRBUmQtNnEzSXBQU0pKRU8yWENLODJNbTh1eTV1aEU5OFBGOHpjYy11ZlYtYlBGa0psZXdWeHlRMkJFQnRmVElGQTQ0eU9zRU9xNU9pR3cxLWdVelpJVXBGMk5pU0lWYTRnbVBfdUNnSDA5YXRqNDVMS3VzRGFqbFVHdVJLZw?oc=5",
+     "time": "2026-12-16T17:23:43+00:00"
+    },
+    {
+     "title": "Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K",
+     "publisher": "Bitcoin News",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWjZkLU9LMDVadEozaWdCTXJfaDUwUlRKNmlmVmVfZ0V1X25lQmhnMUc4cFUxdHpQTUhRM1RYczQ1YnJ6LThaaVlQcXkySk5EbW1nYWFGTm0zbnNVb05hYzlQQXR3WDd0M2NhTU5TN0VQMzdpNWlmbUcyLWl3NnJXeFh4ZmhoZUhwSm5VSGU2QUVMR2RIQUo1TzF5QlJZVWNGS1FFaU12STVlZw?oc=5",
+     "time": "2026-12-16T17:20:26+00:00"
+    }
+   ],
+   "brief": "2026-12-16-BTC-USD"
+  },
+  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 387.83,
+   "price": 388.09,
    "prev_close": 391.94,
    "change_pct": -1.0,
    "trigger_change": -3.3,
@@ -553,8 +553,8 @@
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 159.36,
-    "change_pct": 0.11
+    "price": 160.13,
+    "change_pct": 0.59
    },
    "chart": {
     "ema8": 0.4,
