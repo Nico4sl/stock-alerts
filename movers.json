@@ -1,22 +1,22 @@
 {
  "date": "2026-12-16",
  "threshold": 3.0,
- "updated": "2026-12-16T17:15:23+00:00",
+ "updated": "2026-12-16T17:35:50+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 692.77,
-   "change_pct": 0.61
+   "price": 692.4,
+   "change_pct": 0.56
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 633.26,
-   "change_pct": 1.07
+   "price": 632.9,
+   "change_pct": 1.02
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.47,
-   "change_pct": -1.05
+   "price": 81.42,
+   "change_pct": -1.11
   }
  },
  "movers": [
@@ -24,21 +24,21 @@
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 200.32,
+   "price": 200.23,
    "prev_close": 190.48,
-   "change_pct": 5.2,
+   "change_pct": 5.1,
    "trigger_change": 3.0,
-   "peak_change": 5.2,
+   "peak_change": 5.3,
    "first_seen": "2026-12-16T15:08:46+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 424.19,
-    "change_pct": 3.57
+    "price": 423.61,
+    "change_pct": 3.43
    },
    "chart": {
-    "ema8": 4.0,
-    "ema21": 5.7,
+    "ema8": 3.9,
+    "ema21": 5.6,
     "sma50": 7.1,
     "sma200": 15.7,
     "momentum": true
@@ -99,23 +99,23 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 301.89,
+   "price": 301.08,
    "prev_close": 290.13,
-   "change_pct": 4.1,
+   "change_pct": 3.8,
    "trigger_change": 4.7,
    "peak_change": 5.8,
    "first_seen": "2026-12-16T14:57:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 424.19,
-    "change_pct": 3.57
+    "price": 423.61,
+    "change_pct": 3.43
    },
    "chart": {
-    "ema8": -1.5,
-    "ema21": -7.1,
-    "sma50": -18.7,
-    "sma200": -32.0,
+    "ema8": -1.7,
+    "ema21": -7.3,
+    "sma50": -18.9,
+    "sma200": -32.2,
     "momentum": false
    },
    "headlines": [
@@ -174,22 +174,22 @@
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 74.55,
+   "price": 74.49,
    "prev_close": 77.27,
-   "change_pct": -3.5,
+   "change_pct": -3.6,
    "trigger_change": -3.0,
    "peak_change": -3.8,
    "first_seen": "2026-12-16T15:39:09+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 96.93,
+    "price": 96.92,
     "change_pct": 0.34
    },
    "chart": {
     "ema8": -6.3,
     "ema21": -14.9,
-    "sma50": -32.4,
+    "sma50": -32.5,
     "sma200": -33.2,
     "momentum": false
    },
@@ -249,7 +249,7 @@
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "list": "watchlist",
-   "price": 42872.1,
+   "price": 42869.8,
    "prev_close": 44238.6,
    "change_pct": -3.1,
    "trigger_change": -3.4,
@@ -257,7 +257,7 @@
    "first_seen": "2026-12-16T15:39:09+00:00",
    "sector": null,
    "chart": {
-    "ema8": -6.8,
+    "ema8": -6.9,
     "ema21": -15.5,
     "sma50": -31.0,
     "sma200": -38.1,
@@ -316,101 +316,26 @@
    "brief": "2026-12-16-BTC-USD"
   },
   {
-   "symbol": "NBIS",
-   "name": "Nebius",
-   "list": "portfolio",
-   "price": 87.97,
-   "prev_close": 85.57,
-   "change_pct": 2.8,
-   "trigger_change": 3.2,
-   "peak_change": 3.2,
-   "first_seen": "2026-12-16T15:23:56+00:00",
-   "sector": {
-    "etf": "IGV",
-    "name": "Software",
-    "price": 96.93,
-    "change_pct": 0.34
-   },
-   "chart": {
-    "ema8": -2.2,
-    "ema21": -12.4,
-    "sma50": -34.9,
-    "sma200": -51.0,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Nebius downgraded at Baird as firm likes Digital Ocean, CoreWeave (NBIS)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnR5aUNDd0N3bVV4Nm5iUW0zRk50dTBmTmpVakdabWxlVHVpVnVzdExHTWthUktBLUY3WEhlUkFLOV9mV1Z5TVJIQ1FuVGNudVpudWtxdU1teUgta3JMbzFYZ2R6ZGJBLXYyX3VRQ2J5X0pxU04xZzN3cjhJdktIU0djUGJGYlc2MF9jSnlZQjllQzJxNzduUUVwcVQ1N0U1bVcwVw?oc=5",
-     "time": "2026-12-16T16:06:57+00:00"
-    },
-    {
-     "title": "Baird Just Cut Its Nebius Target From $200 to $110",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOEtUUWtSa2xVTENjRmktLUxuNktpVkpPcDd4T0NXVUFDUkhWdGJOSzBYT3dFSGtfNF8waF9SOGFacUNqaG5RUzFpR3NyM1hsdC1Da1lZQXphaGNXY1JQT0w2MUhhVEFCUWZFUlZqX0h6YmRIYmxJbmk0YnZCbzZsclpFbldsX01HVTFoSkp6eXVHMjVIaDZqZ1d2WWR0Z295dlpVNzhpSkNfWTVQYWZlVXF3?oc=5",
-     "time": "2026-12-16T16:05:33+00:00"
-    },
-    {
-     "title": "Nebius Group (NBIS) Secures Permits For 50 MW Spartanburg AI Data Center",
-     "publisher": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFNkZEpxRDhOZ09QNkdVemZKMUZzMjJfdXd4YlNxX3duZFBLWWtXMWxhZFFLWEFPV21zZ2Rsd2VfcmxHd01nY2JiRVFENXRPbDFBU1dqNS11ZXIzT1hnOTBzN1FrT1g3TVFJTlNaVUxDMjhPbHlUOHY5OEhacGRkdnJZT3dOSlFfQi1QVF95czFqZnRTV1hJc0oxWjF6Zw?oc=5",
-     "time": "2026-12-16T15:13:19+00:00"
-    },
-    {
-     "title": "Nebius stock: Baird cuts price target to $110 on funding risks",
-     "publisher": "Invezz",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZVhZM05yazk2cG9WdlBuY0dLRDlNOTgzaU1HQlIyLV9mZ25la251Sy1reTJfem9sNlN1c1EyT1QwQWlodGRYTmo1NlBIU2p6dlNoVjFndlJvQ0RtZkk3OUEzV01FV3ZrbnN0Y3QxTHhuQUVrWVRjeVlmc1Utd2twbE5FLUI2VDdLNjdTQnRwelJhT3FnbEJBWFhISHJPSHFudklTV09DemI?oc=5",
-     "time": "2026-12-16T14:54:21+00:00"
-    },
-    {
-     "title": "Nebius Group (NASDAQ:NBIS) Rating Lowered to Neutral at Robert W. Baird",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMV9sVzFlb1hZal9ON0w3TlktanQ0eXdFSnJtOGQ5NGxVTEF1U1V3Qk10cDMyRGdLTnNtdE84RnVvNkstcWEyVUd5d2hfZGJ5NnlrWG9ScnBnS2RnVW9NZzFTSS0xdHc0VEVlYUNFanVfWmVnMHg5X0JVTzVsUWpZSVNEOGUycUozUDFkOVhOVWhORTdHT0V4VDJ3WnZFQTFqWUNQY1FiZF9RVnpnYXV2aDI3aWJfQ3hwckZYMjlYVlI2MGRwcWVycVZn?oc=5",
-     "time": "2026-12-16T13:18:42+00:00"
-    },
-    {
-     "title": "Nebius Group (NASDAQ:NBIS) Stock Picked Up by Analysts at New Street Research",
-     "publisher": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcG5HQ2RsY3ExZjdfZG84bmE5RVgzVzljenVmLVZ4Y3VQY2ZGQm9TRlRZc0J2WGdlcTJfN0Nta25iOUgxMEs3dlhjV21oS0wwZEdsOU9aQ0hCWXp5dndyVkF4Wjg1a3hXejY4Ui12ZFZMSkdvTW1DNXo0RmZJMFEtUk53RmctS3d2cHFBeEdfVXFjQk5hVDBzTHR5Mng5TkdQc3R1V2hGWnFnZ0liY0JHVGJXeEpEMTNWTVk2UExoUlBEeFhCbzBwWEZnWFJnLXZEQVdZ?oc=5",
-     "time": "2026-12-16T12:46:40+00:00"
-    },
-    {
-     "title": "Nebius Group N.V. downgraded by Robert W. Baird with a new price target",
-     "publisher": "Quantisnow",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQVlNTE0wMjl5R195bDZDQUM3TkNDQ19mY2JlNGFSbFR4OElHNE9TWFVSR091OGl6cU0xaHMyOXRCRVpxWDM0OTlVVXBYTmw4QU03YnE2dlFMajlVOWZJU0F3SjFNM0tuMERCSTQtbjRNLUJDdUtrYUlXa1VNcVoyRl9TcHVZcXpsLXloSHJLNF9tRXVJVV9VYkFR?oc=5",
-     "time": "2026-12-16T12:29:54+00:00"
-    },
-    {
-     "title": "Nebius Stock Downgraded On Potential Funding Challenge That Could Impact 2027 Plans \u2013 Baird Slashes Price Target By 45%",
-     "publisher": "Stocktwits",
-     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcm1UOG53VHVZdVhHd2pmY0ZucEt0LUZLd2ItLTJ0US1qU2dLLVM3NFdfeWU3TjkweVdINGZjLUNPXzRpRTFZejY5QUl1S290QVMxOUhTQnBia0JPOHhmMDh6QXR3NHdJd2YwbUo4V19uVW5BS2lwQUxRQkNBX2VmRFNlY0cweTl6d1g0T0UyWFZTZXUxNk5UR1ZMTFlhR0haRDhXMHpRdkp5bkxZcU5zZXJRa3Zya09BSkNta2tIdzNFQ3hreVdvR2VCTkdIZDNnWDQ1SGZPMEhnM3k0cFBXaGF6U2xlSTExVWNzZ2hpbnRwbWtGRDdseF9iYUN3T1JqR0NGRS1kWmZaaDZH?oc=5",
-     "time": "2026-12-16T11:45:32+00:00"
-    }
-   ],
-   "brief": "2026-12-16-NBIS"
-  },
-  {
    "symbol": "AVGO",
    "name": "Broadcom",
    "list": "portfolio",
-   "price": 357.55,
+   "price": 357.21,
    "prev_close": 349.95,
-   "change_pct": 2.2,
+   "change_pct": 2.1,
    "trigger_change": 3.4,
    "peak_change": 3.4,
    "first_seen": "2026-12-16T15:23:56+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 424.19,
-    "change_pct": 3.57
+    "price": 423.61,
+    "change_pct": 3.43
    },
    "chart": {
-    "ema8": 4.9,
-    "ema21": 7.3,
-    "sma50": 7.1,
-    "sma200": -2.7,
+    "ema8": 4.8,
+    "ema21": 7.2,
+    "sma50": 7.0,
+    "sma200": -2.8,
     "momentum": true
    },
    "headlines": [
@@ -466,26 +391,101 @@
    "brief": "2026-12-16-AVGO"
   },
   {
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "list": "portfolio",
+   "price": 87.24,
+   "prev_close": 85.57,
+   "change_pct": 2.0,
+   "trigger_change": 3.2,
+   "peak_change": 3.2,
+   "first_seen": "2026-12-16T15:23:56+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 96.92,
+    "change_pct": 0.34
+   },
+   "chart": {
+    "ema8": -2.9,
+    "ema21": -13.1,
+    "sma50": -35.4,
+    "sma200": -51.4,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Nebius downgraded at Baird as firm likes Digital Ocean, CoreWeave (NBIS)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnR5aUNDd0N3bVV4Nm5iUW0zRk50dTBmTmpVakdabWxlVHVpVnVzdExHTWthUktBLUY3WEhlUkFLOV9mV1Z5TVJIQ1FuVGNudVpudWtxdU1teUgta3JMbzFYZ2R6ZGJBLXYyX3VRQ2J5X0pxU04xZzN3cjhJdktIU0djUGJGYlc2MF9jSnlZQjllQzJxNzduUUVwcVQ1N0U1bVcwVw?oc=5",
+     "time": "2026-12-16T16:06:57+00:00"
+    },
+    {
+     "title": "Baird Just Cut Its Nebius Target From $200 to $110",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOEtUUWtSa2xVTENjRmktLUxuNktpVkpPcDd4T0NXVUFDUkhWdGJOSzBYT3dFSGtfNF8waF9SOGFacUNqaG5RUzFpR3NyM1hsdC1Da1lZQXphaGNXY1JQT0w2MUhhVEFCUWZFUlZqX0h6YmRIYmxJbmk0YnZCbzZsclpFbldsX01HVTFoSkp6eXVHMjVIaDZqZ1d2WWR0Z295dlpVNzhpSkNfWTVQYWZlVXF3?oc=5",
+     "time": "2026-12-16T16:05:33+00:00"
+    },
+    {
+     "title": "Nebius Group (NBIS) Secures Permits For 50 MW Spartanburg AI Data Center",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFNkZEpxRDhOZ09QNkdVemZKMUZzMjJfdXd4YlNxX3duZFBLWWtXMWxhZFFLWEFPV21zZ2Rsd2VfcmxHd01nY2JiRVFENXRPbDFBU1dqNS11ZXIzT1hnOTBzN1FrT1g3TVFJTlNaVUxDMjhPbHlUOHY5OEhacGRkdnJZT3dOSlFfQi1QVF95czFqZnRTV1hJc0oxWjF6Zw?oc=5",
+     "time": "2026-12-16T15:13:19+00:00"
+    },
+    {
+     "title": "Nebius stock: Baird cuts price target to $110 on funding risks",
+     "publisher": "Invezz",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZVhZM05yazk2cG9WdlBuY0dLRDlNOTgzaU1HQlIyLV9mZ25la251Sy1reTJfem9sNlN1c1EyT1QwQWlodGRYTmo1NlBIU2p6dlNoVjFndlJvQ0RtZkk3OUEzV01FV3ZrbnN0Y3QxTHhuQUVrWVRjeVlmc1Utd2twbE5FLUI2VDdLNjdTQnRwelJhT3FnbEJBWFhISHJPSHFudklTV09DemI?oc=5",
+     "time": "2026-12-16T14:54:21+00:00"
+    },
+    {
+     "title": "Nebius Group (NASDAQ:NBIS) Rating Lowered to Neutral at Robert W. Baird",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMV9sVzFlb1hZal9ON0w3TlktanQ0eXdFSnJtOGQ5NGxVTEF1U1V3Qk10cDMyRGdLTnNtdE84RnVvNkstcWEyVUd5d2hfZGJ5NnlrWG9ScnBnS2RnVW9NZzFTSS0xdHc0VEVlYUNFanVfWmVnMHg5X0JVTzVsUWpZSVNEOGUycUozUDFkOVhOVWhORTdHT0V4VDJ3WnZFQTFqWUNQY1FiZF9RVnpnYXV2aDI3aWJfQ3hwckZYMjlYVlI2MGRwcWVycVZn?oc=5",
+     "time": "2026-12-16T13:18:42+00:00"
+    },
+    {
+     "title": "Nebius Group (NASDAQ:NBIS) Stock Picked Up by Analysts at New Street Research",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcG5HQ2RsY3ExZjdfZG84bmE5RVgzVzljenVmLVZ4Y3VQY2ZGQm9TRlRZc0J2WGdlcTJfN0Nta25iOUgxMEs3dlhjV21oS0wwZEdsOU9aQ0hCWXp5dndyVkF4Wjg1a3hXejY4Ui12ZFZMSkdvTW1DNXo0RmZJMFEtUk53RmctS3d2cHFBeEdfVXFjQk5hVDBzTHR5Mng5TkdQc3R1V2hGWnFnZ0liY0JHVGJXeEpEMTNWTVk2UExoUlBEeFhCbzBwWEZnWFJnLXZEQVdZ?oc=5",
+     "time": "2026-12-16T12:46:40+00:00"
+    },
+    {
+     "title": "Nebius Group N.V. downgraded by Robert W. Baird with a new price target",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQVlNTE0wMjl5R195bDZDQUM3TkNDQ19mY2JlNGFSbFR4OElHNE9TWFVSR091OGl6cU0xaHMyOXRCRVpxWDM0OTlVVXBYTmw4QU03YnE2dlFMajlVOWZJU0F3SjFNM0tuMERCSTQtbjRNLUJDdUtrYUlXa1VNcVoyRl9TcHVZcXpsLXloSHJLNF9tRXVJVV9VYkFR?oc=5",
+     "time": "2026-12-16T12:29:54+00:00"
+    },
+    {
+     "title": "Nebius Stock Downgraded On Potential Funding Challenge That Could Impact 2027 Plans \u2013 Baird Slashes Price Target By 45%",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcm1UOG53VHVZdVhHd2pmY0ZucEt0LUZLd2ItLTJ0US1qU2dLLVM3NFdfeWU3TjkweVdINGZjLUNPXzRpRTFZejY5QUl1S290QVMxOUhTQnBia0JPOHhmMDh6QXR3NHdJd2YwbUo4V19uVW5BS2lwQUxRQkNBX2VmRFNlY0cweTl6d1g0T0UyWFZTZXUxNk5UR1ZMTFlhR0haRDhXMHpRdkp5bkxZcU5zZXJRa3Zya09BSkNta2tIdzNFQ3hreVdvR2VCTkdIZDNnWDQ1SGZPMEhnM3k0cFBXaGF6U2xlSTExVWNzZ2hpbnRwbWtGRDdseF9iYUN3T1JqR0NGRS1kWmZaaDZH?oc=5",
+     "time": "2026-12-16T11:45:32+00:00"
+    }
+   ],
+   "brief": "2026-12-16-NBIS"
+  },
+  {
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 384.5,
+   "price": 385.28,
    "prev_close": 391.94,
-   "change_pct": -1.9,
+   "change_pct": -1.7,
    "trigger_change": -3.3,
    "peak_change": -3.8,
    "first_seen": "2026-12-16T15:59:49+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 159.53,
-    "change_pct": 0.21
+    "price": 159.5,
+    "change_pct": 0.19
    },
    "chart": {
-    "ema8": -0.3,
-    "ema21": 3.5,
-    "sma50": 2.7,
-    "sma200": -15.4,
+    "ema8": -0.1,
+    "ema21": 3.6,
+    "sma50": 2.9,
+    "sma200": -15.2,
     "momentum": true
    },
    "headlines": [
@@ -544,22 +544,22 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 438.75,
+   "price": 439.04,
    "prev_close": 432.54,
-   "change_pct": 1.4,
+   "change_pct": 1.5,
    "trigger_change": 4.8,
    "peak_change": 4.8,
    "first_seen": "2026-12-16T15:08:46+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 96.93,
+    "price": 96.92,
     "change_pct": 0.34
    },
    "chart": {
     "ema8": 2.0,
     "ema21": 7.7,
-    "sma50": 27.1,
+    "sma50": 27.2,
     "sma200": 8.6,
     "momentum": true
    },
