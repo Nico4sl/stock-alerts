@@ -1,12 +1,22 @@
 {
  "date": "2026-12-16",
  "threshold": 3.0,
- "updated": "2026-12-16T15:08:46+00:00",
+ "updated": "2026-12-16T15:23:56+00:00",
  "market": {
+  "SPY": {
+   "name": "S&P 500",
+   "price": 691.84,
+   "change_pct": 0.47
+  },
+  "QQQ": {
+   "name": "Nasdaq 100",
+   "price": 634.53,
+   "change_pct": 1.28
+  },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.69,
-   "change_pct": -0.77
+   "price": 81.61,
+   "change_pct": -0.87
   }
  },
  "movers": [
@@ -14,23 +24,23 @@
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 307.01,
+   "price": 306.07,
    "prev_close": 290.13,
-   "change_pct": 5.8,
+   "change_pct": 5.5,
    "trigger_change": 4.7,
    "peak_change": 5.8,
    "first_seen": "2026-12-16T14:57:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 428.44,
-    "change_pct": 4.6
+    "price": 427.37,
+    "change_pct": 4.34
    },
    "chart": {
-    "ema8": -0.2,
-    "ema21": -5.6,
-    "sma50": -17.3,
-    "sma200": -30.8,
+    "ema8": -0.4,
+    "ema21": -5.9,
+    "sma50": -17.6,
+    "sma200": -31.0,
     "momentum": false
    },
    "headlines": [
@@ -89,21 +99,23 @@
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 453.36,
+   "price": 449.06,
    "prev_close": 432.54,
-   "change_pct": 4.8,
+   "change_pct": 3.8,
    "trigger_change": 4.8,
    "peak_change": 4.8,
    "first_seen": "2026-12-16T15:08:46+00:00",
    "sector": {
     "etf": "IGV",
-    "name": "Software"
+    "name": "Software",
+    "price": 96.6,
+    "change_pct": 0.62
    },
    "chart": {
-    "ema8": 4.6,
-    "ema21": 10.9,
-    "sma50": 31.2,
-    "sma200": 12.2,
+    "ema8": 3.8,
+    "ema21": 9.9,
+    "sma50": 30.0,
+    "sma200": 11.1,
     "momentum": true
    },
    "headlines": [
@@ -159,26 +171,176 @@
    "brief": null
   },
   {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "list": "portfolio",
+   "price": 361.89,
+   "prev_close": 349.95,
+   "change_pct": 3.4,
+   "trigger_change": 3.4,
+   "peak_change": 3.4,
+   "first_seen": "2026-12-16T15:23:56+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 427.37,
+    "change_pct": 4.34
+   },
+   "chart": {
+    "ema8": 5.9,
+    "ema21": 8.4,
+    "sma50": 8.4,
+    "sma200": -1.6,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Why is Broadcom stock climbing today? By Investing.com",
+     "publisher": "Investing.com Canada",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONm1nYUJnek9zRThYaDVDbDR2bXUwSWRUcjN4Wjd6UFotSjZHa1J6SDJNZ2RXR05QS2xRc1lhUFNfajBRNmczREV6ckVsTWpMVEtSeFFOVjVjZVhWTnpLcndGaVQxWXMzb3puNW1LRWxyVWlQNG96cmd4WGpwVkZuUVAtOGRmRlQwRFU4dmZWMWM2Z3d6UTVGa01KTlFtUQ?oc=5",
+     "time": "2026-12-16T15:17:40+00:00"
+    },
+    {
+     "title": "Broadcom Inc Stock (AVGO) Moved Up by 3.07% on Dec 16: A Full Analysis",
+     "publisher": "TradingKey",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2w5TnhicFRnS3A0RkNNU1dqZVc5T3lpZ2JHU21nQ1R5dlV4SmRKOWhJT0FwRF9GanhnUURjc19rbDFZbjY4VzdsaDM3V2xibUdkVjctU2lZd19USVhPTmRpQnJLOFd5Y0s0bFNFMGUxZUhBS0FqVmZ1NU90M2g3eGgtbUdhZmM0NDRJ?oc=5",
+     "time": "2026-12-16T15:15:32+00:00"
+    },
+    {
+     "title": "Broadcom (AVGO): Position Trimmed for Sizing as Core AI Thesis Remains Intact",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSnNmaEhpakVtUXd2WVBMeXNORi0tcThnQ2JyZXI0cjMwR05MYXNCWTZod0FqV3ExeXhVSm5LVUgzMHcwWWZxc0VIamN6M2JtM1c2bE1mekdlRTRwcDJkcUlyZmRnN19qM2VYWHZVeGxhNUtEMW5PZW8tNDJvVXNVZ3lyNWc5SmZZYXVyb1lidHl3RG9WVktoLThzT2tDZnpUTGhMaw?oc=5",
+     "time": "2026-12-16T15:02:25+00:00"
+    },
+    {
+     "title": "Broadcom Has Dropped 27%, and It's Hiding in 5 of America's Most Popular Retirement ETFs",
+     "publisher": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVHdCRmRjZVl3RlM3SlFfTWNYTzl2WkFsbS1GbXRia3pvUjZwUElLb2lzSFpPOERKZmxkUWM5Q0hGODR0aHFWRTdvbXBBMk9ocThKVnd0cHF3ZGxSMWZHVVJfenFXV3QtVXRBa3NYY3NfMGxFR05xakN6SERYMU1JSGFDYjQxckFYZElTdlFUZC1xS2RyNzNFTmE1WF9CaXJXVEJWdXNDS1dqcXJnSnhLRWJERHVjbHVxQXBGWWRKdjB5b29GTVpB?oc=5",
+     "time": "2026-12-16T14:53:00+00:00"
+    },
+    {
+     "title": "Broadcom adds security features to TrueSource Data Services By Investing.com",
+     "publisher": "Investing.com UK",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYU11NGF4SjVRTUk2aXpvaDBaZ2MzX2NZbTFVbDMzeWRLQ1UtSGkxOVhzWWpYMHNRMU1tQ2pfc0hGejRBZW40ei13YzBRd2xSa3VYdGFaTXdUcGsybWVDd0R2N2FzWWxOZHNfV2x0NlU1SFBsTTdNcTdHaEFLSk8tZUM1SVF2Qkt1aEx0aXBtLTZsSEJxWVlKLUpLU3V0Qkp2N3N5Ul9vcWpkZlYyLWZhZnEwMTN3YkRpcUE2TA?oc=5",
+     "time": "2026-12-16T14:06:00+00:00"
+    },
+    {
+     "title": "Broadcom Unveils TrueSource Database Security Tools",
+     "publisher": "StockTitan",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPckRVNW80cmxxZjA5WmRqSHpLOUZGUy1QY2Rsa2hWbHRqVlBlWlk5NEtac1JRSzhvWXZOUjM0b2NScWdOdmVUbDZReGxtNU1lZk1ZVU9XcFl0dGp3WFdkXzNqeDRReFJHY1lXTkYxRTQxbVBzRlQwWTdJR1NKUFA3eWZMUGV5TUJ3TkltUHp1TWt2Z1ZXNy1zTDMzem9CUXVNV0ZPS1VyRUxjVFpxNG1OY3RwVllWd2tQZlFmVmx6dnU?oc=5",
+     "time": "2026-12-16T14:00:00+00:00"
+    },
+    {
+     "title": "Is Broadcom (NASDAQ:AVGO) Holding Near USD 350 as Chip Stocks Whipsaw Ahead of Key Data?",
+     "publisher": "kalkine.ca",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ1QyQ0F4SEotNUNfZGFxN3l6Nk14Vkx3b25DVFRhWF81QS12SUZYVnBHMzg4ck9sbkpVRTdwZFFTRUxRRC0zY1JMdUpwU29MWUF6c2tLdkZ1TVFJeF9NM3VLV3hwZkxpeS1jbFNjbm5NV2N0dTUyXzQ1aHpHazhXWDY3cV8xM2dwdDBBUzJvRGhpS1NnZUxuRmE2N1llR29Wd2dOZXdIRkFLenBoeGQ5SnZoa183dVlQd0x3?oc=5",
+     "time": "2026-12-16T13:34:01+00:00"
+    },
+    {
+     "title": "Broadcom Inc. (AVGO) is Attracting Investor Attention: Here is What You Should Know",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGkteTVuMW52aWxJZjNsaHBaeXlRRUQ4SW5IX3lrMVJLWHQ2OUdYMUJndnoteVNtSkdvSExOZXVCQWJ6WHpfQW1EZkUtLXVLQnM2bmdmV1oxbzByZUsyWUpyaVpQLTNjN19uZ0thMlB0M0NfYmJnUjhuYXNtU1VqMWtwbWdJb3ZlYXYxaUR0aGs4RXViTXNjREhqTmVvVjJsWVNUYQ?oc=5",
+     "time": "2026-12-16T13:00:05+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
+   "symbol": "NBIS",
+   "name": "Nebius",
+   "list": "portfolio",
+   "price": 88.33,
+   "prev_close": 85.57,
+   "change_pct": 3.2,
+   "trigger_change": 3.2,
+   "peak_change": 3.2,
+   "first_seen": "2026-12-16T15:23:56+00:00",
+   "sector": {
+    "etf": "IGV",
+    "name": "Software",
+    "price": 96.6,
+    "change_pct": 0.62
+   },
+   "chart": {
+    "ema8": -1.9,
+    "ema21": -12.1,
+    "sma50": -34.6,
+    "sma200": -50.8,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Nebius stock: Baird cuts price target to $110 on funding risks",
+     "publisher": "Invezz",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVhnTGJXdWE1RjNlMVNodkIwWlV1STdZVFJzV2hrQW9JS1VmOVFOY0JOX0NWWkR3elZQaF9nQTdkc2xyblU2S0xfZzVva0pXM2FqbnFKM0FVbHh2NFFncW5CeWtkZ2xUOGJyZzROeTJJeFFabzMzQWZzdWl5R0NIT09NTUdtSHVycktoOFU1QXpaSFpxSERMb0JGSDJIX2pnZjgtNy1mdXU?oc=5",
+     "time": "2026-12-16T14:40:16+00:00"
+    },
+    {
+     "title": "Nebius Group (NASDAQ:NBIS) Rating Lowered to Neutral at Robert W. Baird",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMV9sVzFlb1hZal9ON0w3TlktanQ0eXdFSnJtOGQ5NGxVTEF1U1V3Qk10cDMyRGdLTnNtdE84RnVvNkstcWEyVUd5d2hfZGJ5NnlrWG9ScnBnS2RnVW9NZzFTSS0xdHc0VEVlYUNFanVfWmVnMHg5X0JVTzVsUWpZSVNEOGUycUozUDFkOVhOVWhORTdHT0V4VDJ3WnZFQTFqWUNQY1FiZF9RVnpnYXV2aDI3aWJfQ3hwckZYMjlYVlI2MGRwcWVycVZn?oc=5",
+     "time": "2026-12-16T13:18:42+00:00"
+    },
+    {
+     "title": "Nebius Group (NASDAQ:NBIS) Stock Picked Up by Analysts at New Street Research",
+     "publisher": "MarketBeat",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcG5HQ2RsY3ExZjdfZG84bmE5RVgzVzljenVmLVZ4Y3VQY2ZGQm9TRlRZc0J2WGdlcTJfN0Nta25iOUgxMEs3dlhjV21oS0wwZEdsOU9aQ0hCWXp5dndyVkF4Wjg1a3hXejY4Ui12ZFZMSkdvTW1DNXo0RmZJMFEtUk53RmctS3d2cHFBeEdfVXFjQk5hVDBzTHR5Mng5TkdQc3R1V2hGWnFnZ0liY0JHVGJXeEpEMTNWTVk2UExoUlBEeFhCbzBwWEZnWFJnLXZEQVdZ?oc=5",
+     "time": "2026-12-16T12:46:40+00:00"
+    },
+    {
+     "title": "Nebius Group N.V. downgraded by Robert W. Baird with a new price target",
+     "publisher": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQVlNTE0wMjl5R195bDZDQUM3TkNDQ19mY2JlNGFSbFR4OElHNE9TWFVSR091OGl6cU0xaHMyOXRCRVpxWDM0OTlVVXBYTmw4QU03YnE2dlFMajlVOWZJU0F3SjFNM0tuMERCSTQtbjRNLUJDdUtrYUlXa1VNcVoyRl9TcHVZcXpsLXloSHJLNF9tRXVJVV9VYkFR?oc=5",
+     "time": "2026-12-16T12:29:54+00:00"
+    },
+    {
+     "title": "Nebius Stock Downgraded On Potential Funding Challenge That Could Impact 2027 Plans \u2013 Baird Slashes Price Target By 45%",
+     "publisher": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcm1UOG53VHVZdVhHd2pmY0ZucEt0LUZLd2ItLTJ0US1qU2dLLVM3NFdfeWU3TjkweVdINGZjLUNPXzRpRTFZejY5QUl1S290QVMxOUhTQnBia0JPOHhmMDh6QXR3NHdJd2YwbUo4V19uVW5BS2lwQUxRQkNBX2VmRFNlY0cweTl6d1g0T0UyWFZTZXUxNk5UR1ZMTFlhR0haRDhXMHpRdkp5bkxZcU5zZXJRa3Zya09BSkNta2tIdzNFQ3hreVdvR2VCTkdIZDNnWDQ1SGZPMEhnM3k0cFBXaGF6U2xlSTExVWNzZ2hpbnRwbWtGRDdseF9iYUN3T1JqR0NGRS1kWmZaaDZH?oc=5",
+     "time": "2026-12-16T11:45:32+00:00"
+    },
+    {
+     "title": "$NEBIUS (NBIS.US)$ Today is 17Dec. Today, anticipating that today, those who are going to buy the dip and buy the \"bull\" are going to die on the \"4th horizontal bull trap\", more than yesterday!",
+     "publisher": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdzczUmJuZVREdU9qcHg5aWVfb3JqWEt6dEU0Z0N2SnpKRW1vUU1FMlJzN002azdtUWFKUVhZZ0szdzl5dXNRNlFNV1BTQzh5V0JKemR3M0piRTd6ZF8zUVhZOHBTYXpBY0NRTVl4YV8tY1RnUk5pelVJVVJZMUV3TFFlVVdwdVhMTkt4ZHVlYV9Xc2ZHR3VmNE92OURVcVhtTXhCSUh3ZHNNT0ZudENLb3QzVQ?oc=5",
+     "time": "2026-12-16T04:04:32+00:00"
+    },
+    {
+     "title": "Nasdaq Composite Stock in Focus: Nebius (NASDAQ:NBIS) Pairs With Cloudflare to Widen Its AI Cloud",
+     "publisher": "Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT0RjQTVBMUdYTFdyVDR3ZHZOSGZuT1VmbXRjMkZ3bG9pVjQ1cXM5Z2hYX2IzSDVEb2ZBbnB5TkNZV2RmcHg5cE01dnR6c2xHbmR1SExJUENjbEZGWDRWNjR1M1U5LTJnTnpaVXhqUW43UkVGQXZ2QXh5UWJFVmhnNEs1cjFyeHVudk04MHVwSmpITUl4ZF9PNWE5TGtzUzUzUkxlTkxuYnpISW96LWc0VHprNzNKVUZtdFZZaVJtVjNXZlhROHZ3cDlMdjdPR29USG5uN0daUk5rT25GMHctcWVQWlU4aTQ?oc=5",
+     "time": "2026-12-16T03:41:00+00:00"
+    },
+    {
+     "title": "Did Cloudflare Partnership Just Shift Nebius Group (NBIS) Investment Narrative?",
+     "publisher": "Simply Wall St",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHBFamc2c0hsQU9Ec3RtdlpIQTNqOXJkRVpsUlZ0aVJSNTJ6akhUbUpRWExkc0ZOZFduTm81Nm03dUpOMzYwSDVhdW05WW9CRU9TYlZXWFlmTURSeUJjOWxpTUQzSUpiMHpDYWlmemlvWjNFRHRETWxlVFpJSVgtRzcxYmhYT1lIQWstRjZ3WWdJVTlaeURtSmFVT3ZIZFo5Znoxd21MZUt4OUlITlREV0FidWt6Z2kxQzJQUWtMVVU3V3dWWEtrSGdQTdIB0AFBVV95cUxNU29hWkR3UnhpY280OGJlU2tpTVJQMTNNbHZQQ3pqSUNCUWdNUmxtT1plQ25pdTNJQmtDbnJQMWVHcDE5X3IwUHRKMGE3MjJmOGtqWVoyQnFpMnhlTE44S0lWQ2swUXdTejA1UHUtWXZiYXZIUG9tODNpUHNsSVRVWkhIQlF5LXpVb085ZVo3UzBTaVYyODFKODU5UXYtOERfeHpVaWZ3N0wxNHFJckdNVVJLMms3M0YzSHBUalZ5cmV1dW9oSW9SSWtBWHhLX0dv?oc=5",
+     "time": "2026-12-16T03:13:50+00:00"
+    }
+   ],
+   "brief": null
+  },
+  {
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 196.24,
+   "price": 195.69,
    "prev_close": 190.48,
-   "change_pct": 3.0,
+   "change_pct": 2.7,
    "trigger_change": 3.0,
-   "peak_change": 3.0,
+   "peak_change": 3.3,
    "first_seen": "2026-12-16T15:08:46+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 428.44,
-    "change_pct": 4.6
+    "price": 427.37,
+    "change_pct": 4.34
    },
    "chart": {
-    "ema8": 2.3,
-    "ema21": 3.7,
-    "sma50": 5.0,
-    "sma200": 13.4,
+    "ema8": 2.1,
+    "ema21": 3.4,
+    "sma50": 4.7,
+    "sma200": 13.1,
     "momentum": true
    },
    "headlines": [
