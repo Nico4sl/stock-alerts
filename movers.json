@@ -1,22 +1,22 @@
 {
  "date": "2026-12-16",
  "threshold": 3.0,
- "updated": "2026-12-16T17:56:13+00:00",
+ "updated": "2026-12-16T18:01:23+00:00",
  "market": {
   "SPY": {
    "name": "S&P 500",
-   "price": 693.61,
-   "change_pct": 0.73
+   "price": 692.72,
+   "change_pct": 0.6
   },
   "QQQ": {
    "name": "Nasdaq 100",
-   "price": 634.04,
-   "change_pct": 1.2
+   "price": 633.26,
+   "change_pct": 1.07
   },
   "TLT": {
    "name": "Long Treasuries",
-   "price": 81.42,
-   "change_pct": -1.11
+   "price": 81.52,
+   "change_pct": -0.99
   }
  },
  "movers": [
@@ -24,23 +24,23 @@
    "symbol": "ANET",
    "name": "Arista Networks",
    "list": "portfolio",
-   "price": 200.0,
+   "price": 199.53,
    "prev_close": 190.48,
-   "change_pct": 5.0,
+   "change_pct": 4.8,
    "trigger_change": 3.0,
    "peak_change": 5.3,
    "first_seen": "2026-12-16T15:08:46+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 424.49,
-    "change_pct": 3.64
+    "price": 423.99,
+    "change_pct": 3.52
    },
    "chart": {
-    "ema8": 3.8,
-    "ema21": 5.5,
-    "sma50": 7.0,
-    "sma200": 15.6,
+    "ema8": 3.7,
+    "ema21": 5.3,
+    "sma50": 6.7,
+    "sma200": 15.3,
     "momentum": true
    },
    "headlines": [
@@ -96,26 +96,96 @@
    "brief": "2026-12-16-ANET"
   },
   {
+   "symbol": "BTC-USD",
+   "name": "Bitcoin",
+   "list": "watchlist",
+   "price": 42615.1,
+   "prev_close": 44238.6,
+   "change_pct": -3.7,
+   "trigger_change": -3.4,
+   "peak_change": -3.8,
+   "first_seen": "2026-12-16T15:39:09+00:00",
+   "sector": null,
+   "chart": {
+    "ema8": -7.3,
+    "ema21": -15.9,
+    "sma50": -31.5,
+    "sma200": -38.5,
+    "momentum": false
+   },
+   "headlines": [
+    {
+     "title": "Bitcoin Double Bottom Points to $61,400 if $40,000 Holds: Bitrue",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV0s0YUlXTkppRlZObmYyTlNjcjJlQ2FyVFVvaGZmR2xsN0dYMEl2bzBhU3ZwNmVUVWlVNDcycjU4Y3JobUJRUGtJVi1fX1M3NEU2X1RZZTg4Wi1BT0dwaXhZV3cyZThXUnZwR1FtNXpJWEpLYTltVncyRkNhT01VZzlCWGd6U1ZKY2JQa3psSVRpeDdIbG5DNWlUVEtzYnRnZjRKR1AzeFFKSlBEYU4zaHRHUWRhTGp4UFhTaGpB?oc=5",
+     "time": "2026-12-16T18:00:07+00:00"
+    },
+    {
+     "title": "Bitcoin Could Bottom at $40K, $30K in Worst Case \u2014 CryptoQuant CEO",
+     "publisher": "CoinMarketCap",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0JLdmhXQVdhbVlnblVCUDFqQzVxczNiWXFYTzROYUlCdnJ5Ml9jOWJlcDFXN2FuOGZ4WHZNeW5YVjZpeFNuMjJqVkIxdXZJWXlSdG5NcG1wUEp4Mi1pSURnNFJMSWR6TUh5elhFVWJ2ZGZmNEtEbVNVNlBaOGcwRkM5V3VFV1drRk1tanE2dU5DNDBDNlE?oc=5",
+     "time": "2026-12-16T18:00:00+00:00"
+    },
+    {
+     "title": "$2.1B in Bitcoin Leaves Exchanges in Biggest Weekly Exodus in a Year",
+     "publisher": "Bitcoin News",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSklaUXVrakFUMkQ4MnRodVBTbHlqajc1R3F3LXhJOFZxeXlHMGhkc2hKNy1fc2lPdUlzdF9iV1AyTU1OZlVBVks1a1dDMXNhQ2ZFRlhFWGs0aXFFLWpoMEtfd0trVDEyUmVrR3hmX2hMSnZCT1NWdDVyMWhTUmMzSnRCLUExQlRkeFNRcFh2VVJiNUk5U00zeVBRb21teVk3VnEtMEZTbVlQOWtP?oc=5",
+     "time": "2026-12-16T17:52:48+00:00"
+    },
+    {
+     "title": "Why Bitcoin Is Down Again",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vRVlqWFNjUVc5dlZhWF9WMDZwR2JyX1Y3a3J2YWhKZTBCX0ZkNHVMODJtZ3EzcFBGVHFPZkVVVlk0NHFLQ3p3X2pzbGRiRTQyWllEOFp3MTZLak5ILUxZVDdqY2ZMLXk2UHdBLVhrUXhnelZwVUUw?oc=5",
+     "time": "2026-12-16T17:51:02+00:00"
+    },
+    {
+     "title": "Bitcoin Could Crash to $10,000 Before $1M, Analyst Warns",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUJWOVlYcW5lZWZyNVpnaHZlZUd4eWRQNURmOEx4SnVlbzVJbzVUMTZnWjBieGUycXI4ZmMwd2dfRVdTcWgwLWh4SEtTUlRfRmxsNlNuMGJBQzdEZjNnZWdjWk9Fd2syUm1pVlFWbUliYnl1Z01tbGN3clBzTmhLUEd2VlctWS0zUVYtSG9yaHB1a1c3eHY5ZUZYNHBKbFlLTHJidHd2MnZfWURWYm40TWUyNjM?oc=5",
+     "time": "2026-12-16T17:34:09+00:00"
+    },
+    {
+     "title": "Crypto News Today: Bitcoin Eyes Worst Q4, BoE Caps Stablecoins",
+     "publisher": "CoinMarketCap",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1NGt5RVhDcWFralkyTzBvNHlRTVFVMDd2MUlkVUQzZlZESDZwUFJuQ25faUk3YmJaT3NtZ0l0cGtGVmFVa0tUYldla1U2ZDdwdm9IRFZhSUQycnlWbG16UkVWN05Ud1ByaVBmSkFHSi0xeWhwVG9rdWgzMA?oc=5",
+     "time": "2026-12-16T17:28:10+00:00"
+    },
+    {
+     "title": "Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out",
+     "publisher": "Bitcoin News",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFdLb3pCMEUwdGxrbzZaZ3E0cXpTSkxBZjNic0lXNWV1UGwyVjRBUmQtNnEzSXBQU0pKRU8yWENLODJNbTh1eTV1aEU5OFBGOHpjYy11ZlYtYlBGa0psZXdWeHlRMkJFQnRmVElGQTQ0eU9zRU9xNU9pR3cxLWdVelpJVXBGMk5pU0lWYTRnbVBfdUNnSDA5YXRqNDVMS3VzRGFqbFVHdVJLZw?oc=5",
+     "time": "2026-12-16T17:23:43+00:00"
+    },
+    {
+     "title": "Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K",
+     "publisher": "Bitcoin News",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWjZkLU9LMDVadEozaWdCTXJfaDUwUlRKNmlmVmVfZ0V1X25lQmhnMUc4cFUxdHpQTUhRM1RYczQ1YnJ6LThaaVlQcXkySk5EbW1nYWFGTm0zbnNVb05hYzlQQXR3WDd0M2NhTU5TN0VQMzdpNWlmbUcyLWl3NnJXeFh4ZmhoZUhwSm5VSGU2QUVMR2RIQUo1TzF5QlJZVWNGS1FFaU12STVlZw?oc=5",
+     "time": "2026-12-16T17:20:26+00:00"
+    }
+   ],
+   "brief": "2026-12-16-BTC-USD"
+  },
+  {
    "symbol": "AMAT",
    "name": "Applied Materials",
    "list": "portfolio",
-   "price": 301.41,
+   "price": 300.64,
    "prev_close": 290.13,
-   "change_pct": 3.9,
+   "change_pct": 3.6,
    "trigger_change": 4.7,
    "peak_change": 5.8,
    "first_seen": "2026-12-16T14:57:30+00:00",
    "sector": {
     "etf": "SMH",
     "name": "Semiconductors",
-    "price": 424.49,
-    "change_pct": 3.64
+    "price": 423.99,
+    "change_pct": 3.52
    },
    "chart": {
-    "ema8": -1.6,
-    "ema21": -7.2,
-    "sma50": -18.8,
-    "sma200": -32.1,
+    "ema8": -1.8,
+    "ema21": -7.4,
+    "sma50": -19.0,
+    "sma200": -32.3,
     "momentum": false
    },
    "headlines": [
@@ -126,16 +196,16 @@
      "time": "2026-12-16T16:15:26+00:00"
     },
     {
+     "title": "Applied Materials Has Tumbled Since June: Why Bank of America Still Sees 28% Upside",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU3lLQXpxcVp3bkxnaXpQTHlGZzBTYnJ1NE5HYTkyQzlJY084NzZXVkowUGZYTnU5TDBNZ2FqdmJQVmg1Nk5fazM4Zk9zQmlfS1JJZ3hYQ2Q2NmJ6RFJ6S0tQazdlM0RvcGZWeFZ5QnlXQk93amJqRkJIXzRSSDcwaTdZdndHV1h2ZVUycDYzMWV1Z0F2U3VuTXJHWQ?oc=5",
+     "time": "2026-12-16T15:45:00+00:00"
+    },
+    {
      "title": "Applied Materials Shares Rise 5.27% on New York Stock Exchange",
      "publisher": "\uc7ac\uacbd\uc77c\ubcf4",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxOUJpT1pzUXdwQVprTGtoXzUwNjhDTXNPVXdtbzVRSTdNQllnWjUtV3lNT3A2c2dWZDI1cU5uVmlDdTlQS2Fnb29ZR0thMzBiaWFkWEs4aGVhcExSVVZOZlVR?oc=5",
      "time": "2026-12-16T15:23:00+00:00"
-    },
-    {
-     "title": "Applied Materials Has Tumbled Since June: Why Bank of America Still Sees 28% Upside",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ0RsYjVRRXQ1S2U5UWowSklQT1ZPU0JMNjlHeGpLdnp3WnZLNVpFRjNJb0VtWm03dE1vU0tEYk5nTDNCTWtTSnZ5SW5FT1FuZXhueVBOTWFsQjJpY3lxRlh2ZkxScm90YVdzZkdpM09Ub2JiOTVRQzBfazloNVlLZExWQmVlQ2JnQXlOYzBkRnUtNWo4OTJrbzVleS01azFUSUlUS01RYUtmYjl0SWJPYzVMWEI5T2N1MF9lWXBHeWQ?oc=5",
-     "time": "2026-12-16T14:36:00+00:00"
     },
     {
      "title": "Applied Materials price target lowered to $425 from $550 at Cantor Fitzgerald",
@@ -171,99 +241,35 @@
    "brief": "2026-12-16-AMAT"
   },
   {
-   "symbol": "BTC-USD",
-   "name": "Bitcoin",
-   "list": "watchlist",
-   "price": 42685.8,
-   "prev_close": 44238.6,
-   "change_pct": -3.5,
-   "trigger_change": -3.4,
-   "peak_change": -3.8,
-   "first_seen": "2026-12-16T15:39:09+00:00",
-   "sector": null,
-   "chart": {
-    "ema8": -7.2,
-    "ema21": -15.8,
-    "sma50": -31.3,
-    "sma200": -38.4,
-    "momentum": false
-   },
-   "headlines": [
-    {
-     "title": "Bitcoin slides to December lows as ETF outflows pile up",
-     "publisher": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QNWRhTnhLdXZuN2FNaEU5bDYyZjNObExGZHk4SmxpNFRSMHBiX2EzYkJKQ1UyVjd1X2RaMUNJdFpINVpMcWlfTHh1X1BHRGtydVNJRDYxUmZnTW8?oc=5",
-     "time": "2026-12-16T16:53:55+00:00"
-    },
-    {
-     "title": "Glassnode says Bitcoin loss-selling has lasted eight months, shorter than past bear markets",
-     "publisher": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JVEQ3dUR0c2JrTEc0UU40Uy1UVmY3c3dreHRnd3loa1Y0S2hReEczUV9MaDBqTFdvTGRJMXFGTmhWVEJEX3VpUTA1bU5DOE1QOUVuVGhSM20?oc=5",
-     "time": "2026-12-16T16:53:54+00:00"
-    },
-    {
-     "title": "Bitcoin falls below realized price, and CryptoQuant data shows past bear lows sat 24% to 42% lower",
-     "publisher": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmVDFRQ2VFazVhclBjcmV5eDR4XzVQUWdpeGFuSXFfd1lRX3lsbHJTdzYxSnlMNlBwVEVUSGhIN1ZIblJZUTN4REI1M1RTU1FCQ0l6N0hHRDI?oc=5",
-     "time": "2026-12-16T16:53:52+00:00"
-    },
-    {
-     "title": "AI-Built Paper Claims New Method for Bitcoin\u2019s Elliptic Curve Keys, Author Sees No Practical Threat",
-     "publisher": "Bitcoin Magazine",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoZlk4aTVQQ256NDk2djlNYmlkM0tFS1lXZzFOX2NWa1NMU1pBM204VldzWEg0Ump4OC1MVml2cUN3R3VHQWZEN0xhd2RCcWFPZUwxS2JLekVrWUVxcm5vcUttR1VaTlJsTmlfc1BjNWQ3VW1DQ0Z4R0FwajNidw?oc=5",
-     "time": "2026-12-16T16:44:54+00:00"
-    },
-    {
-     "title": "New CEO Ryan Cohen Sold GameStop's Bitcoin, What Now?",
-     "publisher": "Business Chief",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNEM2a0J3SER6Q0xhMHA2M1IwZG9nZUdwVWRRb0loOW5KMFh0N0hPRHJYY3Nud2dLRFdkVlJxTmFFVHQzSlk0YUstSWNCaHBfNmF0V0J3RmJWZUlMTEsyOWhGNTBabVFTUWx3TXNuVVpMYlUycVpZN1NBNXB5Y2g4eTh4OG9YcjRpRURmbHlR?oc=5",
-     "time": "2026-12-16T16:40:13+00:00"
-    },
-    {
-     "title": "Bitcoin hovers above $42,000 as Fed rate hikes and AI jitters hit crypto",
-     "publisher": "Yahoo Finance Singapore",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbEhtV3pCaFQ5ZGNpYjFNX0tCRVE1N0ctZ2pOcHIyVy1XNU5ZSnp6azU2T1g0LTNxUzgwZjRUa2dxMmNJcDg1TFdFX2pBeDluMEdpSVQ5UmlvZ0ZOMk9iRVg0eGdTanhPUmhZdFdZWERqM0JnaHZmUjZ0NmwwVzlXU3RkMkNSZw?oc=5",
-     "time": "2026-12-16T16:38:40+00:00"
-    },
-    {
-     "title": "$2.1B in Bitcoin Leaves Exchanges in Biggest Weekly Exodus in a Year",
-     "publisher": "Bitcoin News",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSklaUXVrakFUMkQ4MnRodVBTbHlqajc1R3F3LXhJOFZxeXlHMGhkc2hKNy1fc2lPdUlzdF9iV1AyTU1OZlVBVks1a1dDMXNhQ2ZFRlhFWGs0aXFFLWpoMEtfd0trVDEyUmVrR3hmX2hMSnZCT1NWdDVyMWhTUmMzSnRCLUExQlRkeFNRcFh2VVJiNUk5U00zeVBRb21teVk3VnEtMEZTbVlQOWtP?oc=5",
-     "time": "2026-12-16T16:36:39+00:00"
-    },
-    {
-     "title": "Strategy Stock Sinks as Bitcoin Sell-Off Continues",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU09DMTVDajRoX0RpbFFSa3JIRW5IS21VbmFEbk5tQ1k1blZoM3k0LUNZTm9CdndoanluNGRqc1RlUkZmXzVEaTl0RXdLNnFfVWg3T1ZRRzNEbkJuZzVOaW9ONXBKeFR5VkxOQjNORVl1NmJ3VTMzZE5DOEJ4TnFwTklPay1VR0ZFak9RM2prWmV2a0YwckIweWFDYnNvZXlzanNRY3NNTmVDM3lHYmNadQ?oc=5",
-     "time": "2026-12-16T16:34:33+00:00"
-    }
-   ],
-   "brief": "2026-12-16-BTC-USD"
-  },
-  {
    "symbol": "NOW",
    "name": "ServiceNow",
    "list": "portfolio",
-   "price": 74.7,
+   "price": 74.65,
    "prev_close": 77.27,
-   "change_pct": -3.3,
+   "change_pct": -3.4,
    "trigger_change": -3.0,
    "peak_change": -3.8,
    "first_seen": "2026-12-16T15:39:09+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 97.07,
-    "change_pct": 0.49
+    "price": 96.98,
+    "change_pct": 0.4
    },
    "chart": {
-    "ema8": -6.1,
+    "ema8": -6.2,
     "ema21": -14.7,
     "sma50": -32.3,
-    "sma200": -33.0,
+    "sma200": -33.1,
     "momentum": false
    },
    "headlines": [
+    {
+     "title": "Will ServiceNow stock avoid deeper losses amid sustained seller pressure and exhaustion signals?",
+     "publisher": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmdpSlFydlY3Qk9PNklsZ1FabWprN2kxMkdNcTNNTUhRS1NtZ2xCSUJHNm1QUlhFcmRqZmdMMlBoclRsMlRWVW5aa1dtbHl1ZVZJNDhnOC15QndhdTZyWnBDYmJuUzQwaXVVcDFXYkplYllhLU1LNmoyNENVakp1MWRNWmw0U2ZGbWg4SGxycWFhZEdWUGQ4?oc=5",
+     "time": "2026-12-16T17:49:49+00:00"
+    },
     {
      "title": "ServiceNow Slides As Fresh Target Cut Adds to Ongoing Growth Concerns",
      "publisher": "Quiver Quantitative",
@@ -283,6 +289,12 @@
      "time": "2026-12-16T15:08:27+00:00"
     },
     {
+     "title": "ServiceNow (NYSE:NOW) Delivers Strong Growth As Coverage Remains Favorable",
+     "publisher": "Kalkine Media",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ2lTa3hrZ3VXeWJGNEJITmpjWUcwMG9UaVU5Y1BQV2dCNTNWQWJTa3pTVk9URHlfeGh0Nk5BcE9NTVdRbTNrbjJSaUk1UzlaX0VYYzlmMzFoV3JNUF84VWZPbExVczE2cXp0RHRrMkh5TF9scVdRZW56Wk9SbE1MczFNWTdKcGNZU1hmVkoyNkpUMkRqRDFycUlDTThKRnppYjdDRzZOMDRDMWs2WlY0U3pqdnVyTmw5?oc=5",
+     "time": "2026-12-16T14:37:00+00:00"
+    },
+    {
      "title": "ServiceNow partners with BT to deliver its AI platform through sovereign cloud in UK",
      "publisher": "Seeking Alpha",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNXlJaDFiSWp2ZFJaOWN5Qld2UFZtNTFSMWdWNGh1QUxoaUVRam9JeU52bEJOWVdOaU53TFNBbmczVF82MTB6WXUtVTZaOXJCVERVWG5aSmdTR3daQ21QVlllYVZoUFo0YlFObm1oRmhLVEpzdkNVek1uR3RXU3FEQnd3Y3hMWHpQRzgtNmNDakZZc01OZV9jSlpLakdFUnFUbmRXeFkwbzRhV0lqbG5YQlRwd3hnRjB4aDdPQ1ZWaw?oc=5",
@@ -299,102 +311,15 @@
      "publisher": "MarketBeat",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM2NwX3ZvN0tmZkZaMXZTWmotV2duVDJ6eldKaUhNd2RfZWhxZ3pWcnU3aTFfWFA1UFZ4dmU5SEZ5QXlXMG93MERoM3RKc1ZFTEF0RzlocERSaXAzblA5dUJHRHA2RW1sMDdGU3pZanBpN05EVC11clBUcDdCUmVCbEJ0cGZHUldYYmJEY3JDVnQ4RF8zM2N5dDBpcnc5dHZ2MlBqMVRHQ0t4QXRFTldNTHNuU2pJR0lQNVMzTA?oc=5",
      "time": "2026-12-16T12:14:48+00:00"
-    },
-    {
-     "title": "Baird Cut Its ServiceNow Target to $120. It Still Sees 56% Upside",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNDVkZWZ0UWpVWlg4dmtqTFhWV0FzNkY2ck9oTnhQTnQ4N3ZHM3Frdi1aRXNtZXpsSVZ6V2daa000bVBpQmQ3MXdKRndGazNXNHhkMHFXSWVEZXo1NFQ5UXAyQmYwUmN1TEQ1eWNvdGxYa3puczQ5VFNFVWZfb2p6N0R0ZDE1U1U1QzFELUFlS0loSG8xTmVhUDNYLWlvd205azVF?oc=5",
-     "time": "2026-12-16T11:51:44+00:00"
-    },
-    {
-     "title": "ServiceNow\u2019s AI ACV Started \u201cat a Billion\u201d This Year and Is Headed for $1.7 Billion. Time to Buy?",
-     "publisher": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbFBBS2FrelVQbF9IRS0tdnpUYkVMbzRUZkRfdWVGWmppQlBQdno4WFE5b1RMU29scnYzZVN3Wnl0UU1GTHVQckFXTkdIOG1NZjZCbjJoSjJSeFJic0kxQ2t5MEZINnhETXVvMWR2LVlsVnc2c3JwLTlSbHVQSjY2alBId1NlaWdad2NYYXRFVTB1SFdvc0V2OF9nSktXSWhlU2RYb3hLekhJQkdBdmJ3Z2ltRm9ya09P?oc=5",
-     "time": "2026-12-16T11:48:45+00:00"
     }
    ],
    "brief": "2026-12-16-NOW"
   },
   {
-   "symbol": "AVGO",
-   "name": "Broadcom",
-   "list": "portfolio",
-   "price": 358.52,
-   "prev_close": 349.95,
-   "change_pct": 2.4,
-   "trigger_change": 3.4,
-   "peak_change": 3.4,
-   "first_seen": "2026-12-16T15:23:56+00:00",
-   "sector": {
-    "etf": "SMH",
-    "name": "Semiconductors",
-    "price": 424.49,
-    "change_pct": 3.64
-   },
-   "chart": {
-    "ema8": 5.1,
-    "ema21": 7.5,
-    "sma50": 7.4,
-    "sma200": -2.5,
-    "momentum": true
-   },
-   "headlines": [
-    {
-     "title": "BofA names five semiconductor stocks it expects...",
-     "publisher": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZzVxMVV0OEVzbnMtWXJDbVRwb1UwMVJ0emtrb1kwZ3Z0dWdSTEQwdF9sY2lhRjMzc2M5S3NjLWxRNnFTNjBvcDhKQ28wRHJVa3dLbzBBRDMycl9LOGhDZHhwV2JodEh1T3Q4MVlXa2RKV0h2R3Z4ZmI3YmlWU2ZjYlFKdl9kdFk?oc=5",
-     "time": "2026-12-16T16:27:47+00:00"
-    },
-    {
-     "title": "Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders",
-     "publisher": "The Motley Fool",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWS1IdVUwaExTbUNmdEJwZkVZWkFhZnBRNGJ4T1hXR3hYSWRZR0g5Smc0MVdFb0pzX05VbkVFM256M0tNZkk5Nk5fX09CMHpOUlY5Si1CRDVEeXBtQ1N5MVlDUzBMYk9KUFJaZHFYWWM0aWFKc3lOSm03M1QwQ2FsTzVlMmNVVE9adkI3R3NYSE5yNzktcmg1UXJRUU1xREo2bm5yaVpubFVNaTVDS0xCd29mUG81SVFK?oc=5",
-     "time": "2026-12-16T16:22:01+00:00"
-    },
-    {
-     "title": "Broadcom stock extends higher as buyers dominate intraday price action",
-     "publisher": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRDdSRXB6UEpwUEtjTmNuclcxS1BBUmJaMllGMjFnWWwxMXFjOExXZ2ZKcmlVSndLYmh6MEhoVW8tSTJKeE5tZzMzUFdaeFdRRlRldWU3NFpmMC02elljLWV5VFV1NmhRMHBuWEVfaFl2YlhlcGoxSDdEcGZpM3RWVkhpS09jWHU0RVdSRExJMWEtbnNs?oc=5",
-     "time": "2026-12-16T16:00:48+00:00"
-    },
-    {
-     "title": "Broadcom Short Interest Rises After Q4 Results",
-     "publisher": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYVhEN05OektMQnBfU3pLcmdEYjNVNTBEUnRabDFNNTVSWURqbVdBWUpBTGJITENqYXhFVXQxSThodEhlcTM5a0JZODF6d1pSeXVCQWI5RWRyRlVNTnZZRm5GSm9KRFRMWmZuaWkzbkZXSnp4VjRJWjk5Z2dabldKOWFTT1MwaGlKYS02NFZhSXZPOGxCeFZENjZhSGhtR1l5dlkzMVJlV0lPQ083YVVKVC1R?oc=5",
-     "time": "2026-12-16T16:00:13+00:00"
-    },
-    {
-     "title": "Broadcom stock rises 2.80% as tech rally and AI demand boost shares",
-     "publisher": "scanx.trade",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUxqODcwSFhfbUtCNWp6TnJwZVMzdUhUbERSdGhYcWhublE5cHpMQkt5UGtXMUt5R3RsTjl1aThKMUFmSktxdVUzWWJTMVpqYmwtY1RYOUtyVWxob2w3OThYVFdoM3lVZW1BRkQ4SldYbjhhWTVaUERHYVhpYW1SWXpmUHZOT3p5UWFHTXQ2N09ScU5COHRlRlAtQnlhRlpRNlFxNTZzSW43T0JILWZCU1UwUnFtNEk?oc=5",
-     "time": "2026-12-16T15:42:40+00:00"
-    },
-    {
-     "title": "Broadcom: The Hidden 2027 Growth Engine (NASDAQ:AVGO)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd21tYldCcENmZ0xDQTUyMVhlcTJJN2x6cThIdXBrN0hiOVZSbE5aWkNJTlh5Q1Q2czM2cGRkMGpibGxpc3BIdi1vQnRCWlRNZDBaYlloay1TZmN3cUxnX0pSWEdfTTRrQVNDeW9IUUJwN0h6QTRFc19PN1VZMTZhUUp3MWU0UQ?oc=5",
-     "time": "2026-12-16T15:39:26+00:00"
-    },
-    {
-     "title": "Anthropic Stock Surges as $1.78T Market Cap Surpasses Meta and Broadcom",
-     "publisher": "Coinpaper",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajc2WHIwQWlUd0xSWVdIY2pmaVJrMHNUbnpVdUR6WmtaTG1rU09QZEVpUFBrcHQ3ZzhTdzlGdWZBMS1LVFlEb1VTcF92YVlKVjVVQndDR0xSZ25tajRhRlctZU5PYXAtSWhfYkxCWEowcEpaZjkzeUhGaVRtTlJaeEpzTTRVemgxdGhnSFBTUnZJSUVqbndSUHkxM0N3SjB1?oc=5",
-     "time": "2026-12-16T15:37:11+00:00"
-    },
-    {
-     "title": "AMD Rises 5% as Semiconductor Stocks Rally on China Chip Hopes",
-     "publisher": "grafa.com",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb25PTWkyUnlEVXhKV2ppZDJDc2ZVQVF3RHB4ZmM0aTBIcGJLeHBYUHN2MXhzbngxejFnWFh1Y011RmkySUlGbmJQYnZYM1hpeWhIN1RXSUFIV2tFc1lscWFCUzVxaWw3Wlc3UzZhUlhURUhRT0EwemVBR1p0SjRxSExlTlU0eDRKNDNidGtnQkFDcV9PZGgxTE56WV8?oc=5",
-     "time": "2026-12-16T15:37:05+00:00"
-    }
-   ],
-   "brief": "2026-12-16-AVGO"
-  },
-  {
    "symbol": "NBIS",
    "name": "Nebius",
    "list": "portfolio",
-   "price": 87.65,
+   "price": 87.64,
    "prev_close": 85.57,
    "change_pct": 2.4,
    "trigger_change": 3.2,
@@ -403,8 +328,8 @@
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 97.07,
-    "change_pct": 0.49
+    "price": 96.98,
+    "change_pct": 0.4
    },
    "chart": {
     "ema8": -2.5,
@@ -415,7 +340,7 @@
    },
    "headlines": [
     {
-     "title": "Nebius downgraded at Baird as firm likes Digital Ocean, CoreWeave (NBIS)",
+     "title": "Nebius downgraded at Baird as firm likes DigitalOcean, CoreWeave (NBIS)",
      "publisher": "Seeking Alpha",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnR5aUNDd0N3bVV4Nm5iUW0zRk50dTBmTmpVakdabWxlVHVpVnVzdExHTWthUktBLUY3WEhlUkFLOV9mV1Z5TVJIQ1FuVGNudVpudWtxdU1teUgta3JMbzFYZ2R6ZGJBLXYyX3VRQ2J5X0pxU04xZzN3cjhJdktIU0djUGJGYlc2MF9jSnlZQjllQzJxNzduUUVwcVQ1N0U1bVcwVw?oc=5",
      "time": "2026-12-16T16:06:57+00:00"
@@ -466,29 +391,116 @@
    "brief": "2026-12-16-NBIS"
   },
   {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "list": "portfolio",
+   "price": 357.39,
+   "prev_close": 349.95,
+   "change_pct": 2.1,
+   "trigger_change": 3.4,
+   "peak_change": 3.4,
+   "first_seen": "2026-12-16T15:23:56+00:00",
+   "sector": {
+    "etf": "SMH",
+    "name": "Semiconductors",
+    "price": 423.99,
+    "change_pct": 3.52
+   },
+   "chart": {
+    "ema8": 4.9,
+    "ema21": 7.2,
+    "sma50": 7.1,
+    "sma200": -2.8,
+    "momentum": true
+   },
+   "headlines": [
+    {
+     "title": "Broadcom, Micron and 3 Other Chip Stocks Make BofA's Top 2027 Picks",
+     "publisher": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbml4a3dySmNUSDNBZnQ3LW41em50Vnk4eEpHNWd1ZjVqNl91NjVTbHJVRENGMFhQUHV0aGhJTTVXdEFWLW82T0w5QjA0WnlIcHFUbGtPVjRRUnhZYWt3LVNtdDdLTEFNUUMtQzlQdmw5ZjlVaFhyYi1NUnhWSW16V2t5M1dGQXprUWw2RFJ4Slgwc0ZiNnk0V3hNcC0zTnVjNjZXYWszcEFsSjhVaVI4a3RyYjZoSjkydW9NQUI0ZTM4R1Z6?oc=5",
+     "time": "2026-12-16T17:17:06+00:00"
+    },
+    {
+     "title": "Piper Sandler Sees Google\u2019s Hardware Business Growing \u201cFrom $8 Billion\u201d to $100 Billion-Plus. Watch Out, Nvidia",
+     "publisher": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ0FjY3d2dXVla1RiQUtsUmxkWjd0T3FtZ0VyZHJNaEJxRTRwUWttREctR1YyUXVqSVhOeUlaSEI3bDlhV1E1Ql9iRjBzbm04eUg1clVvMWtuTVM2UkduWGJNMllCR2JEYkFZbEZuZnE0cVNteklhR21NWTAtREtOZkFMZHRkS2xIOXNfaS1qZHZ1emZmNTdaZ0hQcll5TjNJcEVqNWlmWlBKZ1pYNUJjeG5Ddk5OeVFVOXhFeHNJWXNtY29FeWh4UXB3?oc=5",
+     "time": "2026-12-16T17:10:55+00:00"
+    },
+    {
+     "title": "BofA names five semiconductor stocks it expects...",
+     "publisher": "Pluang",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZzVxMVV0OEVzbnMtWXJDbVRwb1UwMVJ0emtrb1kwZ3Z0dWdSTEQwdF9sY2lhRjMzc2M5S3NjLWxRNnFTNjBvcDhKQ28wRHJVa3dLbzBBRDMycl9LOGhDZHhwV2JodEh1T3Q4MVlXa2RKV0h2R3Z4ZmI3YmlWU2ZjYlFKdl9kdFk?oc=5",
+     "time": "2026-12-16T16:27:47+00:00"
+    },
+    {
+     "title": "Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders",
+     "publisher": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWS1IdVUwaExTbUNmdEJwZkVZWkFhZnBRNGJ4T1hXR3hYSWRZR0g5Smc0MVdFb0pzX05VbkVFM256M0tNZkk5Nk5fX09CMHpOUlY5Si1CRDVEeXBtQ1N5MVlDUzBMYk9KUFJaZHFYWWM0aWFKc3lOSm03M1QwQ2FsTzVlMmNVVE9adkI3R3NYSE5yNzktcmg1UXJRUU1xREo2bm5yaVpubFVNaTVDS0xCd29mUG81SVFK?oc=5",
+     "time": "2026-12-16T16:22:01+00:00"
+    },
+    {
+     "title": "Broadcom stock extends higher as buyers dominate intraday price action",
+     "publisher": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRDdSRXB6UEpwUEtjTmNuclcxS1BBUmJaMllGMjFnWWwxMXFjOExXZ2ZKcmlVSndLYmh6MEhoVW8tSTJKeE5tZzMzUFdaeFdRRlRldWU3NFpmMC02elljLWV5VFV1NmhRMHBuWEVfaFl2YlhlcGoxSDdEcGZpM3RWVkhpS09jWHU0RVdSRExJMWEtbnNs?oc=5",
+     "time": "2026-12-16T16:00:48+00:00"
+    },
+    {
+     "title": "Broadcom Short Interest Rises After Q4 Results",
+     "publisher": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYVhEN05OektMQnBfU3pLcmdEYjNVNTBEUnRabDFNNTVSWURqbVdBWUpBTGJITENqYXhFVXQxSThodEhlcTM5a0JZODF6d1pSeXVCQWI5RWRyRlVNTnZZRm5GSm9KRFRMWmZuaWkzbkZXSnp4VjRJWjk5Z2dabldKOWFTT1MwaGlKYS02NFZhSXZPOGxCeFZENjZhSGhtR1l5dlkzMVJlV0lPQ083YVVKVC1R?oc=5",
+     "time": "2026-12-16T16:00:13+00:00"
+    },
+    {
+     "title": "Broadcom stock rises 2.80% as tech rally and AI demand boost shares",
+     "publisher": "scanx.trade",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUxqODcwSFhfbUtCNWp6TnJwZVMzdUhUbERSdGhYcWhublE5cHpMQkt5UGtXMUt5R3RsTjl1aThKMUFmSktxdVUzWWJTMVpqYmwtY1RYOUtyVWxob2w3OThYVFdoM3lVZW1BRkQ4SldYbjhhWTVaUERHYVhpYW1SWXpmUHZOT3p5UWFHTXQ2N09ScU5COHRlRlAtQnlhRlpRNlFxNTZzSW43T0JILWZCU1UwUnFtNEk?oc=5",
+     "time": "2026-12-16T15:42:40+00:00"
+    },
+    {
+     "title": "Broadcom: The Hidden 2027 Growth Engine (NASDAQ:AVGO)",
+     "publisher": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWdKOGpzU3RHUUZYSnBlQkFuVEVUSUhvZFNkUG1nUXNFb0ZyemNPd0FuYkFTNjM2OElYSlJDVnBlVmxNdEtLQWZydzBJanJzb0lRcHk4M1p0U053dVVHNlNyZWZFUXlkZ0taMUJwckpzWFltREg4R29YcGFIa0YxZHdZc2U1ZmxDMkZNWEZIOVpfWFltdFN3ZDRaQlF3bXBUVW1pZkxIOTZFdw?oc=5",
+     "time": "2026-12-16T15:39:26+00:00"
+    }
+   ],
+   "brief": "2026-12-16-AVGO"
+  },
+  {
    "symbol": "APP",
    "name": "AppLovin",
    "list": "portfolio",
-   "price": 436.6,
+   "price": 438.54,
    "prev_close": 432.54,
-   "change_pct": 0.9,
+   "change_pct": 1.4,
    "trigger_change": 4.8,
    "peak_change": 4.8,
    "first_seen": "2026-12-16T15:08:46+00:00",
    "sector": {
     "etf": "IGV",
     "name": "Software",
-    "price": 97.07,
-    "change_pct": 0.49
+    "price": 96.98,
+    "change_pct": 0.4
    },
    "chart": {
-    "ema8": 1.6,
-    "ema21": 7.2,
-    "sma50": 26.5,
-    "sma200": 8.0,
+    "ema8": 2.0,
+    "ema21": 7.6,
+    "sma50": 27.0,
+    "sma200": 8.5,
     "momentum": true
    },
    "headlines": [
+    {
+     "title": "Why Criteo Stock Jumped Today",
+     "publisher": "Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9veklwNXR4SXNjb1laZDBkdEw0TTFzcnlONTg4SlgxQ3JlRHpObjB1OGUzbEI4WEhDSXR0d0ZROE5hd090VHJQbmI1VVNoYlN2LVJVNjh1VXBGRFBfRnVzRFdOeVVBaUJRWC1WRlBn?oc=5",
+     "time": "2026-12-16T17:06:00+00:00"
+    },
+    {
+     "title": "Applovin Stock Edges Up 0.14% as Criteo Deal Emerges",
+     "publisher": "JournalArta",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY056OFFVQXJEUDA1TDdyLVlTTGJXb1YtQW5hVGlRbGlJU2MwY3JJNUlIckhlVUY3bFlsNkN5WmZWb1Nad2wtS05xdDd3TWUxYXh6ZmtTdmxlWkdGSUM2VGFtR21yZ1RET0tQcjU5b3d4dnFuQU4xTk42Y0h0cnlyXzhJZURuRmUzSGJ0NmVIVW9hUHZ0N05nbWdEbXZUbjI0YlpoWGdSRmYzTmcwVFA3T3JaOA?oc=5",
+     "time": "2026-12-16T16:57:19+00:00"
+    },
     {
      "title": "AppLovin Is Still Digging Out of a Rough Year: Why BTIG Sees 22% Upside",
      "publisher": "TIKR.com",
@@ -508,6 +520,12 @@
      "time": "2026-12-16T15:37:25+00:00"
     },
     {
+     "title": "AppLovin makes binding $1.5B offer for Criteo",
+     "publisher": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOFFZQktXS3hTV2g3Vzl1X04weml3UnA5cGk3bmh4d0pkVWFUaHN0bzZfc1FTemoxRWIyQTB2VGthWElFdmlQaUUweHpTd2hYcDhJVHZBMms1ZWsyVlhaZHFCVXRjaWtIUGcxOU44QV9PajBFcVJQN3J3Vzc5cVlhRElEeG44X2Rkc1RLZXNtQk9CZEJocmpIc25QUQ?oc=5",
+     "time": "2026-12-16T15:35:00+00:00"
+    },
+    {
      "title": "AppLovin (APP) makes binding US$27.50-a-share Criteo bid",
      "publisher": "Mugglehead Investment Magazine",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GMEJ5UDI5VEdpSmhXQml1Rlczb1VwYmZwaVlXcThnZ2xPNHdVWVQwelBQMktPclFIaXlES0lnY3lGeHZ5ZWhtMlE2YnFzSkxNSFVqQ08yWllSTHVaNFFFWXlkdGk3bXJaNGZJcldNRHRFWGRHMzVOdU53?oc=5",
@@ -518,24 +536,6 @@
      "publisher": "TradingView",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTmU3cG9jT2I4TlRhSjBabEtkT1NYTDhUc1hOTmYtam5mVE5wWndydGMtd3hHdWxpTTkySFZyVE9tZFpEZ0VvZHFPWTIxY2hRZmtyUTZrbGZFRnVvMzVPRGFfUk5NYUJvbE1uaVlodWtXVDcyd21QbDdiX0xYZmJRc1JXZXFWc1ZPQThKakw0WXBBVDJ1bDJ4S2JXTGlPdWlkb1gtRlk4NktuMG1FcEZWNl9lclJIb2ZXZ1FJSjA3T1czRDZvYkFfdFo3ZFBNRWlkZ3c?oc=5",
      "time": "2026-12-16T15:10:14+00:00"
-    },
-    {
-     "title": "Major Risks That May Surprise Every AppLovin Bull (APP)",
-     "publisher": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSjZkTGp3YzNmZWw2SEhMOEw2MkZfYTlSWkJSNmZDd1BCYWpwSXdrQjFqMUVPa1JNMGhQM3RlMENFaUxBX2UtVFN3cDk4akRoTGl3M0YyMkJLMVBjZlZCMERKRjBYVTZQOFFmLXQyLVkxLXJxN2JqdjZLZ3l5ZllQNFJsblREbjM4Zi01SUxKQWFoX1FC?oc=5",
-     "time": "2026-12-16T14:45:00+00:00"
-    },
-    {
-     "title": "AppLovin Offers to Buy Online Advertising Company Criteo for $1.5 Billion",
-     "publisher": "StockTitan",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRWZkbXlVeDRzU0lHakppS080VEh2YmVfMU5oMW10enprbjlpd1NOa1B4ZVc4SHkzcXRnMWZ4NFhhRi1udXNVaU4tSDJMQ2VQY25lRHBNaUZtaG1QRXFmdlo0OENSZVcxUC03Q285dGVDeVJiNlNYYm5VR0gxLXVqN0I2b0xDWXpaTWhYUQ?oc=5",
-     "time": "2026-12-16T14:44:03+00:00"
-    },
-    {
-     "title": "AppLovin offers about $1.5 billion for French adtech firm Criteo",
-     "publisher": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDhOdHUwUkFpbjRBTUlmUFRfdW5kUDRfV25zSldQWWZweDNDaGQ0SGhLNlZNMW1jSnV0SUdlTHdUTUlmeU1vMTM5eFRxRXNQbi1xTDlBUnIxbEJYSklYVjFwMmpLcjBHcjRpdmxBbWdVUTNiWUhvc0ktUDZCWmhiX2oxQ2VzQlp1MVNteEY0amVkNExPMW1ZZkYwUlhVZVNCR0NFX2dURWxyazJIUVlNQ2dZSzg?oc=5",
-     "time": "2026-12-16T13:57:14+00:00"
     }
    ],
    "brief": "2026-12-16-APP"
@@ -544,23 +544,23 @@
    "symbol": "AXON",
    "name": "Axon",
    "list": "watchlist",
-   "price": 388.68,
+   "price": 387.83,
    "prev_close": 391.94,
-   "change_pct": -0.8,
+   "change_pct": -1.0,
    "trigger_change": -3.3,
    "peak_change": -3.8,
    "first_seen": "2026-12-16T15:59:49+00:00",
    "sector": {
     "etf": "XLI",
     "name": "Industrials",
-    "price": 159.54,
-    "change_pct": 0.22
+    "price": 159.36,
+    "change_pct": 0.11
    },
    "chart": {
-    "ema8": 0.6,
-    "ema21": 4.5,
-    "sma50": 3.8,
-    "sma200": -14.4,
+    "ema8": 0.4,
+    "ema21": 4.3,
+    "sma50": 3.6,
+    "sma200": -14.6,
     "momentum": true
    },
    "headlines": [
@@ -577,10 +577,16 @@
      "time": "2026-12-16T11:48:45+00:00"
     },
     {
-     "title": "AXON Dec 2026 475.000 call (AXON261211C00475000) interactive stock chart",
-     "publisher": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DWDJRVjNvWkl2REFST3pBak90cVRHTVpVb01WWEZ1ekNUbkNmOWpaYnl0S0tYVnlMZF9HcDJIdzNydGlhOWcwcVBNTERjczZZSGoyTVQ1YjVWYkt0MDBoQlJZNkxUUmo0SmVlcWJR?oc=5",
-     "time": "2026-12-16T09:58:55+00:00"
+     "title": "AXON Dec 2026 1090.000 put (AXON261218P01090000) Interactive Stock Chart - Yahoo Finance",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OekRIRWttVzN3UndLSnVlOF80MDl6Vi1yUEpXTEFOYnlVT2NlcmxONXlYc3NTWENodk0wdHVsU2dwNExZeWxsT3pBU240QWlob0pPR0dhNXBvS2xnc0pINEVVOHAwdlNqZlYwRUZR?oc=5",
+     "time": "2026-12-16T11:38:17+00:00"
+    },
+    {
+     "title": "Axon Enterprise, Inc. (AXON) Stock Price, News, Quote & History",
+     "publisher": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FaFY2blB3Sm1pMS1PY0ZEYlVlaENiTHZ3UXB2YnZPUGhaQm40SHdVdFVzVEtPeXp0cTRGcVZMYTJrY2pvd0N1MWVYS3d0RDdnYnc?oc=5",
+     "time": "2026-12-16T05:55:21+00:00"
     },
     {
      "title": "Axon Enterprise, Inc. (AXON) stock price, news, quote and history",
@@ -589,22 +595,16 @@
      "time": "2026-12-16T04:07:58+00:00"
     },
     {
-     "title": "Axon Enterprise, Inc. (AXON) Stock Price, News, Quote & History",
-     "publisher": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FaFY2blB3Sm1pMS1PY0ZEYlVlaENiTHZ3UXB2YnZPUGhaQm40SHdVdFVzVEtPeXp0cTRGcVZMYTJrY2pvd0N1MWVYS3d0RDdnYnc?oc=5",
-     "time": "2026-12-16T03:36:23+00:00"
-    },
-    {
      "title": "AXON Dec 2026 315.000 put (AXON261218P00315000) interactive stock chart",
      "publisher": "Yahoo Finance Australia",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UYm92dHZZUTVPQmM2ZGdua1ByNDBVUEtKckkzbGMtWjVfZHlEcy1COTZjbGlXZWpqbTFxY2I1M0RRT093b281VERuOEpvX3NsNzd3NUl6UUpGbEd2dkZCNTZ3VUt5dWhtSnI2MXV3?oc=5",
      "time": "2026-12-16T01:12:59+00:00"
     },
     {
-     "title": "AXON Dec 2026 332.500 call (AXON261218C00332500) interactive stock chart",
-     "publisher": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByLWlKcDR6YWpzYTJNdXU2N2s1emdSWEVGaEpTQ1FlQzFSM3ZFb0w1dGRlZnoyOW5KT2dGS18tUTBSZlNsOU1RNXNkNzJFSUZ1dGtfSnRXcXR6M0RXbzBWcEw4WVJWbUhvd2lkTkt3?oc=5",
-     "time": "2026-12-16T00:15:35+00:00"
+     "title": "AXON Dec 2026 550.000 put (AXON261218P00550000) interactive stock chart",
+     "publisher": "Yahoo Finance Australia",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ERk9IeEVTNC1HS2Nzc0s3eUllSTk3VTF3V1NZNUYzbHN3UmZrSEl5cmFUYlNobEpFVnE0MjE1Y0NMZjFuallRZElZV2hzWW5peS1vUUJ2eTlnQnNLcTlORWhwOUZ3bDB3WHh0ZkV3?oc=5",
+     "time": "2026-12-16T01:09:58+00:00"
     },
     {
      "title": "AXON Dec 2026 375.000 call (AXON261218C00375000) interactive stock chart",
